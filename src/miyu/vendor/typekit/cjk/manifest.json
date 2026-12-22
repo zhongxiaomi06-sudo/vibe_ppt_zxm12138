@@ -1,0 +1,47 @@
+{
+  "zcoolxiaowei": {
+    "file": "zcoolxiaowei.ttf",
+    "family": "ZCOOL XiaoWei",
+    "style": "normal",
+    "weight": 400,
+    "subset": "full",
+    "sha256": "a42b620140f493db42f741351dfbf343c0936d58588ee8004b8b2a218d997ff1",
+    "license": "zcoolxiaowei-OFL.txt",
+    "license_sha256": "a094514ca57cf8f9c5e8d8d1adab5d8cd3a377297ff016f9df2c05b3ecd77f0a",
+    "spdx": "OFL-1.1",
+    "source": "https://raw.githubusercontent.com/google/fonts/d427686494a89f0b7ecb9833273b6aabb83a6350/ofl/zcoolxiaowei/ZCOOLXiaoWei-Regular.ttf",
+    "license_source": "https://raw.githubusercontent.com/google/fonts/d427686494a89f0b7ecb9833273b6aabb83a6350/ofl/zcoolxiaowei/OFL.txt",
+    "version": "Version 1.000",
+    "revision": "d427686494a89f0b7ecb9833273b6aabb83a6350"
+  },
+  "zcoolqingkehuangyou": {
+    "file": "zcoolqingkehuangyou.ttf",
+    "family": "ZCOOL QingKe HuangYou",
+    "style": "normal",
+    "weight": 400,
+    "subset": "full",
+    "sha256": "54f0c0df4308cd74cd0f2fd3494ae054dbc4a1fd6fa7d71f4807eb4cdd8b4136",
+    "license": "zcoolqingkehuangyou-OFL.txt",
+    "license_sha256": "f1bce31b817dee01c1e4ef8bc45d8ecb95f01f4abbf0a985007cb3cd0fd8123d",
+    "spdx": "OFL-1.1",
+    "source": "https://raw.githubusercontent.com/google/fonts/7f1b83ecdae8ccb7507fa6e06396e57bc0a5665d/ofl/zcoolqingkehuangyou/ZCOOLQingKeHuangYou-Regular.ttf",
+    "license_source": "https://raw.githubusercontent.com/google/fonts/7f1b83ecdae8ccb7507fa6e06396e57bc0a5665d/ofl/zcoolqingkehuangyou/OFL.txt",
+    "version": "Version 1.000",
+    "revision": "7f1b83ecdae8ccb7507fa6e06396e57bc0a5665d"
+  },
+  "zcoolkuaile": {
+    "file": "zcoolkuaile.ttf",
+    "family": "ZCOOL KuaiLe",
+    "style": "normal",
+    "weight": 400,
+    "subset": "full",
+    "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+    "license": "zcoolkuaile-OFL.txt",
+    "license_sha256": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+    "spdx": "OFL-1.1",
+    "source": "https://raw.githubusercontent.com/google/fonts/6d49995f5d8f1c7d476760a580ffb89ce1e52c5d/ofl/zcoolkuaile/ZCOOLKuaiLe-Regular.ttf",
+    "license_source": "https://raw.githubusercontent.com/google/fonts/6d49995f5d8f1c7d476760a580ffb89ce1e52c5d/ofl/zcoolkuaile/OFL.txt",
+    "version": "Version 2.001",
+    "revision": "6d49995f5d8f1c7d476760a580ffb89ce1e52c5d"
+  }
+}

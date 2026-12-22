@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>海风邮局 · 候潮出版</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="page masthead">
+    <div class="imprint">
+      <svg viewBox="0 0 56 40" width="48" height="36" aria-hidden="true">
+        <path fill="#174bc2" d="M1 10 26 0v19L1 30Zm29 0L55 0v19L30 29Z"/>
+        <path fill="currentColor" d="M1 34 26 24l4 10 25-10v6L27 40l-4-9L1 40Z"/>
+      </svg>
+      <strong>候潮出版</strong>
+      <span lang="en">Tideline Press</span>
+    </div>
+    <nav aria-label="主导航">
+      <a id="catalog-link" href="#catalog">往期目录<span aria-hidden="true"> ↓</span></a>
+      <button id="about" type="button" aria-haspopup="dialog">关于候潮</button>
+      <div id="top-cover" hidden aria-hidden="true"></div>
+    </nav>
+  </header>
+  <main>
+    <section class="page feature" aria-labelledby="title">
+      <div class="story">
+        <div class="edition" id="edition">第 07 期 <span>2026 冬</span></div>
+        <h1 id="title">海风邮局</h1>
+        <p class="subtitle" lang="en">Post from the Sea</p>
+        <p class="intro" id="intro">沿着象山半岛的渡轮航线，收集岛上的旧邮戳、手绘地图和口述故事。把这一季的海风，装进一封长信。</p>
+        <button type="button" class="primary" id="open-project" aria-haspopup="dialog">
+          翻阅本期
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M2 12h19m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+        </button>
+      </div>
+
+      <figure class="print">
+        <svg class="art" viewBox="0 0 720 512" role="img" aria-label="红白灯塔眺望夕阳下的蓝色群岛，一艘小渡轮正驶离海岬">
+          <defs>
+            <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r=".8" fill="#143061"/>
+            </pattern>
+            <pattern id="hatch" width="5" height="7" patternTransform="rotate(28)" patternUnits="userSpaceOnUse">
+              <path d="M0 0V7" stroke="#fbf7e6" stroke-width="1.5"/>
+            </pattern>
+            <path id="gull" d="M0 6Q14 -2 24 9Q33 -2 45 1Q29 4 24 16Q16 5 0 6Z"/>
+            <g id="coast">
+              <rect width="720" height="512" fill="#a7d8ec"/>
+              <rect width="720" height="282" fill="url(#dots)" opacity=".28"/>
+              <path fill="#fff9e7" d="M0 90Q36 81 64 92Q93 59 132 83Q148 95 160 97Q188 94 210 108H0Zm0 28H95L0 122Zm720 42Q690 146 652 151Q628 116 591 132Q579 110 552 122Q534 126 519 139Q490 140 466 154Q420 147 400 167H720Z"/>
+              <circle cx="491" cy="202" r="95" fill="#ff5a37"/>
+              <circle cx="491" cy="202" r="95" fill="url(#dots)" opacity=".14"/>
+              <path fill="#fff9e7" d="m456 195 264-9v9Zm84 9 83-2 57 2ZM275 151l64-4 84 4Z"/>
+              <g fill="#102d56">
+                <use href="#gull" transform="translate(349 111) rotate(-12)"/>
+                <use href="#gull" transform="translate(329 91) scale(.62) rotate(7)"/>
+                <use href="#gull" transform="translate(390 82) scale(.42) rotate(-14)"/>
+                <use href="#gull" transform="translate(606 245) scale(.55)"/>
+              </g>
+              <path d="m0 263 68-32 35 5 56-19 46 50 66 9 76-17 18 5 28-6 29 13 27 2 38 24H0ZM559 279l35-20 36-4 30-22 32-5 28-12v85H505Z" fill="#599abc"/>
+              <path d="m0 254 46-6 53-13 45 12 30-6 23 20 46 14 82 3 61 12H0Zm568 36 28-13 62-8 36-21 26-3v45Z" fill="#174bc2"/>
+              <path fill="#fff9e7" d="M320 285H720V316H320Z"/>
+              <path fill="#174bc2" d="M0 288H720V512H0Z"/>
+              <path fill="#719fdf" d="m310 298 121-2-23 2Zm-5 13 196-5-20 4Zm286-13 112-5-50 5Zm-83 25 212-5v6Zm-139 18 53-4 89 2Zm222 17 129-4v6Zm-81 102 151-15 59 3v5Zm-187-98 110-6 45 4Z"/>
+              <path fill="#ff9946" d="m418 288 152 3-24 4-108-2Zm8 10 116 1-28 5h-45l10-2Zm-19 18 71-7 82 2-49 3 16 3-31 3-71-2Zm36 12 88-4-16 6Zm12 14 62-3-22 7Zm-18 13 72-3 17 3Zm39 14 52-3-16 4Z"/>
+              <g transform="translate(544 309)">
+                <path fill="#102d56" d="M-2 7h100L85 19H10Zm51-36h2v16h-2Z"/>
+                <path fill="#fff9e7" d="M8-2h30v-14h32v9h8v5h10v9H8Z"/>
+                <path fill="#fe5438" d="M48-29h19l-4 3 4 3H48ZM37-17h36v4H37ZM14-14h9v12h-9Z"/>
+                <path stroke="#102d56" stroke-width="4" stroke-dasharray="5 3" d="M42-9h23M13 2h69"/>
+              </g>
+              <path d="M635 329 390 332l157-7-39 4Z" fill="#fff9e7"/>
+              <path fill="#102d56" d="m0 301 46-3 24-24 34-12 52 18 48-11 19-17 50 4 10 31 39 20 10 35 46 12 28 25 102 50 32 42 180 21v20H0Z"/>
+              <path fill="#39769d" d="m0 280 79-11 32-20 72 14 77-12 22 24-58 29-18 49-24-7-34 51L0 405Z"/>
+              <path fill="url(#hatch)" d="m88 299 81-38 70 13-38 20-30 29-33 6-44 66-43 3Zm135 27 27-34 35-12 8 22-43 16-20 40-23 23Zm109 28 46 6 55 44-100-32-51 26Z" opacity=".58"/>
+              <path d="m0 205 63 37 65 5 96-8 49 12-45 7-29 14-78-1-59 30L0 322Z" fill="#102d56"/>
+              <g transform="translate(218 84)">
+                <path fill="#fff9e7" d="m-21 40-12 119h65L20 40Z"/>
+                <path fill="#f14831" d="M-23 62h46l2 26h-51Zm-6 56h58l2 26h-63ZM-27 20 0 2l27 18Z"/>
+                <path fill="#102d56" d="M-23 17H23v26h-46ZM-30 41h60v6l-9 4h-42l-9-4Zm-5 114h70v8h-70ZM-2-11h4V3h-4ZM-6 128H3v27h-9ZM-8 58h5v10h-5Zm-1 39h6v13h-6Z"/>
+                <path d="M-18 22h9v14h-9Zm13 0H5v14H-5Zm14 0h9v14H9Z" fill="#ffd268"/>
+                <path fill="#102d56" opacity=".24" d="M6 47h15l11 108H11Z"/>
+                <path d="M-29 43V33h58v10M-26 40h52" fill="none" stroke="#102d56" stroke-width="2"/>
+                <circle cy="-10" r="4" fill="#102d56"/>
+              </g>
+              <path d="M121 251v-37l30-19 32 19v37Z" fill="#fff9e7"/>
+              <path fill="#f14831" d="m112 218 39-29 38 29h-12l-26-19-26 19Z"/>
+              <path fill="#102d56" d="M135 228h11v23h-11Zm23 0h10v10h-10Z"/>
+              <path d="m0 361 44-16 71 22 56 40 90 8 103 42 165 55H0Z" fill="#174bc2"/>
+              <path d="m0 361 44-16 71 22 56 40 90 8 103 42 165 55H0Z" fill="url(#dots)"/>
+              <path fill="#fff9e7" d="M720 379q-73-4-147 19t-148 0q76 33 148 11t147-23Zm0 19q-44 0-100 21t-89 7q36 23 100-1t89-22Zm0 60-160 19q61 20 160-11Z"/>
+              <path fill="#102d56" d="M0 388q109 10 136 64l43-12 54 32 93 40H0Z"/>
+              <path d="M0 512V351l30 15q19 6 35-30-4 53-24 62l29 31q5-37 47-59-40 49-25 73l23 26q24-52 61-46-45 21-39 48l32 27 92 14Z" fill="#296756"/>
+            </g>
+          </defs>
+          <use href="#coast"/>
+        </svg>
+      </figure>
+    </section>
+
+    <section class="page archive" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <h2 id="catalog-title">往期目录</h2>
+        <span lang="en">Back issues</span>
+      </div>
+      <ol id="issues" reversed></ol>
+    </section>
+  </main>
+
+  <div id="bottom-cover" hidden aria-hidden="true"></div>
+  <dialog id="project-panel" aria-labelledby="project-title">
+    <div class="dialog-tools">
+      <span id="project-date"></span>
+      <button id="close-project" aria-label="关闭详情" autofocus>
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 4l16 16M4 20 20 4" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <div id="project-image"></div>
+      <h2 id="project-title"></h2>
+      <p id="project-summary"></p>
+    </div>
+  </dialog>
+</body>
+</html>

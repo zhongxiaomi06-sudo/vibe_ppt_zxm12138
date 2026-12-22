@@ -1,0 +1,38 @@
+[
+  {
+    "idea": "Tree rings carry the sound of a forest",
+    "title": "林间回声",
+    "lead": "听见年轮里的四季",
+    "note": "概念稿",
+    "face": "serif",
+    "focus": "art",
+    "aspect": 1.1,
+    "ink": "#103B34",
+    "paper": "#F6F4E6",
+    "accent": "#CE6839"
+  },
+  {
+    "idea": "An audio waveform turns into a trail in the hills",
+    "title": "林间回声",
+    "lead": "在山谷里找一条声音的路",
+    "note": "概念稿",
+    "face": "heavy",
+    "focus": "balanced",
+    "aspect": 1.8,
+    "ink": "#F9F2E6",
+    "paper": "#102725",
+    "accent": "#ADD562"
+  },
+  {
+    "idea": "Birdsong follows an arc in the canopy",
+    "title": "林间回声",
+    "lead": "一只鸟的清晨",
+    "note": "概念稿",
+    "face": "humanist",
+    "focus": "pair",
+    "aspect": 0.85,
+    "ink": "#242747",
+    "paper": "#E0ECF0",
+    "accent": "#E88C69"
+  }
+]

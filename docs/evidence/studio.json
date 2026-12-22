@@ -1,0 +1,457 @@
+{
+  "science": {
+    "brief": "面向大学生的天文课，借观测照片解释如何利用影长推算高度。",
+    "style": "documentary",
+    "decisions": [
+      {
+        "id": "s2",
+        "model": {
+          "sentences": [
+            "土星环究竟有多薄？",
+            "如果从侧面看过去，巨大的环会变成一条极细的线。",
+            "环里有冰粒，也有岩石碎块。"
+          ],
+          "lead": 1,
+          "support": 2,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 19
+        },
+        "final_lead": 0,
+        "final_support": null,
+        "title": "土星环究竟有多薄？",
+        "body": ""
+      },
+      {
+        "id": "s3",
+        "model": {
+          "sentences": [
+            "昼夜平分前后，阳光贴着环面掠过。",
+            "太阳越低，影子越长。",
+            "想想傍晚操场上自己的影子，身高没变，地上的影子却能拉得很长。"
+          ],
+          "lead": 1,
+          "support": 0,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 1,
+        "final_support": 0,
+        "title": "太阳越低，影子越长",
+        "body": "昼夜平分前后，阳光贴着环面掠过。"
+      },
+      {
+        "id": "s4",
+        "model": {
+          "sentences": [
+            "星环下方，还有一道短影。",
+            "土卫一的影子刚刚离开环面，落在了土星上。",
+            "顺着那条弧线往下找，试着把两种影子分开。"
+          ],
+          "lead": 0,
+          "support": 1,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 0,
+        "final_support": 1,
+        "title": "星环下方，还有一道短影",
+        "body": "土卫一的影子刚刚离开环面，落在了土星上。"
+      },
+      {
+        "id": "s5",
+        "model": {
+          "sentences": [
+            "一道长影暴露了小卫星的位置。",
+            "B 环上的影子长约 41 公里。",
+            "结合拍摄时的光照角度，研究者估计这颗小卫星高出环面约 200 米。"
+          ],
+          "lead": 1,
+          "support": 1,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 1,
+        "final_support": 2,
+        "title": "B 环上的影子长约 41 公里",
+        "body": "结合拍摄时的光照角度，研究者估计这颗小卫星高出环面约 200 米。"
+      },
+      {
+        "id": "s6",
+        "model": {
+          "sentences": [
+            "只量出影长，能算出高度吗？",
+            "还要知道阳光和环面的夹角。",
+            "画出环面、光线和高度构成的直角三角形，就能看出这两条边是怎样联系起来的。"
+          ],
+          "lead": 0,
+          "support": 1,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 0,
+        "final_support": 1,
+        "title": "只量出影长，能算出高度吗？",
+        "body": "还要知道阳光和环面的夹角。"
+      }
+    ],
+    "input_digest": "1342ad9c2c3f046170535045e4fa136cdd85316e42359ce5f34fa7224d1f1328",
+    "upstream": "76eee170649692a55dba5eea6c172a8cedca9483",
+    "prototypes": [
+      "editorial_bleed/01_hero_full.svg",
+      "presentation_core/05_comparison.svg",
+      "editorial_bleed/09_full_statement.svg",
+      "editorial_bleed/04_split_bleed_reverse.svg",
+      "editorial_bleed/03_split_bleed.svg",
+      "editorial_bleed/09_full_statement.svg"
+    ],
+    "template_svg_check": "passed",
+    "direct_attempts": [
+      {
+        "seconds": 6.26,
+        "tokens": 194,
+        "reason": "stop",
+        "exported": false,
+        "problem": "只接受 SVG 基本图形和文字"
+      },
+      {
+        "seconds": 3.96,
+        "tokens": 184,
+        "reason": "stop",
+        "exported": false,
+        "problem": "只接受 SVG 基本图形和文字"
+      }
+    ]
+  },
+  "business": {
+    "brief": "财务例会，用销售额的变化解释业务增长来自哪里。",
+    "style": "ledger",
+    "decisions": [
+      {
+        "id": "s2",
+        "model": {
+          "sentences": [
+            "苹果在 2024 财年的营收重新增长。",
+            "全年净销售额从 3832.85 亿美元升到 3910.35 亿美元。",
+            "我们先把总额拆开，看看哪一块业务带来了增量。"
+          ],
+          "lead": 2,
+          "support": 2,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 0,
+        "final_support": 1,
+        "title": "苹果在 2024 财年的营收重新增长",
+        "body": "全年净销售额从 3832.85 亿美元升到 3910.35 亿美元。"
+      },
+      {
+        "id": "s3",
+        "model": {
+          "sentences": [
+            "硬件与服务，走向相反。",
+            "把 2024 财年与上一财年相比，两部分销售额的变化方向正好相反。",
+            "两者相加，才是报表里的净增额。"
+          ],
+          "lead": 2,
+          "support": 2,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 20
+        },
+        "final_lead": 0,
+        "final_support": null,
+        "title": "硬件与服务，走向相反",
+        "body": ""
+      },
+      {
+        "id": "s4",
+        "model": {
+          "sentences": [
+            "服务收入连续两个财年增长。",
+            "2024 财年，服务收入达到 961.69 亿美元。",
+            "这一项包括广告、云服务和数字内容等多种业务。"
+          ],
+          "lead": 2,
+          "support": 2,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 0,
+        "final_support": 1,
+        "title": "服务收入连续两个财年增长",
+        "body": "2024 财年，服务收入达到 961.69 亿美元。"
+      },
+      {
+        "id": "s5",
+        "model": {
+          "sentences": [
+            "服务的增量覆盖了产品的降幅。",
+            "两项相抵，全年净销售额增加 77.50 亿美元。",
+            "这里比较的是净销售额，判断利润还要把成本也算进去。"
+          ],
+          "lead": 2,
+          "support": 2,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 0,
+        "final_support": 1,
+        "title": "服务的增量覆盖了产品的降幅",
+        "body": "两项相抵，全年净销售额增加 77.50 亿美元。"
+      }
+    ],
+    "input_digest": "704f338df1143dbe5269f26d51feb85de766cb166a5d503282a8a084648b8651",
+    "upstream": "76eee170649692a55dba5eea6c172a8cedca9483",
+    "prototypes": [
+      "report_core/01_cover.svg",
+      "report_core/08_chart_insight.svg",
+      "presentation_core/05_comparison.svg",
+      "report_core/08_chart_insight.svg",
+      "report_core/13_closing.svg"
+    ],
+    "template_svg_check": "passed",
+    "direct_attempts": [
+      {
+        "seconds": 5.52,
+        "tokens": 212,
+        "reason": "stop",
+        "exported": true,
+        "render_ok": false,
+        "problem": "第 1 页 10 个字形区域近乎纯色，请检查遮挡或低对比度。请先画完背景，再绘制不被覆盖的文字。"
+      },
+      {
+        "seconds": 2.19,
+        "tokens": 91,
+        "reason": "stop",
+        "exported": false,
+        "problem": "文字与原稿内容或顺序不一致，禁止自行加字"
+      }
+    ]
+  },
+  "code": {
+    "brief": "给工程团队做代码走查，解释原型里的输入与预览为什么不一致。",
+    "style": "technical",
+    "decisions": [
+      {
+        "id": "s2",
+        "model": {
+          "sentences": [
+            "复现这个问题只需要换一次主题。",
+            "输入框里的字变了，右侧的标题却留在原地。",
+            "先把两处文字并排放在一起。"
+          ],
+          "lead": 1,
+          "support": 1,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 19
+        },
+        "final_lead": 1,
+        "final_support": null,
+        "title": "输入框里的字变了，右侧的标题却留在原地",
+        "body": ""
+      },
+      {
+        "id": "s3",
+        "model": {
+          "sentences": [
+            "进度条跟着时钟走。",
+            "计时器在固定间隔内增加进度，预览标题则直接写在组件里。",
+            "进度走完也不能证明文稿已经生成。"
+          ],
+          "lead": 1,
+          "support": 2,
+          "intent": "explain",
+          "snippet": "const next = Math.min(value + 9, 100)",
+          "tokens": 18
+        },
+        "final_lead": 0,
+        "final_support": 2,
+        "title": "进度条跟着时钟走",
+        "body": "进度走完也不能证明文稿已经生成。"
+      },
+      {
+        "id": "s4",
+        "model": {
+          "sentences": [
+            "让导出文件读到同一份内容。",
+            "沿着文稿的生命周期追一次，看看输入在哪一步变成了可编辑的对象。",
+            "生成结果保存在本地项目中。"
+          ],
+          "lead": 1,
+          "support": 2,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 0,
+        "final_support": null,
+        "title": "让导出文件读到同一份内容",
+        "body": ""
+      },
+      {
+        "id": "s5",
+        "model": {
+          "sentences": [
+            "怎样证明改动真的保存了？",
+            "只改第二页的标题，再关闭项目。",
+            "重新打开以后，检查新标题，也逐页核对其余内容。"
+          ],
+          "lead": 1,
+          "support": 2,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 14
+        },
+        "final_lead": 0,
+        "final_support": 2,
+        "title": "怎样证明改动真的保存了？",
+        "body": "重新打开以后，检查新标题，也逐页核对其余内容。"
+      }
+    ],
+    "input_digest": "b921d03687b1e392fba12a0e09711b666a71831bd2a45e41fa8f054659186cfa",
+    "upstream": "76eee170649692a55dba5eea6c172a8cedca9483",
+    "prototypes": [
+      "presentation_core/01_title_slide.svg",
+      "presentation_core/05_comparison.svg",
+      "presentation_core/10_hero_statement.svg",
+      "presentation_core/12_three_card.svg",
+      "presentation_core/03_section_header.svg"
+    ],
+    "template_svg_check": "passed",
+    "direct_attempts": [
+      {
+        "seconds": 3.79,
+        "tokens": 136,
+        "reason": "stop",
+        "exported": false,
+        "problem": "[{'file': '01_cover.svg', 'rule': 'svg_contract', 'message': \"<text> attribute x='50%': uses unsupported unit '%'; project geometry accepts only unitless values or the compatible px suffix\", 'fix_hint': 'Correct the reported SVG declaration in the named file and rerun the same gate.', 'count': 1}]"
+      },
+      {
+        "seconds": 2.99,
+        "tokens": 140,
+        "reason": "stop",
+        "exported": false,
+        "problem": "not well-formed (invalid token): line 3, column 17"
+      }
+    ]
+  },
+  "week": {
+    "brief": "向同事汇报本周交付与教训，提出下一轮要验证的问题。",
+    "style": "editorial",
+    "decisions": [
+      {
+        "id": "s2",
+        "model": {
+          "sentences": [
+            "首版完成了从材料到文件的交付。",
+            "三份样稿都在 Impress 中打开过。",
+            "我们把预览放在导出以后，直接从成品检查文字。"
+          ],
+          "lead": 2,
+          "support": 1,
+          "intent": "contrast",
+          "snippet": "",
+          "tokens": 17
+        },
+        "final_lead": 0,
+        "final_support": null,
+        "title": "首版完成了从材料到文件的交付",
+        "body": ""
+      },
+      {
+        "id": "s3",
+        "model": {
+          "sentences": [
+            "这周最值得回看的，是一次事实反转。",
+            "模型把用户输入与页面预览说反了。",
+            "两个短语都能在原文里找到，单独核对词语查不出问题。",
+            "重新分段后，第二次生成才保留了输入和输出的关系。",
+            "下一次要检查的，是谁做了什么。"
+          ],
+          "lead": 2,
+          "support": 1,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 16
+        },
+        "final_lead": 0,
+        "final_support": 1,
+        "title": "这周最值得回看的，是一次事实反转",
+        "body": "模型把用户输入与页面预览说反了。"
+      },
+      {
+        "id": "s4",
+        "model": {
+          "sentences": [
+            "第二轮补上了哪些检查？",
+            "除了核对内容，还要让文件经历一次关闭、修改和重新打开。",
+            "这样才能区分屏幕上的变化和已经保存的变化。"
+          ],
+          "lead": 2,
+          "support": 1,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 16
+        },
+        "final_lead": 0,
+        "final_support": null,
+        "title": "第二轮补上了哪些检查？",
+        "body": ""
+      },
+      {
+        "id": "s5",
+        "model": {
+          "sentences": [
+            "下一轮，怎样判断稿子好不好讲？",
+            "让没看过材料的人复述画面里的关系。",
+            "再请汇报人试讲，记录哪些地方还需要转身念屏。"
+          ],
+          "lead": 1,
+          "support": 0,
+          "intent": "explain",
+          "snippet": "",
+          "tokens": 19
+        },
+        "final_lead": 0,
+        "final_support": 1,
+        "title": "下一轮，怎样判断稿子好不好讲？",
+        "body": "让没看过材料的人复述画面里的关系。"
+      }
+    ],
+    "input_digest": "1da2bb2f4f44913a67378265c1c9e7611fabb8d21fd1fd70d0c2c4fc28285e4c",
+    "upstream": "76eee170649692a55dba5eea6c172a8cedca9483",
+    "prototypes": [
+      "presentation_core/10_hero_statement.svg",
+      "presentation_core/12_three_card.svg",
+      "report_core/02_section_divider.svg",
+      "presentation_core/12_three_card.svg",
+      "report_core/13_closing.svg"
+    ],
+    "template_svg_check": "passed",
+    "direct_attempts": [
+      {
+        "seconds": 10.13,
+        "tokens": 434,
+        "reason": "stop",
+        "exported": false,
+        "problem": "只接受 SVG 基本图形和文字"
+      },
+      {
+        "seconds": 13.97,
+        "tokens": 434,
+        "reason": "stop",
+        "exported": false,
+        "problem": "只接受 SVG 基本图形和文字"
+      }
+    ]
+  }
+}

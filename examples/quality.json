@@ -1,0 +1,32 @@
+{
+  "width": 1280,
+  "height": 720,
+  "background": "#FAF6EC",
+  "nodes": [
+    {
+      "id": "title",
+      "role": "title",
+      "text": "一页纸，讲清一张照片",
+      "bold": true,
+      "color": "#193D39"
+    },
+    {
+      "id": "lead",
+      "role": "subtitle",
+      "text": "先描述，再解释。",
+      "color": "#A13319"
+    },
+    {
+      "id": "task",
+      "role": "body",
+      "text": "指出画面中能被看见的物体，再说出你据此做出的推测。",
+      "color": "#193D39"
+    },
+    {
+      "id": "source",
+      "role": "source",
+      "text": "写作练习   /   示例",
+      "color": "#395650"
+    }
+  ]
+}

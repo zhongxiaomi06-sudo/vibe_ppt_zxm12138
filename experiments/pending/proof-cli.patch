@@ -1,0 +1,19 @@
+diff --git a/src/miyu/cli.py b/src/miyu/cli.py
+index 863e551..2ef3fa7 100644
+--- a/src/miyu/cli.py
++++ b/src/miyu/cli.py
+@@ -46,0 +47,3 @@ def _parser():
++    from .proof import register
++
++    register(subs)
+@@ -249,0 +253,4 @@ def execute(a):
++    if op == "proof":
++        from .proof import run_proof
++
++        return run_proof(a)
+@@ -515 +522,4 @@ def main():
+-        print(json.dumps(execute(args), ensure_ascii=False, allow_nan=False))
++        result = execute(args)
++        print(json.dumps(result, ensure_ascii=False, allow_nan=False))
++        if args.action == "proof" and result["status"] == "fail":
++            return 2

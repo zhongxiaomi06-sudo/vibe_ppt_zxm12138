@@ -1,0 +1,8 @@
+{
+  "ideas": 2,
+  "rules": [
+    {"id": "event", "stage": "copy", "scope": "each", "terms": ["林间回声", "概念稿"]},
+    {"id": "motifs", "stage": "copy", "scope": "set", "terms": ["年轮", "清晨"]},
+    {"id": "caption", "stage": "visible", "scope": "each", "terms": ["四季", "山谷", "清晨"], "minimum": 1}
+  ]
+}

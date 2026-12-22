@@ -1,0 +1,5 @@
+# Preserve the captured Trae patch byte-for-byte, including context-line prefixes.
+docs/history/trae.patch -text -whitespace
+docs/history/theme.css -text
+# Upstream font licenses are SHA-256 pinned and embedded unmodified.
+src/miyu/vendor/typekit/**/*-OFL.txt -text -whitespace

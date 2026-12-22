@@ -1,0 +1,101 @@
+diff --git a/index.html b/index.html
+index daa72ed..4aedb8b 100644
+--- a/index.html
++++ b/index.html
+@@ -4,7 +4,7 @@
+     <meta charset="UTF-8" />
+     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+-    <title>vibeppt-frontend</title>
++    <title>秘语PPT - AI语音生成PPT</title>
+   </head>
+   <body>
+     <div id="root"></div>
+diff --git a/package.json b/package.json
+index dabc221..35b33a0 100644
+--- a/package.json
++++ b/package.json
+@@ -1,5 +1,5 @@
+ {
+-  "name": "vibeppt-frontend",
++  "name": "mippt-frontend",
+   "private": true,
+   "version": "0.0.0",
+   "type": "module",
+diff --git a/src/App.jsx b/src/App.jsx
+index cc9fbc5..3696440 100644
+--- a/src/App.jsx
++++ b/src/App.jsx
+@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
+ import './App.css'
+ 
+ const themes = [
+-  { id: 'classic', name: '千问经典', primary: '#6C5CE7', soft: '#EFEAFF', surface: '#FFFFFF', page: '#F5F3FA', text: '#17152A', muted: '#6A6784', dark: false },
++  { id: 'classic', name: '秘语经典', primary: '#6C5CE7', soft: '#EFEAFF', surface: '#FFFFFF', page: '#F5F3FA', text: '#17152A', muted: '#6A6784', dark: false },
+   { id: 'dark', name: '暗夜星辰', primary: '#A78BFA', soft: '#2A2546', surface: '#252540', page: '#181726', text: '#F5F4FF', muted: '#B6B2D4', dark: true },
+   { id: 'ocean', name: '深海蓝境', primary: '#4ECDC4', soft: '#E6FBF8', surface: '#FFFFFF', page: '#F0F7F8', text: '#152B30', muted: '#557277', dark: false },
+   { id: 'sakura', name: '樱花物语', primary: '#FF6B9D', soft: '#FFF0F5', surface: '#FFFFFF', page: '#FFF7FA', text: '#301824', muted: '#8A6274', dark: false },
+@@ -35,9 +35,9 @@ const quickScenes = [
+ ]
+ 
+ const templates = [
+-  { name: '千问极简发布', type: '商务', pages: 12, hot: '2.3k', accent: 'linear-gradient(135deg, #6C5CE7, #A78BFA)' },
++  { name: '秘语极简发布', type: '商务', pages: 12, hot: '2.3k', accent: 'linear-gradient(135deg, #6C5CE7, #A78BFA)' },
+   { name: '夸克清透答辩', type: '学术', pages: 16, hot: '1.4k', accent: 'linear-gradient(135deg, #5C6BC0, #A5B4FC)' },
+-  { name: 'Vibe 创意提案', type: '创意', pages: 10, hot: '3.1k', accent: 'linear-gradient(135deg, #FF6B9D, #FFC2D7)' },
++  { name: '秘语创意提案', type: '创意', pages: 10, hot: '3.1k', accent: 'linear-gradient(135deg, #FF6B9D, #FFC2D7)' },
+   { name: '深色数据大屏', type: '图表', pages: 8, hot: '964', accent: 'linear-gradient(135deg, #17152A, #6C5CE7)' },
+   { name: '森系论文汇报', type: '学术', pages: 14, hot: '887', accent: 'linear-gradient(135deg, #40916C, #95D5B2)' },
+   { name: '融资 Pitch Deck', type: '路演', pages: 11, hot: '1.7k', accent: 'linear-gradient(135deg, #FF8C42, #FFD6BA)' },
+@@ -45,7 +45,7 @@ const templates = [
+ 
+ const historyList = [
+   { title: '人工智能发展史', time: '今天 14:25', pages: 10, type: '学术' },
+-  { title: 'Qwen 品牌提案', time: '昨天 20:18', pages: 15, type: '创意' },
++  { title: '秘语品牌提案', time: '昨天 20:18', pages: 15, type: '创意' },
+   { title: '校园项目路演', time: '本周三 09:40', pages: 12, type: '路演' },
+   { title: '市场调研结论', time: '本周一 17:05', pages: 8, type: '商务' },
+ ]
+@@ -216,8 +216,8 @@ function App() {
+         <button type="button" className="brand" onClick={() => openPage('home')}>
+           <Mascot compact status={mascotStatus} />
+           <div>
+-            <strong>VibePPT</strong>
+-            <span>通义千问风格前端演示</span>
++            <strong>秘语PPT</strong>
++            <span>AI语音生成PPT原型</span>
+           </div>
+         </button>
+ 
+@@ -429,7 +429,7 @@ function App() {
+                   <button type="button" className="primary-btn" onClick={() => triggerGeneration('text')}>
+                     文字生成 PPT
+                   </button>
+-                  <button type="button" className="ghost-btn" onClick={() => setPromptText('请生成一份 12 页的品牌提案 PPT，风格高级、极简、偏通义千问紫色体系。')}>
++                  <button type="button" className="ghost-btn" onClick={() => setPromptText('请生成一份 12 页的品牌提案 PPT，风格高级、极简、偏秘语紫色体系。')}>
+                     填充示例提示词
+                   </button>
+                 </div>
+@@ -441,8 +441,8 @@ function App() {
+                 <div className="canvas-stage">
+                   <div className="canvas-sheet">
+                     <div className="sheet-header">
+-                      <span className="badge">VibePPT</span>
+-                      <span className="badge muted">Qwen Theme</span>
++                      <span className="badge">秘语PPT</span>
++                      <span className="badge muted">秘语主题</span>
+                     </div>
+                     <h3>人工智能发展史</h3>
+                     <p>从符号主义到大模型时代，梳理关键节点与代表性应用。</p>
+diff --git a/vite.config.js b/vite.config.js
+index 8b0f57b..13e8f44 100644
+--- a/vite.config.js
++++ b/vite.config.js
+@@ -4,4 +4,7 @@ import react from '@vitejs/plugin-react'
+ // https://vite.dev/config/
+ export default defineConfig({
+   plugins: [react()],
++  preview: {
++    allowedHosts: true,
++  },
+ })

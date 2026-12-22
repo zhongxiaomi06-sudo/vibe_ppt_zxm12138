@@ -1,0 +1,4 @@
+interface:
+  display_name: "秘语 PPT"
+  short_description: "用秘语 SDK 将材料编排成可编辑 PPTX，按页改稿并检查真实预览"
+  default_prompt: "请使用 $miyu-ppt 把我提供的材料整理成可编辑的演示文稿，并检查预览。"

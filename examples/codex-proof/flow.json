@@ -1,0 +1,9 @@
+{
+  "viewports": [[360,800],[390,844],[768,1024],[1366,768],[1440,900]],
+  "ready": "#open-project",
+  "steps": [
+    {"name":"open","action":"click","target":"#open-project","visible":"#project-panel"},
+    {"name":"close","action":"click","target":"#close-project","hidden":"#project-panel"},
+    {"name":"bottom","action":"scroll","value":"bottom","visible":"#last-project"}
+  ]
+}

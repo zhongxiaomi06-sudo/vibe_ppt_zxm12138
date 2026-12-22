@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "miyu-design"
+version = "0.12.0rc1"
+requires-python = ">=3.11"
+description = "秘语设计引擎 · Measured 2D interfaces, 3D spaces and editable presentations"
+dependencies = [
+  "python-pptx>=1.0.2,<2",
+  "pydantic>=2.10,<3",
+  "Pillow>=11.3",
+  "fonttools[woff]>=4.59,<5",
+  "pypdf>=6.21.4",
+  "defusedxml>=0.7",
+  "filelock>=3.20",
+  "kiwisolver>=1.4.7,<2",
+  "pypdfium2>=4.30",
+  "uniseg>=0.10,<0.11",
+  "jieba>=0.42.1,<0.43",
+  "mcp>=2.4,<3",
+  "lxml>=5.3",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.12"]
+
+[project.scripts]
+miyu = "miyu.cli:main"
+miyu-design = "miyu.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/miyu"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"scripts/extract_scene.cjs" = "miyu/tools/extract_scene.cjs"
+"scripts/review_ui.cjs" = "miyu/tools/review_ui.cjs"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/examples", "/docs", "/README.md", "/scripts", "/specs", "/uv.lock", "/experiments"]
+
+[tool.ruff]
+extend-exclude = ["src/miyu/vendor"]
+line-length = 100
+[tool.pytest.ini_options]
+testpaths = ["tests"]

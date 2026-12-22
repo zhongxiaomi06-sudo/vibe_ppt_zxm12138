@@ -1,0 +1,948 @@
+{
+  "$defs": {
+    "Band": {
+      "additionalProperties": false,
+      "description": "Fit a row by measured label widths, or redistribute space around a dominant chart.",
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "name": {
+          "default": "",
+          "maxLength": 96,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "const": "row",
+          "title": "Kind",
+          "type": "string"
+        },
+        "children": {
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Label"
+              },
+              {
+                "$ref": "#/$defs/Plot"
+              }
+            ]
+          },
+          "maxItems": 8,
+          "minItems": 2,
+          "title": "Children",
+          "type": "array"
+        },
+        "gap": {
+          "default": 18,
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Gap",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "box",
+        "kind",
+        "children"
+      ],
+      "title": "Band",
+      "type": "object"
+    },
+    "Block": {
+      "additionalProperties": false,
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "name": {
+          "default": "",
+          "maxLength": 96,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "rect",
+            "oval"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "color": {
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Color",
+          "type": "string"
+        }
+      },
+      "required": [
+        "box",
+        "kind",
+        "color"
+      ],
+      "title": "Block",
+      "type": "object"
+    },
+    "Drawing": {
+      "additionalProperties": false,
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "name": {
+          "default": "",
+          "maxLength": 96,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "const": "vector",
+          "title": "Kind",
+          "type": "string"
+        },
+        "color": {
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Color",
+          "type": "string"
+        },
+        "paths": {
+          "items": {
+            "items": {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "maximum": 960,
+                  "minimum": 0,
+                  "type": "number"
+                },
+                {
+                  "maximum": 960,
+                  "minimum": 0,
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            "maxItems": 1024,
+            "minItems": 2,
+            "type": "array"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "title": "Paths",
+          "type": "array"
+        },
+        "stroke": {
+          "default": 0,
+          "maximum": 16,
+          "minimum": 0,
+          "title": "Stroke",
+          "type": "number"
+        }
+      },
+      "required": [
+        "box",
+        "kind",
+        "color",
+        "paths"
+      ],
+      "title": "Drawing",
+      "type": "object"
+    },
+    "Label": {
+      "additionalProperties": false,
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "name": {
+          "default": "",
+          "maxLength": 96,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "const": "text",
+          "title": "Kind",
+          "type": "string"
+        },
+        "text": {
+          "maxLength": 640,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "size": {
+          "default": 22,
+          "maximum": 190,
+          "minimum": 9,
+          "title": "Size",
+          "type": "integer"
+        },
+        "floor": {
+          "anyOf": [
+            {
+              "maximum": 190,
+              "minimum": 9,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Floor"
+        },
+        "color": {
+          "default": "152D32",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Color",
+          "type": "string"
+        },
+        "east": {
+          "default": "PingFang SC",
+          "pattern": "^[a-zA-Z0-9 ._-]{1,50}$",
+          "title": "East",
+          "type": "string"
+        },
+        "latin": {
+          "default": "Arial",
+          "pattern": "^[a-zA-Z0-9 ._-]{1,50}$",
+          "title": "Latin",
+          "type": "string"
+        },
+        "bold": {
+          "default": false,
+          "title": "Bold",
+          "type": "boolean"
+        },
+        "italic": {
+          "default": false,
+          "title": "Italic",
+          "type": "boolean"
+        },
+        "align": {
+          "default": "left",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ],
+          "title": "Align",
+          "type": "string"
+        },
+        "leading": {
+          "default": 1.23,
+          "maximum": 2,
+          "minimum": 1.03,
+          "title": "Leading",
+          "type": "number"
+        },
+        "role": {
+          "default": "body",
+          "enum": [
+            "headline",
+            "figure",
+            "body",
+            "caption",
+            "source"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "box",
+        "kind",
+        "text"
+      ],
+      "title": "Label",
+      "type": "object"
+    },
+    "Link": {
+      "additionalProperties": false,
+      "description": "A condition (e.g. a date), its mechanism, and the outcome or question.",
+      "properties": {
+        "when": {
+          "maxLength": 32,
+          "minLength": 1,
+          "title": "When",
+          "type": "string"
+        },
+        "why": {
+          "maxLength": 48,
+          "minLength": 1,
+          "title": "Why",
+          "type": "string"
+        },
+        "result": {
+          "maxLength": 40,
+          "minLength": 1,
+          "title": "Result",
+          "type": "string"
+        }
+      },
+      "required": [
+        "when",
+        "why",
+        "result"
+      ],
+      "title": "Link",
+      "type": "object"
+    },
+    "Mark": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "pattern": "^-?[0-9]{1,10}(\\.[0-9]{1,7})?$",
+          "title": "Value",
+          "type": "string"
+        },
+        "interval": {
+          "anyOf": [
+            {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "pattern": "^-?[0-9]{1,10}(\\.[0-9]{1,7})?$",
+                  "type": "string"
+                },
+                {
+                  "pattern": "^-?[0-9]{1,10}(\\.[0-9]{1,7})?$",
+                  "type": "string"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Interval"
+        },
+        "color": {
+          "default": "152D32",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Color",
+          "type": "string"
+        }
+      },
+      "required": [
+        "value"
+      ],
+      "title": "Mark",
+      "type": "object"
+    },
+    "Matrix": {
+      "additionalProperties": false,
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "name": {
+          "default": "",
+          "maxLength": 96,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "const": "table",
+          "title": "Kind",
+          "type": "string"
+        },
+        "widths": {
+          "items": {
+            "exclusiveMinimum": 0,
+            "maximum": 1000,
+            "type": "number"
+          },
+          "maxItems": 10,
+          "minItems": 2,
+          "title": "Widths",
+          "type": "array"
+        },
+        "rows": {
+          "items": {
+            "items": {
+              "maxLength": 90,
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "maxItems": 14,
+          "minItems": 2,
+          "title": "Rows",
+          "type": "array"
+        },
+        "size": {
+          "default": 17,
+          "maximum": 28,
+          "minimum": 12,
+          "title": "Size",
+          "type": "integer"
+        },
+        "accent": {
+          "default": "C73824",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Accent",
+          "type": "string"
+        },
+        "fill": {
+          "default": "FFFFFF",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Fill",
+          "type": "string"
+        },
+        "header": {
+          "default": "152D32",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Header",
+          "type": "string"
+        }
+      },
+      "required": [
+        "box",
+        "kind",
+        "widths",
+        "rows"
+      ],
+      "title": "Matrix",
+      "type": "object"
+    },
+    "Plot": {
+      "additionalProperties": false,
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "name": {
+          "default": "",
+          "maxLength": 96,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "const": "chart",
+          "title": "Kind",
+          "type": "string"
+        },
+        "index": {
+          "default": 1,
+          "maximum": 24,
+          "minimum": 1,
+          "title": "Index",
+          "type": "integer"
+        },
+        "colors": {
+          "anyOf": [
+            {
+              "maxItems": 3,
+              "minItems": 3,
+              "prefixItems": [
+                {
+                  "pattern": "^[A-Fa-f0-9]{6}$",
+                  "type": "string"
+                },
+                {
+                  "pattern": "^[A-Fa-f0-9]{6}$",
+                  "type": "string"
+                },
+                {
+                  "pattern": "^[A-Fa-f0-9]{6}$",
+                  "type": "string"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Colors"
+        }
+      },
+      "required": [
+        "box",
+        "kind"
+      ],
+      "title": "Plot",
+      "type": "object"
+    },
+    "Relation": {
+      "additionalProperties": false,
+      "description": "A common origin creates branches. An ordered set without one is a sequence.",
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "name": {
+          "default": "",
+          "maxLength": 96,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "const": "relation",
+          "title": "Kind",
+          "type": "string"
+        },
+        "origin": {
+          "anyOf": [
+            {
+              "maxLength": 42,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Origin"
+        },
+        "context": {
+          "default": "",
+          "maxLength": 56,
+          "title": "Context",
+          "type": "string"
+        },
+        "links": {
+          "items": {
+            "$ref": "#/$defs/Link"
+          },
+          "maxItems": 4,
+          "minItems": 2,
+          "title": "Links",
+          "type": "array"
+        },
+        "palette": {
+          "items": {
+            "pattern": "^[A-Fa-f0-9]{6}$",
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 2,
+          "title": "Palette",
+          "type": "array"
+        },
+        "host_editable": {
+          "default": false,
+          "title": "Host Editable",
+          "type": "boolean"
+        },
+        "ink": {
+          "default": "152D32",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Ink",
+          "type": "string"
+        },
+        "muted": {
+          "default": "546967",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Muted",
+          "type": "string"
+        }
+      },
+      "required": [
+        "box",
+        "kind",
+        "links",
+        "palette"
+      ],
+      "title": "Relation",
+      "type": "object"
+    },
+    "Scale": {
+      "additionalProperties": false,
+      "description": "Data from text: project values onto a shared scale as editable drawing objects.",
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "maximum": 960,
+              "minimum": 0,
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "name": {
+          "default": "",
+          "maxLength": 96,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "bars",
+            "intervals"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "marks": {
+          "items": {
+            "$ref": "#/$defs/Mark"
+          },
+          "maxItems": 12,
+          "minItems": 2,
+          "title": "Marks",
+          "type": "array"
+        },
+        "ticks": {
+          "items": {
+            "pattern": "^-?[0-9]{1,10}(\\.[0-9]{1,7})?$",
+            "type": "string"
+          },
+          "maxItems": 12,
+          "title": "Ticks",
+          "type": "array"
+        },
+        "muted": {
+          "default": "546967",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Muted",
+          "type": "string"
+        },
+        "grid": {
+          "default": "C3CFCA",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Grid",
+          "type": "string"
+        },
+        "band": {
+          "default": "20655F",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Band",
+          "type": "string"
+        }
+      },
+      "required": [
+        "box",
+        "kind",
+        "marks"
+      ],
+      "title": "Scale",
+      "type": "object"
+    },
+    "Scene": {
+      "additionalProperties": false,
+      "properties": {
+        "page": {
+          "maximum": 200,
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "purpose": {
+          "maxLength": 180,
+          "minLength": 2,
+          "title": "Purpose",
+          "type": "string"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "maxLength": 4000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        },
+        "background": {
+          "default": "FFFFFF",
+          "pattern": "^[A-Fa-f0-9]{6}$",
+          "title": "Background",
+          "type": "string"
+        },
+        "layers": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "bars": "#/$defs/Scale",
+                "chart": "#/$defs/Plot",
+                "intervals": "#/$defs/Scale",
+                "oval": "#/$defs/Block",
+                "rect": "#/$defs/Block",
+                "relation": "#/$defs/Relation",
+                "row": "#/$defs/Band",
+                "table": "#/$defs/Matrix",
+                "text": "#/$defs/Label",
+                "vector": "#/$defs/Drawing"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/Label"
+              },
+              {
+                "$ref": "#/$defs/Plot"
+              },
+              {
+                "$ref": "#/$defs/Block"
+              },
+              {
+                "$ref": "#/$defs/Drawing"
+              },
+              {
+                "$ref": "#/$defs/Matrix"
+              },
+              {
+                "$ref": "#/$defs/Band"
+              },
+              {
+                "$ref": "#/$defs/Relation"
+              },
+              {
+                "$ref": "#/$defs/Scale"
+              }
+            ]
+          },
+          "maxItems": 145,
+          "minItems": 1,
+          "title": "Layers",
+          "type": "array"
+        }
+      },
+      "required": [
+        "page",
+        "purpose",
+        "layers"
+      ],
+      "title": "Scene",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "scene/1",
+      "default": "scene/1",
+      "title": "Version",
+      "type": "string"
+    },
+    "source_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Source Sha256",
+      "type": "string"
+    },
+    "scenes": {
+      "items": {
+        "$ref": "#/$defs/Scene"
+      },
+      "maxItems": 200,
+      "minItems": 1,
+      "title": "Scenes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "source_sha256",
+    "scenes"
+  ],
+  "title": "Narrative",
+  "type": "object"
+}
