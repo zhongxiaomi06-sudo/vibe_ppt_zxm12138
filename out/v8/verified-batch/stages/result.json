@@ -1,0 +1,46 @@
+{
+  "id": "stages",
+  "kind": "base",
+  "size": [
+    1440,
+    600
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-3-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LDRRRRRRRRRRRRRRDDDDR",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRRRRDDRDLDRDDRRRRD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRRRRDDDDDDDDRDDDDR",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "stages/proof/index.png",
+  "seconds": 1.82
+}

@@ -1,0 +1,13 @@
+{
+  "task": "social",
+  "arm": "C",
+  "input_dir": "control/social/C",
+  "model": "gpt-6-astra",
+  "prompt_hash": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+  "seconds": 276.45,
+  "input": 83602,
+  "cached": 63798,
+  "output": 7204,
+  "status": "needs_review",
+  "count": 0
+}

@@ -1,0 +1,46 @@
+{
+  "id": "reading-en",
+  "kind": "base",
+  "size": [
+    900,
+    1200
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-2-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-2-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DRR",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-2",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 8,
+  "preview": "reading-en/proof/index.png",
+  "seconds": 2.705
+}

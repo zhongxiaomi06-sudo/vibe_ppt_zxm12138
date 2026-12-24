@@ -1,0 +1,491 @@
+{
+  "schema": "miyu.remote-review/1",
+  "budget": 8,
+  "expected": 4,
+  "available": 4,
+  "cases": [
+    {
+      "id": "air",
+      "width": 1600,
+      "height": 900,
+      "brief": "为航空营销团队演示英文航空企业提案首页的设计能力。概念提案题目为 The next regional route，面向航空公司航线规划团队，要让人理解这份提案讨论城市之间的航空连接。不要虚构城市、公司、客流量或航班。标注 Concept study。",
+      "source": "https://www.avionedge.com/careers",
+      "arms": {
+        "A": {
+          "author": "Kimi Code",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "40587f0e0022e38bad6c8ef3a3610e6403545a93d3fbf46b0b793a649caa7f8f",
+            "site/index.html": "40587f0e0022e38bad6c8ef3a3610e6403545a93d3fbf46b0b793a649caa7f8f",
+            "run.json": "3c62ff5dd6f29163ff8a5b8c905a11cbab46aff93c7f4ac9e1b6245d6942af2e",
+            "usage.json": "52142e4f6609648782ecee3d2e862ab5cab52edabfe3bfb86fdb7a84a34cc60c",
+            "calls.jsonl": "172a1f6563d3416f387cd5800654b7ada1884c6f6704f6897196c26a3be68d10"
+          },
+          "run": {
+            "arm": "A",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103"
+            },
+            "started": "2026-12-19T18:32:14.192541+00:00",
+            "exit": 0,
+            "elapsed_s": 390.24,
+            "ended": "2026-12-19T18:38:44.435576+00:00",
+            "sealed": true,
+            "html_sha256": "40587f0e0022e38bad6c8ef3a3610e6403545a93d3fbf46b0b793a649caa7f8f",
+            "ok": true,
+            "seconds": 390.24,
+            "usage": {
+              "status": "observed",
+              "calls": 4,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 13462,
+              "output": 13031,
+              "inputCacheRead": 19829,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 390.24,
+          "usage": [
+            {
+              "time": 1797705305095,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 358,
+              "output": 5632,
+              "inputCacheRead": 256,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705476618,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 5707,
+              "output": 6242,
+              "inputCacheRead": 614,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705517110,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 6317,
+              "output": 1010,
+              "inputCacheRead": 6321,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705524117,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 1080,
+              "output": 147,
+              "inputCacheRead": 12638,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 1.38014345895499,
+          "status": "needs_review",
+          "input_dir": "private/air/A/input",
+          "report": "private/air/A/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/air/A/proof/authored.png",
+              "sha256": "158e2b5b9d0d035b1e48521106982d1a03ac765631ba13f3dd8d122cf53c89d7"
+            },
+            "index": {
+              "file": "private/air/A/proof/index.png",
+              "sha256": "158e2b5b9d0d035b1e48521106982d1a03ac765631ba13f3dd8d122cf53c89d7"
+            }
+          },
+          "report_sha256": "2da24e3bf6a57f27ad94dc79fc9e24962a0b4b069d834cd9ec013b365e8f85f0"
+        },
+        "B": {
+          "author": "Kimi Code",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "530dd370b88a8705ed967532a15bef8eca3f5d975fde0971e711579ee5efac91",
+            "site/index.html": "530dd370b88a8705ed967532a15bef8eca3f5d975fde0971e711579ee5efac91",
+            "run.json": "d6cbc07c0738400d1565146081661f83e94a52f2299d6147b2b62ced3bcbeb94",
+            "usage.json": "ad16c67557f4db7dd74123bcb9409b3afa9113e2736122525477963d512c8507",
+            "calls.jsonl": "cf3b4826f3ac234bd124784f07979eb697f35f37abd6a2b09261adf7b768c7d1"
+          },
+          "run": {
+            "arm": "B",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103"
+            },
+            "started": "2026-12-19T18:32:14.885537+00:00",
+            "exit": 0,
+            "elapsed_s": 202.38,
+            "ended": "2026-12-19T18:35:37.268778+00:00",
+            "sealed": true,
+            "html_sha256": "530dd370b88a8705ed967532a15bef8eca3f5d975fde0971e711579ee5efac91",
+            "ok": true,
+            "seconds": 202.38,
+            "usage": {
+              "status": "observed",
+              "calls": 4,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 7629,
+              "output": 7167,
+              "inputCacheRead": 13353,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 202.38,
+          "usage": [
+            {
+              "time": 1797705257814,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 358,
+              "output": 4023,
+              "inputCacheRead": 256,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705328002,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 4098,
+              "output": 2984,
+              "inputCacheRead": 614,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705331122,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 3059,
+              "output": 44,
+              "inputCacheRead": 4712,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705336996,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 114,
+              "output": 116,
+              "inputCacheRead": 7771,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 7.83916379197035,
+          "status": "verified",
+          "input_dir": "private/air/B/input",
+          "report": "private/air/B/proof/report.json",
+          "selected": "repair-local-1",
+          "changed": true,
+          "pictures": {
+            "authored": {
+              "file": "private/air/B/proof/authored.png",
+              "sha256": "8fa7c76c64108ce768ae044264606cc5c7edba0a838990b8cfad8ecb9a25ed05"
+            },
+            "index": {
+              "file": "private/air/B/proof/index.png",
+              "sha256": "587284d9f1ed285cda958bc93d4cc59452ae6144e160d2e7cd7d9d7e44394ccf"
+            }
+          },
+          "report_sha256": "6a5efd86e84171f36f74d0a23404dd0b782493699f8d569ecb961faa9ed6f942"
+        },
+        "C": {
+          "author": "Codex",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "14bfbf9037242d471c3840a386a14db060422376bc9ee4537e431ce34c48c5cf",
+            "site/index.html": "14bfbf9037242d471c3840a386a14db060422376bc9ee4537e431ce34c48c5cf",
+            "run.json": "401444305cced72fc231a92fbfa2b0e4f0f861f36e3b15e2573a7dd4dac7524b",
+            "usage.json": "d1a0671cce952afb8bd66bae32bdcb05f4f114719eb03306e144d05bea582db9",
+            "calls.jsonl": "0bd567b7b22713afdce0703df4995769a36367010f81c4c8c4855a75d8acb45f"
+          },
+          "run": {
+            "arm": "C",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103"
+            },
+            "started": "2026-12-19T18:32:14.000119+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 313.36,
+            "ended": "2026-12-19T18:37:27.359756+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "14bfbf9037242d471c3840a386a14db060422376bc9ee4537e431ce34c48c5cf"
+          },
+          "seconds": 313.36,
+          "usage": [
+            {
+              "input_tokens": 84352,
+              "cached_input_tokens": 74178,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 8283,
+              "reasoning_output_tokens": 5006
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 1.0531733749667183,
+          "status": "needs_review",
+          "input_dir": "private/air/C/input",
+          "report": "private/air/C/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/air/C/proof/authored.png",
+              "sha256": "204e687b59b0305db0ba114ed401af0ec96207c2422a2b623bd9d53320e5a73c"
+            },
+            "index": {
+              "file": "private/air/C/proof/index.png",
+              "sha256": "204e687b59b0305db0ba114ed401af0ec96207c2422a2b623bd9d53320e5a73c"
+            }
+          },
+          "report_sha256": "59616e567d5ae1365742d4297e0b133576d36490f182509aff6c841f8c01f2a9"
+        },
+        "D": {
+          "author": "Codex",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "f41e5bf3b59a38e16c00bc41981b5ee69febc93f9d6853c799e04f44efb05327",
+            "site/index.html": "f41e5bf3b59a38e16c00bc41981b5ee69febc93f9d6853c799e04f44efb05327",
+            "run.json": "7978e7b0cd04a4f4ef19eda6b9131afd4a6c340759e9993cab7d1ef3213c08af",
+            "usage.json": "17945b3e6e3ea9e4b255fef818d773e10cbc9f21ff1ddb64e156b993df9e6ba9",
+            "calls.jsonl": "a3ea7d048066976b0a492f054cf153f563e73801694ed46cfc9990f2680c2589"
+          },
+          "run": {
+            "arm": "D",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103"
+            },
+            "started": "2026-12-19T18:32:14.842197+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 255.93,
+            "ended": "2026-12-19T18:36:30.772582+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "f41e5bf3b59a38e16c00bc41981b5ee69febc93f9d6853c799e04f44efb05327"
+          },
+          "seconds": 255.93,
+          "usage": [
+            {
+              "input_tokens": 80096,
+              "cached_input_tokens": 56923,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 6229,
+              "reasoning_output_tokens": 3027
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 5.6408415420446545,
+          "status": "verified",
+          "input_dir": "private/air/D/input",
+          "report": "private/air/D/proof/report.json",
+          "selected": "essential",
+          "changed": true,
+          "pictures": {
+            "authored": {
+              "file": "private/air/D/proof/authored.png",
+              "sha256": "befc9cf002d2a261a66f82d528a5269b48adab639aae39d72c130bb9b6c77821"
+            },
+            "index": {
+              "file": "private/air/D/proof/index.png",
+              "sha256": "9acaf50eb4814aff6f53d79ad38422da599068fd00f9feb7df598dba6c8b2759"
+            }
+          },
+          "report_sha256": "f3e2952d2a18e592b3d0feb50f3c29935bea6293180eb6ee35748476e7394251"
+        }
+      },
+      "sheets": [
+        {
+          "kind": "independent",
+          "complete": true,
+          "file": "blind/air/independent.png",
+          "sha256": "6cf903bfcfc80a9306565c9df71418be661c8e3eaf4d65da070d361756b6cb97",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "C",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 3,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 4,
+              "arm": "A",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/air/pair-1.png",
+          "sha256": "718828070f204a12e3a7c50bc90e267d29f2092cba475e02562ac3dfb7af7b63",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "D",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/air/pair-2.png",
+          "sha256": "213632160bb42f46e7d14a7c3a87fff555cc66a79698700a294f9949c6ac3ee6",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "B",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

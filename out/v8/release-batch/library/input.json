@@ -1,0 +1,26 @@
+{
+  "width": 960,
+  "height": 960,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "今天读什么"
+    },
+    {
+      "id": "u1",
+      "role": "subtitle",
+      "text": "交换一本旧书"
+    },
+    {
+      "id": "u2",
+      "role": "body",
+      "text": "在书里夹一张小纸条，留给下一位读者。"
+    },
+    {
+      "id": "u3",
+      "role": "meta",
+      "text": "图书角 · 周四下午"
+    }
+  ]
+}

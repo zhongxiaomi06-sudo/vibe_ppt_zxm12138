@@ -12,3 +12,4 @@
 
 - [构图与字体对照](v10/delivery/) · [多尺寸重排](v11/reflow/) · [设计规则分析](research-constraint-audit/)
 - [PosterReward-Lite 文件清单](v13/reward/manifest.json)只记录文件名和大小，未附模型权重。
+- [早期排版对照](v8/delivery/) · [后续对比](v9/delivery/) · [构图分析](v8/composition-audit.md)。早期盲评实验的去标识前输入以 `study-inputs` 目录保存，仅含设计任务、作品、计量与排版数据。历史清单中的原路径不一定能直接跳转。

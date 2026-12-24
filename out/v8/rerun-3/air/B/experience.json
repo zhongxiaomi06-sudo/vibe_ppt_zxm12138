@@ -1,0 +1,117 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "8fa7c76c64108ce768ae044264606cc5c7edba0a838990b8cfad8ecb9a25ed05"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "18d55e64ee297210eda566540ff89282892f0cae489538f81fcfda8dd1e0fb1f"
+  },
+  "action": "repair-local-1",
+  "actual_changes": {
+    "n4": {
+      "box": {
+        "x": 70,
+        "y": 153,
+        "w": 600,
+        "h": 305.625
+      },
+      "font": 43.56,
+      "align": "left"
+    },
+    "n9": {
+      "box": {
+        "x": 70,
+        "y": 748,
+        "w": 1460,
+        "h": 91
+      },
+      "font": 18.9,
+      "align": "left"
+    },
+    "n10": {
+      "box": {
+        "x": 70,
+        "y": 854.0,
+        "w": 1460,
+        "h": 18.225
+      },
+      "font": 13.5,
+      "align": "left",
+      "runColors": {
+        "3": "#718690",
+        "4": "#718690"
+      }
+    },
+    "n8": {
+      "runColors": {
+        "46": "#758E98",
+        "51": "#94A9B3",
+        "57": "#758B95"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "balance",
+      "cause": "测量偏离建议范围，按实际明暗和色彩变化估计光学重心",
+      "method": "比较其他分区的实际渲染",
+      "principle": "按实际明暗和色彩变化估计光学重心",
+      "limits": "保留非对称构图的容差",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "edge",
+      "cause": "测量偏离建议范围，正文和品牌远离画面截断区",
+      "method": "把文字移入安全区",
+      "principle": "正文和品牌远离画面截断区",
+      "limits": "允许装饰和图像出血",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "hierarchy",
+      "cause": "测量偏离建议范围，主张或关键数据承担焦点",
+      "method": "提高主张与解释的字级差",
+      "principle": "主张或关键数据承担焦点",
+      "limits": "没有明确主次时不按字号强行排序",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

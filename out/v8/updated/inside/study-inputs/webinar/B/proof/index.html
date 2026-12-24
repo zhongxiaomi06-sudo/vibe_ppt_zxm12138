@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; script-src 'none'" data-miyu-policy="">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200, initial-scale=1.0">
+<title>Banking Leadership Online Webinar</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;width:1200px;height:628px;overflow:hidden}
+  body{font-family:"Segoe UI Variable","Segoe UI",-apple-system,BlinkMacSystemFont,Arial,sans-serif;color:#172b3a;background:#f6f8fb}
+  main{position:relative;width:1200px;height:628px;overflow:hidden;isolation:isolate}
+  .background{position:absolute;inset:0;z-index:-3;background:
+    radial-gradient(circle at 94% 7%,rgba(15,108,189,.09),transparent 30%),
+    linear-gradient(112deg,#fbfcfe 0%,#f7f9fc 60%,#f2f7fb 100%)}
+  .grid{position:absolute;right:0;top:0;width:570px;height:628px;z-index:-2;opacity:.36;background-image:linear-gradient(rgba(58,104,139,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(58,104,139,.07) 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(90deg,transparent,black 42%)}
+  .topline{position:absolute;left:0;top:0;width:1200px;height:5px;background:linear-gradient(90deg,#0f6cbd 0%,#2b88d8 48%,#36a99a 100%)}
+  .eyebrow{position:absolute;left:64px;top:48px;height:26px;display:flex;align-items:center;gap:13px;color:#355065;font-size:11.5px;font-weight:650;letter-spacing:1.55px}
+  .eyebrow-mark{width:7px;height:20px;border-radius:2px;background:#0f6cbd;box-shadow:10px 0 0 -2px #69b7e8;margin-right:10px}
+  .eyebrow .webinar{color:#0f6cbd}
+  .eyebrow .divider{height:13px;width:1px;background:#b9c7d2}
+  .headline{position:absolute;left:62px;top:99px;width:630px;margin:0;font-size:58px;line-height:1.045;font-weight:680;letter-spacing:-2.25px;color:#13293a}
+  .headline span{color:#0f6cbd}
+  .subtitle{position:absolute;left:64px;top:311px;width:588px;margin:0;color:#465d6e;font-size:18.5px;line-height:1.53;font-weight:400;letter-spacing:-.1px}
+  .subtitle strong{font-weight:600;color:#243f52}
+  .benefits{position:absolute;left:64px;top:425px;display:flex;gap:11px;align-items:center}
+  .benefit{height:50px;display:flex;align-items:center;gap:9px;padding:0 14px 0 11px;background:rgba(255,255,255,.88);border:1px solid #dbe4eb;border-radius:7px;box-shadow:0 2px 7px rgba(30,67,91,.045);white-space:nowrap;color:#2c4557;font-size:13px;font-weight:600}
+  .benefit-icon{width:27px;height:27px;border-radius:5px;background:#eaf4fc;display:flex;align-items:center;justify-content:center;color:#0f6cbd;flex:none}
+  .benefit:last-child .benefit-icon{background:#eaf7f3;color:#16856f}
+  .footer-note{position:absolute;left:64px;top:542px;width:594px;border-top:1px solid #d6e0e8;padding-top:15px;display:flex;align-items:center;justify-content:space-between}
+  .footer-audience{font-size:10.5px;font-weight:700;letter-spacing:1.25px;color:#526a7b}
+  .footer-flow{font-size:12px;color:#63798a;letter-spacing:.05px}
+  .footer-flow b{font-weight:600;color:#0f6cbd;padding:0 5px}
+  .visual{position:absolute;left:710px;top:42px;width:434px;height:544px;border:1px solid rgba(184,207,225,.82);border-radius:14px;background:linear-gradient(150deg,#e9f4fd 0%,#f5faff 49%,#eef8f6 100%);box-shadow:0 18px 44px rgba(30,72,105,.12),inset 0 1px 0 rgba(255,255,255,.9);overflow:hidden}
+  .visual:before{content:"";position:absolute;width:270px;height:270px;border-radius:50%;right:-125px;top:-132px;border:48px solid rgba(15,108,189,.045)}
+  .visual:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;left:-106px;bottom:-96px;border:32px solid rgba(22,133,111,.045)}
+  .visual-kicker{position:absolute;left:30px;top:27px;color:#46708e;font-size:10.5px;font-weight:700;letter-spacing:1.45px}
+  .visual-kicker:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#0f6cbd;margin:0 8px 1px 0;box-shadow:0 0 0 4px rgba(15,108,189,.09)}
+  .visual-heading{position:absolute;left:29px;top:53px;margin:0;font-size:28px;line-height:1.12;letter-spacing:-.75px;font-weight:650;color:#15364e}
+  .visual-heading span{color:#0f6cbd}
+  .network{position:absolute;left:18px;top:151px;width:398px;height:246px}
+  .connectors{position:absolute;inset:0;width:398px;height:246px}
+  .orbit{position:absolute;left:101px;top:25px;width:196px;height:196px;border:1px dashed rgba(66,132,179,.4);border-radius:50%;box-shadow:0 0 0 13px rgba(255,255,255,.23)}
+  .core{position:absolute;left:136px;top:60px;width:126px;height:126px;border-radius:50%;background:linear-gradient(145deg,#1277c9,#095a9e);box-shadow:0 11px 24px rgba(15,92,155,.24),inset 0 1px 0 rgba(255,255,255,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;color:white}
+  .core-avatar{width:39px;height:39px;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;margin-bottom:7px;border:1px solid rgba(255,255,255,.25)}
+  .core-label{font-size:10px;font-weight:700;letter-spacing:1.6px}
+  .core-sub{font-size:9px;opacity:.74;margin-top:3px;letter-spacing:.25px}
+  .node{position:absolute;height:46px;background:rgba(255,255,255,.96);border:1px solid #d3e3ee;border-radius:7px;box-shadow:0 5px 12px rgba(39,82,112,.08);display:flex;align-items:center;gap:8px;padding:0 10px;color:#345369;font-size:9.5px;font-weight:700;letter-spacing:.65px;white-space:nowrap}
+  .node-dot{width:22px;height:22px;border-radius:5px;background:#e8f3fc;color:#0f6cbd;display:flex;align-items:center;justify-content:center;flex:none}
+  .n-profile{left:0;top:0}
+  .n-interactions{right:0;top:0}
+  .n-preferences{left:0;bottom:0}
+  .n-service{right:0;bottom:0}
+  .n-preferences .node-dot,.n-service .node-dot{background:#e9f6f2;color:#16856f}
+  .outcomes{position:absolute;left:25px;right:25px;bottom:25px;height:108px;border:1px solid rgba(207,222,232,.95);border-radius:9px;background:rgba(255,255,255,.94);box-shadow:0 7px 18px rgba(38,74,98,.07);padding:13px 15px}
+  .outcomes-label{font-size:9.5px;letter-spacing:1.25px;color:#6a8190;font-weight:700}
+  .outcome-row{display:flex;align-items:center;margin-top:12px}
+  .outcome{display:flex;align-items:center;gap:9px;flex:1;color:#254458;font-size:12.5px;line-height:1.25;font-weight:600}
+  .outcome-icon{width:31px;height:31px;flex:none;border-radius:6px;display:flex;align-items:center;justify-content:center;background:#e9f3fc;color:#0f6cbd}
+  .outcome:last-child .outcome-icon{background:#e9f7f2;color:#16856f}
+  .flow-arrow{width:26px;display:flex;align-items:center;justify-content:center;color:#82a0b4;flex:none}
+</style>
+<style data-miyu-freeze="">*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}</style></head>
+<body>
+<main aria-label="Online webinar promotion for banking leaders about Microsoft Dynamics 365, connected data, member engagement, and growth">
+  <div class="background" data-role="background"></div>
+  <div class="grid" data-role="decor"></div>
+  <div class="topline" data-role="decor"></div>
+
+  <div class="eyebrow" data-role="meta">
+    <span class="eyebrow-mark" aria-hidden="true"></span>
+    <span class="webinar">ONLINE WEBINAR</span>
+    <span class="divider" aria-hidden="true"></span>
+    <span>BANKING LEADERSHIP</span>
+  </div>
+
+  <h1 class="headline" data-role="title">Deepen member<br>engagement.<br><span>Drive growth.</span></h1>
+
+  <p class="subtitle" data-role="subtitle">Explore how <strong>Microsoft Dynamics 365</strong> and connected data can help banks personalize interactions, strengthen member relationships, and uncover new opportunities.</p>
+
+  <div class="benefits" data-role="body" aria-label="Webinar themes">
+    <div class="benefit">
+      <span class="benefit-icon" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none"><ellipse cx="10" cy="4.5" rx="6" ry="2.5" stroke="currentColor" stroke-width="1.5"></ellipse><path d="M4 4.5v5c0 1.38 2.69 2.5 6 2.5s6-1.12 6-2.5v-5M4 9.5v5c0 1.38 2.69 2.5 6 2.5s6-1.12 6-2.5v-5" stroke="currentColor" stroke-width="1.5"></path></svg>
+      </span>
+      Unify insights
+    </div>
+    <div class="benefit">
+      <span class="benefit-icon" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none"><path d="M3 4h14v10H8l-4 3v-3H3V4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path><path d="M6.5 8h7M6.5 11h4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      </span>
+      Personalize outreach
+    </div>
+    <div class="benefit">
+      <span class="benefit-icon" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none"><path d="M3 16v-5m4.7 5V8m4.6 8V5m4.7 11V2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></svg>
+      </span>
+      Grow relationships
+    </div>
+  </div>
+
+  <section class="visual" data-role="visual" aria-label="Conceptual connected member view showing profile, interactions, preferences and service data leading to relevant engagement and growth opportunities">
+    <div class="visual-kicker">DYNAMICS 365 + CONNECTED DATA</div>
+    <h2 class="visual-heading">One connected<br><span>member view.</span></h2>
+
+    <div class="network">
+      <svg class="connectors" viewBox="0 0 398 246" fill="none" aria-hidden="true">
+        <path d="M74 28C116 29 137 54 159 79" stroke="#86b5d7" stroke-width="1.4"></path>
+        <path d="M324 28C282 29 261 54 239 79" stroke="#86b5d7" stroke-width="1.4"></path>
+        <path d="M79 219C119 216 138 192 159 169" stroke="#85c5b7" stroke-width="1.4"></path>
+        <path d="M319 219C279 216 260 192 239 169" stroke="#85c5b7" stroke-width="1.4"></path>
+        <circle cx="117" cy="43" r="3" fill="#0f6cbd"></circle>
+        <circle cx="281" cy="43" r="3" fill="#0f6cbd"></circle>
+        <circle cx="119" cy="204" r="3" fill="#27a38c"></circle>
+        <circle cx="279" cy="204" r="3" fill="#27a38c"></circle>
+      </svg>
+      <div class="orbit"></div>
+      <div class="core">
+        <div class="core-avatar" aria-hidden="true">
+          <svg width="25" height="25" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.2" stroke="white" stroke-width="1.5"></circle><path d="M5.8 19c.5-3.4 2.8-5.2 6.2-5.2s5.7 1.8 6.2 5.2" stroke="white" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        </div>
+        <div class="core-label">MEMBER</div>
+        <div class="core-sub">One relationship</div>
+      </div>
+      <div class="node n-profile">
+        <span class="node-dot" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="5" r="2.2" stroke="currentColor" stroke-width="1.3"></circle><path d="M3.5 13c.4-2.3 2-3.5 4.5-3.5s4.1 1.2 4.5 3.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path></svg></span>
+        PROFILE
+      </div>
+      <div class="node n-interactions">
+        <span class="node-dot" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M2.5 3h11v8H7l-3.5 2.5V11h-1V3Z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"></path><path d="M5 6h6M5 8.5h4" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path></svg></span>
+        INTERACTIONS
+      </div>
+      <div class="node n-preferences">
+        <span class="node-dot" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 4h10M3 8h10M3 12h10" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path><circle cx="6" cy="4" r="1.5" fill="white" stroke="currentColor" stroke-width="1.25"></circle><circle cx="10" cy="8" r="1.5" fill="white" stroke="currentColor" stroke-width="1.25"></circle><circle cx="5" cy="12" r="1.5" fill="white" stroke="currentColor" stroke-width="1.25"></circle></svg></span>
+        PREFERENCES
+      </div>
+      <div class="node n-service">
+        <span class="node-dot" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 2.2 13 4v3.6c0 3-1.9 5.2-5 6.2-3.1-1-5-3.2-5-6.2V4l5-1.8Z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"></path><path d="m5.7 8 1.5 1.5 3.2-3.2" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+        SERVICE
+      </div>
+    </div>
+
+    <div class="outcomes">
+      <div class="outcomes-label" style="color: rgb(95, 116, 130) !important;">INSIGHT IN ACTION</div>
+      <div class="outcome-row">
+        <div class="outcome">
+          <span class="outcome-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M10 2.8a7.2 7.2 0 1 0 7.2 7.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M10 6a4 4 0 1 0 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><circle cx="10" cy="10" r="1.3" fill="currentColor"></circle><path d="m11 9 5.5-5.5M13.5 3.5h3v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          Relevant<br>engagement
+        </div>
+        <div class="flow-arrow" aria-hidden="true"><svg width="19" height="12" viewBox="0 0 19 12" fill="none"><path d="M1 6h15m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+        <div class="outcome">
+          <span class="outcome-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="m3 14 4.5-4.5 3 3L17 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12.5 6H17v4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M3 17h14" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" opacity=".55"></path></svg></span>
+          Growth<br>opportunities
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-note" data-role="meta">
+    <span class="footer-audience">FOR BANKING DECISION-MAKERS</span>
+    <span class="footer-flow" style="color: rgb(94, 115, 131) !important;">Insight <b>→</b> Engagement <b>→</b> Growth</span>
+  </footer>
+</main>
+
+
+</body></html>

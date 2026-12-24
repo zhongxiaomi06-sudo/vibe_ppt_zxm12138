@@ -1,0 +1,573 @@
+{
+  "schema": "miyu.directions/1",
+  "directions": [
+    {
+      "slot": 1,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "paint-1",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            61,
+            485,
+            1078,
+            654
+          ],
+          "eyebrow": [
+            61,
+            78,
+            1078,
+            26
+          ],
+          "lead": [
+            61,
+            231,
+            1078,
+            139
+          ],
+          "note": [
+            61,
+            394,
+            1078,
+            26
+          ],
+          "title": [
+            61,
+            128,
+            1078,
+            79
+          ]
+        },
+        "problems": [],
+        "warnings": [
+          [
+            "fine_label",
+            0
+          ],
+          [
+            "fine_label",
+            1
+          ],
+          [
+            "fine_label",
+            3
+          ],
+          [
+            "fine_label",
+            4
+          ],
+          [
+            "fine_label",
+            6
+          ],
+          [
+            "fine_label",
+            8
+          ],
+          [
+            "fine_label",
+            10
+          ],
+          [
+            "fine_label",
+            11
+          ],
+          [
+            "fine_label",
+            12
+          ],
+          [
+            "fine_label",
+            13
+          ],
+          [
+            "fine_label",
+            14
+          ],
+          [
+            "fine_label",
+            15
+          ],
+          [
+            "fine_label",
+            16
+          ],
+          [
+            "fine_label",
+            19
+          ],
+          [
+            "fine_label",
+            20
+          ],
+          [
+            "fine_label",
+            21
+          ],
+          [
+            "fine_label",
+            22
+          ],
+          [
+            "fine_label",
+            23
+          ],
+          [
+            "fine_label",
+            24
+          ],
+          [
+            "fine_label",
+            25
+          ],
+          [
+            "fine_label",
+            26
+          ],
+          [
+            "fine_label",
+            27
+          ],
+          [
+            "fine_label",
+            28
+          ],
+          [
+            "fine_label",
+            29
+          ],
+          [
+            "fine_label",
+            30
+          ],
+          [
+            "fine_label",
+            31
+          ],
+          [
+            "fine_label",
+            32
+          ],
+          [
+            "fine_label",
+            33
+          ],
+          [
+            "fine_label",
+            34
+          ],
+          [
+            "fine_label",
+            35
+          ],
+          [
+            "fine_label",
+            36
+          ],
+          [
+            "fine_label",
+            37
+          ],
+          [
+            "fine_label",
+            38
+          ]
+        ],
+        "labels": 39
+      },
+      "file": "1/index.png"
+    },
+    {
+      "slot": 2,
+      "passed": false,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "paint-1",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            61,
+            61,
+            1078,
+            694
+          ],
+          "eyebrow": [
+            61,
+            830,
+            480,
+            52
+          ],
+          "lead": [
+            597,
+            830,
+            542,
+            218
+          ],
+          "note": [
+            597,
+            1069,
+            542,
+            52
+          ],
+          "title": [
+            61,
+            903,
+            480,
+            218
+          ]
+        },
+        "problems": [
+          [
+            "overlapping_labels",
+            2,
+            3
+          ]
+        ],
+        "warnings": [
+          [
+            "fine_label",
+            0
+          ],
+          [
+            "fine_label",
+            1
+          ],
+          [
+            "fine_label",
+            4
+          ],
+          [
+            "fine_label",
+            5
+          ],
+          [
+            "fine_label",
+            6
+          ],
+          [
+            "fine_label",
+            10
+          ],
+          [
+            "fine_label",
+            11
+          ],
+          [
+            "fine_label",
+            12
+          ],
+          [
+            "fine_label",
+            13
+          ],
+          [
+            "fine_label",
+            14
+          ],
+          [
+            "fine_label",
+            15
+          ],
+          [
+            "fine_label",
+            18
+          ],
+          [
+            "fine_label",
+            19
+          ],
+          [
+            "fine_label",
+            20
+          ],
+          [
+            "fine_label",
+            21
+          ],
+          [
+            "fine_label",
+            22
+          ],
+          [
+            "fine_label",
+            23
+          ],
+          [
+            "fine_label",
+            24
+          ],
+          [
+            "fine_label",
+            25
+          ],
+          [
+            "fine_label",
+            26
+          ],
+          [
+            "fine_label",
+            29
+          ],
+          [
+            "fine_label",
+            30
+          ],
+          [
+            "fine_label",
+            33
+          ],
+          [
+            "fine_label",
+            34
+          ],
+          [
+            "fine_label",
+            36
+          ],
+          [
+            "fine_label",
+            37
+          ],
+          [
+            "fine_label",
+            39
+          ],
+          [
+            "fine_label",
+            40
+          ],
+          [
+            "fine_label",
+            43
+          ]
+        ],
+        "labels": 44
+      },
+      "file": "2/index.png"
+    },
+    {
+      "slot": 3,
+      "passed": false,
+      "quality": "needs_review",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 14
+      },
+      "selected": "authored",
+      "layout": "west",
+      "preflight": {
+        "boxes": {
+          "art": [
+            61,
+            61,
+            419,
+            1078
+          ],
+          "eyebrow": [
+            536,
+            110,
+            603,
+            29
+          ],
+          "lead": [
+            536,
+            731,
+            603,
+            271
+          ],
+          "note": [
+            536,
+            1030,
+            603,
+            60
+          ],
+          "title": [
+            536,
+            167,
+            603,
+            536
+          ]
+        },
+        "problems": [],
+        "warnings": [
+          [
+            "fine_label",
+            0
+          ],
+          [
+            "fine_label",
+            1
+          ],
+          [
+            "fine_label",
+            2
+          ],
+          [
+            "fine_label",
+            4
+          ],
+          [
+            "fine_label",
+            5
+          ],
+          [
+            "fine_label",
+            6
+          ],
+          [
+            "fine_label",
+            7
+          ],
+          [
+            "fine_label",
+            9
+          ],
+          [
+            "fine_label",
+            11
+          ],
+          [
+            "fine_label",
+            13
+          ],
+          [
+            "fine_label",
+            14
+          ],
+          [
+            "fine_label",
+            15
+          ],
+          [
+            "fine_label",
+            17
+          ],
+          [
+            "fine_label",
+            18
+          ],
+          [
+            "fine_label",
+            19
+          ],
+          [
+            "fine_label",
+            20
+          ],
+          [
+            "fine_label",
+            21
+          ],
+          [
+            "fine_label",
+            22
+          ],
+          [
+            "fine_label",
+            23
+          ],
+          [
+            "fine_label",
+            24
+          ],
+          [
+            "fine_label",
+            25
+          ],
+          [
+            "fine_label",
+            26
+          ]
+        ],
+        "labels": 27
+      },
+      "file": "3/index.png"
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "passed": false,
+      "distinct": true,
+      "geometry": 1.0,
+      "position": 1.0,
+      "scale": 0.42335,
+      "visual": 0.2804,
+      "edge": 0.33681,
+      "regions": 0.21857,
+      "local": 0.38429,
+      "focus": 0.07867,
+      "distance": 0.43799,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "passed": false,
+      "distinct": true,
+      "geometry": 0.99029,
+      "position": 0.94872,
+      "scale": 0.89137,
+      "visual": 0.2866,
+      "edge": 0.29541,
+      "regions": 0.21156,
+      "local": 0.38287,
+      "focus": 0.23063,
+      "distance": 0.44454,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "passed": false,
+      "distinct": true,
+      "geometry": 0.84354,
+      "position": 0.79676,
+      "scale": 0.75736,
+      "visual": 0.25334,
+      "edge": 0.29548,
+      "regions": 0.19899,
+      "local": 0.29065,
+      "focus": 0.18339,
+      "distance": 0.38965,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    }
+  ],
+  "usable_count": 1,
+  "technical_pass": false
+}

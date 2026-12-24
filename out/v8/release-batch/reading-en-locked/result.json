@@ -1,0 +1,46 @@
+{
+  "id": "reading-en-locked",
+  "kind": "locked",
+  "size": [
+    1280,
+    720
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": true,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "repair-columns-1-3-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRUDLL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-2-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDLLLU",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-1-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DRLRLL",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 8,
+  "preview": "reading-en-locked/proof/index.png",
+  "seconds": 3.746
+}

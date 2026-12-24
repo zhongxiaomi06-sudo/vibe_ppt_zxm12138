@@ -1,0 +1,33 @@
+{
+  "width": 1440,
+  "height": 600,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "工作室耗材清点"
+    },
+    {
+      "id": "u1",
+      "role": "metric",
+      "text": "1,204.50 元",
+      "group": "m"
+    },
+    {
+      "id": "u2",
+      "role": "label",
+      "text": "本月支出",
+      "group": "m"
+    },
+    {
+      "id": "u3",
+      "role": "body",
+      "text": "不含预订中的耗材。"
+    },
+    {
+      "id": "u4",
+      "role": "source",
+      "text": "示例账本，金额为虚构数据"
+    }
+  ]
+}

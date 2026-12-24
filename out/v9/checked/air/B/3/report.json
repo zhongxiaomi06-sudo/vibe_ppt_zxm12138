@@ -1,0 +1,205 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "unresolved",
+  "width": 1600,
+  "height": 900,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "739e34048c3ff18e67662f83461f197513ee69482a1bf36707c55202853034a5",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRRRDDDDUU",
+      "sha256": "69db8030aa7e2a4b75d580aa97103e329e8a876da3841592a69e4340ef56e052",
+      "hard": {
+        "missing": 0,
+        "outside": 1,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 6
+      },
+      "score": 87.724,
+      "metrics": {
+        "balance": 78.11,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 0.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.6488,
+          0.5236
+        ],
+        "text_fill": 0.1991,
+        "detail": 0.2853,
+        "contrast_checked": 25,
+        "contrast_unknown": 0,
+        "min_contrast": 3.767
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.3739,
+          "ratio": 4.126,
+          "target": 4.5,
+          "suggested_color": "#546E70",
+          "owner": 21
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.184,
+          "ratio": 4.316,
+          "target": 4.5,
+          "suggested_color": "#007972",
+          "owner": 68
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.4178,
+          "ratio": 4.082,
+          "target": 4.5,
+          "suggested_color": "#546E70",
+          "owner": 69
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.3637,
+          "ratio": 4.136,
+          "target": 4.5,
+          "suggested_color": "#546E70",
+          "owner": 71
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.0732,
+          "ratio": 4.427,
+          "target": 4.5,
+          "suggested_color": "#587477",
+          "owner": 75
+        },
+        {
+          "kind": "outside",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.7329,
+          "ratio": 3.767,
+          "target": 4.5,
+          "suggested_color": "#4F686A",
+          "owner": 91
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.0,
+          "target": 17.1
+        }
+      ]
+    },
+    {
+      "name": "paint-1",
+      "reasons": [
+        "contrast"
+      ],
+      "moves": {
+        "n0": {
+          "runColors": {
+            "21": "#546E70",
+            "68": "#007972",
+            "69": "#546E70",
+            "71": "#546E70",
+            "75": "#587477",
+            "91": "#4F686A"
+          }
+        }
+      },
+      "structure": "RRRRDDDDUU",
+      "sha256": "a082155354fb19e9364f7807fcb2dfb75831861c4f0a8fdfde8ea108fe9d2ebb",
+      "hard": {
+        "missing": 0,
+        "outside": 1,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 87.729,
+      "metrics": {
+        "balance": 78.16,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 0.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.6486,
+          0.5236
+        ],
+        "text_fill": 0.1991,
+        "detail": 0.2857,
+        "contrast_checked": 25,
+        "contrast_unknown": 0,
+        "min_contrast": 4.51
+      },
+      "issues": [
+        {
+          "kind": "outside",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.0,
+          "target": 17.1
+        }
+      ]
+    }
+  ]
+}

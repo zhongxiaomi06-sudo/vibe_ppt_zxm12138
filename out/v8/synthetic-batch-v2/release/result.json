@@ -1,0 +1,37 @@
+{
+  "id": "release",
+  "kind": "base",
+  "size": [
+    960,
+    720
+  ],
+  "deliverable": true,
+  "structures": 2,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-5-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDDDDDRLRR",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-5-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 8,
+  "preview": "release/proof/index.png",
+  "seconds": 3.876
+}

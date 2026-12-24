@@ -1,0 +1,52 @@
+{
+  "width": 900,
+  "height": 1200,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "Responses by channel"
+    },
+    {
+      "id": "u1",
+      "role": "metric",
+      "text": "1,205",
+      "group": "m"
+    },
+    {
+      "id": "u2",
+      "role": "label",
+      "text": "Email",
+      "group": "m"
+    },
+    {
+      "id": "u3",
+      "role": "metric",
+      "text": "885",
+      "group": "n"
+    },
+    {
+      "id": "u4",
+      "role": "label",
+      "text": "Chat",
+      "group": "n"
+    },
+    {
+      "id": "u5",
+      "role": "metric",
+      "text": "94",
+      "group": "o"
+    },
+    {
+      "id": "u6",
+      "role": "label",
+      "text": "Phone",
+      "group": "o"
+    },
+    {
+      "id": "u7",
+      "role": "source",
+      "text": "Training sample"
+    }
+  ]
+}

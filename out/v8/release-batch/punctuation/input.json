@@ -1,0 +1,26 @@
+{
+  "width": 720,
+  "height": 1280,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "A & B < C?"
+    },
+    {
+      "id": "u1",
+      "role": "subtitle",
+      "text": "字符串与表达式"
+    },
+    {
+      "id": "u2",
+      "role": "body",
+      "text": "输入 \"ready\" 与 <section>。\n保留空格  &  换行。"
+    },
+    {
+      "id": "u3",
+      "role": "source",
+      "text": "示范数据"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "task": "webinar",
+  "arm": "C",
+  "input_dir": "control/webinar/C",
+  "model": "gpt-6-astra",
+  "prompt_hash": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+  "seconds": 252.09,
+  "input": 80995,
+  "cached": 73062,
+  "output": 5981,
+  "status": "verified",
+  "count": 1
+}

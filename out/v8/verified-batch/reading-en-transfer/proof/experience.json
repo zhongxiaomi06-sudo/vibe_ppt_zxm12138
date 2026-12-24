@@ -1,0 +1,128 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "9967b63d38f2d8fa065afde2bfbefbf59857ce413611b01fe1357268f5b58a2b"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "cd53f062431e579f585610dbbf7cbdd9b9492a82dd6d462522148907f2a5b4f0"
+  },
+  "action": "stack-2-1",
+  "actual_changes": {
+    "n0": {
+      "box": {
+        "x": 154.78540789872568,
+        "y": 44.639999999999986,
+        "w": 970.4291842025486,
+        "h": 193.81998166527706
+      },
+      "font": 73.97709223865536,
+      "align": "left"
+    },
+    "n1": {
+      "box": {
+        "x": 154.78540789872568,
+        "y": 276.7266988716199,
+        "w": 970.4291842025486,
+        "h": 319.7842911984478
+      },
+      "font": 30.111515178761568,
+      "align": "left"
+    },
+    "n2": {
+      "box": {
+        "x": 154.78540789872568,
+        "y": 634.7777072764104,
+        "w": 418.27136197407907,
+        "h": 40.58229272358959
+      },
+      "font": 26.698876791835257,
+      "align": "left"
+    }
+  },
+  "observations": [
+    {
+      "id": "balance",
+      "cause": "测量偏离建议范围，按实际明暗和色彩变化估计光学重心",
+      "method": "比较其他分区的实际渲染",
+      "principle": "按实际明暗和色彩变化估计光学重心",
+      "limits": "保留非对称构图的容差",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "collision",
+      "cause": "内容墨迹互相侵入",
+      "method": "先找最近空位，再尝试分区",
+      "principle": "阅读单元间保留净空",
+      "limits": "故意叠印需复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "crowding",
+      "cause": "测量偏离建议范围，给相邻内容保留呼吸空间",
+      "method": "移开过近的内容框",
+      "principle": "给相邻内容保留呼吸空间",
+      "limits": "已分组的连续元素可更紧凑",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "edge",
+      "cause": "测量偏离建议范围，正文和品牌远离画面截断区",
+      "method": "把文字移入安全区",
+      "principle": "正文和品牌远离画面截断区",
+      "limits": "允许装饰和图像出血",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "hierarchy",
+      "cause": "测量偏离建议范围，主张或关键数据承担焦点",
+      "method": "提高主张与解释的字级差",
+      "principle": "主张或关键数据承担焦点",
+      "limits": "没有明确主次时不按字号强行排序",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "outside",
+      "cause": "内容超出画布",
+      "method": "在安全边界内平移或重排",
+      "principle": "保留完整信息",
+      "limits": "出血图像和锁区有例外",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

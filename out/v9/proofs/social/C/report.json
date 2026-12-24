@@ -1,0 +1,126 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1080,
+  "height": 1350,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "ab7ddc6d4274b61650ca32abf8edfa448009c361825f204cb2728c53cdf48c2d",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRDDDDDLLDDDDLDDDDRDDDLDDDDD",
+      "sha256": "697da1a8904ff98859b471c4d4e5f496bf4955f334b4806afe701410c65561b8",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 1
+      },
+      "score": 87.751,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 60.85,
+        "small": 34.55,
+        "fineprint": 42.01,
+        "alignment": 92.07,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 96.53,
+        "center": [
+          0.4777,
+          0.5271
+        ],
+        "text_fill": 0.1631,
+        "detail": 0.3996,
+        "contrast_checked": 16,
+        "contrast_unknown": 0,
+        "min_contrast": 3.79
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.36,
+          "target": 18.36
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n4"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n8"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n10"
+          ],
+          "amount": 14.8
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n10"
+          ],
+          "amount": 4.28,
+          "target": 17.28
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n4"
+          ],
+          "amount": 0.403,
+          "ratio": 4.097,
+          "target": 4.5,
+          "suggested_color": "#BA4029",
+          "owner": 1
+        },
+        {
+          "kind": "alignment",
+          "ids": [
+            "n8",
+            "n3"
+          ],
+          "amount": 29.0312
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n10",
+            "n4",
+            "n8",
+            "n0"
+          ],
+          "amount": 0.5799,
+          "target": 20.52
+        }
+      ]
+    }
+  ]
+}

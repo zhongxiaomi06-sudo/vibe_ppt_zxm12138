@@ -1,0 +1,168 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "e882cecce5b798005a42c7888e678138c10c2ec85aae587fa18b318a40a8effc"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "c8d6f099d7987efd83c53ae0284e4c3b59084a74417f66ead356b0a6c4831682"
+  },
+  "action": "stack-5-1",
+  "actual_changes": {
+    "n0": {
+      "box": {
+        "x": 77.3378413755193,
+        "y": 59.51999999999998,
+        "w": 805.3243172489614,
+        "h": 162.7277750193329
+      },
+      "font": 118.77939782433057,
+      "align": "center"
+    },
+    "n1": {
+      "box": {
+        "x": 405.3391272697438,
+        "y": 283.68973615805805,
+        "w": 149.32174546051232,
+        "h": 65.15990485930325
+      },
+      "font": 42.868358460067924,
+      "align": "center"
+    },
+    "n2": {
+      "box": {
+        "x": 138.45199454289036,
+        "y": 370.0017915733159,
+        "w": 683.0960109142193,
+        "h": 78.32339177290606
+      },
+      "font": 48.34777269932473,
+      "align": "center"
+    },
+    "n3": {
+      "box": {
+        "x": 405.54509005623777,
+        "y": 509.76714448494704,
+        "w": 148.90981988752452,
+        "h": 65.15990485930325
+      },
+      "font": 42.868358460067924,
+      "align": "center"
+    },
+    "n4": {
+      "box": {
+        "x": 108.16694972403337,
+        "y": 596.0791999002048,
+        "w": 743.6661005519333,
+        "h": 78.32339177290606
+      },
+      "font": 48.34777269932473,
+      "align": "center"
+    },
+    "n5": {
+      "box": {
+        "x": 405.3391272697438,
+        "y": 735.8445528118363,
+        "w": 149.32174546051232,
+        "h": 65.15990485930325
+      },
+      "font": 42.868358460067924,
+      "align": "center"
+    },
+    "n6": {
+      "box": {
+        "x": 229.3071289994614,
+        "y": 822.1566082270941,
+        "w": 501.3857420010772,
+        "h": 78.32339177290606
+      },
+      "font": 48.34777269932473,
+      "align": "center"
+    }
+  },
+  "observations": [
+    {
+      "id": "balance",
+      "cause": "测量偏离建议范围，按实际明暗和色彩变化估计光学重心",
+      "method": "比较其他分区的实际渲染",
+      "principle": "按实际明暗和色彩变化估计光学重心",
+      "limits": "保留非对称构图的容差",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "collision",
+      "cause": "内容墨迹互相侵入",
+      "method": "先找最近空位，再尝试分区",
+      "principle": "阅读单元间保留净空",
+      "limits": "故意叠印需复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "crowding",
+      "cause": "测量偏离建议范围，给相邻内容保留呼吸空间",
+      "method": "移开过近的内容框",
+      "principle": "给相邻内容保留呼吸空间",
+      "limits": "已分组的连续元素可更紧凑",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "density",
+      "cause": "测量偏离建议范围，控制内容拥挤与过度缩聚",
+      "method": "比较其他分区的实际渲染",
+      "principle": "控制内容拥挤与过度缩聚",
+      "limits": "大幅主体和稀疏单题允许更多留白",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "edge",
+      "cause": "测量偏离建议范围，正文和品牌远离画面截断区",
+      "method": "把文字移入安全区",
+      "principle": "正文和品牌远离画面截断区",
+      "limits": "允许装饰和图像出血",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "hierarchy",
+      "cause": "测量偏离建议范围，主张或关键数据承担焦点",
+      "method": "提高主张与解释的字级差",
+      "principle": "主张或关键数据承担焦点",
+      "limits": "没有明确主次时不按字号强行排序",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

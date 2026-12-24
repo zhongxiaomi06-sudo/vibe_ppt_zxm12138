@@ -1,0 +1,46 @@
+{
+  "id": "metrics-zh-transfer",
+  "kind": "transfer",
+  "size": [
+    900,
+    1200
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-7-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LDRDDDDDRRDDDRRRDDDDDDLDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-3-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDLDRDDDRRDRRRDDL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-3-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDRRRRDDRRRRRRRRRRDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "metrics-zh-transfer/proof/index.png",
+  "seconds": 1.969
+}

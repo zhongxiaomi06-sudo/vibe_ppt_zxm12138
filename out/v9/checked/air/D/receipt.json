@@ -1,0 +1,13 @@
+{
+  "task": "air",
+  "arm": "D",
+  "input_dir": "engine/air/D",
+  "model": "gpt-6-astra",
+  "prompt_hash": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+  "seconds": 352.47,
+  "input": 176251,
+  "cached": 163256,
+  "output": 10397,
+  "status": "multiple",
+  "count": 3
+}

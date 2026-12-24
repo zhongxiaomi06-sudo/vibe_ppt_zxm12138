@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "reading-zh",
+    "kind": "base",
+    "size": [
+      1280,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-2-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-2-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RLL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 6,
+    "preview": "reading-zh/proof/index.png",
+    "seconds": 2.553
+  },
+  {
+    "id": "reading-en",
+    "kind": "base",
+    "size": [
+      900,
+      1200
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-2-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-2-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 8,
+    "preview": "reading-en/proof/index.png",
+    "seconds": 3.398
+  },
+  {
+    "id": "steps-zh",
+    "kind": "base",
+    "size": [
+      960,
+      960
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-4-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDLRDDRDRLDR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDRDRDLDDRRL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-5-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DLDRDLDRDRRRRDL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "steps-zh/proof/index.png",
+    "seconds": 1.95
+  },
+  {
+    "id": "steps-en",
+    "kind": "base",
+    "size": [
+      720,
+      1280
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-3-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDLDR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-2-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DRRRRRRDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "steps-en/proof/index.png",
+    "seconds": 2.105
+  },
+  {
+    "id": "metrics-zh",
+    "kind": "base",
+    "size": [
+      1440,
+      600
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "columns-5-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LDRRRRRDRRRRRRRRRRDRRRRRRDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRRRRDDDRRDDDRRRDRRRRRRDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "repair-stack-7-3-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LDDDRRDDRRRRRRRRRRDRRDRRDDLL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 8,
+    "preview": "metrics-zh/proof/index.png",
+    "seconds": 2.726
+  },
+  {
+    "id": "metrics-en",
+    "kind": "base",
+    "size": [
+      960,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-5-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LDRDDDRRDRRRDDL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-5-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRRDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "metrics-en/proof/index.png",
+    "seconds": 1.787
+  },
+  {
+    "id": "groups-zh",
+    "kind": "base",
+    "size": [
+      1280,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-1-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-3-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRRRRRRRD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRDDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "groups-zh/proof/index.png",
+    "seconds": 1.968
+  },
+  {
+    "id": "groups-en",
+    "kind": "base",
+    "size": [
+      900,
+      1200
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "columns-3-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRRRRRRRRRRRRRDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-3-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDRDLDRRDRRRRD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-5-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "groups-en/proof/index.png",
+    "seconds": 2.084
+  },
+  {
+    "id": "bilingual",
+    "kind": "base",
+    "size": [
+      960,
+      960
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "repair-stack-3-4-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDLDR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-3-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRDLLD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 8,
+    "preview": "bilingual/proof/index.png",
+    "seconds": 2.861
+  },
+  {
+    "id": "punctuation",
+    "kind": "base",
+    "size": [
+      720,
+      1280
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "columns-2-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DRRRRD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRDRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "punctuation/proof/index.png",
+    "seconds": 2.035
+  },
+  {
+    "id": "ledger",
+    "kind": "base",
+    "size": [
+      1440,
+      600
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-4-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRLDDRDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LLDRDRRRRR",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "ledger/proof/index.png",
+    "seconds": 1.865
+  },
+  {
+    "id": "release",
+    "kind": "base",
+    "size": [
+      960,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-5-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDDDDDRLRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-5-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-3-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRRRRDRRRRRRRRDDDDDL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 8,
+    "preview": "release/proof/index.png",
+    "seconds": 2.746
+  },
+  {
+    "id": "quote",
+    "kind": "base",
+    "size": [
+      1280,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "columns-2-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-2-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LRR",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "quote/proof/index.png",
+    "seconds": 1.906
+  },
+  {
+    "id": "pairs",
+    "kind": "base",
+    "size": [
+      900,
+      1200
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "columns-1-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRRRRDDDDDDDDDDDDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDLDRDDDRRDRRRDDL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 8,
+    "preview": "pairs/proof/index.png",
+    "seconds": 3.289
+  },
+  {
+    "id": "agenda",
+    "kind": "base",
+    "size": [
+      960,
+      960
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-5-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-3-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDRDDDRRDRRRRD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-3-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRRRRDRRRRURRRDDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "agenda/proof/index.png",
+    "seconds": 3.118
+  },
+  {
+    "id": "glossary",
+    "kind": "base",
+    "size": [
+      720,
+      1280
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-3-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LDRDDRRRRD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRDDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "glossary/proof/index.png",
+    "seconds": 3.062
+  },
+  {
+    "id": "class",
+    "kind": "base",
+    "size": [
+      1440,
+      600
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-2-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRDRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RDRLDR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-3-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "class/proof/index.png",
+    "seconds": 2.909
+  },
+  {
+    "id": "summary",
+    "kind": "base",
+    "size": [
+      960,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "columns-1-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-4-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRDDDLDLL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-4-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LDDDDDDRDL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "summary/proof/index.png",
+    "seconds": 2.185
+  },
+  {
+    "id": "product",
+    "kind": "base",
+    "size": [
+      1280,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-3-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDLDLRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-4-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDLRDRRL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRDDDRDL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "product/proof/index.png",
+    "seconds": 2.69
+  },
+  {
+    "id": "long-key",
+    "kind": "base",
+    "size": [
+      900,
+      1200
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-1-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "long-key/proof/index.png",
+    "seconds": 3.049
+  },
+  {
+    "id": "library",
+    "kind": "base",
+    "size": [
+      960,
+      960
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-3-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRLRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RDRLDR",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 8,
+    "preview": "library/proof/index.png",
+    "seconds": 3.693
+  },
+  {
+    "id": "field",
+    "kind": "base",
+    "size": [
+      720,
+      1280
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-4-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LRDDRRRLLD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LRDDRDRLDR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "repair-stack-2-1-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDLRDRRL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 8,
+    "preview": "field/proof/index.png",
+    "seconds": 3.679
+  },
+  {
+    "id": "stages",
+    "kind": "base",
+    "size": [
+      1440,
+      600
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "columns-3-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LDRRRRRRRRRRRRRRDDDDR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRRRRDDRDLDRDDRRRRD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRRRRDDDDDDDDRDDDDR",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "stages/proof/index.png",
+    "seconds": 2.41
+  },
+  {
+    "id": "units",
+    "kind": "base",
+    "size": [
+      960,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-5-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRDDDRRDRRRDDL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-5-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRRDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "units/proof/index.png",
+    "seconds": 2.231
+  },
+  {
+    "id": "reading-en-transfer",
+    "kind": "transfer",
+    "size": [
+      1280,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-2-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-2-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DRR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RLL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "reading-en-transfer/proof/index.png",
+    "seconds": 2.25
+  },
+  {
+    "id": "reading-en-locked",
+    "kind": "locked",
+    "size": [
+      1280,
+      720
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": true,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "repair-columns-1-3-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRUDLL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-2-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDLLLU",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DRLRLL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 8,
+    "preview": "reading-en-locked/proof/index.png",
+    "seconds": 3.082
+  },
+  {
+    "id": "steps-zh-transfer",
+    "kind": "transfer",
+    "size": [
+      720,
+      1280
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-4-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDLRDDRDRLDR",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDRDRDLDDRRL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-5-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DLDRDLDRDRRRRDL",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "steps-zh-transfer/proof/index.png",
+    "seconds": 2.13
+  },
+  {
+    "id": "steps-zh-locked",
+    "kind": "locked",
+    "size": [
+      720,
+      1280
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": true,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-4-1",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDULRDDURDRULDURUU",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-1-2",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDURDRDULDDURRULUU",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-5-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DLDRDULDRDURRRURDULUU",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "steps-zh-locked/proof/index.png",
+    "seconds": 2.766
+  },
+  {
+    "id": "metrics-zh-transfer",
+    "kind": "transfer",
+    "size": [
+      900,
+      1200
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": null,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "stack-7-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LDRDDDDDRRDDDRRRDDDDDDLDDDDD",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-3-5",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDDDDDDDDDDDDLDRDDDRRDRRRDDL",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-3-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRRRRDDRRRRRRRRRRDDDDDDDDDD",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "metrics-zh-transfer/proof/index.png",
+    "seconds": 2.368
+  },
+  {
+    "id": "metrics-zh-locked",
+    "kind": "locked",
+    "size": [
+      900,
+      1200
+    ],
+    "deliverable": true,
+    "structures": 3,
+    "text_ok": true,
+    "lock_ok": true,
+    "status": "verified",
+    "reason": "layout",
+    "variants": [
+      {
+        "name": "columns-3-6",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "DDRRRRDUDRRRRRURRRRRUDDDDLDDDLDDLDUU",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "columns-1-3",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "RRRRRRDUDDDDDDLDDDDDLDDDDLDDDLDDUDUU",
+        "hard": {},
+        "png_ok": true
+      },
+      {
+        "name": "stack-7-4",
+        "text_ok": true,
+        "lock_ok": true,
+        "resolved": true,
+        "structure": "LDRDDDDLDRRDDDURRRDDUDDDDLLDDLDDUDUU",
+        "hard": {},
+        "png_ok": true
+      }
+    ],
+    "trials": 7,
+    "preview": "metrics-zh-locked/proof/index.png",
+    "seconds": 1.796
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "id": "glossary",
+  "kind": "base",
+  "size": [
+    720,
+    1280
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-3-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-1-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LDRDDRRRRD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "glossary/proof/index.png",
+  "seconds": 3.062
+}

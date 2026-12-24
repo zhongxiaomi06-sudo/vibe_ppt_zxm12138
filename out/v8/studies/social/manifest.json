@@ -1,0 +1,491 @@
+{
+  "schema": "miyu.remote-review/1",
+  "budget": 8,
+  "expected": 4,
+  "available": 4,
+  "cases": [
+    {
+      "id": "social",
+      "width": 1080,
+      "height": 1350,
+      "brief": "为 Instagram 和 Facebook 做一张面向高个女性的英文社媒图文。讲一个高个女性生活中的小烦恼或小胜利，让人觉得有趣、受鼓舞，并能得到实用信息。题材和文案自主决定，不要虚构产品、品牌或数据。",
+      "source": "https://www.freelancer.com/contest/fun-content-for-social-media-2808195",
+      "arms": {
+        "A": {
+          "author": "Kimi Code",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "8a4a5aab8fb9c0ab952ae7b1d2431bc5f79e28299c7a8a29dca94da35bafaa09",
+            "site/index.html": "8a4a5aab8fb9c0ab952ae7b1d2431bc5f79e28299c7a8a29dca94da35bafaa09",
+            "run.json": "2c2babe322d031f5da69f985b0f73c634fc2b332a850dd42b20d268a940cd2f9",
+            "usage.json": "7ec0ef2fa80d6a75d8474574daba14e79f88bd02c47d9702a5abacc20289078d",
+            "calls.jsonl": "da1578c2b216fd5222e79ebc11b4d334434abeccb0152a40778becdec40e7224"
+          },
+          "run": {
+            "arm": "A",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842"
+            },
+            "started": "2026-12-19T18:27:14.754307+00:00",
+            "exit": 0,
+            "elapsed_s": 187.12,
+            "ended": "2026-12-19T18:30:21.877554+00:00",
+            "sealed": true,
+            "html_sha256": "8a4a5aab8fb9c0ab952ae7b1d2431bc5f79e28299c7a8a29dca94da35bafaa09",
+            "ok": true,
+            "seconds": 187.12,
+            "usage": {
+              "status": "observed",
+              "calls": 3,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 6577,
+              "output": 6506,
+              "inputCacheRead": 8022,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 187.12,
+          "usage": [
+            {
+              "time": 1797705003406,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 0,
+              "output": 6102,
+              "inputCacheRead": 615,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705016136,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 6177,
+              "output": 330,
+              "inputCacheRead": 615,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705021675,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 400,
+              "output": 74,
+              "inputCacheRead": 6792,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 1.0606219590408728,
+          "status": "needs_review",
+          "input_dir": "private/social/A/input",
+          "report": "private/social/A/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/social/A/proof/authored.png",
+              "sha256": "a8ef6206b0d7c1ccea793c07892ff11624e7c44d9a1d1cf9e6bc74675b653491"
+            },
+            "index": {
+              "file": "private/social/A/proof/index.png",
+              "sha256": "a8ef6206b0d7c1ccea793c07892ff11624e7c44d9a1d1cf9e6bc74675b653491"
+            }
+          },
+          "report_sha256": "53a1e79b14cf83f2a709799434034f02002780afd7ec2df99b008ce9c60a9c24"
+        },
+        "B": {
+          "author": "Kimi Code",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "28786dc3146e00d9ca47dba4a986b36742964ab10b9cafc3b0546fdf71dc7aa3",
+            "site/index.html": "28786dc3146e00d9ca47dba4a986b36742964ab10b9cafc3b0546fdf71dc7aa3",
+            "run.json": "f112c5d010055b928531ebb0d5c61ad5e78fe04ca1c06c7f487e55f2a3b50339",
+            "usage.json": "46ba63f05aa680aa9132fca7e64b7f3f6d3a84b0e71039af761fd75a89ddd85b",
+            "calls.jsonl": "ab332f47a162840e3baeaa51a2cf224d04284397a88db6a5d4403e4434e03908"
+          },
+          "run": {
+            "arm": "B",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842"
+            },
+            "started": "2026-12-19T18:27:15.368609+00:00",
+            "exit": 0,
+            "elapsed_s": 331.89,
+            "ended": "2026-12-19T18:32:47.260622+00:00",
+            "sealed": true,
+            "html_sha256": "28786dc3146e00d9ca47dba4a986b36742964ab10b9cafc3b0546fdf71dc7aa3",
+            "ok": true,
+            "seconds": 331.89,
+            "usage": {
+              "status": "observed",
+              "calls": 5,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 11423,
+              "output": 11232,
+              "inputCacheRead": 29235,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 331.89,
+          "usage": [
+            {
+              "time": 1797705006075,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 0,
+              "output": 5622,
+              "inputCacheRead": 615,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705100845,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 5697,
+              "output": 3382,
+              "inputCacheRead": 615,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705155843,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 3457,
+              "output": 2080,
+              "inputCacheRead": 6312,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705160427,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 2155,
+              "output": 44,
+              "inputCacheRead": 9769,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705166782,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 114,
+              "output": 104,
+              "inputCacheRead": 11924,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 3.134361375006847,
+          "status": "needs_review",
+          "input_dir": "private/social/B/input",
+          "report": "private/social/B/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/social/B/proof/authored.png",
+              "sha256": "2915ebe08de6685f02771956872193e3502db7941e0c71c5b5ca783172510dec"
+            },
+            "index": {
+              "file": "private/social/B/proof/index.png",
+              "sha256": "2915ebe08de6685f02771956872193e3502db7941e0c71c5b5ca783172510dec"
+            }
+          },
+          "report_sha256": "8a9d8766c406c9f6e8f81fc0999fe6e869f5db0ad32630d809eba268d00c0b29"
+        },
+        "C": {
+          "author": "Codex",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "6dedfaab7db59f5f277f94095dd1b69d252b24ef15c22c69377557da66ddc0cd",
+            "site/index.html": "6dedfaab7db59f5f277f94095dd1b69d252b24ef15c22c69377557da66ddc0cd",
+            "run.json": "f42665694aaf3b961c9e60c38fefcc498577d1c7f82e88a230bd47d1a501d7c8",
+            "usage.json": "dbc5d1899f71663e689a89686beedff7f981dab335ae1b6590cb4f032476d47b",
+            "calls.jsonl": "f8cb47bb7b79b25aaa324741abda05520d762927c7cd7dbd9913b2aa25954c42"
+          },
+          "run": {
+            "arm": "C",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842"
+            },
+            "started": "2026-12-19T18:32:10.811939+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 272.35,
+            "ended": "2026-12-19T18:36:43.157172+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "6dedfaab7db59f5f277f94095dd1b69d252b24ef15c22c69377557da66ddc0cd"
+          },
+          "seconds": 272.35,
+          "usage": [
+            {
+              "input_tokens": 81456,
+              "cached_input_tokens": 57558,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 6879,
+              "reasoning_output_tokens": 2813
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 0.8691371669992805,
+          "status": "needs_review",
+          "input_dir": "private/social/C/input",
+          "report": "private/social/C/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/social/C/proof/authored.png",
+              "sha256": "b620b8229317ccc9f455a6372754e11153f000ed842115b8c0e3799988d5f589"
+            },
+            "index": {
+              "file": "private/social/C/proof/index.png",
+              "sha256": "b620b8229317ccc9f455a6372754e11153f000ed842115b8c0e3799988d5f589"
+            }
+          },
+          "report_sha256": "f7d070eea10fc4639f8b605566c45367988b26eda502706a201185cb5a333b0f"
+        },
+        "D": {
+          "author": "Codex",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "c4feb996bf2fff463ad337241cf453196ee61eec8e5e8a9fc3654c6426c0c7b0",
+            "site/index.html": "c4feb996bf2fff463ad337241cf453196ee61eec8e5e8a9fc3654c6426c0c7b0",
+            "run.json": "c76291f0975d22c93021e09cdb1c11aadd2f1c8b0241603492f29e3f42768a40",
+            "usage.json": "80e50083d2ff87d36eff75e534ccb5de0e7f5d06c535943b8803e49845e89446",
+            "calls.jsonl": "eef9d0d33cc5f72753d12a9dc31010e1ecdd403649413f8f5df7effe1ecc8cdc"
+          },
+          "run": {
+            "arm": "D",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842"
+            },
+            "started": "2026-12-19T18:32:11.426490+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 335.04,
+            "ended": "2026-12-19T18:37:46.464295+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "c4feb996bf2fff463ad337241cf453196ee61eec8e5e8a9fc3654c6426c0c7b0"
+          },
+          "seconds": 335.04,
+          "usage": [
+            {
+              "input_tokens": 85442,
+              "cached_input_tokens": 59576,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 8899,
+              "reasoning_output_tokens": 4420
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 3.71988137497101,
+          "status": "needs_review",
+          "input_dir": "private/social/D/input",
+          "report": "private/social/D/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/social/D/proof/authored.png",
+              "sha256": "75129a32eb049f9f44e883f8bd671ff227d4c1fde0e25ac6eeb9827ee1c1f9e4"
+            },
+            "index": {
+              "file": "private/social/D/proof/index.png",
+              "sha256": "75129a32eb049f9f44e883f8bd671ff227d4c1fde0e25ac6eeb9827ee1c1f9e4"
+            }
+          },
+          "report_sha256": "f0528f617e42ad9d55d72a5b87123dd53607ae1b96e8640a1c9e9fea25543cc0"
+        }
+      },
+      "sheets": [
+        {
+          "kind": "independent",
+          "complete": true,
+          "file": "blind/social/independent.png",
+          "sha256": "189a4804f56479b6baa98f4be45ab539c1a6372dd6e4dd984e4aeb680e0188b9",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "A",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 3,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 4,
+              "arm": "C",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/social/pair-1.png",
+          "sha256": "044ca9f0c42dca5eaae4571d4b95ef28c826af4c18b446d1fd7c3922cc30c43a",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "D",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/social/pair-2.png",
+          "sha256": "e44207688d2ac91e41844b15e5b2580837c836e30aba7779fd17b0da59e14eda",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "B",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

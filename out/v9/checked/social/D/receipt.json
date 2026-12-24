@@ -1,0 +1,13 @@
+{
+  "task": "social",
+  "arm": "D",
+  "input_dir": "engine/social/D",
+  "model": "gpt-6-astra",
+  "prompt_hash": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+  "seconds": 439.37,
+  "input": 189435,
+  "cached": 166211,
+  "output": 14500,
+  "status": "multiple",
+  "count": 3
+}

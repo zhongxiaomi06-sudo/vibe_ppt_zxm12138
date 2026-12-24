@@ -1,0 +1,698 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1200,
+  "height": 1200,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "535ae4a5fc38e8147c71ba8c292e87f0bae84da3797e3f24507f6288379b01c7",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "LLLLLLDLLDDDDDDDDDDDDDDDDDDDDDDDRDDDDRDDDDDDDRDDDDDRRRRRRRRDDDDDDDDRDDDDDDDDDDDDDDDDDDDDDDDDDDDDRDDDDDDDRDRDDDRRRRRRRRDDDDDDRDDDDDDDRDRDRDRRRRRRRRDDDRDRLDDDDDRRDRDRDRRRRRRRRDDDRRLDDDDDRRDRDRDRRRRRRRRDDDRLLLLLLDDDDDDDDDDDDDDDLDDDDRDDDRRRRRRRRRRRRRRRDRDRRRRRRRRRRRRRRRRRRRRDRDRDDDRRRRRRRRRRRRRRRDRDRDDRRRRRRRRRRRRRRRDRDRRRRRRRRRRRRRRRRRDRDRRRRRRRRRRRRRRRRLRDRRDRDRDRRRRRRRRLDDRLDLDLRRRRRRRDLDLDRDRDRRRRRRRRLDDRLDLURRRRRRRLDLDRDRRRRRRRRLDLRLUURURRRRLLLDRRRRRRRRLRLRDDDDDDDLDLDRDRDDDLDLDLDDDDLLLDRRDDLLLDDDDLLLDDDLLLDDLLLDLLLDRRRLRR",
+      "sha256": "79d83a7ede5ae8ef9bda95c16e52172191f687ddd382511d9bae38b63674c73e",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 2,
+        "contrast": 36
+      },
+      "score": 92.369,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 66.67,
+        "small": 0.0,
+        "alignment": 100.0,
+        "rhythm": 94.33,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 99.54,
+        "center": [
+          0.4545,
+          0.4995
+        ],
+        "text_fill": 0.0803,
+        "detail": 0.1561,
+        "contrast_checked": 71,
+        "contrast_unknown": 0,
+        "min_contrast": 3.097
+      },
+      "issues": [
+        {
+          "kind": "edge",
+          "ids": [
+            "n1"
+          ],
+          "amount": 2.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 10.2,
+          "target": 19.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n4"
+          ],
+          "amount": 10.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n5"
+          ],
+          "amount": 12.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n8"
+          ],
+          "amount": 15.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n11"
+          ],
+          "amount": 13.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 10.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n19"
+          ],
+          "amount": 13.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n20"
+          ],
+          "amount": 12.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n21"
+          ],
+          "amount": 11.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n22"
+          ],
+          "amount": 10.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n24"
+          ],
+          "amount": 12.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n25"
+          ],
+          "amount": 15.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n28"
+          ],
+          "amount": 12.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n29"
+          ],
+          "amount": 15.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n32"
+          ],
+          "amount": 12.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n33"
+          ],
+          "amount": 15.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n34"
+          ],
+          "amount": 10.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n37"
+          ],
+          "amount": 11.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n38"
+          ],
+          "amount": 11.4,
+          "target": 20.4
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n39"
+          ],
+          "amount": 4.25
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n39"
+          ],
+          "amount": 0.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n41"
+          ],
+          "amount": 12.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n43"
+          ],
+          "amount": 11.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n44"
+          ],
+          "amount": 14.2,
+          "target": 25.2
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n46"
+          ],
+          "amount": 14.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n46"
+          ],
+          "amount": 11.2,
+          "target": 19.2
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n47"
+          ],
+          "amount": 14.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n47"
+          ],
+          "amount": 11.2,
+          "target": 19.2
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n1"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 5
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n2"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n4"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n11"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n11"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n12"
+          ],
+          "amount": 1.1107,
+          "ratio": 3.389,
+          "target": 4.5,
+          "suggested_color": "#705E4E",
+          "owner": 25
+        },
+        {
+          "kind": "occlusion",
+          "ids": [
+            "n12"
+          ],
+          "amount": 0.0244,
+          "owner": 61,
+          "halo": "#B46045"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n12"
+          ],
+          "amount": 0.4601,
+          "ratio": 4.04,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 61
+        },
+        {
+          "kind": "occlusion",
+          "ids": [
+            "n12"
+          ],
+          "amount": 0.0238,
+          "owner": 63,
+          "halo": "#B46045"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n12"
+          ],
+          "amount": 0.4601,
+          "ratio": 4.04,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 63
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n12"
+          ],
+          "amount": 0.4601,
+          "ratio": 4.04,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 64
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n12"
+          ],
+          "amount": 1.0947,
+          "ratio": 3.405,
+          "target": 4.5,
+          "suggested_color": "#6A4E36",
+          "owner": 71
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n12"
+          ],
+          "amount": 1.1292,
+          "ratio": 3.371,
+          "target": 4.5,
+          "suggested_color": "#6A4E36",
+          "owner": 72
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n12"
+          ],
+          "amount": 1.2869,
+          "ratio": 3.213,
+          "target": 4.5,
+          "suggested_color": "#705E4E",
+          "owner": 73
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n12"
+          ],
+          "amount": 1.4027,
+          "ratio": 3.097,
+          "target": 4.5,
+          "suggested_color": "#69584A",
+          "owner": 74
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n16"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n19"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n19"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n19"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n21"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n22"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n25"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n28"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n29"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n32"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n33"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n34"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n37"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n38"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n41"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n41"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 2
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n41"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 3
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n44"
+          ],
+          "amount": 0.0423,
+          "ratio": 4.458,
+          "target": 4.5,
+          "suggested_color": "#A3543B",
+          "owner": 2
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n44"
+          ],
+          "amount": 0.0423,
+          "ratio": 4.458,
+          "target": 4.5,
+          "suggested_color": "#A3543B",
+          "owner": 4
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n44"
+          ],
+          "amount": 0.0423,
+          "ratio": 4.458,
+          "target": 4.5,
+          "suggested_color": "#A3543B",
+          "owner": 6
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n44"
+          ],
+          "amount": 0.0423,
+          "ratio": 4.458,
+          "target": 4.5,
+          "suggested_color": "#A3543B",
+          "owner": 8
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n46"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n47"
+          ],
+          "amount": 0.6896,
+          "ratio": 3.81,
+          "target": 4.5,
+          "suggested_color": "#7D6B5E",
+          "owner": 0
+        }
+      ]
+    }
+  ]
+}

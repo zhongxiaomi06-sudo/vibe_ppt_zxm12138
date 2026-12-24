@@ -1,0 +1,53 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "8d07a3fbd3c34fc0180898e9dac943c56aab683f09ecc26940fb14564184a8b1"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "8d07a3fbd3c34fc0180898e9dac943c56aab683f09ecc26940fb14564184a8b1"
+  },
+  "action": "authored",
+  "actual_changes": {},
+  "observations": [
+    {
+      "id": "alignment",
+      "cause": "测量偏离建议范围，阅读单元共享边线、中心线或基线",
+      "method": "微调到最近的共享轴线",
+      "principle": "阅读单元共享边线、中心线或基线",
+      "limits": "独立插图与自由装饰不要求对齐",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "needs_review",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "5607624f0d7893e6f6d632b31d2f08c788c3d8635d3f575e81f21f10a00f6b7a"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "5607624f0d7893e6f6d632b31d2f08c788c3d8635d3f575e81f21f10a00f6b7a"
+  },
+  "action": "authored",
+  "actual_changes": {},
+  "observations": [
+    {
+      "id": "alignment",
+      "cause": "测量偏离建议范围，阅读单元共享边线、中心线或基线",
+      "method": "微调到最近的共享轴线",
+      "principle": "阅读单元共享边线、中心线或基线",
+      "limits": "独立插图与自由装饰不要求对齐",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "proximity",
+      "cause": "测量偏离建议范围，组内说明应靠近所属内容",
+      "method": "比较其他分区的实际渲染",
+      "principle": "组内说明应靠近所属内容",
+      "limits": "无显式分组不推测远近关系",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

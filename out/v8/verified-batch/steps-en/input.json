@@ -1,0 +1,31 @@
+{
+  "width": 720,
+  "height": 1280,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "Prepare a paper proof"
+    },
+    {
+      "id": "u1",
+      "role": "step",
+      "text": "Choose the final page size"
+    },
+    {
+      "id": "u2",
+      "role": "step",
+      "text": "Check the type at actual size"
+    },
+    {
+      "id": "u3",
+      "role": "step",
+      "text": "Print one sheet"
+    },
+    {
+      "id": "u4",
+      "role": "step",
+      "text": "Mark corrections"
+    }
+  ]
+}

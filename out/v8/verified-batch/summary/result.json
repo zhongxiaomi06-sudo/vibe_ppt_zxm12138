@@ -1,0 +1,46 @@
+{
+  "id": "summary",
+  "kind": "base",
+  "size": [
+    960,
+    720
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-1-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-4-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LDDDDDDRDL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-4-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRDDDLDLL",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "summary/proof/index.png",
+  "seconds": 1.88
+}

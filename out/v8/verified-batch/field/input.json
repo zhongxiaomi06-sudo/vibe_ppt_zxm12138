@@ -1,0 +1,31 @@
+{
+  "width": 720,
+  "height": 1280,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "Before the first interview"
+    },
+    {
+      "id": "u1",
+      "role": "step",
+      "text": "Check the recording device"
+    },
+    {
+      "id": "u2",
+      "role": "step",
+      "text": "Ask for permission"
+    },
+    {
+      "id": "u3",
+      "role": "step",
+      "text": "Confirm how names will be shown"
+    },
+    {
+      "id": "u4",
+      "role": "step",
+      "text": "Agree on a stopping time"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "8bdded4b254b9597f5b6901846ad17c083f74237c126da4cd4a594addedb099b"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "a8a6d6558112f2e0de6ef7584351d3a84b32cf7577acd85258a9aa749d0249c5"
+  },
+  "action": "stack-7-4",
+  "actual_changes": {
+    "n0": {
+      "box": {
+        "x": 55.80000000000001,
+        "y": 190.03337616148443,
+        "w": 788.4,
+        "h": 159.30796460176992
+      },
+      "font": 116.28318584070796,
+      "align": "center"
+    },
+    "n1": {
+      "box": {
+        "x": 79.43578050470808,
+        "y": 409.4920665320327,
+        "w": 316.8530761061947,
+        "h": 129.8510202037068
+      },
+      "font": 94.78176657204877,
+      "align": "center"
+    },
+    "n2": {
+      "box": {
+        "x": 129.12496208121206,
+        "y": 560.0507136397451,
+        "w": 217.47471295318675,
+        "h": 61.27534269281086
+      },
+      "font": 40.579697147556864,
+      "align": "center"
+    },
+    "n3": {
+      "box": {
+        "x": 503.7111433890972,
+        "y": 409.4920665320327,
+        "w": 316.8530761061947,
+        "h": 129.8510202037068
+      },
+      "font": 94.78176657204877,
+      "align": "center"
+    },
+    "n4": {
+      "box": {
+        "x": 553.4003249656012,
+        "y": 560.0507136397451,
+        "w": 217.47471295318675,
+        "h": 61.27534269281086
+      },
+      "font": 40.579697147556864,
+      "align": "center"
+    },
+    "n5": {
+      "box": {
+        "x": 324.62193869594256,
+        "y": 681.4767821013345,
+        "w": 250.7561226081149,
+        "h": 129.8510202037068
+      },
+      "font": 94.78176657204877,
+      "align": "center"
+    },
+    "n6": {
+      "box": {
+        "x": 341.2626435234066,
+        "y": 832.035429209047,
+        "w": 217.47471295318675,
+        "h": 61.27534269281086
+      },
+      "font": 40.579697147556864,
+      "align": "center"
+    },
+    "n7": {
+      "box": {
+        "x": 352.9415794362506,
+        "y": 953.4614976706363,
+        "w": 194.11684112749882,
+        "h": 56.505126167879205
+      },
+      "font": 36.22123472299948,
+      "align": "center"
+    }
+  },
+  "observations": [
+    {
+      "id": "balance",
+      "cause": "测量偏离建议范围，按实际明暗和色彩变化估计光学重心",
+      "method": "比较其他分区的实际渲染",
+      "principle": "按实际明暗和色彩变化估计光学重心",
+      "limits": "保留非对称构图的容差",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "collision",
+      "cause": "内容墨迹互相侵入",
+      "method": "先找最近空位，再尝试分区",
+      "principle": "阅读单元间保留净空",
+      "limits": "故意叠印需复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "crowding",
+      "cause": "测量偏离建议范围，给相邻内容保留呼吸空间",
+      "method": "移开过近的内容框",
+      "principle": "给相邻内容保留呼吸空间",
+      "limits": "已分组的连续元素可更紧凑",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "density",
+      "cause": "测量偏离建议范围，控制内容拥挤与过度缩聚",
+      "method": "比较其他分区的实际渲染",
+      "principle": "控制内容拥挤与过度缩聚",
+      "limits": "大幅主体和稀疏单题允许更多留白",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "edge",
+      "cause": "测量偏离建议范围，正文和品牌远离画面截断区",
+      "method": "把文字移入安全区",
+      "principle": "正文和品牌远离画面截断区",
+      "limits": "允许装饰和图像出血",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "hierarchy",
+      "cause": "测量偏离建议范围，主张或关键数据承担焦点",
+      "method": "提高主张与解释的字级差",
+      "principle": "主张或关键数据承担焦点",
+      "limits": "没有明确主次时不按字号强行排序",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

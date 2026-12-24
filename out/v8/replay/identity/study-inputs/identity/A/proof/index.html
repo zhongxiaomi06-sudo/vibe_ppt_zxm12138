@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; script-src 'none'" data-miyu-policy="">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200, initial-scale=1.0">
+<title>Chocoline — Café Brand Proposal</title>
+<style>
+  :root{
+    --cocoa:#39231d;
+    --cocoa-2:#57372d;
+    --caramel:#c96847;
+    --caramel-light:#e7a183;
+    --cream:#f4eee4;
+    --paper:#fffaf2;
+    --sand:#e5d7c4;
+    --sage:#77816a;
+    --ink-soft:#7d6b61;
+    --line:#dcd0c2;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;width:1200px;height:1200px;background:var(--cream)}
+  body{font-family:Arial,Helvetica,sans-serif;color:var(--cocoa);-webkit-font-smoothing:antialiased}
+  main{position:relative;width:1200px;height:1200px;overflow:hidden;background:var(--cream)}
+  .svg-defs{position:absolute;width:0;height:0;overflow:hidden}
+  .background{position:absolute;inset:0;pointer-events:none}
+  .header{position:absolute;left:64px;top:40px;width:1072px;height:58px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between}
+  .header-left{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:2px}
+  .header-dot{width:11px;height:11px;border-radius:3px;background:var(--caramel);transform:rotate(45deg)}
+  .header-right{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--ink-soft);padding-top:1px}
+  .hero{position:absolute;left:64px;top:124px;width:1072px;height:268px}
+  .hero-rule{position:absolute;left:0;top:0;width:72px;height:5px;background:var(--caramel);border-radius:5px}
+  .logo-lockup{position:absolute;left:0;top:28px;width:790px;height:190px}
+  .logo-symbol{position:absolute;left:0;top:8px;width:140px;height:140px}
+  .wordmark{position:absolute;left:171px;top:25px;font-size:80px;line-height:1;font-weight:900;letter-spacing:-4.8px;white-space:nowrap}
+  .wordmark .line{color:var(--caramel)}
+  .word-sub{position:absolute;left:177px;top:125px;font-size:13px;font-weight:700;letter-spacing:3.1px;color:var(--cocoa-2)}
+  .logo-note{position:absolute;left:177px;top:164px;font-size:11px;letter-spacing:1.25px;color:var(--ink-soft)}
+  .concept{position:absolute;right:0;top:24px;width:246px;height:207px;border-left:1px solid var(--line);padding-left:28px}
+  .eyebrow{display:inline-block;font-size:10px;font-weight:700;letter-spacing:1.8px;color:var(--caramel);text-transform:uppercase}
+  .concept h2{margin:14px 0 11px;font-size:29px;line-height:1.08;letter-spacing:-1px;font-weight:800}
+  .concept p{margin:0;font-size:13px;line-height:1.65;color:var(--ink-soft)}
+  .concept-mark{position:absolute;right:2px;bottom:0;width:34px;height:34px;opacity:.95}
+  .names{position:absolute;left:64px;top:416px;width:1072px;height:192px}
+  .section-head{height:30px;display:flex;align-items:flex-start;justify-content:space-between}
+  .section-title{font-size:11px;font-weight:800;letter-spacing:1.9px;text-transform:uppercase}
+  .section-note{font-size:11px;color:var(--ink-soft);letter-spacing:.4px}
+  .name-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px}
+  .name-card{position:relative;height:145px;border:1px solid var(--line);border-radius:17px;background:rgba(255,250,242,.72);padding:24px 24px 18px;overflow:hidden}
+  .name-card.primary{background:var(--paper);border:1.5px solid var(--cocoa)}
+  .name-card .index{position:absolute;right:18px;top:17px;font-size:10px;color:#aa9789;font-weight:700;letter-spacing:1px}
+  .name-card .sample{height:56px;display:flex;align-items:center;white-space:nowrap}
+  .sample-one{font-size:34px;font-weight:900;letter-spacing:-1.8px}
+  .sample-one span{color:var(--caramel)}
+  .sample-two{font-family:Georgia,'Times New Roman',serif;font-size:39px;font-weight:700;letter-spacing:-1.8px}
+  .sample-three{font-size:31px;font-weight:800;letter-spacing:1.1px}
+  .sample-three i{font-style:normal;color:var(--caramel);padding:0 3px}
+  .name-card .caption{font-size:10px;font-weight:700;letter-spacing:1.15px;color:var(--ink-soft);text-transform:uppercase;margin-top:9px}
+  .recommended{position:absolute;right:15px;bottom:15px;background:#e6eadf;color:#58614e;border-radius:20px;padding:6px 9px;font-size:8px;font-weight:800;letter-spacing:1px}
+  .packaging{position:absolute;left:64px;top:638px;width:696px;height:428px;border-radius:24px;background:var(--cocoa);overflow:hidden;color:var(--paper)}
+  .menu{position:absolute;left:784px;top:638px;width:352px;height:428px;border:1px solid var(--line);border-radius:24px;background:var(--paper);padding:26px 26px 22px}
+  .footer{position:absolute;left:64px;top:1100px;width:1072px;height:58px;display:flex;align-items:flex-start;justify-content:space-between}
+</style>
+<style data-miyu-freeze="">*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}</style></head>
+<body>
+<main>
+  <svg class="svg-defs" data-role="decor" aria-hidden="true">
+    <defs>
+      <symbol id="brand-mark" viewBox="0 0 140 140">
+        <circle cx="70" cy="70" r="66" fill="#39231d"></circle>
+        <path d="M89 43 C80 34 68 31 56 34 C38 38 28 53 29 71 C30 91 46 106 66 106 C77 106 87 102 94 94" fill="none" stroke="#fff7ea" stroke-width="13" stroke-linecap="round"></path>
+        <path d="M65 70 H106" fill="none" stroke="#c96847" stroke-width="13" stroke-linecap="round"></path>
+      </symbol>
+      <symbol id="seal-mark" viewBox="0 0 160 160">
+        <circle cx="80" cy="80" r="78" fill="#c96847"></circle>
+        <circle cx="80" cy="80" r="68" fill="none" stroke="#fff7ea" stroke-width="1.4" stroke-dasharray="2 4"></circle>
+        <path id="sealTop" d="M30 81 A50 50 0 0 1 130 81" fill="none"></path>
+        <text fill="#fff7ea" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.1">
+          <textPath href="#sealTop" startOffset="50%" text-anchor="middle">CHOCOLINE • BAKED WITH JOY</textPath>
+        </text>
+        <use href="#brand-mark" x="48" y="43" width="64" height="64"></use>
+        <text x="80" y="131" text-anchor="middle" fill="#fff7ea" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing="1.5">FRESHLY MADE</text>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="background" data-role="background">
+    <svg width="1200" height="1200" viewBox="0 0 1200 1200" aria-hidden="true">
+      <circle cx="1168" cy="232" r="180" fill="none" stroke="#e8ddd0" stroke-width="1"></circle>
+      <circle cx="1168" cy="232" r="145" fill="none" stroke="#e8ddd0" stroke-width="1"></circle>
+      <path d="M0 1018 C168 962 222 1124 390 1200 H0Z" fill="#eee4d7" opacity=".62"></path>
+      <circle cx="1140" cy="1110" r="5" fill="#c96847" opacity=".5"></circle>
+      <circle cx="1118" cy="1110" r="5" fill="#c96847" opacity=".25"></circle>
+    </svg>
+  </div>
+
+  <header class="header" data-role="meta" data-group="header">
+    <div class="header-left"><span class="header-dot"></span><span>CHOCOLINE / BRAND IDENTITY</span></div>
+    <div class="header-right">CAFÉ &amp; BAKERY&nbsp;&nbsp;•&nbsp;&nbsp;PROPOSAL 01</div>
+  </header>
+
+  <section class="hero" data-role="visual" data-group="primary-logo" aria-label="Primary Chocoline logo">
+    <div class="hero-rule"></div>
+    <div class="logo-lockup">
+      <svg class="logo-symbol" viewBox="0 0 140 140" role="img" aria-label="C and line symbol"><use href="#brand-mark"></use></svg>
+      <div class="wordmark">CHOCO<span class="line">LINE</span></div>
+      <div class="word-sub">BAKERY&nbsp;&nbsp;•&nbsp;&nbsp;CAFÉ&nbsp;&nbsp;•&nbsp;&nbsp;HOT CHOCOLATE</div>
+      <div class="logo-note">AN ORIGINAL C + LINE MARQUE / WARM, CLEAR, EASY TO REMEMBER</div>
+    </div>
+    <div class="concept">
+      <span class="eyebrow">The idea</span>
+      <h2>One line.<br>Many little joys.</h2>
+      <p>A generous cocoa “C”, crossed by one joyful line. Bold on a sign. Crisp on a seal. Friendly on every cup.</p>
+      <svg class="concept-mark" viewBox="0 0 140 140" aria-hidden="true"><use href="#brand-mark"></use></svg>
+    </div>
+  </section>
+
+  <section class="names" data-role="body" data-group="name-studies" aria-label="Name exploration">
+    <div class="section-head">
+      <div class="section-title">01 / Name exploration</div>
+      <div class="section-note">One name, three tones — the uppercase lockup leads.</div>
+    </div>
+    <div class="name-cards">
+      <article class="name-card primary">
+        <span class="index">A</span>
+        <div class="sample sample-one">CHOCO<span>LINE</span></div>
+        <div class="caption">Primary / Compact + confident</div>
+        <span class="recommended">RECOMMENDED</span>
+      </article>
+      <article class="name-card">
+        <span class="index">B</span>
+        <div class="sample sample-two">Choco Line</div>
+        <div class="caption">Editorial / Warm + conversational</div>
+      </article>
+      <article class="name-card">
+        <span class="index">C</span>
+        <div class="sample sample-three">CHOCO<i>—</i>LINE</div>
+        <div class="caption">Expressive / Rhythmic + crafted</div>
+      </article>
+    </div>
+  </section>
+
+  <style>
+    .pack-kicker{position:absolute;left:28px;top:25px;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:#f8efe2}
+    .pack-sub{position:absolute;left:28px;top:48px;font-size:11px;line-height:1.4;color:#cbb9aa;letter-spacing:.25px}
+    .pack-code{position:absolute;right:27px;top:26px;font-size:9px;font-weight:700;letter-spacing:1.5px;color:#cbb9aa}
+    .pack-ring{position:absolute;right:-78px;bottom:-110px;width:360px;height:360px;opacity:.12}
+    .package-box{position:absolute;left:31px;top:108px;width:418px;height:238px;transform:rotate(-4deg);transform-origin:50% 50%}
+    .box-base{position:absolute;left:7px;top:178px;width:404px;height:58px;border-radius:0 0 13px 13px;background:#cbb79d;box-shadow:0 20px 27px rgba(16,7,4,.35);border:1px solid #b9a187}
+    .box-lid{position:absolute;left:0;top:0;width:418px;height:187px;border-radius:14px 14px 7px 7px;background:#e9dcc8;border:1px solid #f5e9d9;box-shadow:0 7px 0 #d7c5ad,0 18px 30px rgba(16,7,4,.27);color:var(--cocoa);overflow:visible}
+    .box-brand{position:absolute;left:27px;top:25px;height:58px;display:flex;align-items:center;gap:12px}
+    .box-brand svg{width:53px;height:53px;flex:0 0 auto}
+    .box-name{font-size:28px;line-height:1;font-weight:900;letter-spacing:-1.4px}
+    .box-name span{color:var(--caramel)}
+    .box-sub{font-size:7px;font-weight:700;letter-spacing:1.6px;margin-top:8px;color:#715c50}
+    .lid-rule{position:absolute;left:28px;right:28px;top:108px;height:1px;background:#cdbca6}
+    .box-note{position:absolute;left:28px;top:125px;font-size:9px;font-weight:700;letter-spacing:1.3px;color:#715c50}
+    .box-note span{display:block;font-family:Georgia,'Times New Roman',serif;font-size:16px;font-style:italic;font-weight:400;letter-spacing:0;margin-top:8px;color:var(--cocoa)}
+    .base-copy{position:absolute;left:30px;top:199px;font-size:8px;font-weight:700;letter-spacing:1.3px;color:#5f483b;transform:rotate(0deg)}
+    .sticker-on-box{position:absolute;right:24px;top:128px;width:108px;height:108px;filter:drop-shadow(0 5px 5px rgba(32,15,8,.25));transform:rotate(8deg)}
+    .seal-study{position:absolute;left:479px;top:105px;width:181px;text-align:center}
+    .seal-label{font-size:9px;font-weight:800;letter-spacing:1.5px;color:#e5d5c5}
+    .seal-study svg{display:block;width:154px;height:154px;margin:14px auto 10px;filter:drop-shadow(0 8px 9px rgba(15,6,3,.23));transform:rotate(4deg)}
+    .seal-spec{font-size:9px;line-height:1.8;letter-spacing:1px;color:#cbb9aa}
+    .seal-spec strong{color:#f8efe2;font-weight:700}
+    .pack-foot{position:absolute;left:28px;right:28px;bottom:20px;border-top:1px solid rgba(255,255,255,.15);padding-top:13px;font-size:10px;line-height:1.4;letter-spacing:.35px;color:#cbb9aa}
+    .pack-foot b{color:#f8efe2;font-weight:700}
+  </style>
+
+  <section class="packaging" data-role="visual" data-group="packaging" aria-label="Packaging box and seal sticker">
+    <svg class="pack-ring" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="88" fill="none" stroke="#fff7ea" stroke-width="1"></circle>
+      <circle cx="100" cy="100" r="68" fill="none" stroke="#fff7ea" stroke-width="1"></circle>
+      <path d="M25 100H175" stroke="#fff7ea" stroke-width="2"></path>
+    </svg>
+    <div class="pack-kicker">02 / Packaging + seal</div>
+    <div class="pack-sub">A kraft-toned box, finished with one bright moment.</div>
+    <div class="pack-code">BOX / SEAL SYSTEM</div>
+
+    <div class="package-box" aria-label="Chocoline bakery box mockup">
+      <div class="box-base"></div>
+      <div class="box-lid">
+        <div class="box-brand">
+          <svg viewBox="0 0 140 140" aria-hidden="true"><use href="#brand-mark"></use></svg>
+          <div>
+            <div class="box-name">CHOCO<span>LINE</span></div>
+            <div class="box-sub">BAKERY • CAFÉ • HOT CHOCOLATE</div>
+          </div>
+        </div>
+        <div class="lid-rule"></div>
+        <div class="box-note">FRESHLY BAKED / MADE FOR SHARING<span>A little line of happiness.</span></div>
+        <svg class="sticker-on-box" viewBox="0 0 160 160" role="img" aria-label="Round Chocoline box seal"><use href="#seal-mark"></use></svg>
+      </div>
+      <div class="base-copy">GOOD THINGS ARE INSIDE&nbsp;&nbsp; →</div>
+    </div>
+
+    <div class="seal-study" aria-label="Standalone seal sticker">
+      <div class="seal-label">THE DIE-CUT SEAL</div>
+      <svg viewBox="0 0 160 160" role="img" aria-label="Chocoline freshly made seal"><use href="#seal-mark"></use></svg>
+      <div class="seal-spec"><strong>Ø 45 MM / ROUND</strong><br>MATTE PAPER • 1 COLOUR + CREAM<br>HIGH-CONTRAST CENTRE MARK</div>
+    </div>
+    <div class="pack-foot"><b>Built to travel:</b> no fine detail in the core mark, clear contrast, and a seal that closes the box with warmth.</div>
+  </section>
+
+  <style>
+    .menu-title{font-size:11px;font-weight:800;letter-spacing:1.65px;text-transform:uppercase}
+    .menu-sub{font-size:11px;color:var(--ink-soft);margin-top:8px;letter-spacing:.15px}
+    .product-list{position:absolute;left:26px;right:26px;top:79px}
+    .product{height:43px;display:flex;align-items:center;border-bottom:1px solid #eee4d8;gap:12px}
+    .product:last-child{border-bottom:0}
+    .product svg{width:25px;height:25px;flex:0 0 auto;fill:none;stroke:var(--caramel);stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+    .product-name{font-size:13px;font-weight:700;letter-spacing:-.1px;flex:1}
+    .product-type{font-size:7.5px;font-weight:700;letter-spacing:1px;color:#a08c7e}
+    .scale-test{position:absolute;left:26px;right:26px;bottom:20px;height:88px;background:#f3ece1;border-radius:13px;padding:12px 13px}
+    .scale-title{font-size:8.5px;font-weight:800;letter-spacing:1.35px;color:#766256;text-transform:uppercase}
+    .scale-row{display:flex;align-items:flex-end;gap:25px;margin-top:9px;height:43px}
+    .scale-item{display:flex;align-items:center;gap:7px;color:#8b7769;font-size:8px;font-weight:700;letter-spacing:.4px}
+    .scale-item svg{display:block;flex:0 0 auto}
+    .scale-36{width:36px;height:36px}.scale-28{width:28px;height:28px}.scale-18{width:18px;height:18px}
+    .footer-tag{font-size:17px;line-height:1;font-weight:900;letter-spacing:.6px}
+    .footer-tag span{color:var(--caramel)}
+    .footer-sub{font-size:10.5px;color:var(--ink-soft);letter-spacing:.3px;margin-top:9px}
+    .palette{display:flex;gap:22px;padding-top:0}
+    .colour{width:91px}
+    .colour-top{display:flex;align-items:center;gap:8px}
+    .swatch{width:20px;height:20px;border-radius:50%;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(57,35,29,.08)}
+    .colour-name{font-size:8px;font-weight:800;letter-spacing:1px}
+    .hex{font-size:8px;color:#968174;letter-spacing:.65px;margin:6px 0 0 28px}
+  </style>
+
+  <aside class="menu" data-role="body" data-group="menu-and-scale" aria-label="Menu and small-scale logo test">
+    <div class="menu-title">03 / Made for the menu</div>
+    <div class="menu-sub">One warm identity across sweet &amp; savoury.</div>
+    <div class="product-list">
+      <div class="product">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3L24 14L14 25L4 14Z"></path><circle cx="11" cy="11" r=".8" fill="#c96847" stroke="none"></circle><circle cx="17" cy="12" r=".8" fill="#c96847" stroke="none"></circle><circle cx="13" cy="17" r=".8" fill="#c96847" stroke="none"></circle></svg>
+        <span class="product-name">Turkish shortbread</span><span class="product-type">BUTTERY</span>
+      </div>
+      <div class="product">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10.5"></circle><path d="M14 3.5V24.5M4.7 9L23.3 19M5 20L22 7"></path><circle cx="10" cy="9" r="1"></circle><circle cx="18" cy="16" r="1"></circle></svg>
+        <span class="product-name">Mini pizza</span><span class="product-type">SAVOURY</span>
+      </div>
+      <div class="product">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M8 13H20L18 24H10Z M9 17H19 M12 14L13 23 M16 14L15 23"></path><path d="M8 13C5 10 8 7 11 8C11 4 17 3 18 8C22 7 24 11 20 13Z"></path></svg>
+        <span class="product-name">Cupcakes</span><span class="product-type">SWEET</span>
+      </div>
+      <div class="product">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M21 5A10.5 10.5 0 1 0 24 16C20 17 18 14 20 12C16 11 17 6 21 5Z"></path><circle cx="9" cy="11" r="1"></circle><circle cx="12" cy="18" r="1"></circle><circle cx="7" cy="17" r=".8"></circle></svg>
+        <span class="product-name">Cookies</span><span class="product-type">CLASSIC</span>
+      </div>
+      <div class="product">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 11H20V20C20 23 17 24 12.5 24C8 24 5 23 5 20Z M20 13H22C26 13 25 19 20 19"></path><path d="M9 8C7 6 10 5 9 3M14 8C12 6 15 5 14 3M18 8C16 6 19 5 18 3"></path></svg>
+        <span class="product-name">Hot chocolate</span><span class="product-type">WARM</span>
+      </div>
+    </div>
+    <div class="scale-test">
+      <div class="scale-title">Small-scale test / one clear silhouette</div>
+      <div class="scale-row">
+        <div class="scale-item"><svg class="scale-36" viewBox="0 0 140 140"><use href="#brand-mark"></use></svg><span>36 PX</span></div>
+        <div class="scale-item"><svg class="scale-28" viewBox="0 0 140 140"><use href="#brand-mark"></use></svg><span>28 PX</span></div>
+        <div class="scale-item"><svg class="scale-18" viewBox="0 0 140 140"><use href="#brand-mark"></use></svg><span>18 PX</span></div>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="footer" data-role="meta" data-group="palette-and-tagline">
+    <div>
+      <div class="footer-tag">A LITTLE LINE OF <span>HAPPINESS.</span></div>
+      <div class="footer-sub">Warm bakes. Playful moments. One recognisable mark — from storefront to box.</div>
+    </div>
+    <div class="palette" aria-label="Core colour palette">
+      <div class="colour">
+        <div class="colour-top"><span class="swatch" style="background:#39231d"></span><span class="colour-name">COCOA</span></div>
+        <div class="hex">#39231D</div>
+      </div>
+      <div class="colour">
+        <div class="colour-top"><span class="swatch" style="background:#c96847"></span><span class="colour-name">CARAMEL</span></div>
+        <div class="hex">#C96847</div>
+      </div>
+      <div class="colour">
+        <div class="colour-top"><span class="swatch" style="background:#fff7ea"></span><span class="colour-name">CREAM</span></div>
+        <div class="hex">#FFF7EA</div>
+      </div>
+      <div class="colour">
+        <div class="colour-top"><span class="swatch" style="background:#77816a"></span><span class="colour-name">PISTACHIO</span></div>
+        <div class="hex">#77816A</div>
+      </div>
+    </div>
+  </footer>
+</main>
+
+
+</body></html>

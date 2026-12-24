@@ -1,0 +1,1159 @@
+[
+  [
+    "reading-zh",
+    "base",
+    {
+      "width": 1280,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "在校园里记录一次雨后的声音变化"
+        },
+        {
+          "id": "u1",
+          "role": "body",
+          "text": "选择两条长度相近的路线，分别穿过梧桐树下的长廊和靠近操场的空地。请在同一时段出发，记录耳边持续出现的声音和偶尔经过的声音。返回教室后把两条记录并排放好，标出两处相同的声源，再写下一处只有其中一条路才能听见的细节。不要急着判断哪一条路更安静，先核对风向、行人数量和录音设备的位置。"
+        },
+        {
+          "id": "u2",
+          "role": "source",
+          "text": "写作练习 · 虚构场景"
+        }
+      ]
+    }
+  ],
+  [
+    "reading-en",
+    "base",
+    {
+      "width": 900,
+      "height": 1200,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "What gets lost between field notes and the final map?"
+        },
+        {
+          "id": "u1",
+          "role": "body",
+          "text": "Compare a notebook entry with the same location on the printed map. List the details that survived, the names that were shortened and the observations that disappeared. Before deciding whether the map is reliable, ask who was expected to use it and what questions it was supposed to answer. Keep a copy of the original description and mark every difference you can explain from the two documents alone."
+        },
+        {
+          "id": "u2",
+          "role": "meta",
+          "text": "Class exercise / 15 minutes"
+        }
+      ]
+    }
+  ],
+  [
+    "steps-zh",
+    "base",
+    {
+      "width": 960,
+      "height": 960,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "借用一台录音机"
+        },
+        {
+          "id": "u1",
+          "role": "step",
+          "text": "登记设备编号"
+        },
+        {
+          "id": "u2",
+          "role": "step",
+          "text": "确认电量"
+        },
+        {
+          "id": "u3",
+          "role": "step",
+          "text": "试听一段录音"
+        },
+        {
+          "id": "u4",
+          "role": "step",
+          "text": "导出文件"
+        },
+        {
+          "id": "u5",
+          "role": "step",
+          "text": "归还并签字"
+        }
+      ]
+    }
+  ],
+  [
+    "steps-en",
+    "base",
+    {
+      "width": 720,
+      "height": 1280,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Prepare a paper proof"
+        },
+        {
+          "id": "u1",
+          "role": "step",
+          "text": "Choose the final page size"
+        },
+        {
+          "id": "u2",
+          "role": "step",
+          "text": "Check the type at actual size"
+        },
+        {
+          "id": "u3",
+          "role": "step",
+          "text": "Print one sheet"
+        },
+        {
+          "id": "u4",
+          "role": "step",
+          "text": "Mark corrections"
+        }
+      ]
+    }
+  ],
+  [
+    "metrics-zh",
+    "base",
+    {
+      "width": 1440,
+      "height": 600,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "小组阅读记录"
+        },
+        {
+          "id": "u1",
+          "role": "metric",
+          "text": "24 本",
+          "group": "books"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "借出图书",
+          "group": "books"
+        },
+        {
+          "id": "u3",
+          "role": "metric",
+          "text": "17 人",
+          "group": "members"
+        },
+        {
+          "id": "u4",
+          "role": "label",
+          "text": "到场人数",
+          "group": "members"
+        },
+        {
+          "id": "u5",
+          "role": "metric",
+          "text": "3 场",
+          "group": "events"
+        },
+        {
+          "id": "u6",
+          "role": "label",
+          "text": "共读活动",
+          "group": "events"
+        },
+        {
+          "id": "u7",
+          "role": "source",
+          "text": "合成示例"
+        }
+      ]
+    }
+  ],
+  [
+    "metrics-en",
+    "base",
+    {
+      "width": 960,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Studio capacity"
+        },
+        {
+          "id": "u1",
+          "role": "metric",
+          "text": "78%",
+          "group": "seats"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "Desks in use",
+          "group": "seats"
+        },
+        {
+          "id": "u3",
+          "role": "metric",
+          "text": "4.5 h",
+          "group": "time"
+        },
+        {
+          "id": "u4",
+          "role": "label",
+          "text": "Median stay",
+          "group": "time"
+        },
+        {
+          "id": "u5",
+          "role": "source",
+          "text": "Simulated figures"
+        }
+      ]
+    }
+  ],
+  [
+    "groups-zh",
+    "base",
+    {
+      "width": 1280,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "两种观看方式"
+        },
+        {
+          "id": "u1",
+          "role": "label",
+          "text": "定点观察",
+          "group": "a"
+        },
+        {
+          "id": "u2",
+          "role": "body",
+          "text": "同一位置，记录光影变化。",
+          "group": "a"
+        },
+        {
+          "id": "u3",
+          "role": "label",
+          "text": "移动观察",
+          "group": "b"
+        },
+        {
+          "id": "u4",
+          "role": "body",
+          "text": "沿河步行，比较两岸的色彩。",
+          "group": "b"
+        }
+      ]
+    }
+  ],
+  [
+    "groups-en",
+    "base",
+    {
+      "width": 900,
+      "height": 1200,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Workshop rooms"
+        },
+        {
+          "id": "u1",
+          "role": "label",
+          "text": "Room A",
+          "group": "a"
+        },
+        {
+          "id": "u2",
+          "role": "body",
+          "text": "Paper and ink",
+          "group": "a"
+        },
+        {
+          "id": "u3",
+          "role": "label",
+          "text": "Room B",
+          "group": "b"
+        },
+        {
+          "id": "u4",
+          "role": "body",
+          "text": "Binding and thread",
+          "group": "b"
+        },
+        {
+          "id": "u5",
+          "role": "label",
+          "text": "Room C",
+          "group": "c"
+        },
+        {
+          "id": "u6",
+          "role": "body",
+          "text": "Open studio",
+          "group": "c"
+        }
+      ]
+    }
+  ],
+  [
+    "bilingual",
+    "base",
+    {
+      "width": 960,
+      "height": 960,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Letters from the Sea\n海边来信"
+        },
+        {
+          "id": "u1",
+          "role": "subtitle",
+          "text": "A bilingual reading"
+        },
+        {
+          "id": "u2",
+          "role": "meta",
+          "text": "周五 19:00 · 主阅览室"
+        },
+        {
+          "id": "u3",
+          "role": "body",
+          "text": "请带一封愿意分享的信。"
+        }
+      ]
+    }
+  ],
+  [
+    "punctuation",
+    "base",
+    {
+      "width": 720,
+      "height": 1280,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "A & B < C?"
+        },
+        {
+          "id": "u1",
+          "role": "subtitle",
+          "text": "字符串与表达式"
+        },
+        {
+          "id": "u2",
+          "role": "body",
+          "text": "输入 \"ready\" 与 <section>。\n保留空格  &  换行。"
+        },
+        {
+          "id": "u3",
+          "role": "source",
+          "text": "示范数据"
+        }
+      ]
+    }
+  ],
+  [
+    "ledger",
+    "base",
+    {
+      "width": 1440,
+      "height": 600,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "工作室耗材清点"
+        },
+        {
+          "id": "u1",
+          "role": "metric",
+          "text": "1,204.50 元",
+          "group": "m"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "本月支出",
+          "group": "m"
+        },
+        {
+          "id": "u3",
+          "role": "body",
+          "text": "不含预订中的耗材。"
+        },
+        {
+          "id": "u4",
+          "role": "source",
+          "text": "示例账本，金额为虚构数据"
+        }
+      ]
+    }
+  ],
+  [
+    "release",
+    "base",
+    {
+      "width": 960,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Release checklist"
+        },
+        {
+          "id": "u1",
+          "role": "subtitle",
+          "text": "v0.8.0 / dry run"
+        },
+        {
+          "id": "u2",
+          "role": "step",
+          "text": "Freeze public interfaces"
+        },
+        {
+          "id": "u3",
+          "role": "step",
+          "text": "Rebuild the examples"
+        },
+        {
+          "id": "u4",
+          "role": "step",
+          "text": "Compare the generated files"
+        },
+        {
+          "id": "u5",
+          "role": "step",
+          "text": "Record known limitations"
+        },
+        {
+          "id": "u6",
+          "role": "source",
+          "text": "Practice project"
+        }
+      ]
+    }
+  ],
+  [
+    "quote",
+    "base",
+    {
+      "width": 1280,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "慢一点，才看得见一棵树的四季。"
+        },
+        {
+          "id": "u1",
+          "role": "meta",
+          "text": "自然观察课"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "课堂练笔"
+        }
+      ]
+    }
+  ],
+  [
+    "pairs",
+    "base",
+    {
+      "width": 900,
+      "height": 1200,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Responses by channel"
+        },
+        {
+          "id": "u1",
+          "role": "metric",
+          "text": "1,205",
+          "group": "m"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "Email",
+          "group": "m"
+        },
+        {
+          "id": "u3",
+          "role": "metric",
+          "text": "885",
+          "group": "n"
+        },
+        {
+          "id": "u4",
+          "role": "label",
+          "text": "Chat",
+          "group": "n"
+        },
+        {
+          "id": "u5",
+          "role": "metric",
+          "text": "94",
+          "group": "o"
+        },
+        {
+          "id": "u6",
+          "role": "label",
+          "text": "Phone",
+          "group": "o"
+        },
+        {
+          "id": "u7",
+          "role": "source",
+          "text": "Training sample"
+        }
+      ]
+    }
+  ],
+  [
+    "agenda",
+    "base",
+    {
+      "width": 960,
+      "height": 960,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "编辑部开放日"
+        },
+        {
+          "id": "u1",
+          "role": "meta",
+          "text": "09:30",
+          "group": "a"
+        },
+        {
+          "id": "u2",
+          "role": "body",
+          "text": "看一张报纸怎样完成校对",
+          "group": "a"
+        },
+        {
+          "id": "u3",
+          "role": "meta",
+          "text": "11:00",
+          "group": "b"
+        },
+        {
+          "id": "u4",
+          "role": "body",
+          "text": "在排字桌前拼出自己的标题",
+          "group": "b"
+        },
+        {
+          "id": "u5",
+          "role": "meta",
+          "text": "14:00",
+          "group": "c"
+        },
+        {
+          "id": "u6",
+          "role": "body",
+          "text": "讲述一个本地故事",
+          "group": "c"
+        }
+      ]
+    }
+  ],
+  [
+    "glossary",
+    "base",
+    {
+      "width": 720,
+      "height": 1280,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Printing terms"
+        },
+        {
+          "id": "u1",
+          "role": "label",
+          "text": "Bleed",
+          "group": "a"
+        },
+        {
+          "id": "u2",
+          "role": "body",
+          "text": "Image past the trim edge",
+          "group": "a"
+        },
+        {
+          "id": "u3",
+          "role": "label",
+          "text": "Gutter",
+          "group": "b"
+        },
+        {
+          "id": "u4",
+          "role": "body",
+          "text": "Space between facing pages",
+          "group": "b"
+        }
+      ]
+    }
+  ],
+  [
+    "class",
+    "base",
+    {
+      "width": 1440,
+      "height": 600,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "用一页纸解释一张照片"
+        },
+        {
+          "id": "u1",
+          "role": "subtitle",
+          "text": "先描述，再解释"
+        },
+        {
+          "id": "u2",
+          "role": "body",
+          "text": "写出画面里确实出现的物体。\n单独记录你根据画面做出的推测。"
+        },
+        {
+          "id": "u3",
+          "role": "meta",
+          "text": "个人练习 · 五分钟"
+        }
+      ]
+    }
+  ],
+  [
+    "summary",
+    "base",
+    {
+      "width": 960,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "A shorter queue"
+        },
+        {
+          "id": "u1",
+          "role": "metric",
+          "text": "12 min",
+          "group": "a"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "Median wait this week",
+          "group": "a"
+        },
+        {
+          "id": "u3",
+          "role": "body",
+          "text": "The previous week was 16 minutes. The cause is unknown."
+        },
+        {
+          "id": "u4",
+          "role": "source",
+          "text": "Illustrative figures"
+        }
+      ]
+    }
+  ],
+  [
+    "product",
+    "base",
+    {
+      "width": 1280,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "离线词典"
+        },
+        {
+          "id": "u1",
+          "role": "body",
+          "text": "收藏陌生的词，按遇见它们的时间回看。"
+        },
+        {
+          "id": "u2",
+          "role": "step",
+          "text": "输入词语"
+        },
+        {
+          "id": "u3",
+          "role": "step",
+          "text": "摘录例句"
+        },
+        {
+          "id": "u4",
+          "role": "step",
+          "text": "加入复习清单"
+        }
+      ]
+    }
+  ],
+  [
+    "long-key",
+    "base",
+    {
+      "width": 900,
+      "height": 1200,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Build artifacts"
+        },
+        {
+          "id": "u1",
+          "role": "body",
+          "text": "ExampleBundle_20261219_release_candidate_preview_uncompressed.json"
+        },
+        {
+          "id": "u2",
+          "role": "source",
+          "text": "Synthetic file name"
+        }
+      ]
+    }
+  ],
+  [
+    "library",
+    "base",
+    {
+      "width": 960,
+      "height": 960,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "今天读什么"
+        },
+        {
+          "id": "u1",
+          "role": "subtitle",
+          "text": "交换一本旧书"
+        },
+        {
+          "id": "u2",
+          "role": "body",
+          "text": "在书里夹一张小纸条，留给下一位读者。"
+        },
+        {
+          "id": "u3",
+          "role": "meta",
+          "text": "图书角 · 周四下午"
+        }
+      ]
+    }
+  ],
+  [
+    "field",
+    "base",
+    {
+      "width": 720,
+      "height": 1280,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "Before the first interview"
+        },
+        {
+          "id": "u1",
+          "role": "step",
+          "text": "Check the recording device"
+        },
+        {
+          "id": "u2",
+          "role": "step",
+          "text": "Ask for permission"
+        },
+        {
+          "id": "u3",
+          "role": "step",
+          "text": "Confirm how names will be shown"
+        },
+        {
+          "id": "u4",
+          "role": "step",
+          "text": "Agree on a stopping time"
+        }
+      ]
+    }
+  ],
+  [
+    "stages",
+    "base",
+    {
+      "width": 1440,
+      "height": 600,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "从草图到印刷"
+        },
+        {
+          "id": "u1",
+          "role": "step",
+          "text": "第一轮",
+          "group": "a"
+        },
+        {
+          "id": "u2",
+          "role": "body",
+          "text": "只检查信息是否齐全",
+          "group": "a"
+        },
+        {
+          "id": "u3",
+          "role": "step",
+          "text": "第二轮",
+          "group": "b"
+        },
+        {
+          "id": "u4",
+          "role": "body",
+          "text": "调整文字大小和留白",
+          "group": "b"
+        },
+        {
+          "id": "u5",
+          "role": "step",
+          "text": "第三轮",
+          "group": "c"
+        },
+        {
+          "id": "u6",
+          "role": "body",
+          "text": "核对纸张上的颜色",
+          "group": "c"
+        }
+      ]
+    }
+  ],
+  [
+    "units",
+    "base",
+    {
+      "width": 960,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "A tiny archive"
+        },
+        {
+          "id": "u1",
+          "role": "metric",
+          "text": "640 MB",
+          "group": "a"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "Original scans",
+          "group": "a"
+        },
+        {
+          "id": "u3",
+          "role": "metric",
+          "text": "48 MB",
+          "group": "b"
+        },
+        {
+          "id": "u4",
+          "role": "label",
+          "text": "Reading copies",
+          "group": "b"
+        },
+        {
+          "id": "u5",
+          "role": "source",
+          "text": "Synthetic example / 01"
+        }
+      ]
+    }
+  ],
+  [
+    "reading-en-transfer",
+    "transfer",
+    {
+      "width": 1280,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "What gets lost between field notes and the final map?"
+        },
+        {
+          "id": "u1",
+          "role": "body",
+          "text": "Compare a notebook entry with the same location on the printed map. List the details that survived, the names that were shortened and the observations that disappeared. Before deciding whether the map is reliable, ask who was expected to use it and what questions it was supposed to answer. Keep a copy of the original description and mark every difference you can explain from the two documents alone."
+        },
+        {
+          "id": "u2",
+          "role": "meta",
+          "text": "Class exercise / 15 minutes"
+        }
+      ]
+    }
+  ],
+  [
+    "reading-en-locked",
+    "locked",
+    {
+      "width": 1280,
+      "height": 720,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "What gets lost between field notes and the final map?"
+        },
+        {
+          "id": "u1",
+          "role": "body",
+          "text": "Compare a notebook entry with the same location on the printed map. List the details that survived, the names that were shortened and the observations that disappeared. Before deciding whether the map is reliable, ask who was expected to use it and what questions it was supposed to answer. Keep a copy of the original description and mark every difference you can explain from the two documents alone."
+        },
+        {
+          "id": "u2",
+          "role": "meta",
+          "text": "Class exercise / 15 minutes"
+        }
+      ]
+    }
+  ],
+  [
+    "steps-zh-transfer",
+    "transfer",
+    {
+      "width": 720,
+      "height": 1280,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "借用一台录音机"
+        },
+        {
+          "id": "u1",
+          "role": "step",
+          "text": "登记设备编号"
+        },
+        {
+          "id": "u2",
+          "role": "step",
+          "text": "确认电量"
+        },
+        {
+          "id": "u3",
+          "role": "step",
+          "text": "试听一段录音"
+        },
+        {
+          "id": "u4",
+          "role": "step",
+          "text": "导出文件"
+        },
+        {
+          "id": "u5",
+          "role": "step",
+          "text": "归还并签字"
+        }
+      ]
+    }
+  ],
+  [
+    "steps-zh-locked",
+    "locked",
+    {
+      "width": 720,
+      "height": 1280,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "借用一台录音机"
+        },
+        {
+          "id": "u1",
+          "role": "step",
+          "text": "登记设备编号"
+        },
+        {
+          "id": "u2",
+          "role": "step",
+          "text": "确认电量"
+        },
+        {
+          "id": "u3",
+          "role": "step",
+          "text": "试听一段录音"
+        },
+        {
+          "id": "u4",
+          "role": "step",
+          "text": "导出文件"
+        },
+        {
+          "id": "u5",
+          "role": "step",
+          "text": "归还并签字"
+        }
+      ]
+    }
+  ],
+  [
+    "metrics-zh-transfer",
+    "transfer",
+    {
+      "width": 900,
+      "height": 1200,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "小组阅读记录"
+        },
+        {
+          "id": "u1",
+          "role": "metric",
+          "text": "24 本",
+          "group": "books"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "借出图书",
+          "group": "books"
+        },
+        {
+          "id": "u3",
+          "role": "metric",
+          "text": "17 人",
+          "group": "members"
+        },
+        {
+          "id": "u4",
+          "role": "label",
+          "text": "到场人数",
+          "group": "members"
+        },
+        {
+          "id": "u5",
+          "role": "metric",
+          "text": "3 场",
+          "group": "events"
+        },
+        {
+          "id": "u6",
+          "role": "label",
+          "text": "共读活动",
+          "group": "events"
+        },
+        {
+          "id": "u7",
+          "role": "source",
+          "text": "合成示例"
+        }
+      ]
+    }
+  ],
+  [
+    "metrics-zh-locked",
+    "locked",
+    {
+      "width": 900,
+      "height": 1200,
+      "nodes": [
+        {
+          "id": "u0",
+          "role": "title",
+          "text": "小组阅读记录"
+        },
+        {
+          "id": "u1",
+          "role": "metric",
+          "text": "24 本",
+          "group": "books"
+        },
+        {
+          "id": "u2",
+          "role": "label",
+          "text": "借出图书",
+          "group": "books"
+        },
+        {
+          "id": "u3",
+          "role": "metric",
+          "text": "17 人",
+          "group": "members"
+        },
+        {
+          "id": "u4",
+          "role": "label",
+          "text": "到场人数",
+          "group": "members"
+        },
+        {
+          "id": "u5",
+          "role": "metric",
+          "text": "3 场",
+          "group": "events"
+        },
+        {
+          "id": "u6",
+          "role": "label",
+          "text": "共读活动",
+          "group": "events"
+        },
+        {
+          "id": "u7",
+          "role": "source",
+          "text": "合成示例"
+        }
+      ]
+    }
+  ]
+]

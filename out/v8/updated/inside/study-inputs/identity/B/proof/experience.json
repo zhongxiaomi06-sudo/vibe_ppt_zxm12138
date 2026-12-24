@@ -1,0 +1,133 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "c3b4f442cb47c95bcfeda0d6662110f07a00edc8627e810da7ff24fd2e51d276"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "dff630d7cd60d0f6f930127c5b31e9ef4ff3cbd5e5ed22c88c7ffe3ec87ab622"
+  },
+  "action": "local",
+  "actual_changes": {
+    "n1": {
+      "box": {
+        "x": 64,
+        "y": 38,
+        "w": 1072,
+        "h": 50
+      },
+      "font": 26.400000000000002,
+      "align": "left"
+    },
+    "n3": {
+      "box": {
+        "x": 64,
+        "y": 478,
+        "w": 516,
+        "h": 268
+      },
+      "font": 20.0,
+      "align": "left",
+      "runColors": {
+        "2": "#9D5D36",
+        "6": "#876B59",
+        "9": "#876B59",
+        "12": "#876B59",
+        "15": "#876B59"
+      }
+    },
+    "n6": {
+      "box": {
+        "x": 64,
+        "y": 1126.5,
+        "w": 1072,
+        "h": 28
+      },
+      "font": 18.0,
+      "align": "left",
+      "runColors": {
+        "2": "#935732",
+        "3": "#935732",
+        "4": "#935732",
+        "5": "#935732",
+        "6": "#80614F"
+      }
+    },
+    "n2": {
+      "runColors": {
+        "9": "#9F8070"
+      }
+    },
+    "n4": {
+      "runColors": {
+        "2": "#7B3E24",
+        "1": "#6E4C3B",
+        "28": "#674B3A",
+        "43": "#6E4C3B"
+      }
+    },
+    "n5": {
+      "runColors": {
+        "2": "#9D5D36",
+        "3": "#836958",
+        "26": "#25201B",
+        "32": "#3D342C",
+        "37": "#836958",
+        "54": "#836958",
+        "68": "#886B58"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "edge",
+      "cause": "测量偏离建议范围，正文和品牌远离画面截断区",
+      "method": "把文字移入安全区",
+      "principle": "正文和品牌远离画面截断区",
+      "limits": "允许装饰和图像出血",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "hierarchy",
+      "cause": "测量偏离建议范围，主张或关键数据承担焦点",
+      "method": "提高主张与解释的字级差",
+      "principle": "主张或关键数据承担焦点",
+      "limits": "没有明确主次时不按字号强行排序",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

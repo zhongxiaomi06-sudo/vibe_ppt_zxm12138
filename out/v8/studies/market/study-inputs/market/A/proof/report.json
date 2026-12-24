@@ -1,0 +1,206 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1000,
+  "height": 1500,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "12900e3138e31b2586a66e029f45d13626334445c1d12a19c30c239e6a721d55",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "LLLDLDDDDDDDDDDDRRRDRDDDDDDDDDDRRLRDDDDDDDDDDRLDDDDDDDDDDDLLDDDDDDDDDDRDDDDDDDDDDDDDDDDDDDDDDDDDDDDDRRRRDDRRRDRDLDRLDLLDDRDLRRLLDDLRRRRR",
+      "sha256": "fef24c6b92f2b96df5738c732797fa9bca6a570ebd03b3679f2dbe188ed6fd33",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 2,
+        "collision": 3,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 91.431,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 0.0,
+        "alignment": 90.83,
+        "rhythm": 100.0,
+        "crowding": 71.43,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4373,
+          0.49
+        ],
+        "text_fill": 0.1666,
+        "detail": 0.61,
+        "contrast_checked": 8,
+        "contrast_unknown": 6,
+        "min_contrast": 5.173
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n4"
+          ],
+          "amount": 1.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 4.0,
+          "target": 16.0
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n7"
+          ],
+          "amount": 40
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n8"
+          ],
+          "amount": 4.0,
+          "target": 16.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n13"
+          ],
+          "amount": 5.0,
+          "target": 16.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n17"
+          ],
+          "amount": 5.0,
+          "target": 21.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n19"
+          ],
+          "amount": 5.0,
+          "target": 21.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n21"
+          ],
+          "amount": 5.0,
+          "target": 21.0
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n23"
+          ],
+          "amount": 2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n25"
+          ],
+          "amount": 2.0,
+          "target": 16.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n28"
+          ],
+          "amount": 3.0,
+          "target": 16.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n29"
+          ],
+          "amount": 8.0,
+          "target": 17.0
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n6",
+            "n7"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n6",
+            "n7"
+          ],
+          "amount": 3.6
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n7",
+            "n12"
+          ],
+          "amount": 0.9091
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n7",
+            "n12"
+          ],
+          "amount": 9.3
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n7",
+            "n13"
+          ],
+          "amount": 0.4161
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n7",
+            "n13"
+          ],
+          "amount": 3.3
+        },
+        {
+          "kind": "alignment",
+          "ids": [
+            "n4",
+            "n25"
+          ],
+          "amount": 44
+        }
+      ]
+    }
+  ]
+}

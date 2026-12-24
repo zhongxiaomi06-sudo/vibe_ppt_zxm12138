@@ -1,0 +1,724 @@
+{
+  "cases": 30,
+  "strict_delivery": 29,
+  "failed": [
+    "bilingual"
+  ],
+  "source_text_and_order": 30,
+  "variants": 90,
+  "variants_text_and_order": 90,
+  "collapsed_variants": 1,
+  "selected_issue_pages": 5,
+  "selected_issue_counts": {
+    "alignment": 4,
+    "density": 1,
+    "small": 1,
+    "edge": 1
+  },
+  "details": {
+    "reading-zh": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.6666666666666666,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "reading-en": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.6666666666666666,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "steps-zh": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.4666666666666667,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "steps-en": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.2,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "metrics-zh": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.25,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "metrics-en": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "groups-zh": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.4,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "groups-en": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.38095238095238093,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "bilingual": {
+      "ok": false,
+      "text": true,
+      "flags": [
+        "alignment"
+      ],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": [
+            "u0"
+          ]
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "punctuation": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.5,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "ledger": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.6,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "release": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.19047619047619047,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "quote": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "pairs": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.25,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "agenda": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "glossary": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.4,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "class": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.5,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "summary": {
+      "ok": true,
+      "text": true,
+      "flags": [
+        "alignment"
+      ],
+      "min_axis_difference": 0.4,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "product": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.4,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "long-key": {
+      "ok": true,
+      "text": true,
+      "flags": [
+        "density",
+        "small"
+      ],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "library": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "field": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.3,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "stages": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.42857142857142855,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "units": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "reading-en-transfer": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.6666666666666666,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "reading-en-locked": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.5,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "steps-zh-transfer": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.4666666666666667,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "steps-zh-locked": {
+      "ok": true,
+      "text": true,
+      "flags": [
+        "alignment"
+      ],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "metrics-zh-transfer": {
+      "ok": true,
+      "text": true,
+      "flags": [],
+      "min_axis_difference": 0.35714285714285715,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    },
+    "metrics-zh-locked": {
+      "ok": true,
+      "text": true,
+      "flags": [
+        "alignment",
+        "edge"
+      ],
+      "min_axis_difference": 0.3333333333333333,
+      "variants": [
+        {
+          "file": "index.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-1.html",
+          "text": true,
+          "collapsed": []
+        },
+        {
+          "file": "alternative-2.html",
+          "text": true,
+          "collapsed": []
+        }
+      ]
+    }
+  }
+}

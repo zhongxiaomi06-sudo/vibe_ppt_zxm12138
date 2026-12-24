@@ -1,0 +1,36 @@
+{
+  "width": 720,
+  "height": 1280,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "借用一台录音机"
+    },
+    {
+      "id": "u1",
+      "role": "step",
+      "text": "登记设备编号"
+    },
+    {
+      "id": "u2",
+      "role": "step",
+      "text": "确认电量"
+    },
+    {
+      "id": "u3",
+      "role": "step",
+      "text": "试听一段录音"
+    },
+    {
+      "id": "u4",
+      "role": "step",
+      "text": "导出文件"
+    },
+    {
+      "id": "u5",
+      "role": "step",
+      "text": "归还并签字"
+    }
+  ]
+}

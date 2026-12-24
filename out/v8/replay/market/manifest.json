@@ -1,0 +1,507 @@
+{
+  "schema": "miyu.remote-review/1",
+  "budget": 8,
+  "expected": 4,
+  "available": 4,
+  "cases": [
+    {
+      "id": "market",
+      "width": 1000,
+      "height": 1500,
+      "brief": "为文创团队展示地域文化活动主视觉的能力，做一张面向年轻游客的中文市集海报。概念主题为「潮生」，活动类别为「海岸手作市集」，有陶器、织物和木作。标注「概念稿」。没有确定时间和地点，不要自行补写。",
+      "source": "https://www.sina.cn/news/detail/5371644629485282.html",
+      "arms": {
+        "A": {
+          "author": "Kimi Code",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "12900e3138e31b2586a66e029f45d13626334445c1d12a19c30c239e6a721d55",
+            "site/index.html": "12900e3138e31b2586a66e029f45d13626334445c1d12a19c30c239e6a721d55",
+            "run.json": "8a10326ccca67ba3a129a2b175452fb40b66c71169834aa5451b75faf118b06e",
+            "usage.json": "2428457d7db6681be365403767a8c1c95039c8893e8c57267a59b83750f43758",
+            "calls.jsonl": "27355912815cda2e2228e3fcd0d3ab24cb600ec87a938a3913a4b2ba46955d3b"
+          },
+          "run": {
+            "arm": "A",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117"
+            },
+            "started": "2026-12-19T18:35:42.108073+00:00",
+            "exit": 0,
+            "elapsed_s": 394.5,
+            "ended": "2026-12-19T18:42:16.606600+00:00",
+            "sealed": true,
+            "html_sha256": "12900e3138e31b2586a66e029f45d13626334445c1d12a19c30c239e6a721d55",
+            "ok": true,
+            "seconds": 394.5,
+            "usage": {
+              "status": "observed",
+              "calls": 5,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 13335,
+              "output": 12808,
+              "inputCacheRead": 31974,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 394.5,
+          "usage": [
+            {
+              "time": 1797705560935,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 362,
+              "output": 6126,
+              "inputCacheRead": 256,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705668146,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 6201,
+              "output": 4130,
+              "inputCacheRead": 618,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705720120,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 4205,
+              "output": 2158,
+              "inputCacheRead": 6819,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705730514,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 2233,
+              "output": 264,
+              "inputCacheRead": 11024,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705736325,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 334,
+              "output": 130,
+              "inputCacheRead": 13257,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 1.2417752919718623,
+          "status": "needs_review",
+          "input_dir": "private/market/A/input",
+          "report": "private/market/A/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/market/A/proof/authored.png",
+              "sha256": "fef24c6b92f2b96df5738c732797fa9bca6a570ebd03b3679f2dbe188ed6fd33"
+            },
+            "index": {
+              "file": "private/market/A/proof/index.png",
+              "sha256": "fef24c6b92f2b96df5738c732797fa9bca6a570ebd03b3679f2dbe188ed6fd33"
+            }
+          },
+          "report_sha256": "9264ca57aa908968e8102e29b21f28937bd735361e386dd24af80d73822c0f7a"
+        },
+        "B": {
+          "author": "Kimi Code",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "dc6dcd450c3457db5e931a97f3892722eb4274570448aa6fa67d255fdcc946f7",
+            "site/index.html": "dc6dcd450c3457db5e931a97f3892722eb4274570448aa6fa67d255fdcc946f7",
+            "run.json": "e2aa28b5ecff6a2bdb6bc83a34da9920f3d0fb96e780b97bcaf2c0dc78fff007",
+            "usage.json": "cd131187925bb1bc2e5550deda713e3c6059407246e62061cf6b20c9f2c2c64b",
+            "calls.jsonl": "fb9f60c60ed1edbc8d7b44d49a3ee3ea03ee6756cc0e4aba22bc0174383414cb"
+          },
+          "run": {
+            "arm": "B",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117"
+            },
+            "started": "2026-12-19T18:38:49.325276+00:00",
+            "exit": 0,
+            "elapsed_s": 433.25,
+            "ended": "2026-12-19T18:46:02.569871+00:00",
+            "sealed": true,
+            "html_sha256": "dc6dcd450c3457db5e931a97f3892722eb4274570448aa6fa67d255fdcc946f7",
+            "ok": true,
+            "seconds": 433.25,
+            "usage": {
+              "status": "observed",
+              "calls": 5,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 14445,
+              "output": 13885,
+              "inputCacheRead": 34606,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 433.25,
+          "usage": [
+            {
+              "time": 1797705773744,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 362,
+              "output": 7004,
+              "inputCacheRead": 256,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705872551,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 7079,
+              "output": 3740,
+              "inputCacheRead": 618,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705944858,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 3815,
+              "output": 2936,
+              "inputCacheRead": 7697,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705957484,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 3011,
+              "output": 108,
+              "inputCacheRead": 11512,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705962280,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 178,
+              "output": 97,
+              "inputCacheRead": 14523,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 9.265715667046607,
+          "status": "needs_review",
+          "input_dir": "private/market/B/input",
+          "report": "private/market/B/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/market/B/proof/authored.png",
+              "sha256": "c5291e6c5eeb6e47f8deb707d571c3cc5b5a66ced54b388570f3deda945c1ca5"
+            },
+            "index": {
+              "file": "private/market/B/proof/index.png",
+              "sha256": "c5291e6c5eeb6e47f8deb707d571c3cc5b5a66ced54b388570f3deda945c1ca5"
+            }
+          },
+          "report_sha256": "ce94088f8bf93a2265962d5318983a1785febea697710d49d58e66dba701abc8"
+        },
+        "C": {
+          "author": "Codex",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "acd35a9b49d655b33b1defc07adea266440a0d14fa57f80a55c50ef71d091fb2",
+            "site/index.html": "acd35a9b49d655b33b1defc07adea266440a0d14fa57f80a55c50ef71d091fb2",
+            "run.json": "27589f802ffafee833decd1ef843d335ec327df15057aa4a6d054f70e0cf9059",
+            "usage.json": "9099714e3719720d46c1854a338c3c7399a651950efac27d7fa7d5ed2cdc239b",
+            "calls.jsonl": "fa3b368cc8265e515fd76dce560c8077f5228ae1e0caccb6c547ece43af3a51e"
+          },
+          "run": {
+            "arm": "C",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117"
+            },
+            "started": "2026-12-19T18:36:31.050069+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 333.96,
+            "ended": "2026-12-19T18:42:05.009420+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "acd35a9b49d655b33b1defc07adea266440a0d14fa57f80a55c50ef71d091fb2"
+          },
+          "seconds": 333.96,
+          "usage": [
+            {
+              "input_tokens": 87388,
+              "cached_input_tokens": 69835,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9054,
+              "reasoning_output_tokens": 3568
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 1.9684433339862153,
+          "status": "needs_review",
+          "input_dir": "private/market/C/input",
+          "report": "private/market/C/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/market/C/proof/authored.png",
+              "sha256": "c4684692c954addc3fa32f406d8759cb90f79157a7929b340acf45e908581c4f"
+            },
+            "index": {
+              "file": "private/market/C/proof/index.png",
+              "sha256": "c4684692c954addc3fa32f406d8759cb90f79157a7929b340acf45e908581c4f"
+            }
+          },
+          "report_sha256": "b9563eefbd4877cb2fe8a5d20f8c40565e4af65e8d0a51ce914907ef796efbca"
+        },
+        "D": {
+          "author": "Codex",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "935afd30960d9e3db316a380e61039f02cff13be69186c6750e294d87a946dd8",
+            "site/index.html": "935afd30960d9e3db316a380e61039f02cff13be69186c6750e294d87a946dd8",
+            "run.json": "62f05078347bd81718125cc40d4ad9bd642236d88e2b9b1c5c201284f15c1275",
+            "usage.json": "d445bb8274e00756548d98382f8c70246215704dee8473f26f354995f08bbe7a",
+            "calls.jsonl": "dc0b05587f288eb136eec8f319253712af77c17b73fee432764962ee37b5bb7b"
+          },
+          "run": {
+            "arm": "D",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117"
+            },
+            "started": "2026-12-19T18:37:27.484330+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 325.53,
+            "ended": "2026-12-19T18:42:53.010210+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "935afd30960d9e3db316a380e61039f02cff13be69186c6750e294d87a946dd8"
+          },
+          "seconds": 325.53,
+          "usage": [
+            {
+              "input_tokens": 85930,
+              "cached_input_tokens": 74928,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 9101,
+              "reasoning_output_tokens": 2904
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 8.126562042045407,
+          "status": "needs_review",
+          "input_dir": "private/market/D/input",
+          "report": "private/market/D/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/market/D/proof/authored.png",
+              "sha256": "ae53f2ccef857d86efd585940c9bc48d2019a765616392680a42185771f9bfee"
+            },
+            "index": {
+              "file": "private/market/D/proof/index.png",
+              "sha256": "ae53f2ccef857d86efd585940c9bc48d2019a765616392680a42185771f9bfee"
+            }
+          },
+          "report_sha256": "1b5f6a5bb8b44adc70e5d3e308575684638c02c785322e7768e5f510d6e72403"
+        }
+      },
+      "sheets": [
+        {
+          "kind": "independent",
+          "complete": true,
+          "file": "blind/market/independent.png",
+          "sha256": "b8c4e6b2305eabe74da7e88cde13fbd1f10bf88ca24118d2a47d926dd41e627c",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "A",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 3,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 4,
+              "arm": "C",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/market/pair-1.png",
+          "sha256": "83f0ef1d5a7dfb0e37c9ff29f0ae0d87c277940c9b144168cca3ef5e6c7fd039",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "B",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/market/pair-2.png",
+          "sha256": "8a5f95e273ee696b86f854699e1803e0f15eecd4c63dc9ea842840092e70f53b",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "D",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

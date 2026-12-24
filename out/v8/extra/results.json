@@ -1,0 +1,74 @@
+{
+  "A": {
+    "seconds": 310.27,
+    "review_seconds": 0.9127108750399202,
+    "status": "needs_review",
+    "selected": "authored",
+    "changed": false,
+    "input": 47305,
+    "cached": 36540,
+    "output": 10129,
+    "score": 93,
+    "parts": [
+      34,
+      16,
+      24,
+      19
+    ],
+    "pair": null
+  },
+  "B": {
+    "seconds": 338.35,
+    "review_seconds": 2.8773977090604603,
+    "status": "verified",
+    "selected": "essential",
+    "changed": true,
+    "input": 41409,
+    "cached": 30109,
+    "output": 10699,
+    "score": 87,
+    "parts": [
+      32,
+      15,
+      22,
+      18
+    ],
+    "pair": "秘语"
+  },
+  "C": {
+    "seconds": 278.65,
+    "review_seconds": 0.5527659159852192,
+    "status": "needs_review",
+    "selected": "authored",
+    "changed": false,
+    "input": 83699,
+    "cached": 74447,
+    "output": 7236,
+    "score": 95,
+    "parts": [
+      34,
+      19,
+      23,
+      19
+    ],
+    "pair": null
+  },
+  "D": {
+    "seconds": 319.55,
+    "review_seconds": 1.9779698749771342,
+    "status": "verified",
+    "selected": "essential",
+    "changed": true,
+    "input": 85532,
+    "cached": 75248,
+    "output": 8303,
+    "score": 87,
+    "parts": [
+      32,
+      17,
+      21,
+      17
+    ],
+    "pair": "无偏好"
+  }
+}

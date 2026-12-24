@@ -1,0 +1,46 @@
+{
+  "id": "quote",
+  "kind": "base",
+  "size": [
+    1280,
+    720
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-2-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRR",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-2-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-2-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LRR",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "quote/proof/index.png",
+  "seconds": 2.524
+}

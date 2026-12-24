@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1600, initial-scale=1">
+<title>Digital Inequality in Southeast Asia — Concept study</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;width:1600px;height:1100px;overflow:hidden}
+body{background:#eeece6;color:#182a43;font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+main{position:relative;width:1600px;height:1100px;overflow:hidden;background:#eeece6}
+main>*{position:absolute;margin:0}
+.overline{font-size:11px;line-height:14px;letter-spacing:2.4px;font-weight:600}
+.board-title{font-family:Georgia,'Times New Roman',serif;font-size:39px;line-height:46px;letter-spacing:-1.15px;font-weight:400}
+.study{font-size:15px;line-height:22px}
+.cover{width:536px;height:752px;box-shadow:0 24px 36px -23px rgba(24,34,49,.48),0 7px 12px -8px rgba(24,34,49,.35)}
+.cover:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(90deg,rgba(0,0,0,.16),rgba(0,0,0,.02))}
+.cover:after{content:"";position:absolute;inset:0;border:1px solid rgba(0,0,0,.08);border-left-color:rgba(255,255,255,.16);pointer-events:none}
+.blue{background:#2447d8}
+.coral{background:#f58264}
+.cream{color:#f5f0dc}
+.navy{color:#172c50}
+.book-title{font-family:Georgia,'Times New Roman',serif;font-size:64px;line-height:63px;letter-spacing:-2.8px;font-weight:400;width:456px}
+.book-title span,.volume-title span{display:block}
+.volume-title{font-size:49px;line-height:49px;letter-spacing:-1.95px;font-weight:600;width:456px}
+.book-meta{font-size:10px;line-height:14px;letter-spacing:2.05px;font-weight:600}
+.volume-no{font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:26px;font-weight:400;letter-spacing:-.4px}
+.caption-title{font-size:12px;line-height:17px;letter-spacing:1.35px;font-weight:600;text-transform:uppercase}
+.caption-copy{font-size:13px;line-height:19px;color:#646b70}
+</style>
+</head>
+<body>
+<main aria-label="A 1600 by 1100 pixel concept study presenting two book covers for Digital Inequality in Southeast Asia.">
+  <div data-role="label" style="left:76px;top:36px" class="overline">PUBLICATION DESIGN &nbsp; / &nbsp; A TWO-VOLUME SERIES</div>
+  <h1 data-role="title" style="left:74px;top:65px" class="board-title">Digital Inequality in Southeast Asia</h1>
+  <p data-role="subtitle" style="left:76px;top:122px;font-size:14px;line-height:21px;color:#646b70">One shared visual language. Two distinct points of view.</p>
+  <div data-role="label" style="right:76px;top:76px;padding:5px 0 6px 18px;border-left:2px solid #2447d8" class="study">Concept study</div>
+  <div data-role="decor" style="left:76px;top:172px;width:1448px;height:1px;background:#c9ccc5"></div>
+  <div data-role="label" data-group="regional" class="overline" style="left:204px;top:196px;font-size:9px;letter-spacing:1.65px;color:#6c716f">01 &nbsp; / &nbsp; REGIONAL PERSPECTIVES</div>
+  <div data-role="label" data-group="community" class="overline" style="left:860px;top:196px;font-size:9px;letter-spacing:1.65px;color:#6c716f">02 &nbsp; / &nbsp; COMMUNITY VOICES</div>
+
+  <div data-role="background" data-group="regional" class="cover blue" style="left:204px;top:226px"></div>
+  <div data-role="background" data-group="community" class="cover coral" style="left:860px;top:226px"></div>
+
+  <div data-role="label" data-group="regional" class="book-meta cream" style="left:246px;top:256px">DIGITAL INEQUALITY / SOUTHEAST ASIA</div>
+  <div data-role="label" data-group="community" class="book-meta navy" style="left:902px;top:256px">DIGITAL INEQUALITY / SOUTHEAST ASIA</div>
+
+  <h2 data-role="title" data-group="regional" class="book-title cream" style="left:244px;top:299px"><span>Digital</span><span>Inequality in</span><span>Southeast Asia</span></h2>
+  <h2 data-role="title" data-group="community" class="book-title navy" style="left:900px;top:299px"><span>Digital</span><span>Inequality in</span><span>Southeast Asia</span></h2>
+
+  <svg data-role="visual" data-group="regional" style="left:204px;top:516px;width:536px;height:278px" viewBox="0 0 536 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An abstract rectangular ripple divided by a stepped vertical gap.">
+    <g fill="none" stroke="#f5f0dc" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M252 20H42V246H252"/>
+      <path d="M252 36H58V230H252"/>
+      <path d="M252 52H74V214H252"/>
+      <path d="M252 68H90V198H252"/>
+      <path d="M252 84H106V182H252"/>
+      <path d="M252 100H122V166H252"/>
+      <path d="M252 116H138V150H252"/>
+      <path d="M284 42H494V268H284"/>
+      <path d="M284 58H478V252H284"/>
+      <path d="M284 74H462V236H284"/>
+      <path d="M284 90H446V220H284"/>
+      <path d="M284 106H430V204H284"/>
+      <path d="M284 122H414V188H284"/>
+      <path d="M284 138H398V172H284"/>
+    </g>
+    <path d="M263 101V126H273V151" fill="none" stroke="#f58264" stroke-width="4"/>
+  </svg>
+
+  <svg data-role="visual" data-group="community" style="left:860px;top:516px;width:536px;height:278px" viewBox="0 0 536 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An abstract circular ripple divided into two softly curved, offset voices.">
+    <g fill="none" stroke="#172c50" stroke-width="8" stroke-linecap="butt">
+      <path d="M252 20C130 20 42 55 42 133S130 246 252 246"/>
+      <path d="M252 36C140 36 58 66 58 133S140 230 252 230"/>
+      <path d="M252 52C150 52 74 78 74 133S150 214 252 214"/>
+      <path d="M252 68C160 68 90 89 90 133S160 198 252 198"/>
+      <path d="M252 84C170 84 106 100 106 133S170 182 252 182"/>
+      <path d="M252 100C180 100 122 111 122 133S180 166 252 166"/>
+      <path d="M252 116C190 116 138 122 138 133S190 150 252 150"/>
+      <path d="M284 42C406 42 494 77 494 155S406 268 284 268"/>
+      <path d="M284 58C396 58 478 88 478 155S396 252 284 252"/>
+      <path d="M284 74C386 74 462 100 462 155S386 236 284 236"/>
+      <path d="M284 90C376 90 446 111 446 155S376 220 284 220"/>
+      <path d="M284 106C366 106 430 122 430 155S366 204 284 204"/>
+      <path d="M284 122C356 122 414 133 414 155S356 188 284 188"/>
+      <path d="M284 138C346 138 398 144 398 155S346 172 284 172"/>
+    </g>
+    <path d="M263 101V126Q263 131 268 131Q273 131 273 136V151" fill="none" stroke="#f5f0dc" stroke-width="4"/>
+  </svg>
+
+  <h3 data-role="subtitle" data-group="regional" class="volume-title cream" style="left:244px;top:822px"><span>Regional</span><span>Perspectives</span></h3>
+  <h3 data-role="subtitle" data-group="community" class="volume-title navy" style="left:900px;top:822px"><span>Community</span><span>Voices</span></h3>
+
+  <div data-role="decor" data-group="regional" style="left:246px;top:944px;width:407px;height:1px;background:rgba(245,240,220,.5)"></div>
+  <div data-role="decor" data-group="community" style="left:902px;top:944px;width:407px;height:1px;background:rgba(23,44,80,.45)"></div>
+  <div data-role="label" data-group="regional" class="volume-no cream" style="left:674px;top:931px">01</div>
+  <div data-role="label" data-group="community" class="volume-no navy" style="left:1330px;top:931px">02</div>
+
+  <p data-role="label" data-group="regional" class="caption-title" style="left:204px;top:1010px">01 &nbsp; Structure &amp; scale</p>
+  <p data-role="body" data-group="regional" class="caption-copy" style="left:204px;top:1034px">Angular contours. A regional frame.</p>
+  <p data-role="label" data-group="community" class="caption-title" style="left:860px;top:1010px">02 &nbsp; Voice &amp; proximity</p>
+  <p data-role="body" data-group="community" class="caption-copy" style="left:860px;top:1034px">Rounded contours. A community frame.</p>
+  <div data-role="meta" style="left:1484px;top:1010px;writing-mode:vertical-rl;font-size:9px;line-height:12px;letter-spacing:1.6px;color:#777c78">COVER CONCEPTS</div>
+</main>
+</body>
+</html>

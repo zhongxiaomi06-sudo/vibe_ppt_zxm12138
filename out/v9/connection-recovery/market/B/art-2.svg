@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 1398">
+  <defs>
+    <pattern id="checks" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="#DCE9E7"/>
+      <rect width="32" height="32" fill="#193B63"/>
+      <rect x="32" y="32" width="32" height="32" fill="#193B63"/>
+    </pattern>
+    <pattern id="stitch" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 11H22M11 0V22" stroke="#193B63" stroke-width="2" opacity=".25"/>
+    </pattern>
+    <clipPath id="seaClip">
+      <path d="M0 1000C89 936 161 955 229 995C305 1041 368 1024 431 973C473 939 511 936 545 949V1398H0Z"/>
+    </clipPath>
+    <clipPath id="rugClip">
+      <path d="M272 1120L493 1080L523 1282L295 1327Z"/>
+    </clipPath>
+    <clipPath id="vaseClip">
+      <path d="M180 430H321L311 482C361 512 379 569 363 631C347 693 304 725 246 720C183 715 141 675 136 614C131 552 151 510 190 480Z"/>
+    </clipPath>
+  </defs>
+  <rect width="545" height="1398" fill="#DCE9E7"/>
+  <path d="M0 266C74 218 128 243 160 306C202 386 151 446 178 520C208 604 285 613 277 714C270 805 181 833 159 928C141 1005 77 1042 0 1008Z" fill="#7C70AC"/>
+  <path d="M545 316C480 278 434 302 424 365C411 444 467 488 451 564C433 650 363 692 389 783C409 853 482 881 545 848Z" fill="#F07A62"/>
+  <circle cx="374" cy="162" r="100" fill="#7C70AC"/>
+  <circle cx="354" cy="142" r="100" fill="#E8B44F"/>
+  <path d="M301 139C326 112 374 102 407 122M296 171C332 142 383 139 418 158" fill="none" stroke="#193B63" stroke-width="5" stroke-linecap="round"/>
+  <path d="M63 94H183M63 113H135" stroke="#193B63" stroke-width="5"/>
+  <g fill="#193B63">
+    <circle cx="66" cy="163" r="5"/><circle cx="88" cy="163" r="5"/><circle cx="110" cy="163" r="5"/>
+  </g>
+  <path d="M107 251C72 227 66 197 88 181C110 165 136 180 135 207C134 234 162 244 181 226C202 205 229 211 236 234" fill="none" stroke="#193B63" stroke-width="6" stroke-linecap="round"/>
+  <!-- a floating, open-air workshop arch -->
+  <path d="M70 685V413C70 302 142 247 245 247C349 247 421 302 421 413V685Z" fill="#193B63"/>
+  <path d="M96 663V418C96 326 153 278 245 278C336 278 395 326 395 418V663Z" fill="#DCE9E7"/>
+  <path d="M95 393C162 349 328 349 396 393V438C324 398 168 398 95 438Z" fill="#E8B44F"/>
+  <path d="M111 383V425M153 369V411M197 361V403M244 358V400M291 361V403M337 369V411M379 383V425" stroke="#193B63" stroke-width="5"/>
+  <circle cx="245" cy="316" r="12" fill="#F07A62"/>
+  <path d="M118 705H385L355 753H145Z" fill="#E8B44F" stroke="#193B63" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M159 754L144 791M342 754L356 791" stroke="#193B63" stroke-width="7" stroke-linecap="round"/>
+  <!-- hand-built ceramic vessel -->
+  <path d="M158 525C104 507 92 557 108 593C118 616 130 624 143 624M342 522C393 505 408 550 395 586C386 611 374 622 361 624" fill="none" stroke="#193B63" stroke-width="16" stroke-linecap="round"/>
+  <path d="M180 430H321L311 482C361 512 379 569 363 631C347 693 304 725 246 720C183 715 141 675 136 614C131 552 151 510 190 480Z" fill="#E8B44F" stroke="#193B63" stroke-width="8" stroke-linejoin="round"/>
+  <g clip-path="url(#vaseClip)">
+    <path d="M111 572C165 534 214 550 255 579C299 610 340 611 388 577V632C343 663 297 654 250 624C205 595 163 595 119 627Z" fill="#F07A62"/>
+    <path d="M121 662C172 630 218 648 257 669C298 692 337 690 372 668" fill="none" stroke="#193B63" stroke-width="7"/>
+    <path d="M156 468L341 702M131 513L290 718M208 432L370 624" stroke="#DCE9E7" stroke-width="3" opacity=".38"/>
+  </g>
+  <ellipse cx="250" cy="430" rx="73" ry="20" fill="#193B63"/>
+  <ellipse cx="250" cy="430" rx="49" ry="9" fill="#DCE9E7"/>
+  <path d="M205 499C220 490 240 487 256 490" fill="none" stroke="#DCE9E7" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(44 738)">
+    <rect width="118" height="38" rx="19" fill="#193B63"/>
+    <text x="59" y="26" text-anchor="middle" fill="#DCE9E7" font-size="18" font-weight="700" font-family="sans-serif" letter-spacing="3">01 陶器</text>
+  </g>
+  <!-- carved fish island -->
+  <circle cx="356" cy="866" r="127" fill="#E8B44F"/>
+  <circle cx="356" cy="866" r="127" fill="none" stroke="#193B63" stroke-width="6" stroke-dasharray="3 14" stroke-linecap="round"/>
+  <g transform="translate(177 786) rotate(8 170 80)">
+    <path d="M42 82C92 17 190 8 251 66L303 24L292 105L250 79C193 143 93 139 42 82Z" fill="#C98D56" stroke="#193B63" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M42 82L8 48L14 112Z" fill="#F07A62" stroke="#193B63" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M84 81C125 43 183 38 224 67C183 108 126 113 84 81Z" fill="#DCE9E7" stroke="#193B63" stroke-width="5"/>
+    <path d="M119 53C132 72 132 91 122 106M153 42C167 65 168 91 157 114M188 46C199 64 201 85 193 103" fill="none" stroke="#193B63" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="237" cy="57" r="7" fill="#193B63"/>
+  </g>
+  <path d="M80 859C115 824 145 825 175 852M62 900C107 856 151 859 187 893" fill="none" stroke="#193B63" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(44 926)">
+    <rect width="118" height="38" rx="19" fill="#F07A62"/>
+    <text x="59" y="26" text-anchor="middle" fill="#193B63" font-size="18" font-weight="700" font-family="sans-serif" letter-spacing="3">02 木作</text>
+  </g>
+  <!-- checkerboard sea -->
+  <g clip-path="url(#seaClip)">
+    <rect y="936" width="545" height="462" fill="url(#checks)"/>
+    <path d="M-20 1060C79 1001 149 1024 221 1064C302 1110 375 1092 445 1037C493 999 534 1004 575 1024M-20 1191C75 1138 152 1157 222 1198C299 1243 370 1228 441 1177C492 1140 535 1139 575 1161M-20 1322C76 1266 149 1288 221 1328C300 1372 375 1357 445 1304C493 1268 535 1268 575 1288" fill="none" stroke="#7C70AC" stroke-width="18"/>
+  </g>
+  <path d="M0 1000C89 936 161 955 229 995C305 1041 368 1024 431 973C473 939 511 936 545 949" fill="none" stroke="#193B63" stroke-width="8"/>
+  <!-- woven rug floating above the checks -->
+  <path d="M272 1120L493 1080L523 1282L295 1327Z" fill="#F07A62" stroke="#193B63" stroke-width="8" stroke-linejoin="round"/>
+  <g clip-path="url(#rugClip)">
+    <path d="M254 1170L510 1122M261 1230L517 1181M269 1290L524 1241" stroke="#E8B44F" stroke-width="28"/>
+    <path d="M290 1080L349 1337M366 1065L426 1320M443 1051L503 1305" stroke="#193B63" stroke-width="7"/>
+    <rect x="250" y="1060" width="300" height="300" fill="url(#stitch)"/>
+  </g>
+  <path d="M295 1327L298 1360M319 1322L324 1361M344 1318L351 1353M370 1313L378 1355M397 1308L405 1345M424 1303L434 1344M451 1298L461 1335M478 1293L489 1332M504 1287L516 1324" stroke="#193B63" stroke-width="5" stroke-linecap="round"/>
+  <!-- spool and loose thread -->
+  <g transform="translate(53 1080) rotate(-12 80 100)">
+    <path d="M27 22H135L119 53V157L139 190H23L43 157V53Z" fill="#E8B44F" stroke="#193B63" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M43 61H119M43 80H119M43 99H119M43 118H119M43 137H119" stroke="#F07A62" stroke-width="11"/>
+    <path d="M27 22H135M23 190H139" stroke="#193B63" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <path d="M157 1256C205 1290 219 1252 196 1228C168 1199 192 1163 227 1181C257 1196 254 1225 241 1240" fill="none" stroke="#F07A62" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(44 1320)">
+    <rect width="118" height="38" rx="19" fill="#E8B44F"/>
+    <text x="59" y="26" text-anchor="middle" fill="#193B63" font-size="18" font-weight="700" font-family="sans-serif" letter-spacing="3">03 织物</text>
+  </g>
+  <path d="M482 66L488 85L508 90L490 101L489 122L475 106L454 111L465 92L455 74L475 79Z" fill="#193B63"/>
+</svg>

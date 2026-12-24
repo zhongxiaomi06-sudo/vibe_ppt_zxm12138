@@ -1,0 +1,21 @@
+{
+  "width": 900,
+  "height": 1200,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "Build artifacts"
+    },
+    {
+      "id": "u1",
+      "role": "body",
+      "text": "ExampleBundle_20261219_release_candidate_preview_uncompressed.json"
+    },
+    {
+      "id": "u2",
+      "role": "source",
+      "text": "Synthetic file name"
+    }
+  ]
+}

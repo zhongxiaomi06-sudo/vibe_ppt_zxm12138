@@ -1,0 +1,13 @@
+{
+  "task": "webinar",
+  "arm": "A",
+  "input_dir": "control/webinar/A",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+  "seconds": 204.37,
+  "input": 30399,
+  "cached": 21745,
+  "output": 7843,
+  "status": "needs_review",
+  "count": 0
+}

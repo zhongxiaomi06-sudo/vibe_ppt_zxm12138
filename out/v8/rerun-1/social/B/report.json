@@ -1,0 +1,1590 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "unresolved",
+  "width": 1080,
+  "height": 1350,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "28786dc3146e00d9ca47dba4a986b36742964ab10b9cafc3b0546fdf71dc7aa3",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "DDRDDDDDDDDDDDDRDDDDDDDDDDDRDDRDDDDDDDDLLDDLDDDDDDDRDDDRDDRDRRDDRDDRDDLLDLDDDLLRLDRDRRDRRRRDRRRLLDLRRRRDL",
+      "sha256": "2915ebe08de6685f02771956872193e3502db7941e0c71c5b5ca783172510dec",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 1,
+        "collision": 0,
+        "occlusion": 2,
+        "contrast": 5
+      },
+      "score": 68.534,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 79.37,
+        "small": 0.0,
+        "alignment": 100.0,
+        "rhythm": 90.5,
+        "crowding": 84.62,
+        "hierarchy": 0.0,
+        "proximity": 99.66,
+        "center": [
+          0.4751,
+          0.5426
+        ],
+        "text_fill": 0.3378,
+        "detail": 0.5702,
+        "contrast_checked": 40,
+        "contrast_unknown": 0,
+        "min_contrast": 2.973
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 1.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 30.44,
+          "target": 46.44
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n7"
+          ],
+          "amount": 0.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n11"
+          ],
+          "amount": 3.36,
+          "target": 18.36
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n12"
+          ],
+          "amount": 8
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n13"
+          ],
+          "amount": 3.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n14"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n18"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n19"
+          ],
+          "amount": 7.8
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n19"
+          ],
+          "amount": 3.28,
+          "target": 17.28
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.006,
+          "ratio": 2.994,
+          "target": 3.0,
+          "suggested_color": "#DB583C"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n14"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n16"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n18"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n19"
+          ],
+          "amount": 1.527,
+          "ratio": 2.973,
+          "target": 4.5,
+          "suggested_color": "#AD462F"
+        },
+        {
+          "kind": "occlusion",
+          "ids": [
+            "n2",
+            "n3"
+          ],
+          "amount": 32.36,
+          "border_shift": [
+            0,
+            -32.36
+          ]
+        },
+        {
+          "kind": "occlusion",
+          "ids": [
+            "n7",
+            "n6"
+          ],
+          "amount": 16.9606,
+          "border_shift": [
+            0,
+            16.960625
+          ]
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n11",
+            "n12"
+          ],
+          "amount": 2.25
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n3",
+            "n12"
+          ],
+          "amount": 1.0,
+          "ratio": 1.12
+        }
+      ]
+    },
+    {
+      "name": "local",
+      "reasons": [
+        "small",
+        "overflow",
+        "edge",
+        "contrast",
+        "occlusion",
+        "crowding",
+        "hierarchy"
+      ],
+      "moves": {
+        "n2": {
+          "box": {
+            "x": 59,
+            "y": 16.64,
+            "w": 963,
+            "h": 62
+          },
+          "font": 17.28,
+          "align": "left"
+        },
+        "n3": {
+          "box": {
+            "x": 55,
+            "y": 133,
+            "w": 970,
+            "h": 214.296875
+          },
+          "font": 26.400000000000002,
+          "align": "left"
+        },
+        "n6": {
+          "box": {
+            "x": 64,
+            "y": 586,
+            "w": 470,
+            "h": 287.640625
+          },
+          "font": 20.0,
+          "align": "left",
+          "color": "#DB583C"
+        },
+        "n7": {
+          "box": {
+            "x": 65,
+            "y": 875.960625,
+            "w": 386,
+            "h": 68.28125
+          },
+          "font": 17.28,
+          "align": "left"
+        },
+        "n11": {
+          "box": {
+            "x": 77,
+            "y": 1016.8539999999999,
+            "w": 302.28125,
+            "h": 24.786
+          },
+          "font": 18.36,
+          "align": "left"
+        },
+        "n12": {
+          "wrap": true,
+          "box": {
+            "x": 74,
+            "y": 1060,
+            "w": 437.0625,
+            "h": 50
+          },
+          "font": 40,
+          "align": "left"
+        },
+        "n13": {
+          "box": {
+            "x": 772.015625,
+            "y": 1036,
+            "w": 232.984375,
+            "h": 39
+          },
+          "font": 17.28,
+          "align": "left"
+        },
+        "n14": {
+          "box": {
+            "x": 77,
+            "y": 1141,
+            "w": 276,
+            "h": 99.59375
+          },
+          "font": 20.0,
+          "align": "left",
+          "color": "#E96D52"
+        },
+        "n16": {
+          "box": {
+            "x": 393,
+            "y": 1141,
+            "w": 276,
+            "h": 120.28125
+          },
+          "font": 20.0,
+          "align": "left",
+          "color": "#E96D52"
+        },
+        "n18": {
+          "box": {
+            "x": 708,
+            "y": 1141,
+            "w": 285,
+            "h": 99.59375
+          },
+          "font": 20.0,
+          "align": "left",
+          "color": "#E96D52"
+        },
+        "n19": {
+          "box": {
+            "x": 58,
+            "y": 1291.8,
+            "w": 964,
+            "h": 23.328000000000003
+          },
+          "font": 17.28,
+          "align": "left",
+          "color": "#AD462F"
+        }
+      },
+      "structure": "DDDDDDDDDDDDDDDRDDDDDDDDDDDRDDRDDDDDDDDLLDDLDDDDDDDRDDDRDDRDRRDDRDDRDDLLDLDDDLLRLDRDRRDRRRRDRRRLLDLRRRRDL",
+      "sha256": "6a7aa9e90eda2ae55fb0cad6ceb02d9150ef64127097481e7a5607d41f3dd18b",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 2,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 4
+      },
+      "score": 66.252,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 41.34,
+        "small": 0.0,
+        "alignment": 100.0,
+        "rhythm": 90.5,
+        "crowding": 84.62,
+        "hierarchy": 0.0,
+        "proximity": 99.66,
+        "center": [
+          0.4743,
+          0.5416
+        ],
+        "text_fill": 0.3445,
+        "detail": 0.5921,
+        "contrast_checked": 42,
+        "contrast_unknown": 0,
+        "min_contrast": 2.994
+      },
+      "issues": [
+        {
+          "kind": "edge",
+          "ids": [
+            "n2"
+          ],
+          "amount": 22.175
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 1.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 30.44,
+          "target": 46.44
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n11"
+          ],
+          "amount": 13
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n11"
+          ],
+          "amount": 0.0,
+          "target": 18.36
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n13"
+          ],
+          "amount": 10
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n14"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n18"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n19"
+          ],
+          "amount": 0.4406
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.006,
+          "ratio": 2.994,
+          "target": 3.0,
+          "suggested_color": "#DB583C"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n14"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n16"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n18"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n11",
+            "n12"
+          ],
+          "amount": 2.754
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n3",
+            "n12"
+          ],
+          "amount": 1.0,
+          "ratio": 0.926
+        }
+      ]
+    },
+    {
+      "name": "essential",
+      "reasons": [
+        "overflow",
+        "contrast",
+        "occlusion"
+      ],
+      "moves": {
+        "n12": {
+          "wrap": true,
+          "box": {
+            "x": 74,
+            "y": 1060,
+            "w": 437.0625,
+            "h": 50
+          },
+          "font": 40,
+          "align": "left"
+        },
+        "n6": {
+          "color": "#DB583C"
+        },
+        "n14": {
+          "color": "#E96D52"
+        },
+        "n16": {
+          "color": "#E96D52"
+        },
+        "n18": {
+          "color": "#E96D52"
+        },
+        "n19": {
+          "color": "#AD462F"
+        },
+        "n2": {
+          "box": {
+            "x": 59,
+            "y": 16.64,
+            "w": 963,
+            "h": 62
+          },
+          "font": 16,
+          "align": "left"
+        },
+        "n7": {
+          "box": {
+            "x": 65,
+            "y": 875.960625,
+            "w": 386,
+            "h": 68.28125
+          },
+          "font": 17,
+          "align": "left"
+        }
+      },
+      "structure": "DDDDDDDDDDDDDDDRDDDDDDDDDDDRDDRDDDDDDDDLLDDLDDDDDDDRDDDRDDRDRRDDRDDRDDLLDLDDDLLRLDRDRRDRRRRDRRRLLDLRRRRDL",
+      "sha256": "304787e8326181e1e3ad852174acfac4768303d065fb197b3d04d9d2c7e2ef89",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 4
+      },
+      "score": 66.252,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 41.34,
+        "small": 0.0,
+        "alignment": 100.0,
+        "rhythm": 90.5,
+        "crowding": 84.62,
+        "hierarchy": 0.0,
+        "proximity": 99.66,
+        "center": [
+          0.4731,
+          0.5405
+        ],
+        "text_fill": 0.3378,
+        "detail": 0.5893,
+        "contrast_checked": 40,
+        "contrast_unknown": 0,
+        "min_contrast": 2.994
+      },
+      "issues": [
+        {
+          "kind": "edge",
+          "ids": [
+            "n2"
+          ],
+          "amount": 22.175
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 1.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 30.44,
+          "target": 46.44
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n7"
+          ],
+          "amount": 0.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n11"
+          ],
+          "amount": 3.36,
+          "target": 18.36
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n13"
+          ],
+          "amount": 3.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n14"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n18"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n19"
+          ],
+          "amount": 7.8
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n19"
+          ],
+          "amount": 3.28,
+          "target": 17.28
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.006,
+          "ratio": 2.994,
+          "target": 3.0,
+          "suggested_color": "#DB583C"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n14"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n16"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n18"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n11",
+            "n12"
+          ],
+          "amount": 2.25
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n3",
+            "n12"
+          ],
+          "amount": 1.0,
+          "ratio": 1.12
+        }
+      ]
+    },
+    {
+      "name": "repair-essential-1",
+      "reasons": [
+        "edge",
+        "small",
+        "contrast",
+        "crowding",
+        "hierarchy"
+      ],
+      "moves": {
+        "n12": {
+          "wrap": true,
+          "box": {
+            "x": 74,
+            "y": 1060,
+            "w": 437.0625,
+            "h": 50
+          },
+          "font": 40,
+          "align": "left"
+        },
+        "n6": {
+          "color": "#DB583C",
+          "box": {
+            "x": 64,
+            "y": 586,
+            "w": 470,
+            "h": 287.640625
+          },
+          "font": 20.0,
+          "align": "left"
+        },
+        "n14": {
+          "color": "#E96D52",
+          "box": {
+            "x": 77,
+            "y": 1141,
+            "w": 276,
+            "h": 99.59375
+          },
+          "font": 20.0,
+          "align": "left"
+        },
+        "n16": {
+          "color": "#E96D52",
+          "box": {
+            "x": 393,
+            "y": 1141,
+            "w": 276,
+            "h": 120.28125
+          },
+          "font": 20.0,
+          "align": "left"
+        },
+        "n18": {
+          "color": "#E96D52",
+          "box": {
+            "x": 708,
+            "y": 1141,
+            "w": 285,
+            "h": 99.59375
+          },
+          "font": 20.0,
+          "align": "left"
+        },
+        "n19": {
+          "color": "#AD462F",
+          "box": {
+            "x": 58,
+            "y": 1291.8,
+            "w": 964,
+            "h": 23.328000000000003
+          },
+          "font": 17.28,
+          "align": "left"
+        },
+        "n2": {
+          "box": {
+            "x": 59,
+            "y": 44.215,
+            "w": 963,
+            "h": 62
+          },
+          "font": 17.28,
+          "align": "left"
+        },
+        "n7": {
+          "box": {
+            "x": 65,
+            "y": 875.960625,
+            "w": 386,
+            "h": 68.28125
+          },
+          "font": 17.28,
+          "align": "left"
+        },
+        "n3": {
+          "box": {
+            "x": 55,
+            "y": 133,
+            "w": 970,
+            "h": 214.296875
+          },
+          "font": 26.400000000000002,
+          "align": "left"
+        },
+        "n11": {
+          "box": {
+            "x": 77,
+            "y": 1016.8539999999999,
+            "w": 302.28125,
+            "h": 24.786
+          },
+          "font": 18.36,
+          "align": "left"
+        },
+        "n13": {
+          "box": {
+            "x": 772.015625,
+            "y": 1036,
+            "w": 232.984375,
+            "h": 39
+          },
+          "font": 17.28,
+          "align": "left"
+        }
+      },
+      "structure": "DDDDDDDDDDDDDDDRDDDDDDDDDDDRDDRDDDDDDDDLLDDLDDDDDDDRDDDRDDRDRRDDRDDRDDLLDLDDDLLRLDRDRRDRRRRDRRRLLDLRRRRDL",
+      "sha256": "5b8858150116fb2101fb82ea11faeb6bb42c4035aff1d79b13d934eeaa5dbccf",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 2,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 4
+      },
+      "score": 69.702,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 98.83,
+        "small": 0.0,
+        "alignment": 100.0,
+        "rhythm": 90.5,
+        "crowding": 84.62,
+        "hierarchy": 0.0,
+        "proximity": 99.66,
+        "center": [
+          0.4745,
+          0.5443
+        ],
+        "text_fill": 0.3445,
+        "detail": 0.5775,
+        "contrast_checked": 42,
+        "contrast_unknown": 0,
+        "min_contrast": 2.994
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 1.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 30.44,
+          "target": 46.44
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n11"
+          ],
+          "amount": 13
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n11"
+          ],
+          "amount": 0.0,
+          "target": 18.36
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n13"
+          ],
+          "amount": 10
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n14"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n18"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n19"
+          ],
+          "amount": 0.4406
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.006,
+          "ratio": 2.994,
+          "target": 3.0,
+          "suggested_color": "#DB583C"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n14"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n16"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n18"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n11",
+            "n12"
+          ],
+          "amount": 2.754
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n3",
+            "n12"
+          ],
+          "amount": 1.0,
+          "ratio": 0.926
+        }
+      ]
+    },
+    {
+      "name": "repair-authored-2",
+      "reasons": [
+        "contrast"
+      ],
+      "moves": {
+        "n6": {
+          "color": "#DB583C"
+        },
+        "n14": {
+          "color": "#E96D52"
+        },
+        "n16": {
+          "color": "#E96D52"
+        },
+        "n18": {
+          "color": "#E96D52"
+        },
+        "n19": {
+          "color": "#AD462F"
+        }
+      },
+      "structure": "DDRDDDDDDDDDDDDRDDDDDDDDDDDRDDRDDDDDDDDLLDDLDDDDDDDRDDDRDDRDRRDDRDDRDDLLDLDDDLLRLDRDRRDRRRRDRRRLLDLRRRRDL",
+      "sha256": "fc5129e04555f0fdaba1580d7223b68535a33033e2b9242f3656f0b03015e073",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 1,
+        "collision": 0,
+        "occlusion": 2,
+        "contrast": 4
+      },
+      "score": 68.534,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 79.37,
+        "small": 0.0,
+        "alignment": 100.0,
+        "rhythm": 90.5,
+        "crowding": 84.62,
+        "hierarchy": 0.0,
+        "proximity": 99.66,
+        "center": [
+          0.4746,
+          0.5425
+        ],
+        "text_fill": 0.3378,
+        "detail": 0.5699,
+        "contrast_checked": 40,
+        "contrast_unknown": 0,
+        "min_contrast": 2.994
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 1.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 30.44,
+          "target": 46.44
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n7"
+          ],
+          "amount": 0.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n11"
+          ],
+          "amount": 3.36,
+          "target": 18.36
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n12"
+          ],
+          "amount": 8
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n13"
+          ],
+          "amount": 3.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n14"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n18"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n19"
+          ],
+          "amount": 7.8
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n19"
+          ],
+          "amount": 3.28,
+          "target": 17.28
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.006,
+          "ratio": 2.994,
+          "target": 3.0,
+          "suggested_color": "#DB583C"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n14"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n16"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n18"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "occlusion",
+          "ids": [
+            "n2",
+            "n3"
+          ],
+          "amount": 32.36,
+          "border_shift": [
+            0,
+            -32.36
+          ]
+        },
+        {
+          "kind": "occlusion",
+          "ids": [
+            "n7",
+            "n6"
+          ],
+          "amount": 16.9606,
+          "border_shift": [
+            0,
+            16.960625
+          ]
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n11",
+            "n12"
+          ],
+          "amount": 2.25
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n3",
+            "n12"
+          ],
+          "amount": 1.0,
+          "ratio": 1.12
+        }
+      ]
+    },
+    {
+      "name": "repair-local-3",
+      "reasons": [
+        "edge",
+        "small",
+        "overflow",
+        "contrast",
+        "crowding",
+        "hierarchy"
+      ],
+      "moves": {
+        "n2": {
+          "box": {
+            "x": 59,
+            "y": 44.215,
+            "w": 963,
+            "h": 62
+          },
+          "font": 17.28,
+          "align": "left"
+        },
+        "n3": {
+          "box": {
+            "x": 55,
+            "y": 133,
+            "w": 970,
+            "h": 214.296875
+          },
+          "font": 43.56,
+          "align": "left"
+        },
+        "n6": {
+          "box": {
+            "x": 64,
+            "y": 586,
+            "w": 470,
+            "h": 287.640625
+          },
+          "font": 22.68,
+          "align": "left",
+          "color": "#DB583C"
+        },
+        "n7": {
+          "box": {
+            "x": 65,
+            "y": 875.960625,
+            "w": 386,
+            "h": 68.28125
+          },
+          "font": 17.28,
+          "align": "left"
+        },
+        "n11": {
+          "box": {
+            "x": 77,
+            "y": 1001.8539999999999,
+            "w": 317.28125,
+            "h": 39.786
+          },
+          "font": 18.36,
+          "align": "left",
+          "wrap": true
+        },
+        "n12": {
+          "wrap": true,
+          "box": {
+            "x": 74,
+            "y": 1060,
+            "w": 437.0625,
+            "h": 50
+          },
+          "font": 40,
+          "align": "left"
+        },
+        "n13": {
+          "box": {
+            "x": 772.015625,
+            "y": 1036,
+            "w": 244.984375,
+            "h": 51
+          },
+          "font": 17.28,
+          "align": "left",
+          "wrap": true
+        },
+        "n14": {
+          "box": {
+            "x": 77,
+            "y": 1141,
+            "w": 276,
+            "h": 99.59375
+          },
+          "font": 22.68,
+          "align": "left",
+          "color": "#E96D52"
+        },
+        "n16": {
+          "box": {
+            "x": 393,
+            "y": 1141,
+            "w": 276,
+            "h": 120.28125
+          },
+          "font": 22.68,
+          "align": "left",
+          "color": "#E96D52"
+        },
+        "n18": {
+          "box": {
+            "x": 708,
+            "y": 1141,
+            "w": 285,
+            "h": 99.59375
+          },
+          "font": 22.68,
+          "align": "left",
+          "color": "#E96D52"
+        },
+        "n19": {
+          "box": {
+            "x": 58,
+            "y": 1285.959375,
+            "w": 964,
+            "h": 23.328000000000003
+          },
+          "font": 17.28,
+          "align": "left",
+          "color": "#AD462F"
+        }
+      },
+      "structure": "DDDDDDDDDDDDDDDRDDDDDDDDDDDRDDRDDDDDDDDLLDDLDDDDDDDRDDDRDDRDRRDDRDDRDDLLDLDDDLLRLDRDDRDRRRRDRRRLLDLRRRRDL",
+      "sha256": "bfe2302bec1b570c72c68b326d9488b3de590a5fd3f4dcb46f168cf0d816d11a",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 5
+      },
+      "score": 71.002,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 0.0,
+        "alignment": 100.0,
+        "rhythm": 90.5,
+        "crowding": 100.0,
+        "hierarchy": 0.0,
+        "proximity": 99.66,
+        "center": [
+          0.474,
+          0.5456
+        ],
+        "text_fill": 0.3445,
+        "detail": 0.5783,
+        "contrast_checked": 42,
+        "contrast_unknown": 0,
+        "min_contrast": 1.153
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 1.28,
+          "target": 17.28
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 30.44,
+          "target": 46.44
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n11"
+          ],
+          "amount": 0.0,
+          "target": 18.36
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n14"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n18"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.006,
+          "ratio": 2.994,
+          "target": 3.0,
+          "suggested_color": "#DB583C"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n11"
+          ],
+          "amount": 3.3471,
+          "ratio": 1.153,
+          "target": 4.5,
+          "suggested_color": "#606836"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n14"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n16"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n18"
+          ],
+          "amount": 0.2949,
+          "ratio": 4.205,
+          "target": 4.5,
+          "suggested_color": "#E96D52"
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n3",
+            "n12"
+          ],
+          "amount": 1.0,
+          "ratio": 0.926
+        }
+      ]
+    }
+  ]
+}

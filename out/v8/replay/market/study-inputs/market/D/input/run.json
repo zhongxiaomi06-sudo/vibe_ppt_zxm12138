@@ -1,0 +1,58 @@
+{
+  "arm": "D",
+  "program": "Codex CLI",
+  "model": "gpt-6-astra",
+  "effort": "xhigh",
+  "version": "codex-cli 0.162.1",
+  "prompt_sha256": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+  "inputs": {
+    "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+    "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+    "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117"
+  },
+  "started": "2026-12-19T18:37:27.484330+00:00",
+  "event_types": [
+    "error",
+    "item.completed",
+    "item.started",
+    "thread.started",
+    "turn.completed",
+    "turn.started"
+  ],
+  "items": [
+    [
+      "error",
+      null
+    ],
+    [
+      "error",
+      null
+    ],
+    [
+      "agent_message",
+      null
+    ],
+    [
+      "agent_message",
+      null
+    ],
+    [
+      "mcp_tool_call",
+      "append_html"
+    ],
+    [
+      "mcp_tool_call",
+      "finish"
+    ],
+    [
+      "agent_message",
+      null
+    ]
+  ],
+  "exit": 0,
+  "seconds": 325.53,
+  "ended": "2026-12-19T18:42:53.010210+00:00",
+  "sealed": true,
+  "ok": true,
+  "html_sha256": "935afd30960d9e3db316a380e61039f02cff13be69186c6750e294d87a946dd8"
+}

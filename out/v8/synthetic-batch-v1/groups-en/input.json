@@ -1,0 +1,47 @@
+{
+  "width": 900,
+  "height": 1200,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "Workshop rooms"
+    },
+    {
+      "id": "u1",
+      "role": "label",
+      "text": "Room A",
+      "group": "a"
+    },
+    {
+      "id": "u2",
+      "role": "body",
+      "text": "Paper and ink",
+      "group": "a"
+    },
+    {
+      "id": "u3",
+      "role": "label",
+      "text": "Room B",
+      "group": "b"
+    },
+    {
+      "id": "u4",
+      "role": "body",
+      "text": "Binding and thread",
+      "group": "b"
+    },
+    {
+      "id": "u5",
+      "role": "label",
+      "text": "Room C",
+      "group": "c"
+    },
+    {
+      "id": "u6",
+      "role": "body",
+      "text": "Open studio",
+      "group": "c"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1000,
+  "height": 1500,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "4ba3d3fdc2c1de0dac30b0ba18863b4dfb565faa33385a193d6507a0489f9f31",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRDRDDDDDDDDDDDLDLLDDDDDDDDLULLDDDDDDDDRDDDDDDDDDDLLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDRRDRDRRDRRRDRRLRLRR",
+      "sha256": "0273399c3398fe51c96a5f255533d9d4e637c7caa51783a2f0809620eb37f127",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 1,
+        "collision": 1,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 82.793,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 71.43,
+        "small": 16.67,
+        "fineprint": 0.0,
+        "alignment": 97.34,
+        "rhythm": 100.0,
+        "crowding": 76.92,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4402,
+          0.4547
+        ],
+        "text_fill": 0.2218,
+        "detail": 0.5322,
+        "contrast_checked": 20,
+        "contrast_unknown": 0,
+        "min_contrast": 6.804
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 2.0,
+          "target": 17.0
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n6"
+          ],
+          "amount": 65
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n6"
+          ],
+          "amount": 1.3042
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n9"
+          ],
+          "amount": 5.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n13"
+          ],
+          "amount": 4.0,
+          "target": 21.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 1.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n17"
+          ],
+          "amount": 1.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n18"
+          ],
+          "amount": 1.0,
+          "target": 17.0
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n19"
+          ],
+          "amount": 10.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n19"
+          ],
+          "amount": 6.0,
+          "target": 16.0
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n20"
+          ],
+          "amount": 7.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n20"
+          ],
+          "amount": 6.0,
+          "target": 16.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n2",
+            "n6"
+          ],
+          "amount": 5.1
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n6",
+            "n8"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n6",
+            "n8"
+          ],
+          "amount": 12.9
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n20",
+            "n9",
+            "n19",
+            "n18",
+            "n16"
+          ],
+          "amount": 1.0,
+          "target": 19.0
+        }
+      ]
+    }
+  ]
+}

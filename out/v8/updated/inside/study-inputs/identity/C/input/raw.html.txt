@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200, initial-scale=1">
+<title>Chocoline — A little everyday delight</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;width:1200px;height:1200px}body{background:#f7f2e7;color:#432c23;font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}main{position:relative;width:1200px;height:1200px;overflow:hidden;background:#f7f2e7}h1,h2,p{margin:0}.eyebrow{font-size:10px;line-height:1.4;font-weight:700;letter-spacing:2px;text-transform:uppercase}.muted{color:#8b7768}.serif{font-family:Georgia,'Times New Roman',serif}.rule{height:1px;background:#d9cebd;position:absolute}.small{font-size:12px;line-height:1.7}.module-title{position:absolute;top:716px;font-size:10px;letter-spacing:1.7px;font-weight:700}.name{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-style:italic;letter-spacing:-2px}.study-note{font-size:8px;letter-spacing:1.2px;font-weight:700;color:#8b7768}svg{display:block} .guide{position:absolute;width:1px;background:#d9cebd}
+</style>
+</head>
+<body>
+<main aria-label="Chocoline English brand proposal: original cocoa C logo, packaging mockups, box seal, name studies and size examples.">
+<svg data-role="decor" width="0" height="0" aria-hidden="true" style="position:absolute">
+<defs>
+<symbol id="cocoa-c" viewBox="-3 -3 106 106">
+<path d="M78 24C67 12 51 8 36 13C16 20 6 38 10 59C14 80 33 92 53 88C64 86 73 81 80 72" fill="none" stroke="currentColor" stroke-width="18.5" stroke-linecap="round"/>
+<rect x="69" y="43" width="19" height="19" rx="3.5" fill="currentColor"/>
+</symbol>
+</defs>
+</svg>
+
+<div data-role="brand" style="position:absolute;left:56px;top:40px;display:flex;align-items:center;gap:12px">
+<svg width="24" height="24" aria-hidden="true"><use href="#cocoa-c"/></svg>
+<span class="eyebrow" style="font-size:11px;letter-spacing:2.3px">Chocoline</span>
+<span style="width:1px;height:13px;background:#c6b8a5;margin:0 3px"></span>
+<span class="eyebrow muted" style="font-size:9px;letter-spacing:1.8px">Brand proposal</span>
+</div>
+<p data-role="meta" class="eyebrow muted" style="position:absolute;right:56px;top:48px;font-size:9px;letter-spacing:1.6px">A neighbourhood café, with a sweeter side.</p>
+<div data-role="decor" class="rule" style="left:56px;top:87px;width:1088px"></div>
+
+<p data-role="label" data-group="signature" class="eyebrow" style="position:absolute;left:56px;top:124px"><span class="muted" style="margin-right:12px">01</span> The signature</p>
+<p data-role="label" data-group="signature" class="eyebrow" style="position:absolute;left:454px;top:126px;font-size:8px;color:#a5533c;letter-spacing:1.5px">Selected direction</p>
+
+<svg data-role="brand" data-group="signature" style="position:absolute;left:243px;top:192px;color:#432c23" width="130" height="130" role="img" aria-label="Original Chocoline symbol: a rounded open C with a square of cocoa."><use href="#cocoa-c"/></svg>
+<h1 data-role="title" data-group="signature" class="name" style="position:absolute;left:57px;top:342px;width:511px;text-align:center;font-size:91px;line-height:1.05;letter-spacing:-5px">Chocoline</h1>
+<p data-role="subtitle" data-group="signature" style="position:absolute;left:61px;top:455px;width:505px;text-align:center;font-size:10px;font-weight:700;letter-spacing:3.7px">BAKES, BITES &amp; HOT CHOCOLATE</p>
+<div data-role="decor" data-group="signature" style="position:absolute;left:290px;top:512px;width:40px;height:2px;background:#ad583e"></div>
+<p data-role="body" data-group="signature" class="serif" style="position:absolute;left:56px;top:542px;width:515px;text-align:center;font-size:29px;font-style:italic;letter-spacing:-.7px">A little everyday delight.</p>
+<p data-role="body" data-group="signature" class="small muted" style="position:absolute;left:87px;top:594px;width:453px;text-align:center;font-size:12px;line-height:1.8">An open C. A square of cocoa.<br>A warm, simple mark for everything made here.</p>
+
+<svg data-role="visual" data-group="packaging" style="position:absolute;left:632px;top:120px" width="512" height="540" viewBox="0 0 512 540" role="img" aria-label="Cream pastry box with Chocoline wordmark and a clay red wrap-over seal, paired with a branded hot chocolate cup.">
+<defs>
+<linearGradient id="scene" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee5d8"/><stop offset="1" stop-color="#e6d9c7"/></linearGradient>
+<linearGradient id="boxfront" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#e8d6b5"/><stop offset="1" stop-color="#d9c4a1"/></linearGradient>
+<linearGradient id="boxtop" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#fff8e8"/><stop offset="1" stop-color="#f3e8d1"/></linearGradient>
+<linearGradient id="cupbody"><stop stop-color="#e5d8bf"/><stop offset=".4" stop-color="#fff8e8"/><stop offset="1" stop-color="#e8dcc4"/></linearGradient>
+<linearGradient id="sealfront"><stop stop-color="#97472f"/><stop offset=".6" stop-color="#a54d34"/><stop offset="1" stop-color="#94462f"/></linearGradient>
+<filter id="shadow" x="-35%" y="-70%" width="180%" height="250%"><feGaussianBlur stdDeviation="12"/></filter>
+<filter id="cupshadow" x="-30%" y="-30%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="512" height="540" fill="url(#scene)"/>
+<circle cx="380" cy="164" r="126" fill="#f7efe2" opacity=".5"/>
+<text x="27" y="34" fill="#8c7662" font-family="Arial,sans-serif" font-weight="700" font-size="8.5" letter-spacing="1.7">THE TAKEAWAY RITUAL</text>
+<path d="M464 27h20m-10-10v20" stroke="#bca58d" stroke-width="1"/>
+<ellipse cx="270" cy="433" rx="207" ry="32" fill="#715038" opacity=".16" filter="url(#shadow)"/>
+<ellipse cx="367" cy="269" rx="71" ry="15" fill="#70513d" opacity=".12" filter="url(#cupshadow)"/>
+
+<!-- Hot chocolate cup -->
+<path d="M306 130L319 250Q365 268 411 250L424 130Z" fill="url(#cupbody)" stroke="#cfbda3" stroke-width=".7"/>
+<path d="M319 249Q365 267 411 249" fill="none" stroke="#c7b69c" stroke-width="1.4"/>
+<path d="M311 173Q365 188 419 173L414 221Q365 237 316 221Z" fill="#a9573d"/>
+<path d="M311 173Q365 188 419 173" fill="none" stroke="#bd7156" stroke-width="1"/>
+<g style="color:#fff5e3"><use href="#cocoa-c" x="346" y="186" width="39" height="39"/></g>
+<text x="365" y="160" text-anchor="middle" fill="#72513b" font-family="Arial,sans-serif" font-size="6.3" font-weight="700" letter-spacing="1.2">HOT CHOCOLATE</text>
+<path d="M301 117Q365 99 429 117L429 131Q365 151 301 131Z" fill="#402a21"/>
+<ellipse cx="365" cy="116" rx="64" ry="16" fill="#76503a"/>
+<ellipse cx="365" cy="113" rx="55" ry="12" fill="#563a2a" stroke="#89644a" stroke-width="1"/>
+<path d="M332 108Q364 99 396 108" fill="none" stroke="#a8805c" stroke-width="1.5" opacity=".6"/>
+<rect x="390" y="110" width="17" height="4.5" rx="2.2" fill="#2d1d18" transform="rotate(9 398 113)"/>
+<path d="M303 130Q365 149 427 130" fill="none" stroke="#241b16" stroke-width="1.3"/>
+
+<!-- Folded bakery box -->
+<path d="M35 249L181 340V438L35 344Z" fill="#e7d6b6" stroke="#cbb897" stroke-width=".8"/>
+<path d="M181 340L463 280V376L181 438Z" fill="url(#boxfront)" stroke="#c4af8d" stroke-width=".8"/>
+<path d="M35 249L318 192L463 280L181 340Z" fill="url(#boxtop)" stroke="#d7c5a8" stroke-width=".9"/>
+<path d="M35 249L181 340L463 280" fill="none" stroke="#fffaf0" stroke-width="1.5"/>
+<path d="M35 260L181 351L463 291" fill="none" stroke="#cdb995" stroke-width="1"/>
+<path d="M38 264L178 351V429" fill="none" stroke="#eedeC5" stroke-width="1" opacity=".65"/>
+<path d="M183 352V434" stroke="#c9b28e" stroke-width=".8"/>
+
+<!-- Brand printed on lid -->
+<g transform="matrix(1 -.2 .86 .52 177 270)" fill="#674430">
+<g style="color:#674430"><use href="#cocoa-c" x="-19" y="-77" width="38" height="38"/></g>
+<text x="0" y="0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="bold" font-style="italic" font-size="39" letter-spacing="-1.9">Chocoline</text>
+<text x="0" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-size="6.7" font-weight="700" letter-spacing="1.25">A LITTLE EVERYDAY DELIGHT.</text>
+</g>
+
+<!-- The box seal crosses the lid and the front edge -->
+<path d="M227.44 210.24L272.72 201.12L417.88 289.6L372.76 299.2Z" fill="#b46045"/>
+<path d="M372.76 299.2L417.88 289.6V384.6L372.76 394.2Z" fill="url(#sealfront)"/>
+<path d="M372.76 299.2L417.88 289.6" stroke="#e59674" stroke-width="1"/>
+<path d="M376 301V389" stroke="#c77552" stroke-width=".6" opacity=".4"/>
+<g transform="matrix(1 -.2 .86 .52 250 206)" fill="#fff2dc">
+<g style="color:#fff2dc"><use href="#cocoa-c" x="-14.5" y="38" width="29" height="29"/></g>
+<text x="0" y="90" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="10.5" letter-spacing="-.4">Chocoline</text>
+<path d="M-11 107H11" stroke="#f9d7bd" stroke-width=".7"/>
+<text x="0" y="129" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.7" font-weight="700" letter-spacing=".9">GOOD THINGS</text>
+<text x="0" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="7.5" font-weight="700" letter-spacing="1.2">INSIDE.</text>
+</g>
+<g transform="matrix(1 -.212 0 1 395 338)" fill="#fff2dc">
+<text x="0" y="4" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" letter-spacing=".8" font-weight="700">SEALED</text>
+<text x="0" y="14" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" letter-spacing=".8" font-weight="700">WITH CARE</text>
+<path d="M-9 27H9" stroke="#efb28e" stroke-width=".7"/>
+<circle cx="0" cy="39" r="2" fill="#f6d2b3"/>
+</g>
+<g transform="matrix(1 -.215 0 1 263 389)" fill="#846244">
+<text x="0" y="0" font-family="Arial,sans-serif" font-size="6.3" letter-spacing="1.2" text-anchor="middle">MADE TO MAKE</text>
+<text x="0" y="12" font-family="Arial,sans-serif" font-size="6.3" letter-spacing="1.2" text-anchor="middle">YOUR DAY.</text>
+</g>
+<text x="27" y="511" fill="#8c7662" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.4">PASTRY BOX + HOT CHOCOLATE CUP</text>
+<text x="484" y="511" text-anchor="end" fill="#8c7662" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.2">01 / 03</text>
+</svg>
+
+<div data-role="decor" class="rule" style="left:56px;top:690px;width:1088px"></div>
+<div data-role="decor" class="guide" style="left:434px;top:716px;height:316px"></div>
+<div data-role="decor" class="guide" style="left:929px;top:716px;height:316px"></div>
+
+<h2 data-role="label" data-group="seal" class="module-title" style="left:56px"><span class="muted" style="margin-right:12px">02</span> The finishing touch</h2>
+<svg data-role="visual" data-group="seal" style="position:absolute;left:56px;top:768px" width="92" height="253" viewBox="0 0 92 253" role="img" aria-label="Clay red rectangular box seal, with cocoa C symbol, Chocoline wordmark and Good Things Inside lettering.">
+<rect x="0" y="0" width="92" height="253" rx="17" fill="#ad583e"/>
+<rect x="4.5" y="4.5" width="83" height="244" rx="13" fill="none" stroke="#f7dfbf" stroke-opacity=".37" stroke-width=".75"/>
+<g style="color:#fff3df"><use href="#cocoa-c" x="25" y="23" width="42" height="42"/></g>
+<text x="46" y="87" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-style="italic" font-size="15.5" fill="#fff3df" letter-spacing="-.65">Chocoline</text>
+<path d="M29 107H63" stroke="#f0c8a4" stroke-width=".7"/>
+<text x="46" y="133" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="700" fill="#fff3df" letter-spacing="1">GOOD THINGS</text>
+<text x="46" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#fff3df" letter-spacing="1.65">INSIDE.</text>
+<text x="46" y="207" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#fff3df" letter-spacing="1.1">SEALED</text>
+<text x="46" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#fff3df" letter-spacing="1.1">WITH CARE</text>
+<circle cx="46" cy="236" r="1.7" fill="#f0c8a4"/>
+</svg>
+<p data-role="subtitle" data-group="seal" class="serif" style="position:absolute;left:175px;top:786px;width:233px;font-size:27px;line-height:1.13;letter-spacing:-.7px">Good things<br>deserve a seal.</p>
+<p data-role="body" data-group="seal" class="small muted" style="position:absolute;left:175px;top:866px;width:215px;font-size:12px;line-height:1.85">A wrap-over paper label<br>for pastry boxes, little gifts<br>and takeaway treats.</p>
+<p data-role="metric" data-group="seal" style="position:absolute;left:175px;top:967px;font-size:13px;font-weight:700;letter-spacing:.5px">40 × 110 mm</p>
+<p data-role="label" data-group="seal" class="muted" style="position:absolute;left:175px;top:991px;font-size:9px;letter-spacing:.4px">Suggested size · matte paper</p>
+
+<h2 data-role="label" data-group="names" class="module-title" style="left:466px"><span class="muted" style="margin-right:12px">03</span> One name, three expressions</h2>
+
+<p data-role="brand" data-group="names" class="name" style="position:absolute;left:466px;top:769px;font-size:43px;letter-spacing:-2px">Chocoline</p>
+<p data-role="label" data-group="names" class="study-note" style="position:absolute;right:304px;top:790px;color:#a5533c">01 / SIGNATURE</p>
+<p data-role="body" data-group="names" style="position:absolute;left:467px;top:824px;font-size:10px;color:#8b7768">Warm &amp; familiar</p>
+<div data-role="decor" data-group="names" class="rule" style="left:466px;top:849px;width:431px"></div>
+
+<p data-role="brand" data-group="names" style="position:absolute;left:466px;top:867px;font-size:34px;font-weight:800;letter-spacing:-1.8px">choco-line</p>
+<p data-role="label" data-group="names" class="study-note" style="position:absolute;right:304px;top:886px">02 / PLAYFUL</p>
+<p data-role="body" data-group="names" style="position:absolute;left:467px;top:914px;font-size:10px;color:#8b7768">A little more rhythm</p>
+<div data-role="decor" data-group="names" class="rule" style="left:466px;top:938px;width:431px"></div>
+
+<p data-role="brand" data-group="names" class="serif" style="position:absolute;left:466px;top:956px;font-size:29px;letter-spacing:1.2px">CHOCO LINE</p>
+<p data-role="label" data-group="names" class="study-note" style="position:absolute;right:304px;top:973px">03 / CLASSIC</p>
+<p data-role="body" data-group="names" style="position:absolute;left:467px;top:1002px;font-size:10px;color:#8b7768">Quiet &amp; considered</p>
+
+<h2 data-role="label" data-group="scale" class="module-title" style="left:959px"><span class="muted" style="margin-right:9px">04</span> Small &amp; clear</h2>
+<svg data-role="visual" data-group="scale" style="position:absolute;left:963px;top:779px;color:#432c23" width="48" height="48" role="img" aria-label="Cocoa C mark at 48 pixels"><use href="#cocoa-c"/></svg>
+<svg data-role="visual" data-group="scale" style="position:absolute;left:1062px;top:803px;color:#432c23" width="24" height="24" role="img" aria-label="Cocoa C mark at 24 pixels"><use href="#cocoa-c"/></svg>
+<p data-role="label" data-group="scale" class="muted" style="position:absolute;left:969px;top:844px;font-size:9px;letter-spacing:.5px">48 px</p>
+<p data-role="label" data-group="scale" class="muted" style="position:absolute;left:1060px;top:844px;font-size:9px;letter-spacing:.5px">24 px</p>
+<p data-role="subtitle" data-group="scale" class="serif" style="position:absolute;left:959px;top:889px;font-size:25px;line-height:1.15;letter-spacing:-.55px">One colour.<br>Plenty of character.</p>
+<svg data-role="visual" data-group="palette" style="position:absolute;left:959px;top:972px" width="185" height="20" aria-label="Brand palette: cocoa brown, oat cream and clay red.">
+<rect width="60" height="20" fill="#432c23"/>
+<rect x="64" width="57" height="20" fill="#eee2cd" stroke="#d6c7b1" stroke-width=".8"/>
+<rect x="125" width="60" height="20" fill="#ad583e"/>
+</svg>
+<p data-role="label" data-group="palette" style="position:absolute;left:959px;top:1003px;width:185px;display:flex;justify-content:space-around;color:#8b7768;font-size:8px;letter-spacing:.9px"><span>COCOA</span><span>OAT</span><span>CLAY</span></p>
+
+<div data-role="decor" class="rule" style="left:56px;top:1061px;width:1088px"></div>
+<p data-role="label" class="eyebrow" style="position:absolute;left:56px;top:1091px;color:#a5533c;font-size:9px;letter-spacing:1.6px">Made for<br><span style="display:inline-block;margin-top:4px">every craving.</span></p>
+<p data-role="body" style="position:absolute;left:234px;right:56px;top:1097px;font-size:11px;font-weight:700;letter-spacing:.8px;display:flex;align-items:center;justify-content:space-between"><span>TURKISH PASTRIES</span><span style="color:#ac583e">·</span><span>MINI PIZZAS</span><span style="color:#ac583e">·</span><span>CUPCAKES</span><span style="color:#ac583e">·</span><span>COOKIES</span><span style="color:#ac583e">·</span><span>HOT CHOCOLATE</span></p>
+<div data-role="decor" class="rule" style="left:56px;top:1143px;width:1088px"></div>
+<p data-role="meta" style="position:absolute;left:56px;top:1163px;font-size:8px;color:#8b7768;letter-spacing:1.5px">CHOCOLINE / VISUAL IDENTITY &amp; PACKAGING</p>
+<p data-role="meta" style="position:absolute;right:56px;top:1163px;font-size:8px;color:#8b7768;letter-spacing:1.5px">THE LITTLE THINGS, BEAUTIFULLY MADE.</p>
+</main>
+</body>
+</html>

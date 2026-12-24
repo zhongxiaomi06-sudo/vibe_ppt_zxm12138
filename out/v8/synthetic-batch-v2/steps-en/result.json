@@ -1,0 +1,37 @@
+{
+  "id": "steps-en",
+  "kind": "base",
+  "size": [
+    720,
+    1280
+  ],
+  "deliverable": true,
+  "structures": 2,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-4-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDRDLRDRRL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-3-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LRLRRDRLDR",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "steps-en/proof/index.png",
+  "seconds": 3.768
+}

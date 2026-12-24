@@ -1,0 +1,46 @@
+{
+  "id": "long-key",
+  "kind": "base",
+  "size": [
+    900,
+    1200
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-1-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-1-2",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DRR",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRL",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "long-key/proof/index.png",
+  "seconds": 3.049
+}

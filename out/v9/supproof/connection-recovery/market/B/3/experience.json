@@ -1,0 +1,40 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "511c9dc6eda9f3bfc8fb4822c53d33909ab3fe197bf61617b724a4b9b307d1fd"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "aeb7040d4a034cf8ddab7a6e8acaad77031c7ffe879acaef1336c89e44674ee3"
+  },
+  "action": "paint-1",
+  "actual_changes": {
+    "n0": {
+      "runColors": {
+        "52": "#3E3C39",
+        "53": "#3E3C39",
+        "57": "#252422",
+        "63": "#143F44"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

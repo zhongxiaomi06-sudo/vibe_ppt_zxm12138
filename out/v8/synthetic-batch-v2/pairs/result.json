@@ -1,0 +1,74 @@
+{
+  "id": "pairs",
+  "kind": "base",
+  "size": [
+    900,
+    1200
+  ],
+  "deliverable": false,
+  "structures": 0,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "needs_review",
+  "reason": "unresolved",
+  "variants": [
+    {
+      "name": "authored",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": false,
+      "structure": "LLLLLLLLLLLRRLLLRRRLRRLRRRRR",
+      "hard": {
+        "collision": 28
+      },
+      "png_ok": true
+    }
+  ],
+  "trials": 8,
+  "preview": "pairs/proof/index.png",
+  "failed_trials": [
+    {
+      "name": "stack-7-1",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "stack-1-2",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "columns-5-3",
+      "hard": {
+        "missing": 2
+      }
+    },
+    {
+      "name": "columns-1-4",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "stack-1-5",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "stack-7-6",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "repair-stack-7-6-1",
+      "hard": {
+        "missing": 1
+      }
+    }
+  ],
+  "seconds": 3.157
+}

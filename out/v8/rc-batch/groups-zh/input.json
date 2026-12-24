@@ -1,0 +1,35 @@
+{
+  "width": 1280,
+  "height": 720,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "两种观看方式"
+    },
+    {
+      "id": "u1",
+      "role": "label",
+      "text": "定点观察",
+      "group": "a"
+    },
+    {
+      "id": "u2",
+      "role": "body",
+      "text": "同一位置，记录光影变化。",
+      "group": "a"
+    },
+    {
+      "id": "u3",
+      "role": "label",
+      "text": "移动观察",
+      "group": "b"
+    },
+    {
+      "id": "u4",
+      "role": "body",
+      "text": "沿河步行，比较两岸的色彩。",
+      "group": "b"
+    }
+  ]
+}

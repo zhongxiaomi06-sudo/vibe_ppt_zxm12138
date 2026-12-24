@@ -1,0 +1,46 @@
+{
+  "id": "field",
+  "kind": "base",
+  "size": [
+    720,
+    1280
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-4-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LRDDRRRLLD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "repair-stack-2-1-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDLRDRRL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-1-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LRDDRDRLDR",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 8,
+  "preview": "field/proof/index.png",
+  "seconds": 2.592
+}

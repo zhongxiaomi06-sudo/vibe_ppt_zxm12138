@@ -1,0 +1,13 @@
+{
+  "task": "air",
+  "arm": "B",
+  "input_dir": "browser/air/B",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+  "seconds": 362.46,
+  "input": 69168,
+  "cached": 52952,
+  "output": 15046,
+  "status": "multiple",
+  "count": 2
+}

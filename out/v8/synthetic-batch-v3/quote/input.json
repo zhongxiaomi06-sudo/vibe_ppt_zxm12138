@@ -1,0 +1,21 @@
+{
+  "width": 1280,
+  "height": 720,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "慢一点，才看得见一棵树的四季。"
+    },
+    {
+      "id": "u1",
+      "role": "meta",
+      "text": "自然观察课"
+    },
+    {
+      "id": "u2",
+      "role": "label",
+      "text": "课堂练笔"
+    }
+  ]
+}

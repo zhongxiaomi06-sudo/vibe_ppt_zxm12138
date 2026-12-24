@@ -1,0 +1,6 @@
+﻿attempt,task,arm,ok,sealed,seconds,calendar_elapsed,input,cached,output,count
+connection-recovery,market,B,True,True,324.72,324.71,48728,35541,11995,3
+supplement,market,B,False,False,145.62,1302.45,986,768,1640,0
+supplement,market,D,True,True,521.44,1888.28,194085,171862,13238,3
+supplement,publications,D,False,False,411.54,1778.35,151775,134838,7829,0
+supplement,social,B,True,True,590.02,1956.83,84875,67225,19087,3

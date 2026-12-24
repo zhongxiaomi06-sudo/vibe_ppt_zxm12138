@@ -1,0 +1,33 @@
+{
+  "width": 960,
+  "height": 720,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "A shorter queue"
+    },
+    {
+      "id": "u1",
+      "role": "metric",
+      "text": "12 min",
+      "group": "a"
+    },
+    {
+      "id": "u2",
+      "role": "label",
+      "text": "Median wait this week",
+      "group": "a"
+    },
+    {
+      "id": "u3",
+      "role": "body",
+      "text": "The previous week was 16 minutes. The cause is unknown."
+    },
+    {
+      "id": "u4",
+      "role": "source",
+      "text": "Illustrative figures"
+    }
+  ]
+}

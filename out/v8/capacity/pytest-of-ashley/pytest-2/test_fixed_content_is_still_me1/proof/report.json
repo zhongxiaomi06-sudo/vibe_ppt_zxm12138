@@ -1,0 +1,89 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 800,
+  "height": 400,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "c04cd23d853be206f73311893c4280c4fae8cf371e9ea62d6dd1628938c69352",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRRRRRRDRRRRRRRDDRRRRRRDDRRRRRRDRRRRRRLDRRRRRRDDDRRRRRDDDRRRRRDRRRRRLLDRRRRRLDDDRRRRLDDDRRRRDRRRRLLLDRRRRLLDDDRRRLLDDDRRRDRRRLLLLDRRRLLLDDDRRLLLDDDRRLRRLLLLLDRRLLLLDDDRLLLLDDDRLRLLLLLLDRLLLLLDDDLLLLLDDDLLLLLLLLDLLLLLLDDLLLLLLDDLRRRRRRRDRRRRRRRDDRRRRRRDRRRRRRLDRRRRRRDDDRRRRRDRRRRRLLDRRRRRLDDDRRRRDRRRRLLLDRRRRLLDDDRRRLRRRLLLLDRRRLLLDDDRRLRRLLLLLDRRLLLLDDDRLRLLLLLLDRLLLLLDDDLLLLLLLLDLLLLLLDDLRRRRRRRDRRRRRRRDRRRRRRLDRRRRRRDRRRRRLLDRRRRRDRRRRLLLDRRRRLRRRLLLLDRRRLRRLLLLLDRRLRLLLLLLDRLLLLLLLLDLRRRRRRRDRRRRRRDRRRRRLRRRRLRRRLRRLRLL",
+      "sha256": "abdca962cd1f070663a3c8af5dce3e6264a77f69d3a977eef69e58a3365899e5",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 1
+      },
+      "score": 91.737,
+      "metrics": {
+        "balance": 68.31,
+        "density": 54.66,
+        "edge": 100.0,
+        "small": 100.0,
+        "alignment": 100.0,
+        "rhythm": 91.67,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4448,
+          0.302
+        ],
+        "text_fill": 0.0711,
+        "detail": 0.0499,
+        "contrast_checked": 33,
+        "contrast_unknown": 0,
+        "min_contrast": 1.0
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n32"
+          ],
+          "amount": 3.5,
+          "ratio": 1.0,
+          "target": 4.5,
+          "suggested_color": "#737373",
+          "owner": 0
+        },
+        {
+          "kind": "balance",
+          "ids": [],
+          "amount": 0.1864
+        },
+        {
+          "kind": "density",
+          "ids": [],
+          "amount": 0.4534,
+          "text_fill": 0.071
+        },
+        {
+          "kind": "rhythm",
+          "ids": [
+            "n0",
+            "n8",
+            "n16",
+            "n24",
+            "n32"
+          ],
+          "amount": 0.8519
+        }
+      ]
+    }
+  ]
+}

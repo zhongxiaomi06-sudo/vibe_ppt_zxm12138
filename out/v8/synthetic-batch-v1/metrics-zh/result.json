@@ -1,0 +1,46 @@
+{
+  "id": "metrics-zh",
+  "kind": "base",
+  "size": [
+    1440,
+    600
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-5-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LDRRRRRDRRRRRRRRRRDRRRRRRDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-2",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRRRRDDDRRDDDRRRDRRRRRRDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "repair-stack-7-3-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LDDDRRDDRRRRRRRRRRDRRDRRDDLL",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 8,
+  "preview": "metrics-zh/proof/index.png",
+  "seconds": 2.401
+}

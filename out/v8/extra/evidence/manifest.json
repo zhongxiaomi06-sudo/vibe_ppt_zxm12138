@@ -1,0 +1,515 @@
+{
+  "schema": "miyu.remote-review/1",
+  "budget": 8,
+  "expected": 4,
+  "available": 4,
+  "cases": [
+    {
+      "id": "publications",
+      "width": 1600,
+      "height": 1100,
+      "brief": "为讨论东南亚数字不平等的两本英文出版物，做一张同时展示两款封面的系列提案。一本收录区域观点，一本呈现社区声音。系列总题用 Digital Inequality in Southeast Asia，分册分别用 Regional Perspectives 和 Community Voices。两册必须看得出是一个系列，又各有鲜明区别，缩小后仍能辨认分册。标注 Concept study。没有主办方标志、照片、访谈或研究数据，不要虚构。",
+      "source": "https://carrierid.org/offre?id=rw-4243458",
+      "arms": {
+        "A": {
+          "author": "Kimi Code",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "2c3d3ade0e2d6e1502745c2e2e499e38d0b310658c2f2ae6eb41dfcc909de57f",
+            "site/index.html": "2c3d3ade0e2d6e1502745c2e2e499e38d0b310658c2f2ae6eb41dfcc909de57f",
+            "run.json": "272ac345adfc4c59fafb0d5e710fcf9b39ffe2ded192391f1b95a2e4786e56d6",
+            "usage.json": "232e4d4249b6db7a6915054c08d21b81df106297b88adc992d69688848d1a101",
+            "calls.jsonl": "0fec9d0c1c27fab79c362bc5f5283abeb69c8dca45ea34c44833338dd737e3a7"
+          },
+          "run": {
+            "arm": "A",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35"
+            },
+            "started": "2026-12-19T19:04:34.412908+00:00",
+            "exit": 0,
+            "elapsed_s": 310.27,
+            "ended": "2026-12-19T19:09:44.687139+00:00",
+            "sealed": true,
+            "html_sha256": "2c3d3ade0e2d6e1502745c2e2e499e38d0b310658c2f2ae6eb41dfcc909de57f",
+            "ok": true,
+            "seconds": 310.27,
+            "usage": {
+              "status": "observed",
+              "calls": 6,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 10765,
+              "output": 10129,
+              "inputCacheRead": 36540,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 310.27,
+          "usage": [
+            {
+              "time": 1797707279935,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 396,
+              "output": 6180,
+              "inputCacheRead": 256,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707311938,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 6255,
+              "output": 1322,
+              "inputCacheRead": 652,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707344201,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 1397,
+              "output": 1339,
+              "inputCacheRead": 6907,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707367699,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 1414,
+              "output": 910,
+              "inputCacheRead": 8304,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707379217,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 985,
+              "output": 248,
+              "inputCacheRead": 9718,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707384328,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 318,
+              "output": 130,
+              "inputCacheRead": 10703,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 0.9127108750399202,
+          "status": "needs_review",
+          "input_dir": "private/publications/A/input",
+          "report": "private/publications/A/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/publications/A/proof/authored.png",
+              "sha256": "38200252d2b4a33978c5361a684fc59577b8f626b6cf0ac4811020f721d517d8"
+            },
+            "index": {
+              "file": "private/publications/A/proof/index.png",
+              "sha256": "38200252d2b4a33978c5361a684fc59577b8f626b6cf0ac4811020f721d517d8"
+            }
+          },
+          "report_sha256": "0f87845d49ae5e2bf7e6c757f8ef911cf3bed6493819fb91295f58b55da1fa0e"
+        },
+        "B": {
+          "author": "Kimi Code",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "86bccb66b713e9e8d00c83e182fb53f9cfd16665aa3ff31de7ad917aa4681fc5",
+            "site/index.html": "86bccb66b713e9e8d00c83e182fb53f9cfd16665aa3ff31de7ad917aa4681fc5",
+            "run.json": "67e7f59cab29daf953d34fb3093573b098b0ca523546a2b04f1994513b2859a8",
+            "usage.json": "a27ec41a8fdf379ec8053c02f5c8fc14a3d4055cd607010559cd4fd41b51baa2",
+            "calls.jsonl": "90aa0ceee13ff4d414265c2932a5a39637eb513cc67488767f7162c4dd83db49"
+          },
+          "run": {
+            "arm": "B",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35"
+            },
+            "started": "2026-12-19T19:04:34.412280+00:00",
+            "exit": 0,
+            "elapsed_s": 338.35,
+            "ended": "2026-12-19T19:10:12.760595+00:00",
+            "sealed": true,
+            "html_sha256": "86bccb66b713e9e8d00c83e182fb53f9cfd16665aa3ff31de7ad917aa4681fc5",
+            "ok": true,
+            "seconds": 338.35,
+            "usage": {
+              "status": "observed",
+              "calls": 5,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 11300,
+              "output": 10699,
+              "inputCacheRead": 30109,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 338.35,
+          "usage": [
+            {
+              "time": 1797707295791,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 396,
+              "output": 6929,
+              "inputCacheRead": 256,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707350670,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 7004,
+              "output": 2375,
+              "inputCacheRead": 652,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707404438,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 2450,
+              "output": 1258,
+              "inputCacheRead": 7656,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707407783,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 1333,
+              "output": 47,
+              "inputCacheRead": 10106,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797707412446,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 117,
+              "output": 90,
+              "inputCacheRead": 11439,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 2.8773977090604603,
+          "status": "verified",
+          "input_dir": "private/publications/B/input",
+          "report": "private/publications/B/proof/report.json",
+          "selected": "essential",
+          "changed": true,
+          "pictures": {
+            "authored": {
+              "file": "private/publications/B/proof/authored.png",
+              "sha256": "74bae8a4660132f38b51a158f2ec8becf14841bc86b30c79e9a498091055395c"
+            },
+            "index": {
+              "file": "private/publications/B/proof/index.png",
+              "sha256": "7089fda012118525b939911ac81fd85d04d3a2d05a7cc57c3b7de4ce3adca69d"
+            }
+          },
+          "report_sha256": "9ffd7df28846a5c0f0f599f13875894c1952c6df8506ecc813aa7c0cf12aca68"
+        },
+        "C": {
+          "author": "Codex",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "7388ccf94cd614385a9861f15b197672da6bd9f6278dc4017105ceb664375c2b",
+            "site/index.html": "7388ccf94cd614385a9861f15b197672da6bd9f6278dc4017105ceb664375c2b",
+            "run.json": "a9409c5ee940ce442b972de2148bcdd741d811f5483b7d6857a0bfd436148709",
+            "usage.json": "a6055e23e7c3fb0b8089eba2a36860fda199de570ce2756dea4ebecb5bc22643",
+            "calls.jsonl": "7a13f77f1d046dd011a00a6657b7e17b64ac759ff3dda246c46ae267ce8b475e"
+          },
+          "run": {
+            "arm": "C",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35"
+            },
+            "started": "2026-12-19T19:04:33.821928+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 278.65,
+            "ended": "2026-12-19T19:09:12.473047+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "7388ccf94cd614385a9861f15b197672da6bd9f6278dc4017105ceb664375c2b"
+          },
+          "seconds": 278.65,
+          "usage": [
+            {
+              "input_tokens": 83699,
+              "cached_input_tokens": 74447,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 7236,
+              "reasoning_output_tokens": 4208
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 0.5527659159852192,
+          "status": "needs_review",
+          "input_dir": "private/publications/C/input",
+          "report": "private/publications/C/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/publications/C/proof/authored.png",
+              "sha256": "8bf923dee9688df9a873b2dbb3c0f44cbe3d8319d323efe206ea9ebc35c639a6"
+            },
+            "index": {
+              "file": "private/publications/C/proof/index.png",
+              "sha256": "8bf923dee9688df9a873b2dbb3c0f44cbe3d8319d323efe206ea9ebc35c639a6"
+            }
+          },
+          "report_sha256": "514bb3346d90d8100ce77cdb1bfdebd920c5818ccc52d85a8be741c92646d48a"
+        },
+        "D": {
+          "author": "Codex",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "7ac917964d67db04a1a7279c925bb2e28131c6218581daf3f0b3e55ac292907a",
+            "site/index.html": "7ac917964d67db04a1a7279c925bb2e28131c6218581daf3f0b3e55ac292907a",
+            "run.json": "6062c4c276a566991a8112f7a4b13a62c3aa6b203d33797e481a356ea86275a3",
+            "usage.json": "ef78bdd787851e512cf6a3ab63a7a633b1fb3b160a58cbb2d68793448e56186d",
+            "calls.jsonl": "91569207a63a580e3aa5aa7d64d4fe5a9f9d5dbb71a40888ba1ea4d8fa9fffba"
+          },
+          "run": {
+            "arm": "D",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35"
+            },
+            "started": "2026-12-19T19:04:33.822302+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 319.55,
+            "ended": "2026-12-19T19:09:53.378666+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "7ac917964d67db04a1a7279c925bb2e28131c6218581daf3f0b3e55ac292907a"
+          },
+          "seconds": 319.55,
+          "usage": [
+            {
+              "input_tokens": 85532,
+              "cached_input_tokens": 75248,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 8303,
+              "reasoning_output_tokens": 5626
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 1.9779698749771342,
+          "status": "verified",
+          "input_dir": "private/publications/D/input",
+          "report": "private/publications/D/proof/report.json",
+          "selected": "essential",
+          "changed": true,
+          "pictures": {
+            "authored": {
+              "file": "private/publications/D/proof/authored.png",
+              "sha256": "9c0291b3685dbc6e9c5473d7c896c9ab853c71fc7e8ddf3e19581c0f0861ef0a"
+            },
+            "index": {
+              "file": "private/publications/D/proof/index.png",
+              "sha256": "fe717c2136eadd4b5b41a69fd6de488e233ed092ee024394a59de87a8bfdd672"
+            }
+          },
+          "report_sha256": "4b55bdb42ef6c49fc409bd070e92bcb64c278529b3ae6a179159406349903b5a"
+        }
+      },
+      "sheets": [
+        {
+          "kind": "independent",
+          "complete": true,
+          "file": "blind/publications/independent.png",
+          "sha256": "1e5a7be36a061216ee8caf66c8cc265bcabe0d7375a977337394d9985e7dcbc5",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 3,
+              "arm": "A",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 4,
+              "arm": "C",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/publications/pair-1.png",
+          "sha256": "526a6ecfac6163d180cc7ba6540cd309858f6e688aac5226ecf9636019f294b2",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "D",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/publications/pair-2.png",
+          "sha256": "31d1bacc4d136bb50a119d248af2450af7a57b7168171aaaf42abb4ef99c6a6e",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "B",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

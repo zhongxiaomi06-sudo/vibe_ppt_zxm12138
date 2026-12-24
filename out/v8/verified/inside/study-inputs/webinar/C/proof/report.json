@@ -1,0 +1,125 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1200,
+  "height": 628,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "5fa561750be1b49b7a614e8e41bc0c9c8d391ec114b75c403de26f739e500427",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RDDRDDRLRR",
+      "sha256": "66e2ff1b399bbc6da009d7855d15adacfdaf516d8c027aefa99a62773d36c255",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 4
+      },
+      "score": 91.756,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 100.0,
+        "alignment": 84.64,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 50.0,
+        "center": [
+          0.4477,
+          0.4783
+        ],
+        "text_fill": 0.141,
+        "detail": 0.266,
+        "contrast_checked": 16,
+        "contrast_unknown": 0,
+        "min_contrast": 3.566
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.5055,
+          "ratio": 3.994,
+          "target": 4.5,
+          "suggested_color": "#557295",
+          "owner": 20
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.9342,
+          "ratio": 3.566,
+          "target": 4.5,
+          "suggested_color": "#506C8D",
+          "owner": 21
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.7673,
+          "ratio": 3.733,
+          "target": 4.5,
+          "suggested_color": "#637284",
+          "owner": 29
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n6"
+          ],
+          "amount": 0.7673,
+          "ratio": 3.733,
+          "target": 4.5,
+          "suggested_color": "#637284",
+          "owner": 46
+        },
+        {
+          "kind": "alignment",
+          "ids": [
+            "n1",
+            "n3"
+          ],
+          "amount": 19
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n1",
+            "n5"
+          ],
+          "amount": 394.58
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n5",
+            "n1"
+          ],
+          "amount": 365.08
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 874 1009">
+  <defs>
+    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDA086"/>
+      <stop offset="1" stop-color="#C96F58"/>
+    </linearGradient>
+    <linearGradient id="celadon" x1="0" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#E6E7D7"/>
+      <stop offset="1" stop-color="#B9D0C3"/>
+    </linearGradient>
+    <pattern id="woven" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 8H34M0 25H34M8 0V34M25 0V34" fill="none" stroke="#174A50" stroke-width="2.2" opacity=".45"/>
+      <path d="M0 9H34M9 0V34" fill="none" stroke="#F7F0E3" stroke-width="1.2" opacity=".8"/>
+    </pattern>
+    <pattern id="speckle" width="37" height="37" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="9" r="1.8" fill="#174A50" opacity=".22"/>
+      <circle cx="28" cy="24" r="1.2" fill="#174A50" opacity=".18"/>
+      <circle cx="14" cy="32" r=".9" fill="#F7F0E3" opacity=".65"/>
+    </pattern>
+    <clipPath id="shellClip">
+      <path d="M137 829C84 688 99 492 190 327C287 152 469 76 634 127C786 174 838 325 783 471C736 597 626 673 536 749C443 828 303 917 164 852Z"/>
+    </clipPath>
+  </defs>
+  <rect width="874" height="1009" fill="#F7F0E3"/>
+  <path d="M71 77H292" stroke="#174A50" stroke-width="3"/>
+  <circle cx="73" cy="77" r="7" fill="#EF6A50"/>
+  <path d="M660 78C732 91 786 137 804 204" fill="none" stroke="#174A50" stroke-width="2"/>
+  <path d="M678 62C761 77 821 134 837 213" fill="none" stroke="#174A50" stroke-width="2" opacity=".45"/>
+  <circle cx="443" cy="477" r="363" fill="none" stroke="#174A50" stroke-width="1.5" opacity=".22"/>
+  <circle cx="443" cy="477" r="391" fill="none" stroke="#174A50" stroke-width="1.5" stroke-dasharray="2 12" opacity=".28"/>
+  <!-- one shell, three material landscapes -->
+  <path d="M137 829C84 688 99 492 190 327C287 152 469 76 634 127C786 174 838 325 783 471C736 597 626 673 536 749C443 828 303 917 164 852Z" fill="url(#celadon)"/>
+  <g clip-path="url(#shellClip)">
+    <!-- clay: a curved, tactile western slope -->
+    <path d="M76 884C67 650 98 432 227 263C302 165 385 115 477 83C380 233 351 386 389 522C425 652 368 793 264 914Z" fill="url(#clay)"/>
+    <path d="M76 884C67 650 98 432 227 263C302 165 385 115 477 83C380 233 351 386 389 522C425 652 368 793 264 914Z" fill="url(#speckle)"/>
+    <!-- fiber: woven light across the upper shell -->
+    <path d="M389 522C351 386 380 233 477 83C589 72 710 111 777 199C843 286 838 399 783 491C702 524 614 543 525 558Z" fill="#E7D9B9"/>
+    <path d="M389 522C351 386 380 233 477 83C589 72 710 111 777 199C843 286 838 399 783 491C702 524 614 543 525 558Z" fill="url(#woven)"/>
+    <!-- wood: growth rings settle into the base -->
+    <path d="M151 852C291 810 361 709 389 522L525 558C613 545 701 524 783 491C738 632 614 700 536 766C435 851 289 924 151 852Z" fill="#C99B6B"/>
+    <g fill="none" stroke="#174A50" stroke-width="3" opacity=".55">
+      <path d="M158 851C275 815 365 758 412 661C456 570 540 572 626 556C686 545 734 525 778 499"/>
+      <path d="M181 868C302 822 390 776 443 687C489 608 550 606 633 585C685 572 724 552 756 532"/>
+      <path d="M220 879C328 837 417 791 470 716C518 647 570 640 638 619C674 608 705 592 731 574"/>
+      <path d="M266 884C362 844 438 806 493 743C541 687 583 676 637 657C663 648 685 636 704 622"/>
+      <path d="M314 881C394 850 461 817 516 767C556 730 594 711 631 697"/>
+      <path d="M381 864C434 839 479 815 522 781"/>
+    </g>
+    <!-- topographic tide lines unify all three materials -->
+    <g fill="none" stroke="#174A50" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M139 829C345 901 651 721 746 513C846 296 688 118 502 133C315 148 178 318 180 493C182 664 326 757 461 699C593 642 653 502 599 391C551 291 430 263 348 333C267 402 271 518 344 568C411 614 493 583 516 515C536 456 501 407 452 403C410 400 380 428 381 462" stroke-width="9"/>
+      <path d="M118 776C299 867 606 719 714 535C841 318 715 140 543 107" stroke-width="3.5" opacity=".8"/>
+      <path d="M105 707C257 831 555 738 689 573C823 408 785 231 658 153" stroke-width="3.5" opacity=".8"/>
+      <path d="M105 626C225 778 499 761 652 617C802 476 812 321 731 216" stroke-width="3.5" opacity=".8"/>
+      <path d="M120 541C204 710 444 763 606 652C765 543 811 411 767 300" stroke-width="3.5" opacity=".8"/>
+      <path d="M151 450C199 626 387 740 552 670C708 605 788 494 785 389" stroke-width="3.5" opacity=".8"/>
+      <path d="M197 363C213 527 337 685 492 662C630 642 738 556 765 461" stroke-width="3.5" opacity=".8"/>
+    </g>
+    <path d="M136 828C268 817 357 708 389 522C420 344 513 227 634 127" fill="none" stroke="#F7F0E3" stroke-width="4" opacity=".75"/>
+  </g>
+  <path d="M137 829C84 688 99 492 190 327C287 152 469 76 634 127C786 174 838 325 783 471C736 597 626 673 536 749C443 828 303 917 164 852Z" fill="none" stroke="#174A50" stroke-width="7" stroke-linejoin="round"/>
+  <!-- the small red maker's seal -->
+  <g transform="translate(686 104) rotate(7 52 52)">
+    <rect width="104" height="104" rx="3" fill="#EF6A50"/>
+    <rect x="9" y="9" width="86" height="86" rx="1" fill="none" stroke="#F7F0E3" stroke-width="2"/>
+    <text x="52" y="48" text-anchor="middle" fill="#F7F0E3" font-size="31" font-weight="700" font-family="serif">手</text>
+    <text x="52" y="84" text-anchor="middle" fill="#F7F0E3" font-size="31" font-weight="700" font-family="serif">作</text>
+  </g>
+  <!-- quiet material index -->
+  <path d="M145 925H730" stroke="#174A50" stroke-width="2"/>
+  <g font-family="sans-serif" fill="#174A50">
+    <circle cx="183" cy="925" r="19" fill="#EF6A50"/>
+    <text x="183" y="932" text-anchor="middle" font-size="18" fill="#F7F0E3">陶</text>
+    <text x="216" y="932" font-size="17" letter-spacing="3">泥土成器</text>
+    <circle cx="397" cy="925" r="19" fill="#E7D9B9" stroke="#174A50" stroke-width="2"/>
+    <text x="397" y="932" text-anchor="middle" font-size="18">织</text>
+    <text x="430" y="932" font-size="17" letter-spacing="3">线连成纹</text>
+    <circle cx="611" cy="925" r="19" fill="#C99B6B"/>
+    <text x="611" y="932" text-anchor="middle" font-size="18">木</text>
+    <text x="644" y="932" font-size="17" letter-spacing="3">年轮成舟</text>
+  </g>
+  <path d="M55 382V560M55 382L47 399M55 382L63 399M55 560L47 543M55 560L63 543" stroke="#174A50" stroke-width="2" opacity=".55"/>
+  <circle cx="807" cy="701" r="6" fill="#EF6A50"/>
+  <circle cx="807" cy="727" r="6" fill="#174A50"/>
+  <circle cx="807" cy="753" r="6" fill="#C99B6B"/>
+</svg>

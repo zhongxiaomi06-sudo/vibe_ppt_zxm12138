@@ -1,0 +1,79 @@
+{
+  "arm": "D",
+  "program": "Codex CLI",
+  "model": "gpt-6-astra",
+  "effort": "xhigh",
+  "version": "codex-cli 0.162.1",
+  "prompt_sha256": "8103ff8f0cd8e78921b613b86a5b32ee4abd6603cd80fb54b3ff473cde472a53",
+  "inputs": {
+    "transport.py": "149cd2b6cec58a3fe41365a111b902a3419647469f244b53bbb04f633d2fe722",
+    "tool.txt": "fa8f8703f67e4a393aba066530ed28684463c21f3eaeaaf15c3797931634acab",
+    "prompt.txt": "8103ff8f0cd8e78921b613b86a5b32ee4abd6603cd80fb54b3ff473cde472a53",
+    "size.json": "b0052c24ee1a3fc64103a03fe5bb67b83e59d9b066462e4f4d41ca7053a260ea"
+  },
+  "started": "2026-12-20T00:48:11.633111+00:00",
+  "event_types": [
+    "error",
+    "item.completed",
+    "item.started",
+    "thread.started",
+    "turn.completed",
+    "turn.started"
+  ],
+  "items": [
+    [
+      "error",
+      null
+    ],
+    [
+      "error",
+      null
+    ],
+    [
+      "agent_message",
+      null
+    ],
+    [
+      "mcp_tool_call",
+      "plan"
+    ],
+    [
+      "mcp_tool_call",
+      "plan"
+    ],
+    [
+      "agent_message",
+      null
+    ],
+    [
+      "mcp_tool_call",
+      "draw"
+    ],
+    [
+      "mcp_tool_call",
+      "draw"
+    ],
+    [
+      "agent_message",
+      null
+    ],
+    [
+      "mcp_tool_call",
+      "draw"
+    ],
+    [
+      "mcp_tool_call",
+      "finish"
+    ],
+    [
+      "agent_message",
+      null
+    ]
+  ],
+  "exit": 0,
+  "seconds": 378.53,
+  "ended": "2026-12-20T00:54:30.163569+00:00",
+  "sealed": true,
+  "ok": true,
+  "html_sha256": "020cc3a8ab69aefa744adda0fdf527a9bcf1471e4390e7772cccd03ae083d737"
+}

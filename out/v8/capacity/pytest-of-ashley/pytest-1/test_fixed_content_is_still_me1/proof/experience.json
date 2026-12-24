@@ -1,0 +1,64 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "abdca962cd1f070663a3c8af5dce3e6264a77f69d3a977eef69e58a3365899e5"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "abdca962cd1f070663a3c8af5dce3e6264a77f69d3a977eef69e58a3365899e5"
+  },
+  "action": "authored",
+  "actual_changes": {},
+  "observations": [
+    {
+      "id": "balance",
+      "cause": "测量偏离建议范围，按实际明暗和色彩变化估计光学重心",
+      "method": "比较其他分区的实际渲染",
+      "principle": "按实际明暗和色彩变化估计光学重心",
+      "limits": "保留非对称构图的容差",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "density",
+      "cause": "测量偏离建议范围，控制内容拥挤与过度缩聚",
+      "method": "比较其他分区的实际渲染",
+      "principle": "控制内容拥挤与过度缩聚",
+      "limits": "大幅主体和稀疏单题允许更多留白",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "rhythm",
+      "cause": "测量偏离建议范围，同类连续单元形成稳定间隔",
+      "method": "比较其他分区的实际渲染",
+      "principle": "同类连续单元形成稳定间隔",
+      "limits": "不跨列或跨角色强制等距",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "needs_review",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

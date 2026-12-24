@@ -1,0 +1,46 @@
+{
+  "id": "metrics-zh-locked",
+  "kind": "locked",
+  "size": [
+    900,
+    1200
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": true,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-3-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDRRRRDUDRRRRRURRRRRUDDDDLDDDLDDLDUU",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRRRDUDDDDDDLDDDDDLDDDDLDDDLDDUDUU",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-7-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LDRDDDDLDRRDDDURRRDDUDDDDLLDDLDDUDUU",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "metrics-zh-locked/proof/index.png",
+  "seconds": 1.648
+}

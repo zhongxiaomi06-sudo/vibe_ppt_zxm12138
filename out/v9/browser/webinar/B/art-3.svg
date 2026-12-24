@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 357" width="1200" height="357" role="img" aria-label="Scattered banking data passes through clear modular layers to create relevant member experiences and responsible growth">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAFBFD"/>
+      <stop offset="0.62" stop-color="#F7FAFC"/>
+      <stop offset="1" stop-color="#EDF5FA"/>
+    </linearGradient>
+    <linearGradient id="route" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#8BB9D9"/>
+      <stop offset="0.45" stop-color="#0F6CBD"/>
+      <stop offset="1" stop-color="#27A6B5"/>
+    </linearGradient>
+    <linearGradient id="glassTwo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.93"/>
+      <stop offset="1" stop-color="#E4F1FA" stop-opacity="0.76"/>
+    </linearGradient>
+    <linearGradient id="avatarSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D5EBFA"/>
+      <stop offset="1" stop-color="#BFE3EA"/>
+    </linearGradient>
+    <pattern id="dotField" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#0F6CBD" fill-opacity="0.09"/>
+    </pattern>
+    <filter id="paneShadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#244A68" flood-opacity="0.09"/>
+    </filter>
+    <filter id="smallShadow" x="-30%" y="-40%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#244A68" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="clipOne"><rect x="48" y="77" width="305" height="224" rx="14"/></clipPath>
+    <clipPath id="clipTwo"><rect x="403" y="45" width="310" height="238" rx="14"/></clipPath>
+    <clipPath id="clipThree"><rect x="763" y="19" width="389" height="250" rx="14"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="357" fill="url(#paper)"/>
+  <rect x="0" y="0" width="420" height="357" fill="url(#dotField)"/>
+  <path d="M0 326H1200" stroke="#DDE7EE" stroke-opacity="0.7"/>
+  <path d="M0 327L233 257M1200 327L1020 257M291 357L408 250M931 357L843 250" fill="none" stroke="#5C8FB2" stroke-opacity="0.06"/>
+
+  <!-- The route remains continuous through every layer -->
+  <path d="M28 283C140 280 215 266 300 238C405 204 487 204 568 177C667 144 740 150 831 115C938 74 1043 77 1166 40" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M28 283C140 280 215 266 300 238C405 204 487 204 568 177C667 144 740 150 831 115C938 74 1043 77 1166 40" fill="none" stroke="url(#route)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1151 36L1168 39L1159 54" fill="none" stroke="#27A6B5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Layer 01: scattered inputs become usable data -->
+  <g filter="url(#paneShadow)">
+    <rect x="48" y="77" width="305" height="224" rx="14" fill="#FFFFFF" fill-opacity="0.76"/>
+    <rect x="48.5" y="77.5" width="304" height="223" rx="13.5" fill="none" stroke="#D5E3ED"/>
+  </g>
+  <g clip-path="url(#clipOne)">
+    <rect x="48" y="77" width="7" height="224" fill="#0F6CBD" fill-opacity="0.75"/>
+    <path d="M42 264L366 132" stroke="#0F6CBD" stroke-opacity="0.045" stroke-width="58"/>
+  </g>
+  <text x="78" y="108" fill="#668198" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.8">01 · UNIFY</text>
+  <text x="78" y="135" fill="#17334F" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Bring the signals together</text>
+  <g fill="#8FB6D0">
+    <circle cx="83" cy="174" r="4"/><circle cx="117" cy="156" r="3"/><circle cx="148" cy="184" r="5"/>
+    <circle cx="91" cy="217" r="3"/><circle cx="132" cy="232" r="4"/><circle cx="175" cy="155" r="3.5"/>
+    <circle cx="179" cy="213" r="3"/><circle cx="113" cy="192" r="2.5"/><circle cx="160" cy="249" r="2.5"/>
+  </g>
+  <g fill="none" stroke="#9FC2D8" stroke-width="1.3" stroke-dasharray="3 5">
+    <path d="M83 174L196 191M117 156L196 191M148 184L196 191M91 217L196 191M132 232L196 191M175 155L196 191M179 213L196 191"/>
+  </g>
+  <path d="M197 191H224" stroke="#0F6CBD" stroke-width="2" stroke-linecap="round"/>
+  <path d="M217 185L225 191L217 197" fill="none" stroke="#0F6CBD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(242 159)">
+    <rect width="78" height="12" rx="6" fill="#D6E6F0"/>
+    <rect y="27" width="61" height="12" rx="6" fill="#B7D5E8"/>
+    <rect y="54" width="71" height="12" rx="6" fill="#8DBBDD"/>
+    <rect y="81" width="78" height="12" rx="6" fill="#0F6CBD"/>
+  </g>
+
+  <!-- Layer 02: connected signals become clear context -->
+  <g filter="url(#paneShadow)">
+    <rect x="403" y="45" width="310" height="238" rx="14" fill="url(#glassTwo)"/>
+    <rect x="403.5" y="45.5" width="309" height="237" rx="13.5" fill="none" stroke="#C7DDEB"/>
+  </g>
+  <g clip-path="url(#clipTwo)">
+    <circle cx="682" cy="53" r="98" fill="#68B8D0" fill-opacity="0.08"/>
+    <path d="M399 249L719 115" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="44"/>
+  </g>
+  <text x="433" y="77" fill="#668198" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.8">02 · UNDERSTAND</text>
+  <text x="433" y="104" fill="#17334F" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">See the member in context</text>
+  <g transform="translate(434 133)">
+    <circle cx="66" cy="54" r="50" fill="#E0EFF8"/>
+    <circle cx="66" cy="54" r="35" fill="none" stroke="#8AB9D5" stroke-opacity="0.55"/>
+    <circle cx="66" cy="54" r="13" fill="#0F6CBD"/>
+    <circle cx="66" cy="15" r="5" fill="#27A6B5"/>
+    <circle cx="105" cy="54" r="5" fill="#5A9AC5"/>
+    <circle cx="66" cy="93" r="5" fill="#5A9AC5"/>
+    <circle cx="27" cy="54" r="5" fill="#27A6B5"/>
+    <path d="M66 28V41M79 54H100M66 67V88M32 54H53" stroke="#6B9DBB" stroke-width="1.5"/>
+    <path d="M57 54L64 61L77 46" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(567 133)">
+    <text x="0" y="9" fill="#6B8498" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">CLEARER INSIGHT</text>
+    <rect y="26" width="108" height="10" rx="5" fill="#C2D9E7"/>
+    <rect y="49" width="82" height="10" rx="5" fill="#D1E1EA"/>
+    <rect y="82" width="108" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.8" stroke="#C8DEEA"/>
+    <path d="M13 98L23 91L34 95L48 87" fill="none" stroke="#0F6CBD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="48" cy="87" r="3" fill="#0F6CBD"/>
+    <path d="M65 93H94M65 101H84" stroke="#9BBACE" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Layer 03: context supports a relevant experience -->
+  <g filter="url(#paneShadow)">
+    <rect x="763" y="19" width="389" height="250" rx="14" fill="#FFFFFF" fill-opacity="0.93"/>
+    <rect x="763.5" y="19.5" width="388" height="249" rx="13.5" fill="none" stroke="#C7DEE8"/>
+  </g>
+  <g clip-path="url(#clipThree)">
+    <rect x="763" y="19" width="389" height="6" fill="url(#route)"/>
+    <circle cx="1140" cy="15" r="115" fill="#27A6B5" fill-opacity="0.06"/>
+  </g>
+  <text x="793" y="55" fill="#668198" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.8">03 · PERSONALIZE</text>
+  <text x="793" y="82" fill="#17334F" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Make the next interaction count</text>
+  <g transform="translate(794 107)">
+    <circle cx="57" cy="57" r="56" fill="url(#avatarSoft)"/>
+    <circle cx="57" cy="43" r="18" fill="#0F6CBD"/>
+    <path d="M25 91C29 68 40 60 57 60C74 60 85 68 89 91" fill="#0F6CBD"/>
+    <circle cx="91" cy="23" r="13" fill="#FFFFFF"/>
+    <circle cx="91" cy="23" r="9" fill="#27A6B5"/>
+    <path d="M87 23L90 26L96 19" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(928 111)">
+    <rect width="188" height="48" rx="10" fill="#EFF6FA"/>
+    <rect x="14" y="13" width="112" height="8" rx="4" fill="#8FB4CA"/>
+    <rect x="14" y="28" width="77" height="7" rx="3.5" fill="#C1D4DF"/>
+    <circle cx="167" cy="24" r="8" fill="#0F6CBD"/>
+    <path d="M163 24L166 27L172 20" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="61" width="160" height="48" rx="10" fill="#E8F5F5"/>
+    <rect x="44" y="75" width="95" height="8" rx="4" fill="#77B9C0"/>
+    <rect x="44" y="91" width="63" height="7" rx="3.5" fill="#B4D6D9"/>
+  </g>
+
+  <!-- Route nodes stay visible above the translucent panes -->
+  <g fill="#FFFFFF" stroke="#0F6CBD" stroke-width="2.5">
+    <circle cx="300" cy="238" r="6.5"/>
+    <circle cx="568" cy="177" r="6.5"/>
+    <circle cx="831" cy="115" r="6.5"/>
+  </g>
+  <circle cx="1166" cy="40" r="4.5" fill="#27A6B5"/>
+
+  <!-- A concise visual cadence along the baseline -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#71899B">
+    <text x="49" y="340">CONNECTED DATA</text>
+    <text x="403" y="320">CLEARER DECISIONS</text>
+    <text x="763" y="305">STRONGER RELATIONSHIPS</text>
+  </g>
+  <rect x="1018" y="298" width="134" height="4" rx="2" fill="url(#route)"/>
+</svg>

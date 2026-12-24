@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 628" width="576" height="628" role="img" aria-label="A continuous growth cycle connecting unified banking data, insight, member engagement and growth">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07172B"/>
+      <stop offset="0.55" stop-color="#0A2340"/>
+      <stop offset="1" stop-color="#0C3152"/>
+    </linearGradient>
+    <linearGradient id="centerFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#163D61"/>
+      <stop offset="1" stop-color="#0B2948"/>
+    </linearGradient>
+    <linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9DDCFF"/>
+      <stop offset="1" stop-color="#38BDF0"/>
+    </linearGradient>
+    <radialGradient id="ambient">
+      <stop offset="0" stop-color="#1899DC" stop-opacity="0.23"/>
+      <stop offset="0.7" stop-color="#1899DC" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#1899DC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="microGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#A8D8F4" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="ringGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#4CC2FF" flood-opacity="0.18"/>
+    </filter>
+    <filter id="centerShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#020C18" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect width="576" height="628" fill="url(#night)"/>
+  <rect width="576" height="628" fill="url(#microGrid)"/>
+  <circle cx="288" cy="300" r="283" fill="url(#ambient)"/>
+  <path d="M0 0H134L44 628H0Z" fill="#0E3A5D" fill-opacity="0.16"/>
+  <path d="M482 0H576V628H533L552 370Z" fill="#4CC2FF" fill-opacity="0.025"/>
+  <line x1="575.5" y1="0" x2="575.5" y2="628" stroke="#7CCDF5" stroke-opacity="0.12"/>
+
+  <!-- Quiet editorial marker -->
+  <rect x="44" y="44" width="28" height="3" rx="1.5" fill="#4CC2FF"/>
+  <text x="82" y="49" fill="#9DBBD3" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.1">THE CONNECTED GROWTH LOOP</text>
+
+  <!-- Orbital structure -->
+  <circle cx="288" cy="300" r="188" fill="none" stroke="#A5DFFF" stroke-opacity="0.08"/>
+  <circle cx="288" cy="300" r="140" fill="none" stroke="#B9E4FF" stroke-opacity="0.12" stroke-width="22"/>
+  <g fill="#86CFF4" fill-opacity="0.28">
+    <circle cx="288" cy="112" r="2.5"/>
+    <circle cx="476" cy="300" r="2.5"/>
+    <circle cx="288" cy="488" r="2.5"/>
+    <circle cx="100" cy="300" r="2.5"/>
+    <circle cx="155" cy="167" r="2"/>
+    <circle cx="421" cy="167" r="2"/>
+    <circle cx="421" cy="433" r="2"/>
+    <circle cx="155" cy="433" r="2"/>
+  </g>
+
+  <!-- Four distinct, directional stages -->
+  <g fill="none" stroke-width="18" stroke-linecap="round" filter="url(#ringGlow)">
+    <path d="M153 270A140 140 0 0 1 258 163" stroke="#8DBCE4"/>
+    <path d="M294 160A140 140 0 0 1 425 270" stroke="#4CC2FF"/>
+    <path d="M428 306A140 140 0 0 1 318 437" stroke="#24C5C8"/>
+    <path d="M282 440A140 140 0 0 1 151 330" stroke="#0078D4"/>
+  </g>
+  <g>
+    <path d="M254 151L274 160L258 176Z" fill="#8DBCE4"/>
+    <path d="M437 265L427 285L412 269Z" fill="#4CC2FF"/>
+    <path d="M322 449L302 440L318 424Z" fill="#24C5C8"/>
+    <path d="M139 335L149 315L164 331Z" fill="#0078D4"/>
+  </g>
+
+  <!-- Center: one member, informed by every stage -->
+  <g filter="url(#centerShadow)">
+    <circle cx="288" cy="300" r="91" fill="url(#centerFill)"/>
+    <circle cx="288" cy="300" r="90.5" fill="none" stroke="#9ADFFF" stroke-opacity="0.22"/>
+  </g>
+  <circle cx="288" cy="274" r="27" fill="url(#avatar)"/>
+  <path d="M241 342C245 310 262 297 288 297C314 297 331 310 335 342C310 355 266 355 241 342Z" fill="url(#avatar)"/>
+  <path d="M252 341C268 348 308 348 324 341" fill="none" stroke="#C8EEFF" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <rect x="250" y="365" width="76" height="23" rx="11.5" fill="#071B30" stroke="#4CC2FF" stroke-opacity="0.35"/>
+  <text x="288" y="380.5" text-anchor="middle" fill="#C8EAFF" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.8">MEMBER</text>
+
+  <!-- Stage 01: unified data -->
+  <g transform="translate(205 75)">
+    <rect width="166" height="47" rx="12" fill="#0D2A47" stroke="#80BFE5" stroke-opacity="0.18"/>
+    <text x="16" y="19" fill="#7FA4BF" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">01</text>
+    <text x="16" y="35" fill="#E5F4FF" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1">UNIFIED DATA</text>
+    <g transform="translate(132 13)" fill="none" stroke="#8DBCE4" stroke-width="1.5">
+      <ellipse cx="8" cy="3" rx="8" ry="3"/>
+      <path d="M0 3V16C0 21 16 21 16 16V3M0 9C0 14 16 14 16 9"/>
+    </g>
+  </g>
+
+  <!-- Stage 02: insight -->
+  <g transform="translate(433 273)">
+    <rect width="119" height="54" rx="12" fill="#0D2A47" stroke="#4CC2FF" stroke-opacity="0.25"/>
+    <text x="14" y="20" fill="#75BEE4" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">02</text>
+    <text x="14" y="38" fill="#E5F4FF" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1">INSIGHT</text>
+    <circle cx="94" cy="20" r="7" fill="none" stroke="#4CC2FF" stroke-width="1.8"/>
+    <path d="M99 25L105 31" stroke="#4CC2FF" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Stage 03: engagement -->
+  <g transform="translate(194 478)">
+    <rect width="188" height="48" rx="12" fill="#0D2A47" stroke="#24C5C8" stroke-opacity="0.25"/>
+    <text x="16" y="19" fill="#79C8CB" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">03</text>
+    <text x="16" y="35" fill="#E5F4FF" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1">ENGAGEMENT</text>
+    <path d="M145 13H169V29H157L151 34V29H145Z" fill="none" stroke="#24C5C8" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M151 20H163" stroke="#24C5C8" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Stage 04: growth -->
+  <g transform="translate(24 273)">
+    <rect width="119" height="54" rx="12" fill="#0D2A47" stroke="#0078D4" stroke-opacity="0.45"/>
+    <text x="14" y="20" fill="#75BEE4" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">04</text>
+    <text x="14" y="38" fill="#E5F4FF" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1">GROWTH</text>
+    <path d="M87 34V27M95 34V21M103 34V14" stroke="#4C9FE0" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Momentum, not a performance chart -->
+  <g transform="translate(44 574)">
+    <text x="0" y="0" fill="#7196B3" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.7">INSIGHT INTO ACTION</text>
+    <line x1="0" y1="20" x2="488" y2="20" stroke="#A5DFFF" stroke-opacity="0.1"/>
+    <rect x="0" y="30" width="105" height="4" rx="2" fill="#417EA7"/>
+    <rect x="115" y="30" width="105" height="4" rx="2" fill="#4CC2FF"/>
+    <rect x="230" y="30" width="105" height="4" rx="2" fill="#24C5C8"/>
+    <rect x="345" y="30" width="143" height="4" rx="2" fill="#0078D4"/>
+  </g>
+</svg>

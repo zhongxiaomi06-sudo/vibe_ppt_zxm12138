@@ -1,0 +1,40 @@
+{
+  "width": 960,
+  "height": 720,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "A tiny archive"
+    },
+    {
+      "id": "u1",
+      "role": "metric",
+      "text": "640 MB",
+      "group": "a"
+    },
+    {
+      "id": "u2",
+      "role": "label",
+      "text": "Original scans",
+      "group": "a"
+    },
+    {
+      "id": "u3",
+      "role": "metric",
+      "text": "48 MB",
+      "group": "b"
+    },
+    {
+      "id": "u4",
+      "role": "label",
+      "text": "Reading copies",
+      "group": "b"
+    },
+    {
+      "id": "u5",
+      "role": "source",
+      "text": "Synthetic example / 01"
+    }
+  ]
+}

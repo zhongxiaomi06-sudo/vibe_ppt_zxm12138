@@ -1,0 +1,46 @@
+{
+  "id": "agenda",
+  "kind": "base",
+  "size": [
+    960,
+    960
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-5-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-3-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDRDDDRRDRRRRD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-3-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDRRRRDRRRRURRRDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "agenda/proof/index.png",
+  "seconds": 2.861
+}

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 357" width="1200" height="357" role="img" aria-label="Connected banking data flows through member insight and engagement toward sustainable growth">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFD"/>
+      <stop offset="0.58" stop-color="#F4F7FB"/>
+      <stop offset="1" stop-color="#E8F3FC"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#005A9E"/>
+      <stop offset="0.55" stop-color="#0078D4"/>
+      <stop offset="1" stop-color="#4CC2FF"/>
+    </linearGradient>
+    <linearGradient id="thread" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8BC7EC"/>
+      <stop offset="0.45" stop-color="#0078D4"/>
+      <stop offset="1" stop-color="#32B8C7"/>
+    </linearGradient>
+    <linearGradient id="memberFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9F5FF"/>
+      <stop offset="1" stop-color="#D3EAFE"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#65C7F2" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#65C7F2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#3A76A8" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-25%" y="-30%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#173B63" flood-opacity="0.11"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-40%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#173B63" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="357" fill="url(#bg)"/>
+  <rect x="630" width="570" height="357" fill="url(#grid)"/>
+  <circle cx="1018" cy="102" r="244" fill="url(#halo)"/>
+  <circle cx="1030" cy="90" r="179" fill="none" stroke="#0078D4" stroke-opacity="0.08"/>
+  <circle cx="1030" cy="90" r="133" fill="none" stroke="#0078D4" stroke-opacity="0.08"/>
+  <path d="M0 318C198 281 301 320 453 301C634 278 679 319 853 288C1006 260 1094 286 1200 250V357H0Z" fill="#FFFFFF" fill-opacity="0.52"/>
+
+  <!-- One continuous data-to-growth thread -->
+  <path d="M38 264C171 279 245 246 334 205C441 155 524 177 631 214C733 249 791 217 872 157C961 91 1056 87 1164 58" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="12" stroke-linecap="round"/>
+  <path d="M38 264C171 279 245 246 334 205C441 155 524 177 631 214C733 249 791 217 872 157C961 91 1056 87 1164 58" fill="none" stroke="url(#thread)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M1150 54L1166 57L1157 72" fill="none" stroke="#32B8C7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Connected data card -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="74" width="244" height="168" rx="18" fill="#FFFFFF"/>
+    <rect x="60.5" y="74.5" width="243" height="167" rx="17.5" fill="none" stroke="#FFFFFF"/>
+  </g>
+  <rect x="82" y="96" width="5" height="18" rx="2.5" fill="#0078D4"/>
+  <text x="98" y="110" fill="#375471" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.7">CONNECTED DATA</text>
+  <g transform="translate(84 137)">
+    <ellipse cx="36" cy="10" rx="34" ry="10" fill="#D9EEFC" stroke="#0078D4" stroke-width="2"/>
+    <path d="M2 10V49C2 55 17 60 36 60C55 60 70 55 70 49V10" fill="#EAF6FE" stroke="#0078D4" stroke-width="2"/>
+    <path d="M2 29C2 35 17 40 36 40C55 40 70 35 70 29M2 48C2 54 17 59 36 59" fill="none" stroke="#0078D4" stroke-width="2"/>
+    <ellipse cx="36" cy="10" rx="18" ry="4.5" fill="#0078D4" fill-opacity="0.18"/>
+  </g>
+  <g transform="translate(181 139)">
+    <rect width="96" height="10" rx="5" fill="#DCE8F2"/>
+    <rect y="24" width="73" height="10" rx="5" fill="#DCE8F2"/>
+    <rect y="48" width="85" height="10" rx="5" fill="#DCE8F2"/>
+    <circle cx="102" cy="5" r="5" fill="#00A6B2"/>
+    <circle cx="86" cy="29" r="5" fill="#4CC2FF"/>
+    <circle cx="98" cy="53" r="5" fill="#0078D4"/>
+  </g>
+
+  <!-- Member profile: the relationship at the center -->
+  <g filter="url(#shadow)">
+    <rect x="376" y="42" width="310" height="225" rx="20" fill="#FFFFFF"/>
+  </g>
+  <path d="M396 42H666C677 42 686 51 686 62V68H376V62C376 51 385 42 396 42Z" fill="url(#blue)"/>
+  <circle cx="400" cy="55" r="3" fill="#FFFFFF" fill-opacity="0.85"/>
+  <circle cx="412" cy="55" r="3" fill="#FFFFFF" fill-opacity="0.55"/>
+  <circle cx="424" cy="55" r="3" fill="#FFFFFF" fill-opacity="0.35"/>
+  <text x="648" y="59" text-anchor="end" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.5">MEMBER VIEW</text>
+  <circle cx="445" cy="137" r="45" fill="url(#memberFill)"/>
+  <circle cx="445" cy="125" r="15" fill="#0078D4"/>
+  <path d="M417 159C420 141 431 135 445 135C459 135 470 141 473 159" fill="#0078D4"/>
+  <circle cx="469" cy="106" r="12" fill="#FFFFFF"/>
+  <circle cx="469" cy="106" r="8" fill="#20B8C5"/>
+  <path d="M465 106L468 109L474 102" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(512 102)">
+    <rect width="127" height="12" rx="6" fill="#183B5D" fill-opacity="0.82"/>
+    <rect y="28" width="98" height="9" rx="4.5" fill="#D5E2EC"/>
+    <rect y="49" width="114" height="9" rx="4.5" fill="#D5E2EC"/>
+    <rect y="81" width="127" height="31" rx="9" fill="#EAF5FD"/>
+    <circle cx="17" cy="96.5" r="6" fill="#0078D4"/>
+    <path d="M15 97L17 99L20 94" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="31" y="101" fill="#176394" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7">RELEVANT INSIGHT</text>
+  </g>
+  <g transform="translate(399 224)">
+    <rect width="62" height="20" rx="10" fill="#F0F4F8"/>
+    <rect x="70" width="79" height="20" rx="10" fill="#F0F4F8"/>
+    <rect x="157" width="106" height="20" rx="10" fill="#E9F7F8"/>
+    <circle cx="13" cy="10" r="3" fill="#7C97AD"/>
+    <circle cx="83" cy="10" r="3" fill="#4CC2FF"/>
+    <circle cx="170" cy="10" r="3" fill="#20AEB9"/>
+    <text x="22" y="13.5" fill="#597187" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.6">DATA</text>
+    <text x="92" y="13.5" fill="#597187" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.6">CONTEXT</text>
+    <text x="179" y="13.5" fill="#27838C" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.6">ONE MEMBER</text>
+  </g>
+
+  <!-- Engagement card -->
+  <g filter="url(#softShadow)">
+    <rect x="753" y="119" width="200" height="133" rx="17" fill="#FFFFFF"/>
+  </g>
+  <text x="775" y="145" fill="#375471" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">ENGAGEMENT</text>
+  <g transform="translate(776 164)">
+    <rect width="145" height="29" rx="9" fill="#EAF5FD"/>
+    <rect x="12" y="10" width="87" height="8" rx="4" fill="#78B7E4"/>
+    <circle cx="132" cy="14.5" r="5" fill="#0078D4"/>
+    <rect x="25" y="40" width="120" height="29" rx="9" fill="#E9F8F8"/>
+    <rect x="41" y="50" width="74" height="8" rx="4" fill="#79C7CC"/>
+  </g>
+  <path d="M935 155C945 162 950 172 950 183M936 139C955 149 966 165 968 183" fill="none" stroke="#20AEB9" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Growth signal -->
+  <g filter="url(#softShadow)">
+    <rect x="1000" y="70" width="139" height="145" rx="17" fill="#FFFFFF"/>
+  </g>
+  <text x="1020" y="96" fill="#375471" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">GROWTH</text>
+  <line x1="1020" y1="188" x2="1119" y2="188" stroke="#DFE9F0"/>
+  <rect x="1023" y="157" width="15" height="31" rx="4" fill="#B9DCF2"/>
+  <rect x="1048" y="139" width="15" height="49" rx="4" fill="#74BDE8"/>
+  <rect x="1073" y="116" width="15" height="72" rx="4" fill="#0078D4"/>
+  <rect x="1098" y="101" width="15" height="87" rx="4" fill="#20AEB9"/>
+  <path d="M1027 146L1055 128L1080 108L1105 88" fill="none" stroke="#173B5D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1105" cy="88" r="4" fill="#173B5D"/>
+
+  <!-- Connection points -->
+  <g fill="#FFFFFF" stroke="#0078D4" stroke-width="3">
+    <circle cx="334" cy="205" r="7"/>
+    <circle cx="716" cy="231" r="7"/>
+    <circle cx="977" cy="107" r="7"/>
+  </g>
+  <circle cx="1164" cy="58" r="5" fill="#20AEB9"/>
+</svg>

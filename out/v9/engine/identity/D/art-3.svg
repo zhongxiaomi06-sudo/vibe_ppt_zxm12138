@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1048" height="555" viewBox="0 0 1048 555">
+<rect width="1048" height="555" fill="#38231C"/>
+<path d="M537 9V533" stroke="#F6EEDC" opacity=".25"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#D98A59" letter-spacing="2">
+<text x="0" y="26">01 / THE PRIMARY SIGNATURE</text>
+<text x="0" y="200">02 / THE PACKAGING STAMP</text>
+<text x="0" y="307">03 / THE FRIENDLY SIGN-OFF</text>
+</g>
+<g transform="translate(0 67) scale(0.35)" fill="#F6EEDC"><path d="M169 85C152 58 128 44 97 44C49 44 14 79 14 127C14 175 49 209 97 209C132 209 163 189 177 161L146 145C137 165 120 177 98 177C68 177 47 156 47 127C47 98 68 77 97 77C116 77 131 85 142 102Z"/><path d="M171 107C164 117 158 125 158 132C158 141 164 147 172 147C180 147 186 141 186 133C186 126 179 115 171 107Z"/><path d="M99 27C84 14 111 5 101-8" fill="none" stroke="#F6EEDC" stroke-width="10" stroke-linecap="round"/></g>
+<text x="91" y="136" font-family="Georgia,'Times New Roman',serif" font-size="78" fill="#F6EEDC" letter-spacing="-3.5">Chocoline</text>
+<path d="M0 162H492M0 269H492M0 378H492" stroke="#F6EEDC" opacity=".25"/>
+<text x="0" y="245" font-family="Arial,Helvetica,sans-serif" font-size="44" font-weight="bold" fill="#F6EEDC" letter-spacing="4.8">CHOCO LINE</text>
+<text x="0" y="354" font-family="Arial,Helvetica,sans-serif" font-size="55" fill="#F6EEDC" letter-spacing="-2">choco-line</text>
+<text x="0" y="413" font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#D98A59" letter-spacing="2">A PALETTE GOOD ENOUGH TO EAT</text>
+<path d="M0 434H150V479H0Z" fill="#F6EEDC"/>
+<path d="M164 434H314V479H164Z" fill="#38231C" stroke="#B79B85" stroke-width="1"/>
+<path d="M328 434H478V479H328Z" fill="#BE542E"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#F6EEDC" letter-spacing="1.5"><text x="0" y="501">CREAM</text><text x="164" y="501">COCOA</text><text x="328" y="501">BAKED ORANGE</text></g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#BCA391" letter-spacing="1"><text x="0" y="521">#F6EEDC</text><text x="164" y="521">#38231C</text><text x="328" y="521">#BE542E</text></g>
+<text x="582" y="26" font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#D98A59" letter-spacing="2">FROM THE FIRST SIP TO THE LAST CRUMB</text>
+<ellipse cx="817" cy="423" rx="195" ry="28" fill="#21130F" opacity=".35"/>
+<g transform="translate(838 203) rotate(8 80 120)">
+<path d="M0 9L10 3L20 9L30 3L40 9L50 3L60 9L70 3L80 9L90 3L100 9L110 3L120 9L130 3L140 9L150 3L160 9V234L150 240L140 234L130 240L120 234L110 240L100 234L90 240L80 234L70 240L60 234L50 240L40 234L30 240L20 234L10 240L0 234Z" fill="#F6EEDC"/>
+<path d="M0 22H160M0 221H160" stroke="#BDA686" opacity=".7"/>
+<text x="80" y="52" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#38231C" letter-spacing="-1">choco-line</text>
+<circle cx="80" cy="125" r="52" fill="#38231C"/>
+<path d="M80 80C91 78 96 84 105 87C118 90 120 100 124 109C130 121 126 130 124 141C120 155 109 158 99 166C89 173 77 169 67 169C55 165 45 158 40 147C33 138 35 126 36 116C40 104 44 94 55 89C64 82 70 84 80 80Z" fill="#D7A060"/>
+<path d="M80 87C100 88 120 105 120 125C120 149 100 165 80 164C57 164 41 147 41 125C41 104 58 88 80 87Z" fill="none" stroke="#EDC58A" stroke-width="2" stroke-dasharray="2 5"/>
+<g fill="#573327"><path d="M59 101L70 98L74 109L64 115L57 110Z"/><path d="M93 97L104 102L100 113L91 111Z"/><path d="M76 123L89 119L94 129L82 137L75 131Z"/><path d="M48 128L58 125L62 136L54 143L47 137Z"/><path d="M101 138L112 135L115 146L104 151L98 145Z"/><path d="M70 148L79 145L84 155L74 160L67 156Z"/></g>
+<g fill="#AE7445"><circle cx="83" cy="103" r="2"/><circle cx="104" cy="123" r="2.5"/><circle cx="65" cy="133" r="2"/><circle cx="90" cy="150" r="2.5"/></g>
+<text x="80" y="198" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#38231C" letter-spacing="3">COOKIES</text>
+<text x="80" y="213" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="6" fill="#765540" letter-spacing="1.7">LITTLE BITES OF JOY</text>
+</g>
+<ellipse cx="747" cy="358" rx="99" ry="18" fill="#21130F" opacity=".5"/>
+<path d="M654 115L681 340Q748 365 817 340L842 115Z" fill="#EBDAC0"/>
+<path d="M654 115L681 340Q691 346 701 348L678 122Z" fill="#D9BE98" opacity=".65"/>
+<path d="M663 183Q748 207 834 183L825 283Q749 308 673 283Z" fill="#BE542E"/>
+<g transform="translate(719 204) scale(0.29)" fill="#F6EEDC"><path d="M169 85C152 58 128 44 97 44C49 44 14 79 14 127C14 175 49 209 97 209C132 209 163 189 177 161L146 145C137 165 120 177 98 177C68 177 47 156 47 127C47 98 68 77 97 77C116 77 131 85 142 102Z"/><path d="M171 107C164 117 158 125 158 132C158 141 164 147 172 147C180 147 186 141 186 133C186 126 179 115 171 107Z"/><path d="M99 27C84 14 111 5 101-8" fill="none" stroke="#F6EEDC" stroke-width="10" stroke-linecap="round"/></g>
+<text x="748" y="287" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="24" fill="#F6EEDC" letter-spacing="-.6">Chocoline</text>
+<text x="748" y="328" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" fill="#38231C" letter-spacing="1.8">HOT CHOCOLATE</text>
+<ellipse cx="748" cy="115" rx="94" ry="30" fill="#F6EEDC"/>
+<ellipse cx="748" cy="112" rx="81" ry="22" fill="#593326"/>
+<path d="M684 111C710 96 761 93 793 108" fill="none" stroke="#9F6B46" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+<path d="M674 119C698 141 795 145 833 121" fill="none" stroke="#FFFAED" stroke-width="3" opacity=".7"/>
+<path d="M727 77C707 58 743 50 728 32M767 78C748 61 780 52 767 38" fill="none" stroke="#CBAA8B" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+<path d="M583 466H1048" stroke="#F6EEDC" opacity=".25"/>
+<text x="583" y="495" font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#D98A59" letter-spacing="2">COUNTER TO TAKEAWAY</text>
+<text x="583" y="525" font-family="Georgia,'Times New Roman',serif" font-size="23" font-style="italic" fill="#F6EEDC">A familiar mark. A warm send-off.</text>
+</svg>

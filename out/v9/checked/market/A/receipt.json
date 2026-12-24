@@ -1,0 +1,13 @@
+{
+  "task": "market",
+  "arm": "A",
+  "input_dir": "control/market/A",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+  "seconds": 253.81,
+  "input": 20602,
+  "cached": 10692,
+  "output": 9545,
+  "status": "needs_review",
+  "count": 0
+}

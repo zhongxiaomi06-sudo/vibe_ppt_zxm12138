@@ -1,0 +1,122 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "2915ebe08de6685f02771956872193e3502db7941e0c71c5b5ca783172510dec"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "7c109b1a95383abd125a8c555bc5c7113a1c3fade0c3a9395f597efdca70c47c"
+  },
+  "action": "essential",
+  "actual_changes": {
+    "n6": {
+      "runColors": {
+        "4": "#DB583C"
+      }
+    },
+    "n14": {
+      "runColors": {
+        "1": "#E96D52"
+      }
+    },
+    "n16": {
+      "runColors": {
+        "1": "#E96D52"
+      }
+    },
+    "n18": {
+      "runColors": {
+        "1": "#E96D52"
+      }
+    },
+    "n19": {
+      "runColors": {
+        "2": "#AD462F"
+      }
+    },
+    "n7": {
+      "box": {
+        "x": 65,
+        "y": 875.960625,
+        "w": 386,
+        "h": 68.28125
+      },
+      "font": 17,
+      "align": "left"
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "edge",
+      "cause": "测量偏离建议范围，正文和品牌远离画面截断区",
+      "method": "把文字移入安全区",
+      "principle": "正文和品牌远离画面截断区",
+      "limits": "允许装饰和图像出血",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "hierarchy",
+      "cause": "测量偏离建议范围，主张或关键数据承担焦点",
+      "method": "提高主张与解释的字级差",
+      "principle": "主张或关键数据承担焦点",
+      "limits": "没有明确主次时不按字号强行排序",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "occlusion",
+      "cause": "图层局部遮字",
+      "method": "移动非锁定遮挡物或文字",
+      "principle": "按可见像素判断遮挡",
+      "limits": "透明形状、轮廓和装饰线需复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "proximity",
+      "cause": "测量偏离建议范围，组内说明应靠近所属内容",
+      "method": "比较其他分区的实际渲染",
+      "principle": "组内说明应靠近所属内容",
+      "limits": "无显式分组不推测远近关系",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 800,
+  "height": 400,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "750d3991aa5624f3d3c8752d0b2f2e31a1907aa8a6394b0acc7af40032ab18f2",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRRRRRRDRRRRRRRDDRRRRRRDDRRRRRRDRRRRRRLDRRRRRRDDDRRRRRDDDRRRRRDRRRRRLLDRRRRRLDDDRRRRLDDDRRRRDRRRRLLLDRRRRLLDDDRRRLLDDDRRRDRRRLLLLDRRRLLLDDDRRLLLDDDRRLRRLLLLLDRRLLLLDDDRLLLLDDDRLRLLLLLLDRLLLLLDDDLLLLLDDDLLLLLLLLDLLLLLLDDLLLLLLDDLRRRRRRRDRRRRRRRDDRRRRRRDRRRRRRLDRRRRRRDDDRRRRRDRRRRRLLDRRRRRLDDDRRRRDRRRRLLLDRRRRLLDDDRRRDRRRLLLLDRRRLLLDDDRRLRRLLLLLDRRLLLLDDDRLRLLLLLLDRLLLLLDDDLLLLLLLLDLLLLLLDDLRRRRRRRDRRRRRRRDRRRRRRLDRRRRRRDRRRRRLLDRRRRRDRRRRLLLDRRRRLRRRLLLLDRRRLRRLLLLLDRRLRLLLLLLDRLLLLLLLLDLRRRRRRRDRRRRRRDRRRRRLRRRRLRRRLRRLRLL",
+      "sha256": "abdca962cd1f070663a3c8af5dce3e6264a77f69d3a977eef69e58a3365899e5",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 1
+      },
+      "score": 93.46,
+      "metrics": {
+        "balance": 69.27,
+        "density": 64.35,
+        "edge": 100.0,
+        "small": 100.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4425,
+          0.3059
+        ],
+        "text_fill": 0.0687,
+        "detail": 0.0499,
+        "contrast_checked": 33,
+        "contrast_unknown": 0,
+        "min_contrast": 1.0
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n32"
+          ],
+          "amount": 3.5,
+          "ratio": 1.0,
+          "target": 4.5,
+          "suggested_color": "#737373",
+          "owner": 1
+        },
+        {
+          "kind": "balance",
+          "ids": [],
+          "amount": 0.1833
+        },
+        {
+          "kind": "density",
+          "ids": [],
+          "amount": 0.3565,
+          "text_fill": 0.069
+        }
+      ]
+    }
+  ]
+}

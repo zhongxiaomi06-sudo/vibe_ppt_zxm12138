@@ -1,0 +1,35 @@
+{
+  "width": 720,
+  "height": 1280,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "Printing terms"
+    },
+    {
+      "id": "u1",
+      "role": "label",
+      "text": "Bleed",
+      "group": "a"
+    },
+    {
+      "id": "u2",
+      "role": "body",
+      "text": "Image past the trim edge",
+      "group": "a"
+    },
+    {
+      "id": "u3",
+      "role": "label",
+      "text": "Gutter",
+      "group": "b"
+    },
+    {
+      "id": "u4",
+      "role": "body",
+      "text": "Space between facing pages",
+      "group": "b"
+    }
+  ]
+}

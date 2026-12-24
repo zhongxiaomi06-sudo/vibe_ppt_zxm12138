@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=900, initial-scale=1.0">
+<title>消失的港口声｜声音档案展</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;width:900px;height:1200px;overflow:hidden;background:#e9e2d2}
+  body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif}
+  main{position:relative;width:900px;height:1200px;overflow:hidden;background:#e9e2d2;color:#10383a;isolation:isolate}
+  main>*{position:absolute}
+  .paper{inset:0;background-color:#e9e2d2;background-image:radial-gradient(circle at 18% 12%,rgba(255,255,255,.42),transparent 30%),radial-gradient(rgba(16,56,58,.09) .65px,transparent .8px),linear-gradient(90deg,rgba(255,255,255,.08),transparent 45%,rgba(16,56,58,.025));background-size:auto,5px 5px,100% 100%;z-index:0}
+  .brand{left:52px;top:39px;height:50px;display:flex;align-items:center;gap:13px;z-index:4}
+  .brand-mark{width:43px;height:43px;border:1.5px solid #10383a;border-radius:50%;display:flex;align-items:center;justify-content:center;gap:3px}
+  .brand-mark i{display:block;width:2px;background:#10383a;border-radius:2px}
+  .brand-mark i:nth-child(1){height:8px}.brand-mark i:nth-child(2){height:19px}.brand-mark i:nth-child(3){height:27px;background:#df5536}.brand-mark i:nth-child(4){height:16px}.brand-mark i:nth-child(5){height:7px}
+  .brand-cn{font-size:14px;font-weight:700;letter-spacing:3px;line-height:1.25}
+  .brand-en{margin-top:5px;font:9px/1.2 Arial,sans-serif;letter-spacing:2.15px}
+  .topmeta{right:52px;top:42px;text-align:right;z-index:4}
+  .topmeta .eyebrow{font-size:12px;font-weight:700;letter-spacing:3px}
+  .topmeta .en{margin-top:8px;font:10px/1 Arial,sans-serif;letter-spacing:2.2px}
+  .topmeta .num{display:inline-block;margin-top:12px;padding:4px 8px 3px;background:#10383a;color:#e9e2d2;font:10px/1 Arial,sans-serif;letter-spacing:2px}
+  .title{left:51px;top:128px;z-index:3}
+  .title h1{margin:0;font-weight:900;letter-spacing:-4px}
+  .title .line-one{display:block;font-size:101px;line-height:1.02;letter-spacing:1px}
+  .title .line-two{display:block;margin-top:8px;font-size:166px;line-height:.98;letter-spacing:-6px}
+  .title .accent{color:#df5536}
+  .edition{right:58px;top:153px;width:104px;height:104px;border:1px solid rgba(16,56,58,.6);border-radius:50%;z-index:2;text-align:center;padding-top:19px}
+  .edition:before,.edition:after{content:"";position:absolute;background:#10383a;opacity:.55}
+  .edition:before{width:126px;height:1px;left:-12px;top:51px}
+  .edition:after{height:126px;width:1px;top:-12px;left:51px}
+  .edition b{position:relative;display:block;font:38px/.95 Arial,sans-serif;letter-spacing:-2px;z-index:1}
+  .edition span{position:relative;display:block;margin-top:8px;font:8px/1 Arial,sans-serif;letter-spacing:2px;z-index:1}
+  .subtitle{left:58px;top:402px;display:flex;align-items:center;gap:17px;z-index:4}
+  .subtitle .dash{width:46px;height:5px;background:#df5536}
+  .subtitle p{margin:0;font-family:"Songti SC","Noto Serif CJK SC",SimSun,serif;font-size:27px;font-weight:600;letter-spacing:4px}
+  .visual{left:0;top:452px;width:900px;height:548px;z-index:1}
+  .side-note{right:30px;top:491px;writing-mode:vertical-rl;font-size:10px;letter-spacing:3px;color:#10383a;z-index:3;opacity:.78}
+  .frame{inset:23px;border:1px solid rgba(16,56,58,.26);z-index:20;pointer-events:none}
+  .frame:before,.frame:after{content:"";position:absolute;width:11px;height:11px;border-color:#df5536;border-style:solid}
+  .frame:before{left:-1px;top:-1px;border-width:3px 0 0 3px}
+  .frame:after{right:-1px;bottom:-1px;border-width:0 3px 3px 0}
+  .footer-bg{left:0;top:990px;width:900px;height:210px;background:#10383a;z-index:2}
+  .date-label{left:54px;top:1015px;color:#e9e2d2;font-size:10px;font-weight:600;letter-spacing:3px;z-index:4}
+  .date-label b{color:#f06a46;font-weight:700}
+  .date{left:50px;top:1038px;color:#f0eadc;font:700 71px/.98 Arial,"PingFang SC",sans-serif;letter-spacing:-3px;z-index:4;white-space:nowrap}
+  .date .date-sep{color:#df5536;font-weight:400;padding:0 9px}
+  .venue{left:54px;top:1130px;color:#f0eadc;z-index:4}
+  .venue .cn{font-size:23px;font-weight:700;letter-spacing:2px}
+  .venue .en{margin-top:7px;font:9px/1 Arial,sans-serif;letter-spacing:1.8px;opacity:.7}
+  .date-cn{left:438px;top:1138px;color:#f0eadc;font-size:15px;letter-spacing:2px;z-index:4}
+  .date-cn small{display:block;margin-top:9px;font:8px/1 Arial,sans-serif;letter-spacing:1.5px;opacity:.58}
+  .free{right:54px;top:1021px;width:116px;height:116px;border-radius:50%;background:#df5536;color:#10383a;z-index:5;text-align:center;padding-top:21px;transform:rotate(7deg)}
+  .free:after{content:"";position:absolute;inset:6px;border:1px dashed rgba(16,56,58,.65);border-radius:50%}
+  .free span{position:relative;display:block;font-size:12px;font-weight:700;letter-spacing:4px;z-index:1}
+  .free strong{position:relative;display:block;margin-top:3px;font-size:35px;line-height:1.1;letter-spacing:3px;z-index:1}
+  .free-note{right:42px;top:1150px;width:140px;text-align:center;color:#f0eadc;font:8px/1.5 Arial,sans-serif;letter-spacing:1.2px;z-index:4;opacity:.72}
+  .archive-caption{left:57px;top:933px;color:#e9e2d2;z-index:3;font:9px/1.6 Arial,sans-serif;letter-spacing:2px}
+  .archive-caption b{display:block;color:#f06a46;font-size:10px;font-weight:400;letter-spacing:3px}
+</style>
+</head>
+<body>
+<main aria-label="《消失的港口声》声音档案展主视觉：从汽笛到最后一班渡轮，5月8日至6月16日，南岸声音馆2号厅，入场免费。">
+  <div class="paper" data-role="background"></div>
+  <header class="brand" data-role="brand" data-group="archive">
+    <div class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div><div class="brand-cn">南岸声音档案</div><div class="brand-en">SOUTH BANK SOUND ARCHIVE</div></div>
+  </header>
+  <div class="topmeta" data-role="meta" data-group="archive">
+    <div class="eyebrow">声音档案展</div>
+    <div class="en">SOUND ARCHIVE EXHIBITION</div>
+    <div class="num">EXHIBITION 02</div>
+  </div>
+  <div class="title" data-role="title" data-group="identity">
+    <h1 aria-label="消失的港口声"><span class="line-one">《消失的</span><span class="line-two">港口<span class="accent">声</span>》</span></h1>
+  </div>
+  <div class="edition" data-role="decor" aria-hidden="true"><b>02</b><span>ARCHIVE</span></div>
+  <div class="subtitle" data-role="subtitle" data-group="identity"><span class="dash" aria-hidden="true"></span><p>从汽笛到最后一班渡轮</p></div>
+  <svg class="visual" data-role="visual" data-group="harbor" viewBox="0 0 900 548" xmlns="http://www.w3.org/2000/svg" aria-label="声呐圆环、波形、港口吊机与末班渡轮构成的抽象港口图景">
+    <defs>
+      <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+        <path d="M42 0H0V42" fill="none" stroke="#10383a" stroke-width=".7" opacity=".11"/>
+      </pattern>
+      <pattern id="microdots" width="7" height="7" patternUnits="userSpaceOnUse">
+        <circle cx="1" cy="1" r=".75" fill="#e9e2d2" opacity=".22"/>
+      </pattern>
+      <clipPath id="seaClip"><path d="M0 391C77 376 119 402 192 389C263 376 313 369 381 388C450 407 497 374 567 382C650 392 693 407 761 390C819 376 857 381 900 391V548H0Z"/></clipPath>
+    </defs>
+
+    <rect x="25" y="0" width="850" height="390" fill="url(#grid)"/>
+    <path d="M54 45H846" stroke="#10383a" stroke-width="1" opacity=".42"/>
+    <path d="M54 39V51M102 41V49M150 41V49M198 41V49M246 41V49M294 41V49M342 41V49M390 41V49M438 39V51M486 41V49M534 41V49M582 41V49M630 41V49M678 41V49M726 41V49M774 41V49M846 39V51" stroke="#10383a" stroke-width="1" opacity=".52"/>
+    <g fill="#10383a" font-family="Arial,sans-serif" font-size="8" letter-spacing="2" opacity=".7">
+      <text x="55" y="30">FREQUENCY / MEMORY / TIDE</text>
+      <text x="845" y="30" text-anchor="end">ARCHIVE TRACK 02—A</text>
+    </g>
+
+    <!-- Sonar / the last audible signal -->
+    <g transform="translate(603 185)" fill="none" stroke="#10383a">
+      <circle r="68" fill="#df5536" stroke="none"/>
+      <circle r="112" stroke-width="1.2" opacity=".72"/>
+      <circle r="164" stroke-width="1" opacity=".55"/>
+      <circle r="220" stroke-width="1" opacity=".38"/>
+      <circle r="278" stroke-width="1" opacity=".23"/>
+      <circle r="244" stroke-width="1" stroke-dasharray="2 9" opacity=".48"/>
+      <path d="M-294 0H294M0-176V290" stroke-width=".8" opacity=".35"/>
+      <path d="M-47-47L47 47M47-47L-47 47" stroke="#e9e2d2" stroke-width=".8" opacity=".45"/>
+      <circle r="6" fill="#e9e2d2" stroke="none"/>
+      <circle r="15" stroke="#e9e2d2" stroke-width="1" opacity=".7"/>
+    </g>
+
+    <!-- A single continuous waveform -->
+    <path d="M52 186L70 186L77 180L83 194L90 174L97 203L104 183L113 186L129 186L136 177L142 197L149 164L156 211L163 181L170 190L179 186L197 186L204 180L211 193L218 171L225 204L232 183L240 187L258 186L265 176L272 198L279 153L286 218L293 181L301 191L312 186L331 186L338 177L345 195L352 145L359 225L366 177L373 199L381 186L399 186L406 176L413 196L420 132L427 236L434 172L441 203L449 185L467 186L474 172L481 204L488 119L495 248L502 174L509 211L516 183L534 186L541 160L548 214L555 102L562 263L569 159L576 214L584 185L602 186L609 172L616 202L623 145L630 229L637 173L644 196L652 185L670 186L677 179L684 194L691 164L698 208L705 181L712 189L721 186L739 186L746 181L753 191L760 175L767 198L774 184L782 187L800 186L807 182L814 190L821 184L828 188L848 186" fill="none" stroke="#10383a" stroke-width="2.2" stroke-linejoin="round" opacity=".88"/>
+
+    <!-- Harbor crane -->
+    <g fill="none" stroke="#10383a" stroke-width="4" stroke-linejoin="miter">
+      <path d="M109 356V105H278M109 105L243 177M238 105V180M109 145H190M109 194H156"/>
+      <path d="M129 356L109 305L89 356M91 334H127" stroke-width="3"/>
+      <path d="M243 177V224" stroke-width="2"/>
+      <path d="M235 225H251L247 237H240Z" fill="#10383a" stroke="none"/>
+      <rect x="96" y="276" width="27" height="27" fill="#10383a" stroke="none"/>
+    </g>
+    <rect x="249" y="99" width="29" height="12" fill="#df5536"/>
+    <g font-family="Arial,sans-serif" font-size="8" letter-spacing="1.6" fill="#10383a">
+      <text x="82" y="86">01 / HORN</text>
+      <text x="82" y="374">PIER 04</text>
+    </g>
+
+    <!-- Last ferry -->
+    <g transform="translate(449 274)">
+      <path d="M0 80H355L324 112H47L15 98Z" fill="#10383a"/>
+      <path d="M45 48H285V80H45Z" fill="#10383a"/>
+      <path d="M83 19H239L267 48H83Z" fill="#10383a"/>
+      <path d="M70 15H250" stroke="#10383a" stroke-width="4"/>
+      <path d="M235 15V-31M235-27H263M252-27V-8" fill="none" stroke="#10383a" stroke-width="3"/>
+      <path d="M172 16V-7H199V16" fill="#df5536"/>
+      <path d="M167-8H204" stroke="#10383a" stroke-width="4"/>
+      <path d="M49 40H301M63 40V47M92 40V47M121 40V47M150 40V47M179 40V47M208 40V47M237 40V47M266 40V47" fill="none" stroke="#10383a" stroke-width="2"/>
+      <g fill="#e9e2d2">
+        <rect x="99" y="27" width="24" height="12"/><rect x="132" y="27" width="24" height="12"/><rect x="165" y="27" width="24" height="12"/><rect x="198" y="27" width="24" height="12"/><rect x="230" y="29" width="19" height="10"/>
+        <rect x="60" y="57" width="26" height="12"/><rect x="97" y="57" width="26" height="12"/><rect x="134" y="57" width="26" height="12"/><rect x="171" y="57" width="26" height="12"/><rect x="208" y="57" width="26" height="12"/><rect x="245" y="57" width="26" height="12"/>
+      </g>
+      <circle cx="320" cy="91" r="4" fill="#df5536"/>
+      <path d="M24 119H334" stroke="#10383a" stroke-width="2" opacity=".45"/>
+      <text x="278" y="101" fill="#e9e2d2" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">LAST 23:40</text>
+    </g>
+
+    <!-- Tide and reflection -->
+    <path d="M0 391C77 376 119 402 192 389C263 376 313 369 381 388C450 407 497 374 567 382C650 392 693 407 761 390C819 376 857 381 900 391V548H0Z" fill="#10383a"/>
+    <g clip-path="url(#seaClip)">
+      <rect x="0" y="390" width="900" height="158" fill="url(#microdots)" opacity=".45"/>
+      <g fill="#df5536" opacity=".95">
+        <path d="M563 389H650L634 396H577Z"/>
+        <path d="M545 405H666L646 412H568Z"/>
+        <path d="M575 422H643L629 429H586Z"/>
+        <path d="M554 440H657L633 447H578Z"/>
+        <path d="M584 460H635L624 467H593Z"/>
+        <path d="M570 482H647L625 488H591Z"/>
+      </g>
+      <g fill="none" stroke="#e9e2d2" stroke-width="1.2" opacity=".48">
+        <path d="M-20 411C60 392 103 424 183 409S319 397 397 414S528 399 608 411S761 424 920 401"/>
+        <path d="M-30 446C45 429 107 457 180 444S317 432 391 449S535 433 612 446S778 458 930 437"/>
+        <path d="M-20 492C60 475 118 505 196 490S327 480 403 495S534 481 611 493S772 504 920 484"/>
+        <path d="M-20 526C49 514 107 536 178 526S317 515 390 529S537 519 610 528S776 537 920 520" opacity=".55"/>
+      </g>
+      <g stroke="#08292c" stroke-width="13" opacity=".75">
+        <path d="M94 382V548M151 389V548M815 384V548"/>
+      </g>
+      <g stroke="#e9e2d2" stroke-width="2" opacity=".3">
+        <path d="M88 409H100M88 438H100M145 429H157M809 420H821M809 467H821"/>
+      </g>
+    </g>
+    <path d="M0 391C77 376 119 402 192 389C263 376 313 369 381 388C450 407 497 374 567 382C650 392 693 407 761 390C819 376 857 381 900 391" fill="none" stroke="#e9e2d2" stroke-width="2" opacity=".8"/>
+    <g fill="#10383a" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.8">
+      <text x="724" y="352">02 / LAST FERRY</text>
+      <text x="724" y="366" opacity=".65">SIGNAL FADING</text>
+    </g>
+  </svg>
+  <div class="side-note" data-role="label" data-group="harbor">倾听一座港口如何慢慢安静下来 · LISTENING TO WHAT REMAINS</div>
+  <div class="archive-caption" data-role="meta" data-group="harbor"><b>FIELD RECORDING / SIDE A</b>HARBOR AMBIENCE&nbsp;&nbsp; 00:47:12<br>VOICES · HORNS · ENGINE · TIDE</div>
+  <div class="footer-bg" data-role="decor" data-group="visit"></div>
+  <div class="date-label" data-role="label" data-group="visit"><b>展期</b>&nbsp;&nbsp; / &nbsp;&nbsp;EXHIBITION DATES</div>
+  <div class="date" data-role="metric" data-group="visit" aria-label="5月8日至6月16日">05.08<span class="date-sep">—</span>06.16</div>
+  <div class="venue" data-role="body" data-group="visit">
+    <div class="cn">南岸声音馆&nbsp; · &nbsp;2号厅</div>
+    <div class="en">SOUTH BANK SOUND HALL / HALL 2</div>
+  </div>
+  <div class="date-cn" data-role="meta" data-group="visit">5月8日至6月16日<small>MAY 08 — JUNE 16</small></div>
+  <div class="free" data-role="metric" data-group="visit" aria-label="入场免费"><span>入场</span><strong>免费</strong></div>
+  <div class="free-note" data-role="label" data-group="visit">FREE ADMISSION<br>OPEN TO ALL</div>
+  <div class="frame" data-role="decor" aria-hidden="true"></div>
+</main>
+</body>
+</html>

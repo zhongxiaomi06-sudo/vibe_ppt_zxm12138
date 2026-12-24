@@ -1,0 +1,101 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "9c0291b3685dbc6e9c5473d7c896c9ab853c71fc7e8ddf3e19581c0f0861ef0a"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "fe717c2136eadd4b5b41a69fd6de488e233ed092ee024394a59de87a8bfdd672"
+  },
+  "action": "essential",
+  "actual_changes": {
+    "n0": {
+      "runColors": {
+        "0": "#716B69"
+      }
+    },
+    "n23": {
+      "runColors": {
+        "0": "#716B69"
+      }
+    },
+    "n25": {
+      "runColors": {
+        "0": "#716B69"
+      }
+    },
+    "n27": {
+      "runColors": {
+        "0": "#716B69"
+      }
+    },
+    "n28": {
+      "runColors": {
+        "0": "#716B69"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "edge",
+      "cause": "测量偏离建议范围，正文和品牌远离画面截断区",
+      "method": "把文字移入安全区",
+      "principle": "正文和品牌远离画面截断区",
+      "limits": "允许装饰和图像出血",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "proximity",
+      "cause": "测量偏离建议范围，组内说明应靠近所属内容",
+      "method": "比较其他分区的实际渲染",
+      "principle": "组内说明应靠近所属内容",
+      "limits": "无显式分组不推测远近关系",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

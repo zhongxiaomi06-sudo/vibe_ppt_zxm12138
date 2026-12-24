@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1000, initial-scale=1.0">
+<title>潮生｜海岸手作市集｜概念稿</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#d8d3c9}
+  main{
+    position:relative;width:1000px;height:1500px;overflow:hidden;
+    background-color:#f3ecdf;
+    background-image:radial-gradient(rgba(19,58,65,.09) .65px,transparent .8px);
+    background-size:7px 7px;
+    color:#153f47;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  }
+  .frame{position:absolute;left:26px;top:26px;width:948px;height:1448px;border:1px solid rgba(21,63,71,.25);z-index:20;pointer-events:none}
+  .brand{position:absolute;left:48px;top:47px;height:40px;display:flex;align-items:center;gap:13px;z-index:5}
+  .brand-mark{width:39px;height:39px;border:2px solid #153f47;border-radius:50%;position:relative;overflow:hidden}
+  .brand-mark:before,.brand-mark:after{content:"";position:absolute;left:-4px;width:48px;height:18px;border:2px solid #153f47;border-radius:50%}
+  .brand-mark:before{top:11px}.brand-mark:after{top:20px}
+  .brand-name{font-size:13px;font-weight:800;letter-spacing:2.7px;line-height:1.35}
+  .brand-name small{display:block;font-size:10px;font-weight:600;letter-spacing:3.2px;opacity:.7;margin-top:2px}
+  .concept{position:absolute;right:48px;top:49px;z-index:5;height:38px;padding:0 17px;border:1.5px solid #153f47;border-radius:22px;display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700;letter-spacing:3px}
+  .concept:before{content:"";width:7px;height:7px;background:#ed6a4d;border-radius:50%}
+  .title{position:absolute;left:41px;top:102px;margin:0;z-index:4;font-size:222px;line-height:1;font-weight:900;letter-spacing:-16px;color:#153f47}
+  .title span{display:inline-block;position:relative}
+  .title span:last-child:after{content:"";position:absolute;right:-25px;bottom:25px;width:19px;height:19px;background:#ed6a4d;border-radius:50%}
+  .intro{position:absolute;left:552px;top:142px;width:390px;z-index:4;border-left:2px solid #e46f51;padding-left:27px}
+  .intro .cn{font-size:28px;line-height:1.55;font-weight:700;letter-spacing:5px}
+  .intro .en{margin-top:17px;font-size:11px;line-height:1.7;font-weight:700;letter-spacing:3.1px;color:#39777a}
+  .intro .stamp{display:inline-block;margin-top:17px;padding:5px 9px;background:#153f47;color:#f3ecdf;font-size:11px;letter-spacing:2px}
+  .subtitle{position:absolute;left:48px;top:361px;margin:0;z-index:5;display:flex;align-items:center;gap:18px;font-size:47px;line-height:1.2;font-weight:800;letter-spacing:5px}
+  .subtitle:before{content:"";width:15px;height:47px;background:#ed6a4d}
+  .english{position:absolute;left:81px;top:427px;z-index:5;font-size:13px;font-weight:800;letter-spacing:4.3px;color:#39777a}
+  .micro{position:absolute;right:49px;top:407px;z-index:5;text-align:right;font-size:10px;line-height:1.7;font-weight:700;letter-spacing:2.2px;color:#153f47}
+  .visual{position:absolute;inset:0;width:1000px;height:1500px;z-index:2}
+  .headline{position:absolute;left:49px;top:1172px;margin:0;z-index:5;font-size:38px;line-height:1.25;font-weight:900;letter-spacing:3px}
+  .headline em{font-style:normal;color:#e56c4e}
+  .bodycopy{position:absolute;left:51px;top:1233px;z-index:5;font-size:19px;line-height:1.7;letter-spacing:2px;color:#38666a}
+  .craft{position:absolute;top:1300px;width:282px;height:102px;z-index:5;border-top:3px solid #153f47;padding-top:12px}
+  .craft.c1{left:49px}.craft.c2{left:359px}.craft.c3{left:669px}
+  .craft .num{float:left;margin-right:14px;font-size:12px;line-height:31px;font-weight:800;color:#e56c4e;letter-spacing:1px}
+  .craft .name{font-size:28px;line-height:31px;font-weight:800;letter-spacing:5px}
+  .craft .en{margin-top:10px;font-size:10px;font-weight:800;letter-spacing:2.5px;color:#4f7778}
+  .craft .desc{margin-top:5px;font-size:12px;letter-spacing:1.4px;color:#4f7778}
+  .footer{position:absolute;left:49px;right:49px;bottom:41px;z-index:5;border-top:1px solid rgba(21,63,71,.4);padding-top:14px;display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;letter-spacing:2.2px}
+  .footer .motto{font-size:13px;letter-spacing:3px}
+  .sidecode{position:absolute;right:32px;top:595px;z-index:5;writing-mode:vertical-rl;font-size:9px;font-weight:800;letter-spacing:3px;color:#f3ecdf;opacity:.85}
+</style>
+</head>
+<body>
+<main aria-label="潮生海岸手作市集概念海报">
+  <div class="frame" data-role="decor"></div>
+
+  <div class="brand" data-role="brand">
+    <div class="brand-mark" aria-hidden="true"></div>
+    <div class="brand-name">COAST · HAND · TIDE<small>地域文化主视觉提案</small></div>
+  </div>
+
+  <div class="concept" data-role="meta">概念稿</div>
+
+  <h1 class="title" data-role="title"><span>潮</span><span>生</span></h1>
+
+  <div class="intro" data-role="body">
+    <div class="cn">海风有形<br>手作有温</div>
+    <div class="en">INSPIRED BY THE COAST<br>MADE BY HUMAN HANDS</div>
+    <div class="stamp">向海而创 · 为美而集</div>
+  </div>
+
+  <h2 class="subtitle" data-role="subtitle">海岸手作市集</h2>
+  <div class="english" data-role="label">COASTAL HANDCRAFT MARKET</div>
+  <div class="micro" data-role="meta">A CELEBRATION OF<br>COASTAL CREATIVITY</div>
+
+  <svg class="visual" data-role="visual" viewBox="0 0 1000 1500" xmlns="http://www.w3.org/2000/svg" aria-label="海浪、陶器、织物和木作组成的海岸手作插画">
+    <defs>
+      <pattern id="weave" width="12" height="12" patternUnits="userSpaceOnUse">
+        <path d="M0 2H12M0 8H12" stroke="#153f47" stroke-width=".8" opacity=".18"/>
+        <path d="M3 0V12M9 0V12" stroke="#153f47" stroke-width=".8" opacity=".13"/>
+      </pattern>
+      <pattern id="claydots" width="19" height="19" patternUnits="userSpaceOnUse">
+        <circle cx="4" cy="5" r="1.2" fill="#153f47" opacity=".25"/>
+        <circle cx="14" cy="13" r=".8" fill="#f3ecdf" opacity=".7"/>
+      </pattern>
+      <pattern id="seadots" width="16" height="16" patternUnits="userSpaceOnUse">
+        <circle cx="4" cy="4" r="1.2" fill="#f3ecdf" opacity=".28"/>
+      </pattern>
+      <clipPath id="potClip">
+        <path d="M94 51C94 91 49 104 37 154C19 226 31 315 83 344C120 365 188 357 216 322C250 279 236 181 213 134C196 100 158 91 158 51Z"/>
+      </clipPath>
+      <clipPath id="clothClip">
+        <path d="M13 18L224 0L247 281L208 301L166 286L126 311L82 290L38 306Z"/>
+      </clipPath>
+    </defs>
+
+    <!-- distant cartographic tide lines -->
+    <g fill="none" stroke="#3b8d8c" stroke-width="2" opacity=".28">
+      <path d="M-40 574C90 497 187 538 289 503C405 462 450 476 530 519C627 571 728 493 828 507C907 518 963 493 1040 437"/>
+      <path d="M-37 600C88 530 191 564 296 532C408 498 455 504 532 546C631 598 733 521 832 535C918 548 972 514 1040 469"/>
+      <path d="M-25 629C95 562 194 594 305 562C406 533 466 536 540 575C638 625 742 553 845 564C925 574 985 547 1048 501"/>
+      <path d="M39 663C130 617 224 626 315 598"/>
+    </g>
+
+    <!-- sun and coastal marks -->
+    <circle cx="780" cy="602" r="119" fill="#ed6a4d"/>
+    <path d="M692 594H868M700 620H860M716 646H844" stroke="#f3ecdf" stroke-width="3" opacity=".55"/>
+    <circle cx="780" cy="602" r="133" fill="none" stroke="#153f47" stroke-width="1.5" stroke-dasharray="3 9" opacity=".45"/>
+    <g fill="none" stroke="#153f47" stroke-width="4" stroke-linecap="round">
+      <path d="M86 555q18-20 36 0q18-20 36 0"/>
+      <path d="M887 543q13-14 26 0q13-14 26 0"/>
+    </g>
+    <g transform="translate(75 650) rotate(-12)" fill="none" stroke="#153f47" stroke-width="2">
+      <path d="M0 23C10 2 34-5 50 8C62 18 58 39 40 49C20 59 1 45 0 23Z"/>
+      <path d="M9 34C17 14 37 11 49 24M15 44C23 26 38 23 48 32M5 20L48 40"/>
+    </g>
+
+    <!-- broad tidal field -->
+    <path d="M0 790C104 695 219 696 333 763C450 832 552 674 697 693C833 711 898 705 1000 610V1161H0Z" fill="#62b8ae"/>
+    <path d="M0 790C104 695 219 696 333 763C450 832 552 674 697 693C833 711 898 705 1000 610" fill="none" stroke="#153f47" stroke-width="5"/>
+    <path d="M0 826C110 735 212 735 324 796C455 868 558 714 700 729C825 742 917 730 1000 652" fill="none" stroke="#f3ecdf" stroke-width="5" opacity=".9"/>
+    <path d="M0 902C125 814 224 848 328 887C445 930 566 800 691 813C816 826 901 797 1000 728V1162H0Z" fill="#2c8586" opacity=".52"/>
+    <path d="M0 994C124 902 246 965 352 976C478 989 560 897 696 914C817 929 909 882 1000 825V1162H0Z" fill="#153f47"/>
+    <path d="M0 1035C111 957 229 1008 347 1017C473 1026 572 942 696 953C814 964 918 923 1000 872" fill="none" stroke="#f3ecdf" stroke-width="6"/>
+    <path d="M0 1081C126 1010 239 1052 354 1060C477 1069 576 995 697 1003C823 1012 918 971 1000 931" fill="none" stroke="#62b8ae" stroke-width="3"/>
+    <path d="M0 994C124 902 246 965 352 976C478 989 560 897 696 914C817 929 909 882 1000 825V1162H0Z" fill="url(#seadots)"/>
+
+    <!-- woven textile, draped and fringed -->
+    <g transform="translate(389 682) rotate(5 125 160)">
+      <path d="M-5 12L232-7" stroke="#153f47" stroke-width="12" stroke-linecap="round"/>
+      <path d="M13 18L224 0L247 281L208 301L166 286L126 311L82 290L38 306Z" fill="#f3ecdf" stroke="#153f47" stroke-width="5" stroke-linejoin="round"/>
+      <g clip-path="url(#clothClip)">
+        <rect x="0" y="0" width="260" height="320" fill="url(#weave)"/>
+        <path d="M25-5L52 319M82-5L105 319M194-5L220 319" stroke="#e56c4e" stroke-width="24"/>
+        <path d="M127-5L151 319" stroke="#2c8586" stroke-width="48"/>
+        <path d="M127-5L151 319" stroke="#f3ecdf" stroke-width="4" stroke-dasharray="6 8"/>
+        <path d="M-10 71L257 50M-5 221L264 197" stroke="#153f47" stroke-width="7"/>
+        <path d="M-10 88L257 67M-5 238L264 214" stroke="#153f47" stroke-width="2"/>
+        <g fill="#153f47">
+          <path d="M122 104l15-17l15 17l-15 17Z"/><path d="M127 147l15-17l15 17l-15 17Z"/>
+          <path d="M132 190l15-17l15 17l-15 17Z"/>
+        </g>
+      </g>
+      <g stroke="#153f47" stroke-width="3" stroke-linecap="round">
+        <path d="M40 302l-2 31M52 300l3 34M65 296l-1 29M82 290l4 37M96 295l-2 29M111 302l3 32M126 309l-1 31M141 302l4 31M158 289l-1 35M174 290l4 29M190 296l-1 34M207 300l3 29M222 293l-1 31M236 286l4 29"/>
+      </g>
+    </g>
+
+    <!-- ceramic vessel -->
+    <g transform="translate(123 641) rotate(-4 130 180)">
+      <path d="M69 142C20 119 3 158 17 203C25 231 43 245 59 246M183 133C234 105 261 145 246 190C237 218 224 232 215 235" fill="none" stroke="#153f47" stroke-width="18" stroke-linecap="round"/>
+      <path d="M69 142C24 126 15 158 27 193C34 213 44 222 54 225M184 135C224 119 244 146 232 179C226 198 219 207 214 211" fill="none" stroke="#d9986d" stroke-width="9" stroke-linecap="round"/>
+      <path d="M94 51C94 91 49 104 37 154C19 226 31 315 83 344C120 365 188 357 216 322C250 279 236 181 213 134C196 100 158 91 158 51Z" fill="#d9986d" stroke="#153f47" stroke-width="6" stroke-linejoin="round"/>
+      <g clip-path="url(#potClip)">
+        <rect x="20" y="45" width="220" height="320" fill="url(#claydots)"/>
+        <path d="M23 199C68 167 105 221 145 192C179 167 209 180 239 201V243C198 218 172 219 141 241C98 271 59 220 25 249Z" fill="#f3ecdf"/>
+        <path d="M22 207C68 175 105 229 145 200C179 175 209 188 239 209M24 231C66 201 103 251 143 225C180 201 207 208 238 229" fill="none" stroke="#153f47" stroke-width="4"/>
+        <path d="M49 288Q128 333 215 282" fill="none" stroke="#e56c4e" stroke-width="17"/>
+        <path d="M45 303Q128 348 219 297" fill="none" stroke="#153f47" stroke-width="3"/>
+        <g fill="#153f47">
+          <circle cx="68" cy="139" r="5"/><circle cx="97" cy="126" r="5"/><circle cx="128" cy="122" r="5"/><circle cx="159" cy="126" r="5"/><circle cx="188" cy="140" r="5"/>
+        </g>
+      </g>
+      <path d="M93 51V20H159V51" fill="#d9986d" stroke="#153f47" stroke-width="6"/>
+      <ellipse cx="126" cy="20" rx="34" ry="11" fill="#f3ecdf" stroke="#153f47" stroke-width="6"/>
+      <ellipse cx="126" cy="20" rx="21" ry="5" fill="#153f47"/>
+      <path d="M80 345Q129 361 180 346" fill="none" stroke="#153f47" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <!-- hand-carved wooden stool -->
+    <g transform="translate(691 767) rotate(3 120 170)">
+      <path d="M41 112L78 116L55 331L22 331Z" fill="#bd8b54" stroke="#153f47" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M172 112L208 105L239 320L205 326Z" fill="#bd8b54" stroke="#153f47" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M104 119L139 119L145 297L112 298Z" fill="#d3a56d" stroke="#153f47" stroke-width="6"/>
+      <path d="M49 240L218 229" stroke="#153f47" stroke-width="13"/>
+      <path d="M49 240L218 229" stroke="#d3a56d" stroke-width="5"/>
+      <path d="M4 65C7 25 60 4 126 7C195 9 245 35 244 73L238 105C233 139 180 153 113 146C47 140 1 118 0 88Z" fill="#d3a56d" stroke="#153f47" stroke-width="6"/>
+      <path d="M4 66C12 101 59 118 121 121C183 124 228 110 244 74" fill="none" stroke="#153f47" stroke-width="4"/>
+      <g fill="none" stroke="#8b653e" stroke-width="3" stroke-linecap="round" opacity=".85">
+        <path d="M30 60C64 24 161 19 211 54C234 70 200 94 141 95C82 97 38 83 30 60Z"/>
+        <path d="M55 58C87 35 158 33 190 54C212 68 176 79 137 80C95 81 63 73 55 58Z"/>
+        <path d="M90 57C110 45 151 46 166 57C175 65 151 69 131 68C109 68 95 64 90 57Z"/>
+        <path d="M39 157L34 208M188 159L202 213M121 154L125 209"/>
+      </g>
+      <circle cx="126" cy="57" r="5" fill="#153f47"/>
+    </g>
+
+    <!-- foreground foam, shells and craft annotations -->
+    <g fill="#f3ecdf">
+      <circle cx="88" cy="1085" r="5"/><circle cx="111" cy="1073" r="3"/><circle cx="140" cy="1084" r="4"/>
+      <circle cx="594" cy="1088" r="5"/><circle cx="618" cy="1078" r="3"/><circle cx="640" cy="1085" r="4"/>
+    </g>
+    <g transform="translate(879 1044)" fill="none" stroke="#f3ecdf" stroke-width="3" stroke-linecap="round">
+      <path d="M0 38C2 12 24-2 48 3C69 8 78 31 67 52C56 73 23 75 8 56Z"/>
+      <path d="M12 52L27 18M26 62L38 12M42 63L49 16M56 56L58 27"/>
+    </g>
+    <g font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#f3ecdf">
+      <text x="55" y="1130">EARTH / FIBER / WOOD</text>
+      <text x="766" y="1130">MADE BY THE TIDE</text>
+    </g>
+    <g stroke="#f3ecdf" stroke-width="1.5" opacity=".8">
+      <path d="M55 1105H200M800 1105H945"/>
+    </g>
+  </svg>
+
+  <div class="sidecode" data-role="label">TIDAL NOTES · HANDCRAFT ARCHIVE · 01</div>
+
+  <h3 class="headline" data-role="body">把海的灵感，<em>带进日常。</em></h3>
+  <div class="bodycopy" data-role="body">陶土留下手纹，织物收纳海风，木作延续岸线。</div>
+
+  <div class="craft c1" data-role="label" data-group="crafts">
+    <span class="num">01</span><span class="name">陶器</span>
+    <div class="en">EARTH &amp; FIRE</div>
+    <div class="desc">捏塑海岸的质朴轮廓</div>
+  </div>
+  <div class="craft c2" data-role="label" data-group="crafts">
+    <span class="num">02</span><span class="name">织物</span>
+    <div class="en">FIBER &amp; TIDE</div>
+    <div class="desc">交织潮汐的柔软节律</div>
+  </div>
+  <div class="craft c3" data-role="label" data-group="crafts">
+    <span class="num">03</span><span class="name">木作</span>
+    <div class="en">WOOD &amp; SHORE</div>
+    <div class="desc">雕琢岸线的自然纹理</div>
+  </div>
+
+  <div class="footer" data-role="source">
+    <span class="motto">潮汐有形 · 手作有温</span>
+    <span>CHAO SHENG / CONCEPT POSTER</span>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "90fc0455573fe9f2a811a8a5d3b2a453f242548cd28132cbaa3daf2f6fbe849a"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "d94b985843322ff1c52d79f319005409e2f02ab5af9176082dc745c2552bec94"
+  },
+  "action": "paint-1",
+  "actual_changes": {
+    "n0": {
+      "runColors": {
+        "39": "#89695B",
+        "42": "#926A56",
+        "47": "#926A56",
+        "52": "#926A56",
+        "53": "#926A56",
+        "54": "#926A56",
+        "58": "#555F42",
+        "66": "#262523",
+        "67": "#262523",
+        "75": "#262523",
+        "76": "#262523",
+        "79": "#555F42",
+        "81": "#555F42",
+        "87": "#555F42",
+        "136": "#262420",
+        "137": "#262420",
+        "138": "#262420",
+        "139": "#262420"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

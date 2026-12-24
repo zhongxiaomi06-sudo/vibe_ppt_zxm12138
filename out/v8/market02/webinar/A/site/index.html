@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200, initial-scale=1.0">
+<title>Banking Leadership Online Webinar</title>
+<style>
+  :root{
+    --ink:#10233f;
+    --muted:#4d5d73;
+    --blue:#0067c0;
+    --bright:#0078d4;
+    --line:#d8e1ec;
+    --paper:#f6f8fb;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;width:100%;height:100%;background:#e9eef4}
+  body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+  main{
+    position:relative;
+    width:1200px;
+    height:628px;
+    overflow:hidden;
+    background:var(--paper);
+    color:var(--ink);
+    isolation:isolate;
+  }
+  .background{position:absolute;inset:0;z-index:-3;background:linear-gradient(115deg,#fbfcfe 0%,#f6f8fb 61%,#edf4fb 100%)}
+  .decor-grid{
+    position:absolute;left:0;bottom:0;width:690px;height:150px;z-index:-2;opacity:.38;
+    background-image:linear-gradient(#dfe7f0 1px,transparent 1px),linear-gradient(90deg,#dfe7f0 1px,transparent 1px);
+    background-size:32px 32px;
+    -webkit-mask-image:linear-gradient(to top,#000,transparent);
+    mask-image:linear-gradient(to top,#000,transparent);
+  }
+  .decor-line{position:absolute;left:0;top:0;width:8px;height:628px;background:#0078d4;z-index:2}
+  .event-label{position:absolute;left:64px;top:47px;display:flex;align-items:center;gap:13px}
+  .event-mark{width:30px;height:30px;border-radius:7px;background:#e5f1fb;display:grid;place-items:center}
+  .event-label .kicker{font-size:12px;font-weight:700;letter-spacing:1.85px;color:#27425f;text-transform:uppercase;line-height:1.35}
+  .event-label .online{display:block;margin-top:3px;font-size:11px;font-weight:600;letter-spacing:1.4px;color:#0078d4}
+  .title{position:absolute;left:62px;top:116px;margin:0;font-size:57px;line-height:1.055;letter-spacing:-2.25px;font-weight:650}
+  .title .accent{color:#0067c0}
+  .subtitle{position:absolute;left:64px;top:315px;width:600px;margin:0;font-size:19px;line-height:1.46;color:var(--muted);font-weight:400;letter-spacing:-.1px}
+  .subtitle strong{font-weight:600;color:#263b54}
+  .topics{position:absolute;left:64px;top:433px;width:606px;border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+  .topic{position:relative;padding-left:28px;min-height:55px}
+  .topic svg{position:absolute;left:0;top:1px;width:20px;height:20px}
+  .topic .verb{display:block;font-size:11px;line-height:1.2;font-weight:700;letter-spacing:1.35px;color:#0078d4;text-transform:uppercase;margin-bottom:6px}
+  .topic .detail{display:block;font-size:14px;line-height:1.35;font-weight:600;color:#263b54}
+  .audience{position:absolute;left:64px;bottom:38px;display:flex;align-items:center;gap:11px;color:#53647a;font-size:13px;font-weight:500}
+  .audience .dot{width:5px;height:5px;border-radius:50%;background:#0078d4;flex:none}
+  .visual{
+    position:absolute;right:44px;top:42px;width:416px;height:544px;border-radius:28px;overflow:hidden;
+    background:linear-gradient(145deg,#0759b8 0%,#0078d4 54%,#228ddb 100%);
+    box-shadow:0 18px 44px rgba(16,68,120,.18);
+    color:#fff;
+  }
+  .visual:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;right:-150px;top:-150px;border:1px solid rgba(255,255,255,.18);box-shadow:0 0 0 54px rgba(255,255,255,.035),0 0 0 108px rgba(255,255,255,.025)}
+  .visual:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;left:-150px;bottom:48px;background:rgba(255,255,255,.045)}
+  .visual-head{position:absolute;left:30px;right:30px;top:28px;z-index:1}
+  .visual-kicker{font-size:10px;font-weight:700;letter-spacing:1.55px;color:#d9efff;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+  .visual-kicker:before{content:"";width:17px;height:2px;background:#8ed2ff;border-radius:2px}
+  .visual-title{margin:13px 0 0;font-size:29px;line-height:1.16;letter-spacing:-.8px;font-weight:600}
+  .member-card{
+    position:absolute;left:28px;right:28px;top:168px;height:238px;border-radius:18px;z-index:2;
+    background:rgba(255,255,255,.97);box-shadow:0 12px 28px rgba(0,42,88,.19);color:var(--ink);
+  }
+  .card-head{position:absolute;left:20px;right:20px;top:17px;display:flex;align-items:center;justify-content:space-between}
+  .card-name{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:650;letter-spacing:-.1px}
+  .card-badge{font-size:8px;font-weight:700;letter-spacing:1px;color:#0067c0;background:#e8f3fc;padding:5px 7px;border-radius:4px}
+  .network{position:absolute;left:12px;right:12px;top:52px;width:320px;height:169px}
+  .action-card{
+    position:absolute;left:28px;right:28px;bottom:27px;height:101px;border-radius:16px;z-index:2;
+    background:rgba(4,53,112,.45);border:1px solid rgba(255,255,255,.2);padding:18px 19px;
+    backdrop-filter:blur(4px);
+  }
+  .action-caption{font-size:10px;letter-spacing:1.15px;text-transform:uppercase;color:#cdeaff;font-weight:600}
+  .action-flow{margin-top:12px;display:flex;align-items:center;justify-content:space-between}
+  .action-flow span{font-size:12px;font-weight:700;letter-spacing:.6px;color:#fff}
+  .action-flow svg{flex:none;opacity:.75}
+  .visual-foot{position:absolute;left:30px;bottom:9px;z-index:2;font-size:8px;letter-spacing:.65px;color:rgba(255,255,255,.6);text-transform:uppercase}
+</style>
+</head>
+<body>
+<main role="img" aria-label="Online webinar for banking leaders: Deepen member engagement. Drive growth. Explore how Microsoft Dynamics 365 and connected data can help banks create relevant experiences, strengthen relationships and unlock growth opportunities.">
+  <div class="background" data-role="background"></div>
+  <div class="decor-grid" data-role="decor"></div>
+  <div class="decor-line" data-role="decor"></div>
+
+  <header class="event-label" data-role="label">
+    <div class="event-mark" aria-hidden="true">
+      <svg width="19" height="19" viewBox="0 0 19 19" fill="none">
+        <rect x="2" y="2" width="6" height="6" rx="1.3" fill="#0078D4"/>
+        <rect x="11" y="2" width="6" height="6" rx="1.3" fill="#59B7E8"/>
+        <rect x="2" y="11" width="6" height="6" rx="1.3" fill="#59B7E8"/>
+        <path d="M11 14.5H17M14.5 11V18" stroke="#0067C0" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <div class="kicker">Banking leadership briefing</div>
+      <span class="online">Online webinar</span>
+    </div>
+  </header>
+
+  <h1 class="title" data-role="title">Deepen member<br><span class="accent">engagement.</span><br>Drive growth.</h1>
+
+  <p class="subtitle" data-role="subtitle">Explore how <strong>Microsoft Dynamics 365</strong> and connected data can help banks create more relevant experiences, strengthen relationships and unlock new growth opportunities.</p>
+
+  <section class="topics" data-role="body" data-group="takeaways" aria-label="Discussion themes">
+    <div class="topic">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <circle cx="5" cy="5" r="2.3" stroke="#0078D4" stroke-width="1.5"/>
+        <circle cx="15" cy="5" r="2.3" stroke="#0078D4" stroke-width="1.5"/>
+        <circle cx="10" cy="15" r="2.3" stroke="#0078D4" stroke-width="1.5"/>
+        <path d="M6.8 6.4L8.7 13M13.2 6.4L11.3 13M7.3 5H12.7" stroke="#0078D4" stroke-width="1.3"/>
+      </svg>
+      <span class="verb">Unify</span>
+      <span class="detail">Member data<br>across the journey</span>
+    </div>
+    <div class="topic">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <circle cx="10" cy="7" r="3.2" stroke="#0078D4" stroke-width="1.5"/>
+        <path d="M4.5 17c.5-3.4 2.4-5 5.5-5s5 1.6 5.5 5" stroke="#0078D4" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M15.8 2.4L17 1.2M17.5 6H19" stroke="#0078D4" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="verb">Personalize</span>
+      <span class="detail">Relevant, timely<br>interactions</span>
+    </div>
+    <div class="topic">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M3 16.5V11M8 16.5V7.5M13 16.5V9.5M18 16.5V3.5" stroke="#0078D4" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M3 7.5L8 4l4.5 2L17 2" stroke="#0078D4" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="verb">Grow</span>
+      <span class="detail">Relationships<br>and long-term value</span>
+    </div>
+  </section>
+
+  <footer class="audience" data-role="meta">
+    <span class="dot"></span>
+    <span>For banking executives, digital leaders &amp; transformation teams</span>
+  </footer>
+
+  <section class="visual" data-role="visual" aria-label="Abstract connected member data framework">
+    <div class="visual-head">
+      <div class="visual-kicker">Connected member intelligence</div>
+      <h2 class="visual-title">Connect every<br>member moment.</h2>
+    </div>
+
+    <div class="member-card">
+      <div class="card-head">
+        <div class="card-name">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <circle cx="9" cy="6" r="2.7" stroke="#0067C0" stroke-width="1.4"/>
+            <path d="M3.8 15c.5-3.1 2.2-4.6 5.2-4.6s4.7 1.5 5.2 4.6" stroke="#0067C0" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          Member 360°
+        </div>
+        <span class="card-badge">CONNECTED</span>
+      </div>
+      <svg class="network" viewBox="0 0 320 169" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="ring" x1="128" y1="40" x2="195" y2="120" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#0078D4"/>
+            <stop offset="1" stop-color="#55B8E8"/>
+          </linearGradient>
+          <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+            <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#173F68" flood-opacity=".10"/>
+          </filter>
+        </defs>
+        <path d="M76 45C104 45 111 60 128 70M244 45C216 45 209 60 192 70M76 126C104 126 111 110 128 101M244 126C216 126 209 110 192 101" stroke="#B9D9EE" stroke-width="1.5" stroke-dasharray="3 4"/>
+        <circle cx="160" cy="85" r="42" fill="#EDF6FC"/>
+        <circle cx="160" cy="85" r="33" stroke="url(#ring)" stroke-width="2.2" stroke-dasharray="151 58" stroke-linecap="round" transform="rotate(-90 160 85)"/>
+        <circle cx="160" cy="78" r="8" fill="#0078D4"/>
+        <path d="M144 103c1.8-11 7-16 16-16s14.2 5 16 16" fill="#0078D4"/>
+        <g filter="url(#soft)">
+          <rect x="13" y="27" width="77" height="36" rx="8" fill="#fff" stroke="#DCE9F3"/>
+          <rect x="230" y="27" width="77" height="36" rx="8" fill="#fff" stroke="#DCE9F3"/>
+          <rect x="13" y="108" width="77" height="36" rx="8" fill="#fff" stroke="#DCE9F3"/>
+          <rect x="230" y="108" width="77" height="36" rx="8" fill="#fff" stroke="#DCE9F3"/>
+        </g>
+        <circle cx="29" cy="45" r="5" fill="#DDEFFC"/>
+        <path d="M27 45h4M29 43v4" stroke="#0078D4" stroke-width="1.1" stroke-linecap="round"/>
+        <text x="40" y="48.5" fill="#29425C" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Profile</text>
+        <circle cx="246" cy="45" r="5" fill="#DDEFFC"/>
+        <path d="M243.5 46.5l2-3 2 2 2-4" stroke="#0078D4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="257" y="48.5" fill="#29425C" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Signals</text>
+        <circle cx="29" cy="126" r="5" fill="#DDEFFC"/>
+        <path d="M26.5 124.5h5M26.5 127h3.5" stroke="#0078D4" stroke-width="1.1" stroke-linecap="round"/>
+        <text x="40" y="129" fill="#29425C" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">History</text>
+        <circle cx="246" cy="126" r="5" fill="#DDEFFC"/>
+        <path d="M243.5 126l1.7 1.7 3.5-3.7" stroke="#0078D4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="257" y="129" fill="#29425C" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Needs</text>
+        <circle cx="104" cy="54" r="2.5" fill="#0078D4"/>
+        <circle cx="216" cy="54" r="2.5" fill="#0078D4"/>
+        <circle cx="104" cy="117" r="2.5" fill="#55B8E8"/>
+        <circle cx="216" cy="117" r="2.5" fill="#55B8E8"/>
+      </svg>
+    </div>
+
+    <div class="action-card">
+      <div class="action-caption">A connected path to value</div>
+      <div class="action-flow">
+        <span>DATA</span>
+        <svg width="15" height="8" viewBox="0 0 15 8" fill="none"><path d="M0 4h13M10 1l3 3-3 3" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>INSIGHT</span>
+        <svg width="15" height="8" viewBox="0 0 15 8" fill="none"><path d="M0 4h13M10 1l3 3-3 3" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>ACTION</span>
+        <svg width="15" height="8" viewBox="0 0 15 8" fill="none"><path d="M0 4h13M10 1l3 3-3 3" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>GROWTH</span>
+      </div>
+    </div>
+    <div class="visual-foot">Illustrative connected-data framework</div>
+  </section>
+</main>
+</body>
+</html>

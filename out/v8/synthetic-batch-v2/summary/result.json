@@ -1,0 +1,68 @@
+{
+  "id": "summary",
+  "kind": "base",
+  "size": [
+    960,
+    720
+  ],
+  "deliverable": false,
+  "structures": 0,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "needs_review",
+  "reason": "unresolved",
+  "variants": [
+    {
+      "name": "authored",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": false,
+      "structure": "LRRRRRRRLL",
+      "hard": {
+        "collision": 10
+      },
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "summary/proof/index.png",
+  "failed_trials": [
+    {
+      "name": "stack-4-1",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "columns-4-2",
+      "hard": {
+        "missing": 3
+      }
+    },
+    {
+      "name": "columns-1-3",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "stack-4-4",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "stack-1-5",
+      "hard": {
+        "missing": 1
+      }
+    },
+    {
+      "name": "columns-4-6",
+      "hard": {
+        "missing": 1
+      }
+    }
+  ],
+  "seconds": 2.029
+}

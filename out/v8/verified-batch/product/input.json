@@ -1,0 +1,31 @@
+{
+  "width": 1280,
+  "height": 720,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "离线词典"
+    },
+    {
+      "id": "u1",
+      "role": "body",
+      "text": "收藏陌生的词，按遇见它们的时间回看。"
+    },
+    {
+      "id": "u2",
+      "role": "step",
+      "text": "输入词语"
+    },
+    {
+      "id": "u3",
+      "role": "step",
+      "text": "摘录例句"
+    },
+    {
+      "id": "u4",
+      "role": "step",
+      "text": "加入复习清单"
+    }
+  ]
+}

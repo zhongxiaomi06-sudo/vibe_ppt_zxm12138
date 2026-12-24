@@ -1,0 +1,121 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1600,
+  "height": 900,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "40587f0e0022e38bad6c8ef3a3610e6403545a93d3fbf46b0b793a649caa7f8f",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RLLLLLLDDD",
+      "sha256": "158e2b5b9d0d035b1e48521106982d1a03ac765631ba13f3dd8d122cf53c89d7",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 1
+      },
+      "score": 62.505,
+      "metrics": {
+        "balance": 84.55,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 0.0,
+        "fineprint": 0.91,
+        "alignment": 87.88,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 15.29,
+        "proximity": 80.82,
+        "center": [
+          0.3728,
+          0.4364
+        ],
+        "text_fill": 0.1018,
+        "detail": 0.2147,
+        "contrast_checked": 11,
+        "contrast_unknown": 0,
+        "min_contrast": 3.756
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n7"
+          ],
+          "amount": 22.7,
+          "target": 38.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n9"
+          ],
+          "amount": 2.9,
+          "target": 18.9
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n4"
+          ],
+          "amount": 0.7439,
+          "ratio": 3.756,
+          "target": 4.5,
+          "suggested_color": "#687073",
+          "owner": 9
+        },
+        {
+          "kind": "alignment",
+          "ids": [
+            "n9",
+            "n8"
+          ],
+          "amount": 22
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n4",
+            "n5"
+          ],
+          "amount": 577.1719
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n4",
+            "n7",
+            "n5",
+            "n6",
+            "n9"
+          ],
+          "amount": 0.9909,
+          "target": 17.1
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n7",
+            "n8"
+          ],
+          "amount": 0.8471,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ]
+}

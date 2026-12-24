@@ -1,0 +1,53 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "befc9cf002d2a261a66f82d528a5269b48adab639aae39d72c130bb9b6c77821"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "befc9cf002d2a261a66f82d528a5269b48adab639aae39d72c130bb9b6c77821"
+  },
+  "action": "authored",
+  "actual_changes": {},
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "overflow",
+      "cause": "文字占用超过内容框",
+      "method": "扩大文字框并保留显式换行，再检查重叠",
+      "principle": "先保内容再调整字级",
+      "limits": "字体替换会改变行数",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "needs_review",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

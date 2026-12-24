@@ -1,0 +1,13 @@
+{
+  "task": "market",
+  "arm": "D",
+  "input_dir": "engine/market/D",
+  "model": "gpt-6-astra",
+  "prompt_hash": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+  "seconds": 339.59,
+  "input": 154695,
+  "cached": 136544,
+  "output": 9084,
+  "status": "multiple",
+  "count": 3
+}

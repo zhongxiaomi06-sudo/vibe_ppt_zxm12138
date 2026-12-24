@@ -1,0 +1,744 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "verified",
+  "selected": "columns-2-2",
+  "reason": "layout",
+  "width": 720,
+  "height": 1280,
+  "alternatives": [
+    {
+      "name": "columns-2-2",
+      "html": "index.html",
+      "preview": "index.png"
+    },
+    {
+      "name": "stack-2-5",
+      "html": "alternative-1.html",
+      "preview": "alternative-1.png"
+    },
+    {
+      "name": "stack-2-1",
+      "html": "alternative-2.html",
+      "preview": "alternative-2.png"
+    }
+  ],
+  "source_sha256": "770381943fc8fd3b782aefb442efcc90b5581e092f79cb8b1362f1799b356e32",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRLRLL",
+      "sha256": "71fe2dd128311cb44d7c89c8446bd7edef7c7b2b59b9d0a1e5d4ad976281588a",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 6,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 45.884,
+      "metrics": {
+        "balance": 0.0,
+        "density": 23.32,
+        "edge": 0.0,
+        "small": 50.04,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 0.0,
+        "hierarchy": 15.29,
+        "proximity": 100.0,
+        "center": [
+          0.1489,
+          0.024
+        ],
+        "text_fill": 0.027,
+        "detail": 0.0131,
+        "contrast_checked": 4,
+        "contrast_unknown": 0,
+        "min_contrast": 21.0
+      },
+      "issues": [
+        {
+          "kind": "edge",
+          "ids": [
+            "n0"
+          ],
+          "amount": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n0"
+          ],
+          "amount": 6.96,
+          "target": 30.96
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n1"
+          ],
+          "amount": 25.2
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n2"
+          ],
+          "amount": 25.2
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n3"
+          ],
+          "amount": 25.2
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n0",
+            "n1"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n0",
+            "n1"
+          ],
+          "amount": 7.2
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n0",
+            "n2"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n0",
+            "n2"
+          ],
+          "amount": 7.2
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n0",
+            "n3"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n0",
+            "n3"
+          ],
+          "amount": 7.2
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n1",
+            "n2"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n1",
+            "n2"
+          ],
+          "amount": 7.2
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n1",
+            "n3"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n1",
+            "n3"
+          ],
+          "amount": 7.2
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n2",
+            "n3"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "crowding",
+          "ids": [
+            "n2",
+            "n3"
+          ],
+          "amount": 7.2
+        },
+        {
+          "kind": "balance",
+          "ids": [],
+          "amount": 0.5754
+        },
+        {
+          "kind": "density",
+          "ids": [],
+          "amount": 0.7668,
+          "text_fill": 0.027
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n0",
+            "n1"
+          ],
+          "amount": 0.8471,
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "name": "stack-2-1",
+      "reasons": [
+        "主张建立字号层级",
+        "出处保持可读",
+        "引导语紧跟主张",
+        "正文限制行长，保留呼吸",
+        "说明贴近被解释对象",
+        "跨组留白区分层次"
+      ],
+      "moves": {
+        "n0": {
+          "box": {
+            "x": 165.60794707498556,
+            "y": 241.98422872380846,
+            "w": 388.7841058500289,
+            "h": 296.98605058880247
+          },
+          "font": 113.35345442320704,
+          "align": "center"
+        },
+        "n1": {
+          "box": {
+            "x": 227.61462313640118,
+            "y": 556.7530981112484,
+            "w": 264.77075372719764,
+            "h": 163.35585718463005
+          },
+          "font": 55.943786707065094,
+          "align": "center"
+        },
+        "n2": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 778.7441956589537,
+            "w": 630.72,
+            "h": 143.95432125859224
+          },
+          "font": 46.13920553160007,
+          "align": "center"
+        },
+        "n3": {
+          "box": {
+            "x": 262.6377405753005,
+            "y": 981.3337572806211,
+            "w": 194.724518849399,
+            "h": 56.682013995570685
+          },
+          "font": 36.33462435613505,
+          "align": "center"
+        }
+      },
+      "structure": "DDDDDD",
+      "sha256": "f3295907627f5393948ce22c5c7ad4151fc67ae71882a4e8fc8c064044f52656",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 98.579,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "alignment": 89.85,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4902,
+          0.4795
+        ],
+        "text_fill": 0.1695,
+        "detail": 0.1607,
+        "contrast_checked": 4,
+        "contrast_unknown": 0,
+        "min_contrast": 21.0
+      },
+      "issues": []
+    },
+    {
+      "name": "columns-2-2",
+      "reasons": [
+        "主张建立字号层级",
+        "出处保持可读",
+        "引导语紧跟主张",
+        "正文限制行长，保留呼吸",
+        "说明贴近被解释对象",
+        "跨组留白区分层次"
+      ],
+      "moves": {
+        "n0": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 429.4334407590205,
+            "w": 295.20839584580307,
+            "h": 261.5858471215265
+          },
+          "font": 99.84192638226202,
+          "align": "left"
+        },
+        "n1": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 706.6824266388413,
+            "w": 233.21055574636964,
+            "h": 143.88413260213812
+          },
+          "font": 49.27538787744457,
+          "align": "left"
+        },
+        "n2": {
+          "box": {
+            "x": 391.4944209407192,
+            "y": 464.85732237320116,
+            "w": 283.86557905928083,
+            "h": 248.7137103587305
+          },
+          "font": 40.639495156655315,
+          "align": "left"
+        },
+        "n3": {
+          "box": {
+            "x": 391.4944209407192,
+            "y": 765.2170578268477,
+            "w": 171.51370617429336,
+            "h": 49.92561979995104
+          },
+          "font": 32.00360243586606,
+          "align": "left"
+        }
+      },
+      "structure": "DRRRRD",
+      "sha256": "ea32a613681401ae22d84b4fe7bbf6640afe3cc7a5e82abe1fc3d7984b64d89c",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 100.0,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4154,
+          0.4755
+        ],
+        "text_fill": 0.1303,
+        "detail": 0.1348,
+        "contrast_checked": 4,
+        "contrast_unknown": 0,
+        "min_contrast": 21.0
+      },
+      "issues": []
+    },
+    {
+      "name": "columns-3-3",
+      "reasons": [
+        "主张建立字号层级",
+        "出处保持可读",
+        "引导语紧跟主张",
+        "正文限制行长，保留呼吸",
+        "说明贴近被解释对象",
+        "跨组留白区分层次"
+      ],
+      "moves": {
+        "n0": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 242.5055442888918,
+            "w": 417.217371984148,
+            "h": 318.7057744341227
+          },
+          "font": 121.64342535653537,
+          "align": "left"
+        },
+        "n1": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 580.2946629595708,
+            "w": 471.87643176763055,
+            "h": 91.25345754284967
+          },
+          "font": 60.03516943608531,
+          "align": "left"
+        },
+        "n2": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 734.4715798770117,
+            "w": 401.1865941432549,
+            "h": 303.02287583409657
+          },
+          "font": 49.51354180295696,
+          "align": "left"
+        },
+        "n3": {
+          "box": {
+            "x": 579.4398911422218,
+            "y": 581.5121287452571,
+            "w": 95.92010885777836,
+            "h": 116.97574250948578
+          },
+          "font": 38.9919141698286,
+          "align": "left"
+        }
+      },
+      "structure": "DDRDRR",
+      "sha256": "45ddecbba795141bdc4a944c85e6d3372684f2ae015e54a161de18f7546902d9",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 97.328,
+      "metrics": {
+        "balance": 77.73,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.3446,
+          0.4635
+        ],
+        "text_fill": 0.1937,
+        "detail": 0.1875,
+        "contrast_checked": 4,
+        "contrast_unknown": 0,
+        "min_contrast": 21.0
+      },
+      "issues": []
+    },
+    {
+      "name": "stack-3-4",
+      "reasons": [
+        "主张建立字号层级",
+        "出处保持可读",
+        "引导语紧跟主张",
+        "正文限制行长，保留呼吸",
+        "说明贴近被解释对象",
+        "跨组留白区分层次"
+      ],
+      "moves": {
+        "n0": {
+          "box": {
+            "x": 64.21335286289329,
+            "y": 442.0452465529968,
+            "w": 298.8102201070987,
+            "h": 228.25641740459906
+          },
+          "font": 87.12077000175536,
+          "align": "center"
+        },
+        "n1": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 683.9691156856643,
+            "w": 337.9569258328853,
+            "h": 65.35553782009997
+          },
+          "font": 42.997064355328924,
+          "align": "center"
+        },
+        "n2": {
+          "box": {
+            "x": 427.6625774767868,
+            "y": 487.17277112026176,
+            "w": 247.69742252321328,
+            "h": 217.02435781823752
+          },
+          "font": 35.46149637552901,
+          "align": "center"
+        },
+        "n3": {
+          "box": {
+            "x": 285.16968227080434,
+            "y": 794.3903051496657,
+            "w": 149.66063545839134,
+            "h": 43.56444829733738
+          },
+          "font": 27.92592839572909,
+          "align": "center"
+        }
+      },
+      "structure": "DRDRRD",
+      "sha256": "5d917790b8a0a9584ac1c525d79b9f429f431083f4020e58dfc1fda1dc9aef59",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 96.129,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "alignment": 72.35,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4542,
+          0.4702
+        ],
+        "text_fill": 0.0988,
+        "detail": 0.1038,
+        "contrast_checked": 4,
+        "contrast_unknown": 0,
+        "min_contrast": 21.0
+      },
+      "issues": [
+        {
+          "kind": "alignment",
+          "ids": [
+            "n3",
+            "n0"
+          ],
+          "amount": 31.4844
+        }
+      ]
+    },
+    {
+      "name": "stack-2-5",
+      "reasons": [
+        "主张建立字号层级",
+        "出处保持可读",
+        "引导语紧跟主张",
+        "正文限制行长，保留呼吸",
+        "说明贴近被解释对象",
+        "跨组留白区分层次"
+      ],
+      "moves": {
+        "n0": {
+          "box": {
+            "x": 61.08845309149132,
+            "y": 453.4332176919992,
+            "w": 597.8230938170174,
+            "h": 125.77673877719717
+          },
+          "font": 91.80783852350157,
+          "align": "center"
+        },
+        "n1": {
+          "box": {
+            "x": 153.43944013579267,
+            "y": 593.612712565739,
+            "w": 413.12111972841467,
+            "h": 68.87164407159673
+          },
+          "font": 45.31029215236627,
+          "align": "center"
+        },
+        "n2": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 709.9745253880975,
+            "w": 510.8361294165194,
+            "h": 116.59225691990332
+          },
+          "font": 37.36931311535362,
+          "align": "center"
+        },
+        "n3": {
+          "box": {
+            "x": 602.9662981672813,
+            "y": 724.1281527305377,
+            "w": 72.39370183271876,
+            "h": 88.28500223502292
+          },
+          "font": 29.428334078340978,
+          "align": "center"
+        }
+      },
+      "structure": "DDRDRR",
+      "sha256": "e4a0a8ff934b05331329e71f3227949ae2def2aec0362acb6420bb23e714c816",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 99.206,
+      "metrics": {
+        "balance": 100.0,
+        "density": 92.28,
+        "edge": 100.0,
+        "small": 100.0,
+        "alignment": 98.74,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4915,
+          0.4907
+        ],
+        "text_fill": 0.1121,
+        "detail": 0.1186,
+        "contrast_checked": 4,
+        "contrast_unknown": 0,
+        "min_contrast": 21.0
+      },
+      "issues": []
+    },
+    {
+      "name": "stack-2-6",
+      "reasons": [
+        "主张建立字号层级",
+        "出处保持可读",
+        "引导语紧跟主张",
+        "正文限制行长，保留呼吸",
+        "说明贴近被解释对象",
+        "跨组留白区分层次"
+      ],
+      "moves": {
+        "n0": {
+          "box": {
+            "x": 44.639999999999986,
+            "y": 536.8175562444708,
+            "w": 366.91331110588277,
+            "h": 89.54659963470921
+          },
+          "font": 65.3624814851892,
+          "align": "center"
+        },
+        "n1": {
+          "box": {
+            "x": 421.80733618517894,
+            "y": 557.0743135046672,
+            "w": 253.5526638148211,
+            "h": 49.03308511431654
+          },
+          "font": 32.258608627839834,
+          "align": "center"
+        },
+        "n2": {
+          "box": {
+            "x": 95.10914933948226,
+            "y": 660.174725059562,
+            "w": 421.87944299756714,
+            "h": 83.00771869596724
+          },
+          "font": 26.605038043579242,
+          "align": "center"
+        },
+        "n3": {
+          "box": {
+            "x": 608.4206016575009,
+            "y": 670.2513832185676,
+            "w": 59.7871075419117,
+            "h": 62.85440237795595
+          },
+          "font": 20.95146745931865,
+          "align": "center"
+        }
+      },
+      "structure": "RDRLDR",
+      "sha256": "0439e406b62994f12e75a9b18dc8e3864241aa942e5cf1f1d044a6831fa7b973",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 95.689,
+      "metrics": {
+        "balance": 100.0,
+        "density": 46.25,
+        "edge": 100.0,
+        "small": 100.0,
+        "alignment": 99.92,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4699,
+          0.4839
+        ],
+        "text_fill": 0.0557,
+        "detail": 0.0608,
+        "contrast_checked": 4,
+        "contrast_unknown": 0,
+        "min_contrast": 21.0
+      },
+      "issues": [
+        {
+          "kind": "density",
+          "ids": [],
+          "amount": 0.5375,
+          "text_fill": 0.056
+        }
+      ]
+    }
+  ]
+}

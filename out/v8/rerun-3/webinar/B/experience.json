@@ -1,0 +1,75 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "2b505c95f0863148de2eb0f40da694a71f3b3c3b7fe16603d9eedd2ea5d07b41"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "156eae8ea5033484367658b70bb7df3822ff4b2a8b4ad0d8c2e81dbad6444fa9"
+  },
+  "action": "essential",
+  "actual_changes": {
+    "n4": {
+      "wrap": true,
+      "box": {
+        "x": 62,
+        "y": 99,
+        "w": 635,
+        "h": 186.828125
+      },
+      "font": 58,
+      "align": "left"
+    },
+    "n7": {
+      "runColors": {
+        "46": "#5F7482"
+      }
+    },
+    "n8": {
+      "runColors": {
+        "2": "#5E7383"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "alignment",
+      "cause": "测量偏离建议范围，阅读单元共享边线、中心线或基线",
+      "method": "微调到最近的共享轴线",
+      "principle": "阅读单元共享边线、中心线或基线",
+      "limits": "独立插图与自由装饰不要求对齐",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "overflow",
+      "cause": "文字占用超过内容框",
+      "method": "扩大文字框并保留显式换行，再检查重叠",
+      "principle": "先保内容再调整字级",
+      "limits": "字体替换会改变行数",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

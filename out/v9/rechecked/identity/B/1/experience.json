@@ -1,0 +1,83 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "19edd89db77d6521b41d95db8702459668cabf640eac8b55e279e633174e869a"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "242968fd518c7c121a5f7b52d6fd91d87d469e13805781df4a1ebbea7ecf40b2"
+  },
+  "action": "paint-1",
+  "actual_changes": {
+    "n0": {
+      "runColors": {
+        "28": "#8B6B5D",
+        "35": "#8B6B5D",
+        "37": "#856E62",
+        "39": "#856E62",
+        "41": "#856E62",
+        "43": "#8B6B5D",
+        "48": "#8B6B5D",
+        "49": "#8B6B5D",
+        "50": "#8B6B5D",
+        "58": "#74594D",
+        "72": "#000000",
+        "79": "#000000",
+        "80": "#000000",
+        "82": "#74594D",
+        "84": "#46362E",
+        "95": "#856E62",
+        "106": "#856E62",
+        "114": "#856E62",
+        "124": "#856E62",
+        "133": "#856E62",
+        "134": "#74594D"
+      },
+      "labelHalo": {
+        "72": "#C94F45",
+        "84": "#EFDFCC"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "occlusion",
+      "cause": "图层局部遮字",
+      "method": "移动非锁定遮挡物或文字",
+      "principle": "按可见像素判断遮挡",
+      "limits": "透明形状、轮廓和装饰线需复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

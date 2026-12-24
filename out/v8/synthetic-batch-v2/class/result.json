@@ -1,0 +1,37 @@
+{
+  "id": "class",
+  "kind": "base",
+  "size": [
+    1440,
+    600
+  ],
+  "deliverable": true,
+  "structures": 2,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-3-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-2-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DRRRRL",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "class/proof/index.png",
+  "seconds": 2.329
+}

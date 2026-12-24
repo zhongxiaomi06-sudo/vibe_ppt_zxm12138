@@ -1,0 +1,56 @@
+{
+  "B": {
+    "old": 80.67,
+    "direct": 76.0,
+    "mean": 72.83,
+    "first": 72.17,
+    "best": 75.67,
+    "multiple": 5,
+    "strict_multiple": 4,
+    "passed": 14,
+    "cleared": 12,
+    "pairs": 18
+  },
+  "D": {
+    "old": 89.0,
+    "direct": 91.67,
+    "mean": 77.39,
+    "first": 81.33,
+    "best": 83.33,
+    "multiple": 5,
+    "strict_multiple": 4,
+    "passed": 15,
+    "cleared": 13,
+    "pairs": 18
+  },
+  "use_A": {
+    "input": 32096.33,
+    "cached": 21564.83,
+    "output": 9940.83,
+    "seconds": 265.1
+  },
+  "use_B": {
+    "input": 65823.33,
+    "cached": 48400.0,
+    "output": 16017.17,
+    "seconds": 403.03
+  },
+  "use_C": {
+    "input": 94355.17,
+    "cached": 77081.33,
+    "output": 8420.17,
+    "seconds": 301.52
+  },
+  "use_D": {
+    "input": 174277.67,
+    "cached": 157054.17,
+    "output": 10393.17,
+    "seconds": 357.5
+  },
+  "aborted": {
+    "input": 89994.0,
+    "cached": 64223.0,
+    "output": 22846.0,
+    "seconds": 629.19
+  }
+}

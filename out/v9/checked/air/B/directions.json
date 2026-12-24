@@ -1,0 +1,251 @@
+{
+  "schema": "miyu.directions/1",
+  "directions": [
+    {
+      "slot": 1,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            0,
+            492,
+            1600,
+            408
+          ],
+          "eyebrow": [
+            57,
+            58,
+            967,
+            31
+          ],
+          "lead": [
+            1066,
+            94,
+            477,
+            238
+          ],
+          "note": [
+            1066,
+            358,
+            477,
+            55
+          ],
+          "title": [
+            57,
+            115,
+            967,
+            335
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 8
+      },
+      "file": "1/index.png"
+    },
+    {
+      "slot": 2,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "paint-1",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            0,
+            0,
+            1600,
+            448
+          ],
+          "eyebrow": [
+            57,
+            491,
+            967,
+            30
+          ],
+          "lead": [
+            1066,
+            509,
+            477,
+            238
+          ],
+          "note": [
+            1066,
+            770,
+            477,
+            55
+          ],
+          "title": [
+            57,
+            544,
+            967,
+            299
+          ]
+        },
+        "problems": [],
+        "warnings": [
+          [
+            "fine_label",
+            5
+          ],
+          [
+            "fine_label",
+            6
+          ]
+        ],
+        "labels": 9
+      },
+      "file": "2/index.png"
+    },
+    {
+      "slot": 3,
+      "passed": false,
+      "quality": "needs_review",
+      "hard": {
+        "missing": 0,
+        "outside": 1,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 6
+      },
+      "selected": "authored",
+      "layout": "west",
+      "preflight": {
+        "boxes": {
+          "art": [
+            0,
+            0,
+            1028,
+            900
+          ],
+          "eyebrow": [
+            1070,
+            48,
+            484,
+            57
+          ],
+          "lead": [
+            1070,
+            531,
+            484,
+            264
+          ],
+          "note": [
+            1070,
+            823,
+            484,
+            30
+          ],
+          "title": [
+            1070,
+            133,
+            484,
+            370
+          ]
+        },
+        "problems": [
+          [
+            "label_outside_picture",
+            13
+          ]
+        ],
+        "warnings": [
+          [
+            "fine_label",
+            6
+          ],
+          [
+            "fine_label",
+            9
+          ]
+        ],
+        "labels": 14
+      },
+      "file": "3/index.png"
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 1.0,
+      "position": 1.0,
+      "scale": 0.00533,
+      "visual": 0.54849,
+      "edge": 0.56687,
+      "regions": 0.48021,
+      "local": 0.59275,
+      "focus": 0.54566,
+      "distance": 0.70842,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "passed": false,
+      "distinct": true,
+      "geometry": 0.99867,
+      "position": 0.99292,
+      "scale": 0.69215,
+      "visual": 0.5453,
+      "edge": 0.53692,
+      "regions": 0.4082,
+      "local": 0.6731,
+      "focus": 0.58034,
+      "distance": 0.70542,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "passed": false,
+      "distinct": true,
+      "geometry": 0.85539,
+      "position": 0.78926,
+      "scale": 0.64211,
+      "visual": 0.49848,
+      "edge": 0.49318,
+      "regions": 0.34589,
+      "local": 0.62163,
+      "focus": 0.55989,
+      "distance": 0.62989,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    }
+  ],
+  "usable_count": 2,
+  "technical_pass": true
+}

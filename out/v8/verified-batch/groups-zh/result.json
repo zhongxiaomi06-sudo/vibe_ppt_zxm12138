@@ -1,0 +1,46 @@
+{
+  "id": "groups-zh",
+  "kind": "base",
+  "size": [
+    1280,
+    720
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-1-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-3-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDRRRRRRRD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "groups-zh/proof/index.png",
+  "seconds": 2.211
+}

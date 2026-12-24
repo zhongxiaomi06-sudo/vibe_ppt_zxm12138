@@ -1,0 +1,471 @@
+{
+  "schema": "miyu.remote-review/1",
+  "budget": 8,
+  "expected": 4,
+  "available": 4,
+  "cases": [
+    {
+      "id": "webinar",
+      "width": 1200,
+      "height": 628,
+      "brief": "为银行业高级决策者做一张 LinkedIn 英文线上研讨会宣传图，主题是如何利用 Microsoft Dynamics 365 和数据增进会员互动、推动业务增长。客户希望专业、简洁，贴近 Microsoft 的设计语言。活动没有公开日期、主办方、商标和品牌手册，不编造细节或背书。",
+      "source": "https://www.upwork.com/freelance-jobs/apply/Graphic-Designer-for-Corporate-Webinar-Branding-Landing-Page_~022133935996814734621/",
+      "arms": {
+        "A": {
+          "author": "Kimi Code",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "e5905f770571135e4fe1ac1305a2a3f2c7092e709055ab0ef9eb574de7371294",
+            "site/index.html": "e5905f770571135e4fe1ac1305a2a3f2c7092e709055ab0ef9eb574de7371294",
+            "run.json": "0d3fc6e5bf34a331ba0f5869c53489e17677d9bb38eceab912e398daf19f8990",
+            "usage.json": "d66ceff137cabbeccd2f00be2d84c69278dbc004e264deee421d22be705346f4",
+            "calls.jsonl": "f9f0edf79d3273d1360cca75874777bdc17e9e1a5e345b52cdcbe8dab3d6f67c"
+          },
+          "run": {
+            "arm": "A",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd"
+            },
+            "started": "2026-12-19T18:32:52.041538+00:00",
+            "exit": 0,
+            "elapsed_s": 207.09,
+            "ended": "2026-12-19T18:36:19.127221+00:00",
+            "sealed": true,
+            "html_sha256": "e5905f770571135e4fe1ac1305a2a3f2c7092e709055ab0ef9eb574de7371294",
+            "ok": true,
+            "seconds": 207.09,
+            "usage": {
+              "status": "observed",
+              "calls": 3,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 7866,
+              "output": 7505,
+              "inputCacheRead": 8631,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 207.09,
+          "usage": [
+            {
+              "time": 1797705359980,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 366,
+              "output": 7056,
+              "inputCacheRead": 256,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705372566,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 7131,
+              "output": 299,
+              "inputCacheRead": 622,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705378606,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 369,
+              "output": 150,
+              "inputCacheRead": 7753,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 0.8452355000190437,
+          "status": "needs_review",
+          "input_dir": "private/webinar/A/input",
+          "report": "private/webinar/A/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/webinar/A/proof/authored.png",
+              "sha256": "8d07a3fbd3c34fc0180898e9dac943c56aab683f09ecc26940fb14564184a8b1"
+            },
+            "index": {
+              "file": "private/webinar/A/proof/index.png",
+              "sha256": "8d07a3fbd3c34fc0180898e9dac943c56aab683f09ecc26940fb14564184a8b1"
+            }
+          },
+          "report_sha256": "b40c5999abec86dc56995e65f54bc94cc471c04afa0808c617906b6aba3d7702"
+        },
+        "B": {
+          "author": "Kimi Code",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+            "raw.html": "710f547b332afd6cc9f6e14ee517ada1916902a07671b7f8739aa5ee50d10c9e",
+            "site/index.html": "710f547b332afd6cc9f6e14ee517ada1916902a07671b7f8739aa5ee50d10c9e",
+            "run.json": "94183ac5905f0a816317c3c13fc4f1f74f15a7702047c22e19bc3a75af3725f6",
+            "usage.json": "6b2404127c83553be20f1071fd8501db5dea1eb0e8e7cce6262863fe83b6215f",
+            "calls.jsonl": "84bf2e77c955e8c14a26a47c25f615cd37d33c2cf2e8cdb702cbeae0ced7bf07"
+          },
+          "run": {
+            "arm": "B",
+            "program": "Kimi Code",
+            "model": "kimi-code/k3.1-pro",
+            "version": "2.8.1",
+            "prompt_sha256": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+            "inputs": {
+              "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd"
+            },
+            "started": "2026-12-19T18:30:26.524520+00:00",
+            "exit": 0,
+            "elapsed_s": 260.61,
+            "ended": "2026-12-19T18:34:47.137622+00:00",
+            "sealed": true,
+            "html_sha256": "710f547b332afd6cc9f6e14ee517ada1916902a07671b7f8739aa5ee50d10c9e",
+            "ok": true,
+            "seconds": 260.61,
+            "usage": {
+              "status": "observed",
+              "calls": 3,
+              "models": [
+                "kimi-code/k3.1-pro"
+              ],
+              "inputOther": 9628,
+              "output": 9172,
+              "inputCacheRead": 10435,
+              "inputCacheCreation": 0
+            }
+          },
+          "seconds": 260.61,
+          "usage": [
+            {
+              "time": 1797705271482,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 366,
+              "output": 8860,
+              "inputCacheRead": 256,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705282403,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 8935,
+              "output": 257,
+              "inputCacheRead": 622,
+              "inputCacheCreation": 0
+            },
+            {
+              "time": 1797705286750,
+              "model": "kimi-code/k3.1-pro",
+              "inputOther": 327,
+              "output": 55,
+              "inputCacheRead": 9557,
+              "inputCacheCreation": 0
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 1.855235791997984,
+          "status": "verified",
+          "input_dir": "private/webinar/B/input",
+          "report": "private/webinar/B/proof/report.json",
+          "selected": "essential",
+          "changed": true,
+          "pictures": {
+            "authored": {
+              "file": "private/webinar/B/proof/authored.png",
+              "sha256": "2b505c95f0863148de2eb0f40da694a71f3b3c3b7fe16603d9eedd2ea5d07b41"
+            },
+            "index": {
+              "file": "private/webinar/B/proof/index.png",
+              "sha256": "156eae8ea5033484367658b70bb7df3822ff4b2a8b4ad0d8c2e81dbad6444fa9"
+            }
+          },
+          "report_sha256": "d7ab9cb781eb1bfa2e9c94b84a0d88ff67940171138b65d2c5b00ec90e34b116"
+        },
+        "C": {
+          "author": "Codex",
+          "observe": true,
+          "sha256": {
+            "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "5fa561750be1b49b7a614e8e41bc0c9c8d391ec114b75c403de26f739e500427",
+            "site/index.html": "5fa561750be1b49b7a614e8e41bc0c9c8d391ec114b75c403de26f739e500427",
+            "run.json": "b30cc34a309909d5a6a87cfc89273e95737cb4b2bb88c2ae2257471a120b704c",
+            "usage.json": "e9d421da1584ad4788be1c58d3263183698046be3b212d8b99dcd469817941fb",
+            "calls.jsonl": "d2f93918352834cf4bdf8af4d0a4f1a24ccc6c4d72f3e72214bed47a6cfe2675"
+          },
+          "run": {
+            "arm": "C",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd"
+            },
+            "started": "2026-12-19T18:37:46.693465+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 239.6,
+            "ended": "2026-12-19T18:41:46.289307+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "5fa561750be1b49b7a614e8e41bc0c9c8d391ec114b75c403de26f739e500427"
+          },
+          "seconds": 239.6,
+          "usage": [
+            {
+              "input_tokens": 79110,
+              "cached_input_tokens": 71571,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 5448,
+              "reasoning_output_tokens": 2398
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 0.7024889580206946,
+          "status": "needs_review",
+          "input_dir": "private/webinar/C/input",
+          "report": "private/webinar/C/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/webinar/C/proof/authored.png",
+              "sha256": "66e2ff1b399bbc6da009d7855d15adacfdaf516d8c027aefa99a62773d36c255"
+            },
+            "index": {
+              "file": "private/webinar/C/proof/index.png",
+              "sha256": "66e2ff1b399bbc6da009d7855d15adacfdaf516d8c027aefa99a62773d36c255"
+            }
+          },
+          "report_sha256": "ea00dca5fc41809a2a3e583d74aeed1792846f92b891b5a38eca2b9ea4968057"
+        },
+        "D": {
+          "author": "Codex",
+          "observe": false,
+          "sha256": {
+            "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+            "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+            "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+            "raw.html": "8b31297eddc8441cc4a9a31b133a114cb53bfb4e9bb5553aa1843d1a990319f9",
+            "site/index.html": "8b31297eddc8441cc4a9a31b133a114cb53bfb4e9bb5553aa1843d1a990319f9",
+            "run.json": "6dfa34a168f2a52721f40df50c298cd5ed1ea80c6cf4b9777f5297e0e58b37c3",
+            "usage.json": "ee6485ef5ae372a51f562fd196d173333941fc463d39ef11bcef6b5e2a3207fa",
+            "calls.jsonl": "97a7a00c03c99c276aa7709e6b02911c689bf21eda06d2d2faf6bcd4a6add537"
+          },
+          "run": {
+            "arm": "D",
+            "program": "Codex CLI",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "version": "codex-cli 0.162.1",
+            "prompt_sha256": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+            "inputs": {
+              "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+              "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+              "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd"
+            },
+            "started": "2026-12-19T18:36:43.504981+00:00",
+            "event_types": [
+              "error",
+              "item.completed",
+              "item.started",
+              "thread.started",
+              "turn.completed",
+              "turn.started"
+            ],
+            "items": [
+              [
+                "error",
+                null
+              ],
+              [
+                "error",
+                null
+              ],
+              [
+                "agent_message",
+                null
+              ],
+              [
+                "mcp_tool_call",
+                "append_html"
+              ],
+              [
+                "mcp_tool_call",
+                "finish"
+              ],
+              [
+                "agent_message",
+                null
+              ]
+            ],
+            "exit": 0,
+            "seconds": 238.12,
+            "ended": "2026-12-19T18:40:41.623129+00:00",
+            "sealed": true,
+            "ok": true,
+            "html_sha256": "8b31297eddc8441cc4a9a31b133a114cb53bfb4e9bb5553aa1843d1a990319f9"
+          },
+          "seconds": 238.12,
+          "usage": [
+            {
+              "input_tokens": 79372,
+              "cached_input_tokens": 56894,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 5068,
+              "reasoning_output_tokens": 2187
+            }
+          ],
+          "usage_state": "present",
+          "review_seconds": 3.251490292022936,
+          "status": "needs_review",
+          "input_dir": "private/webinar/D/input",
+          "report": "private/webinar/D/proof/report.json",
+          "selected": "authored",
+          "changed": false,
+          "pictures": {
+            "authored": {
+              "file": "private/webinar/D/proof/authored.png",
+              "sha256": "56bb8e105aa23395e67cb044402fc6e9843f15e49d8fdf1fb6b686da435f0917"
+            },
+            "index": {
+              "file": "private/webinar/D/proof/index.png",
+              "sha256": "56bb8e105aa23395e67cb044402fc6e9843f15e49d8fdf1fb6b686da435f0917"
+            }
+          },
+          "report_sha256": "e62bed11f9591bb73bde027b58162d285ffcd52c2a7e2705a65ba6e33e870b9c"
+        }
+      },
+      "sheets": [
+        {
+          "kind": "independent",
+          "complete": true,
+          "file": "blind/webinar/independent.png",
+          "sha256": "b21c141df5204b94abccb87a26318a91a50896caffc8a9041da2eb13f028561d",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "C",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "A",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 3,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 4,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/webinar/pair-1.png",
+          "sha256": "d4d975433986b2859de4bf88bbe4b3816b13f63fc61cb8a4666ee6af8bf3e0b9",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "B",
+              "variant": "authored",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "B",
+              "variant": "index",
+              "available": true
+            }
+          ]
+        },
+        {
+          "kind": "same_draft",
+          "complete": true,
+          "file": "blind/webinar/pair-2.png",
+          "sha256": "05bec60130d99dc89b4f7fd175dc8779bb7827bb2a7182753bcd36e36215b8be",
+          "slots": [
+            {
+              "slot": 1,
+              "arm": "D",
+              "variant": "index",
+              "available": true
+            },
+            {
+              "slot": 2,
+              "arm": "D",
+              "variant": "authored",
+              "available": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

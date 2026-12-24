@@ -1,0 +1,66 @@
+{
+  "alignment": {
+    "state": "review",
+    "distinct_inputs": 2,
+    "resolved": 0,
+    "principle": "阅读单元共享边线、中心线或基线",
+    "method": "微调到最近的共享轴线",
+    "limits": "独立插图与自由装饰不要求对齐"
+  },
+  "balance": {
+    "state": "review",
+    "distinct_inputs": 1,
+    "resolved": 0,
+    "principle": "按实际明暗和色彩变化估计光学重心",
+    "method": "比较其他分区的实际渲染",
+    "limits": "保留非对称构图的容差"
+  },
+  "contrast": {
+    "state": "review",
+    "distinct_inputs": 8,
+    "resolved": 5,
+    "principle": "文字在实际背景上可辨认",
+    "method": "按字形背后的颜色复核，优先尝试局部校色",
+    "limits": "渐变、阴影和透明文字要求人工复核"
+  },
+  "edge": {
+    "state": "review",
+    "distinct_inputs": 5,
+    "resolved": 2,
+    "principle": "正文和品牌远离画面截断区",
+    "method": "把文字移入安全区",
+    "limits": "允许装饰和图像出血"
+  },
+  "hierarchy": {
+    "state": "review",
+    "distinct_inputs": 3,
+    "resolved": 0,
+    "principle": "主张或关键数据承担焦点",
+    "method": "提高主张与解释的字级差",
+    "limits": "没有明确主次时不按字号强行排序"
+  },
+  "occlusion": {
+    "state": "review",
+    "distinct_inputs": 3,
+    "resolved": 2,
+    "principle": "按可见像素判断遮挡",
+    "method": "移动非锁定遮挡物或文字",
+    "limits": "透明形状、轮廓和装饰线需复核"
+  },
+  "proximity": {
+    "state": "review",
+    "distinct_inputs": 1,
+    "resolved": 0,
+    "principle": "组内说明应靠近所属内容",
+    "method": "比较其他分区的实际渲染",
+    "limits": "无显式分组不推测远近关系"
+  },
+  "small": {
+    "state": "review",
+    "distinct_inputs": 8,
+    "resolved": 0,
+    "principle": "按画幅检查过小的文字",
+    "method": "扩大字号并重新度量",
+    "limits": "附记和来源可以采用较低字号"
+  }
+}

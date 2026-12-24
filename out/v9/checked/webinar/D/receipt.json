@@ -1,0 +1,13 @@
+{
+  "task": "webinar",
+  "arm": "D",
+  "input_dir": "engine/webinar/D",
+  "model": "gpt-6-astra",
+  "prompt_hash": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+  "seconds": 326.0,
+  "input": 175029,
+  "cached": 156902,
+  "output": 8976,
+  "status": "multiple",
+  "count": 3
+}

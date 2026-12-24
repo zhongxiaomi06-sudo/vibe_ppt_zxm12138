@@ -1,0 +1,13 @@
+{
+  "task": "social",
+  "arm": "A",
+  "input_dir": "control/social/A",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+  "seconds": 221.76,
+  "input": 17975,
+  "cached": 9238,
+  "output": 8044,
+  "status": "needs_review",
+  "count": 0
+}

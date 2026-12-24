@@ -1,0 +1,46 @@
+{
+  "id": "metrics-en",
+  "kind": "base",
+  "size": [
+    960,
+    720
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-1-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRRDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-5-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LDRDDDRRDRRRDDL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-5-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "metrics-en/proof/index.png",
+  "seconds": 1.796
+}

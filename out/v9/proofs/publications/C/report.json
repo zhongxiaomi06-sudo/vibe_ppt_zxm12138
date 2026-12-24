@@ -1,0 +1,283 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1600,
+  "height": 1100,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "c404e805ac9fcab91c4483c989ca5d64c98e304a677a5c90ade5d775a50eacf0",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRRDRDDDDRRRRRDDDDDDRLLLLLLLLLDLDDDLLDDLDLDRDDDDRRRRDDDDDDDRDRDDDDRRRRRDDDDDDRRRDDDRRRRRDDDDDDRLDDDRRRRDDDDDDDDDDDRRRRRDDDDDDRDDRRRRRRDDRRDRLRRRRRRLDRRDRRRRRRRLDRRDRRRDDDLDDDLDLDDDLLDDLDDDDLLDDLDDDLLDDLDLLLLDLRLLLDLRRRRDRRRLRRLRLRR",
+      "sha256": "c285555dccbdd1528b633a2b34124cc6ba7d30f66f1cc7e56bca51090a122efc",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 5
+      },
+      "score": 72.256,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 57.14,
+        "small": 0.0,
+        "fineprint": 0.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 46.85,
+        "proximity": 100.0,
+        "center": [
+          0.4647,
+          0.5192
+        ],
+        "text_fill": 0.1013,
+        "detail": 0.4443,
+        "contrast_checked": 24,
+        "contrast_unknown": 0,
+        "min_contrast": 3.36
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n0"
+          ],
+          "amount": 6.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n1"
+          ],
+          "amount": 2.6,
+          "target": 17.6
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 6.1,
+          "target": 23.1
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 8.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n7"
+          ],
+          "amount": 1.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n8"
+          ],
+          "amount": 4.3,
+          "target": 47.3
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n12"
+          ],
+          "amount": 7.6,
+          "target": 17.6
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n15"
+          ],
+          "amount": 8.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 1.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n17"
+          ],
+          "amount": 4.3,
+          "target": 47.3
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n21"
+          ],
+          "amount": 7.6,
+          "target": 17.6
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n23"
+          ],
+          "amount": 6.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n24"
+          ],
+          "amount": 8.1,
+          "target": 23.1
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n25"
+          ],
+          "amount": 6.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n26"
+          ],
+          "amount": 8.1,
+          "target": 23.1
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n28"
+          ],
+          "amount": 16.5
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n28"
+          ],
+          "amount": 6.6,
+          "target": 17.6
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n29"
+          ],
+          "amount": 16.5
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n29"
+          ],
+          "amount": 6.6,
+          "target": 17.6
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n3"
+          ],
+          "amount": 0.0354,
+          "ratio": 4.465,
+          "target": 4.5,
+          "suggested_color": "#626A68",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n23"
+          ],
+          "amount": 1.1399,
+          "ratio": 3.36,
+          "target": 4.5,
+          "suggested_color": "#646A65",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n25"
+          ],
+          "amount": 1.1399,
+          "ratio": 3.36,
+          "target": 4.5,
+          "suggested_color": "#646A65",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n28"
+          ],
+          "amount": 0.7787,
+          "ratio": 3.721,
+          "target": 4.5,
+          "suggested_color": "#636A65",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n29"
+          ],
+          "amount": 0.7787,
+          "ratio": 3.721,
+          "target": 4.5,
+          "suggested_color": "#636A65",
+          "owner": 0
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0",
+            "n28",
+            "n6",
+            "n15",
+            "n3"
+          ],
+          "amount": 1.0,
+          "target": 20.9
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n2",
+            "n11"
+          ],
+          "amount": 0.5315,
+          "ratio": 3.795
+        }
+      ]
+    }
+  ]
+}

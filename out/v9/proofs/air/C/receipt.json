@@ -1,0 +1,13 @@
+{
+  "task": "air",
+  "arm": "C",
+  "input_dir": "control/air/C",
+  "model": "gpt-6-astra",
+  "prompt_hash": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+  "seconds": 274.47,
+  "input": 82743,
+  "cached": 73439,
+  "output": 7160,
+  "status": "needs_review",
+  "count": 0
+}

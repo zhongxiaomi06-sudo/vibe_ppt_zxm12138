@@ -1,0 +1,40 @@
+{
+  "width": 960,
+  "height": 720,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "Studio capacity"
+    },
+    {
+      "id": "u1",
+      "role": "metric",
+      "text": "78%",
+      "group": "seats"
+    },
+    {
+      "id": "u2",
+      "role": "label",
+      "text": "Desks in use",
+      "group": "seats"
+    },
+    {
+      "id": "u3",
+      "role": "metric",
+      "text": "4.5 h",
+      "group": "time"
+    },
+    {
+      "id": "u4",
+      "role": "label",
+      "text": "Median stay",
+      "group": "time"
+    },
+    {
+      "id": "u5",
+      "role": "source",
+      "text": "Simulated figures"
+    }
+  ]
+}

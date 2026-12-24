@@ -1,0 +1,13 @@
+{
+  "task": "air",
+  "arm": "A",
+  "input_dir": "control/air/A",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+  "seconds": 237.36,
+  "input": 38461,
+  "cached": 28290,
+  "output": 9571,
+  "status": "needs_review",
+  "count": 0
+}

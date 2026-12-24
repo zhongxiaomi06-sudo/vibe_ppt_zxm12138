@@ -1,0 +1,46 @@
+{
+  "id": "groups-en",
+  "kind": "base",
+  "size": [
+    900,
+    1200
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-3-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDRRRRRRRRRRRRRDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-3-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDRDLDRRDRRRRD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-5-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "groups-en/proof/index.png",
+  "seconds": 2.084
+}

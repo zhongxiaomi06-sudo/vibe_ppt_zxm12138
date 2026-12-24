@@ -1,0 +1,13 @@
+{
+  "task": "identity",
+  "arm": "C",
+  "input_dir": "control/identity/C",
+  "model": "gpt-6-astra",
+  "prompt_hash": "8103ff8f0cd8e78921b613b86a5b32ee4abd6603cd80fb54b3ff473cde472a53",
+  "seconds": 386.91,
+  "input": 145578,
+  "cached": 115828,
+  "output": 12430,
+  "status": "needs_review",
+  "count": 0
+}

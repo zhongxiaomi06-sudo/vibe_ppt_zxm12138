@@ -1,0 +1,101 @@
+{
+  "schema": "miyu.synthetic-batch/1",
+  "budget": 8,
+  "workers": 2,
+  "all": {
+    "delivery": {
+      "count": 30,
+      "total": 30,
+      "percent": 100.0
+    },
+    "text_and_order": {
+      "count": 30,
+      "total": 30,
+      "percent": 100.0
+    },
+    "structures": {
+      "3": 30
+    },
+    "multiple": 30,
+    "locks_preserved": 3,
+    "locks": 3,
+    "failures": {}
+  },
+  "unpositioned": {
+    "delivery": {
+      "count": 27,
+      "total": 27,
+      "percent": 100.0
+    },
+    "text_and_order": {
+      "count": 27,
+      "total": 27,
+      "percent": 100.0
+    },
+    "structures": {
+      "3": 27
+    },
+    "multiple": 27,
+    "locks_preserved": 0,
+    "locks": 0,
+    "failures": {}
+  },
+  "base": {
+    "delivery": {
+      "count": 24,
+      "total": 24,
+      "percent": 100.0
+    },
+    "text_and_order": {
+      "count": 24,
+      "total": 24,
+      "percent": 100.0
+    },
+    "structures": {
+      "3": 24
+    },
+    "multiple": 24,
+    "locks_preserved": 0,
+    "locks": 0,
+    "failures": {}
+  },
+  "transfer": {
+    "delivery": {
+      "count": 3,
+      "total": 3,
+      "percent": 100.0
+    },
+    "text_and_order": {
+      "count": 3,
+      "total": 3,
+      "percent": 100.0
+    },
+    "structures": {
+      "3": 3
+    },
+    "multiple": 3,
+    "locks_preserved": 0,
+    "locks": 0,
+    "failures": {}
+  },
+  "locked": {
+    "delivery": {
+      "count": 3,
+      "total": 3,
+      "percent": 100.0
+    },
+    "text_and_order": {
+      "count": 3,
+      "total": 3,
+      "percent": 100.0
+    },
+    "structures": {
+      "3": 3
+    },
+    "multiple": 3,
+    "locks_preserved": 3,
+    "locks": 3,
+    "failures": {}
+  },
+  "failed": []
+}

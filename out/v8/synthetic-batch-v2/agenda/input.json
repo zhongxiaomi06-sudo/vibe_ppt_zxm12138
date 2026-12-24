@@ -1,0 +1,47 @@
+{
+  "width": 960,
+  "height": 960,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "编辑部开放日"
+    },
+    {
+      "id": "u1",
+      "role": "meta",
+      "text": "09:30",
+      "group": "a"
+    },
+    {
+      "id": "u2",
+      "role": "body",
+      "text": "看一张报纸怎样完成校对",
+      "group": "a"
+    },
+    {
+      "id": "u3",
+      "role": "meta",
+      "text": "11:00",
+      "group": "b"
+    },
+    {
+      "id": "u4",
+      "role": "body",
+      "text": "在排字桌前拼出自己的标题",
+      "group": "b"
+    },
+    {
+      "id": "u5",
+      "role": "meta",
+      "text": "14:00",
+      "group": "c"
+    },
+    {
+      "id": "u6",
+      "role": "body",
+      "text": "讲述一个本地故事",
+      "group": "c"
+    }
+  ]
+}

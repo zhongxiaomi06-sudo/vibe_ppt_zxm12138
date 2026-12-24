@@ -1,0 +1,46 @@
+{
+  "id": "units",
+  "kind": "base",
+  "size": [
+    960,
+    720
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-5-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDRDDDRRDRRRDDL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-5-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "columns-1-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRRDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "units/proof/index.png",
+  "seconds": 1.954
+}

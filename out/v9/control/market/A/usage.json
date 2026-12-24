@@ -1,0 +1,26 @@
+[
+  {
+    "time": 1797727787655,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 362,
+    "output": 9125,
+    "inputCacheRead": 256,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797727802604,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 9200,
+    "output": 278,
+    "inputCacheRead": 618,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797727810613,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 348,
+    "output": 142,
+    "inputCacheRead": 9818,
+    "inputCacheCreation": 0
+  }
+]

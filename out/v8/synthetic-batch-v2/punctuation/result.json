@@ -1,0 +1,46 @@
+{
+  "id": "punctuation",
+  "kind": "base",
+  "size": [
+    720,
+    1280
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-2-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDRDRR",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-2-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-2-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RDRLDR",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "punctuation/proof/index.png",
+  "seconds": 2.598
+}

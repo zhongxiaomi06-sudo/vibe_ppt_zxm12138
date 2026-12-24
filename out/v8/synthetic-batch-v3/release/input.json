@@ -1,0 +1,41 @@
+{
+  "width": 960,
+  "height": 720,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "Release checklist"
+    },
+    {
+      "id": "u1",
+      "role": "subtitle",
+      "text": "v0.8.0 / dry run"
+    },
+    {
+      "id": "u2",
+      "role": "step",
+      "text": "Freeze public interfaces"
+    },
+    {
+      "id": "u3",
+      "role": "step",
+      "text": "Rebuild the examples"
+    },
+    {
+      "id": "u4",
+      "role": "step",
+      "text": "Compare the generated files"
+    },
+    {
+      "id": "u5",
+      "role": "step",
+      "text": "Record known limitations"
+    },
+    {
+      "id": "u6",
+      "role": "source",
+      "text": "Practice project"
+    }
+  ]
+}

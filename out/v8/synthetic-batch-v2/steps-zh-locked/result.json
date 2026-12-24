@@ -1,0 +1,46 @@
+{
+  "id": "steps-zh-locked",
+  "kind": "locked",
+  "size": [
+    720,
+    1280
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": true,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-4-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDULRDDURDRULDURUU",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-1-2",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDURDRDULDDURRULUU",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-5-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DLDRDULDRDURRRURDULUU",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "steps-zh-locked/proof/index.png",
+  "seconds": 3.18
+}

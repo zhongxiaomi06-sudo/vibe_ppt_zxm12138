@@ -1,0 +1,46 @@
+{
+  "id": "pairs",
+  "kind": "base",
+  "size": [
+    900,
+    1200
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-1-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRRRRDDDDDDDDDDDDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-1-2",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDLDRDDDRRDRRRDDL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-1-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 8,
+  "preview": "pairs/proof/index.png",
+  "seconds": 3.108
+}

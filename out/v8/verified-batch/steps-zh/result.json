@@ -1,0 +1,46 @@
+{
+  "id": "steps-zh",
+  "kind": "base",
+  "size": [
+    960,
+    960
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-4-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDLRDDRDRLDR",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-1-2",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDRDRDLDDRRL",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-5-3",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DLDRDLDRDRRRRDL",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "steps-zh/proof/index.png",
+  "seconds": 1.963
+}

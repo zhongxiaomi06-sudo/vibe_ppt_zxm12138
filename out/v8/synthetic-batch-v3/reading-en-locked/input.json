@@ -1,0 +1,21 @@
+{
+  "width": 1280,
+  "height": 720,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "What gets lost between field notes and the final map?"
+    },
+    {
+      "id": "u1",
+      "role": "body",
+      "text": "Compare a notebook entry with the same location on the printed map. List the details that survived, the names that were shortened and the observations that disappeared. Before deciding whether the map is reliable, ask who was expected to use it and what questions it was supposed to answer. Keep a copy of the original description and mark every difference you can explain from the two documents alone."
+    },
+    {
+      "id": "u2",
+      "role": "meta",
+      "text": "Class exercise / 15 minutes"
+    }
+  ]
+}

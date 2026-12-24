@@ -1,0 +1,28 @@
+{
+  "id": "groups-en",
+  "kind": "base",
+  "size": [
+    900,
+    1200
+  ],
+  "deliverable": true,
+  "structures": 1,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "stack-5-6",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "LLRDDDDRRRDRRRRDLDLLD",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "groups-en/proof/index.png",
+  "seconds": 3.151
+}

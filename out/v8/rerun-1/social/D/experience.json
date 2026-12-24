@@ -1,0 +1,65 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "75129a32eb049f9f44e883f8bd671ff227d4c1fde0e25ac6eeb9827ee1c1f9e4"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "75129a32eb049f9f44e883f8bd671ff227d4c1fde0e25ac6eeb9827ee1c1f9e4"
+  },
+  "action": "essential",
+  "actual_changes": {
+    "n3": {
+      "wrap": true,
+      "box": {
+        "x": 61,
+        "y": 133,
+        "w": 551.828125,
+        "h": 225.5
+      },
+      "font": 105,
+      "align": "left"
+    },
+    "n7": {
+      "wrap": true,
+      "box": {
+        "x": 65,
+        "y": 648,
+        "w": 309.296875,
+        "h": 143.71875
+      },
+      "font": 68,
+      "align": "left"
+    }
+  },
+  "observations": [
+    {
+      "id": "overflow",
+      "cause": "文字占用超过内容框",
+      "method": "扩大文字框并保留显式换行，再检查重叠",
+      "principle": "先保内容再调整字级",
+      "limits": "字体替换会改变行数",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

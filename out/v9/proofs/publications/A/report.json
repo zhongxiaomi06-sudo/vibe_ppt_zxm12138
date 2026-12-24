@@ -1,0 +1,199 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1600,
+  "height": 1100,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "20345a5873783528f173015280d309280d8115c645a85930b3799f6599115674",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RDRDDDDLDLDLDRDRRDLDLDRURULD",
+      "sha256": "5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 3
+      },
+      "score": 59.491,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 0.0,
+        "fineprint": 0.0,
+        "alignment": 82.27,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 15.29,
+        "proximity": 50.0,
+        "center": [
+          0.4945,
+          0.4895
+        ],
+        "text_fill": 0.032,
+        "detail": 0.4359,
+        "contrast_checked": 24,
+        "contrast_unknown": 0,
+        "min_contrast": 4.385
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n1"
+          ],
+          "amount": 31.3,
+          "target": 47.3
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 2.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 2.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n7"
+          ],
+          "amount": 2.7,
+          "target": 18.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n8"
+          ],
+          "amount": 1.6,
+          "target": 17.6
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n10"
+          ],
+          "amount": 6.5,
+          "target": 16.5
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n4"
+          ],
+          "amount": 0.1151,
+          "ratio": 4.385,
+          "target": 4.5,
+          "suggested_color": "#132D37",
+          "owner": 2
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n4"
+          ],
+          "amount": 0.1151,
+          "ratio": 4.385,
+          "target": 4.5,
+          "suggested_color": "#132D37",
+          "owner": 2
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n4"
+          ],
+          "amount": 0.1151,
+          "ratio": 4.385,
+          "target": 4.5,
+          "suggested_color": "#132D37",
+          "owner": 35
+        },
+        {
+          "kind": "alignment",
+          "ids": [
+            "n8",
+            "n6"
+          ],
+          "amount": 85.8438
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n1",
+            "n8"
+          ],
+          "amount": 293.0222
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n2",
+            "n1"
+          ],
+          "amount": 453.125
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n8",
+            "n10"
+          ],
+          "amount": 207.7344
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n10",
+            "n8"
+          ],
+          "amount": 231.8906
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n10",
+            "n4",
+            "n5",
+            "n6",
+            "n7"
+          ],
+          "amount": 1.0,
+          "target": 20.9
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n1",
+            "n2"
+          ],
+          "amount": 0.8471,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 988" role="img" aria-label="Two coordinated book covers: Regional Perspectives in deep teal and Community Voices in vermilion">
+  <defs>
+    <filter id="shadow" x="-30%" y="-20%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#142F33" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B5558"/>
+      <stop offset="1" stop-color="#073D43"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E76547"/>
+      <stop offset="1" stop-color="#C94435"/>
+    </linearGradient>
+    <clipPath id="leftClip"><rect x="76" y="190" width="304" height="626" rx="2"/></clipPath>
+    <clipPath id="rightClip"><rect x="424" y="190" width="304" height="626" rx="2"/></clipPath>
+  </defs>
+
+  <rect width="804" height="988" fill="#F2EEE5"/>
+  <path d="M402 72V916M40 870H764" fill="none" stroke="#142F33" stroke-opacity="0.09"/>
+  <path d="M40 72h18M49 63v18M746 72h18M755 63v18M40 916h18M49 907v18M746 916h18M755 907v18" fill="none" stroke="#142F33" stroke-opacity="0.32"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#142F33">
+    <text x="76" y="116" font-size="12" font-weight="700" letter-spacing="2.8">01 / REGIONAL PERSPECTIVES</text>
+    <text x="424" y="116" font-size="12" font-weight="700" letter-spacing="2.8">02 / COMMUNITY VOICES</text>
+    <text x="76" y="145" font-size="12" letter-spacing="0.6" opacity="0.65">A shared system with two distinct rhythms</text>
+  </g>
+
+  <!-- Volume 01 -->
+  <path d="M62 202L76 190V816L62 803Z" fill="#062E33"/>
+  <path d="M62 803L76 816H380L366 804Z" fill="#D8D2C6"/>
+  <rect x="76" y="190" width="304" height="626" rx="2" fill="url(#teal)" filter="url(#shadow)"/>
+  <g clip-path="url(#leftClip)">
+    <circle cx="365" cy="211" r="112" fill="none" stroke="#A9DCC8" stroke-opacity="0.07" stroke-width="42"/>
+    <path d="M76 648H380" stroke="#A9DCC8" stroke-opacity="0.12"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="101" y="224" fill="#D8EEE3" font-size="10" font-weight="700" letter-spacing="2.3">CONCEPT STUDY</text>
+    <text x="352" y="224" text-anchor="end" fill="#D8EEE3" font-size="10" font-weight="700" letter-spacing="1.5">VOL. 01</text>
+    <text x="100" y="281" fill="#F7F1E6" font-size="34" font-weight="700" letter-spacing="-1">Digital</text>
+    <text x="100" y="318" fill="#F7F1E6" font-size="34" font-weight="700" letter-spacing="-1">Inequality</text>
+    <text x="100" y="351" fill="#F7F1E6" font-size="25" font-weight="400">in Southeast Asia</text>
+    <path d="M100 376H354" stroke="#A9DCC8" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(228 521)">
+    <circle r="110" fill="#062F35" fill-opacity="0.22"/>
+    <path d="M-104 42A112 112 0 0 1 62-93" fill="none" stroke="#A9DCC8" stroke-width="17"/>
+    <path d="M92-63A112 112 0 0 1 71 86" fill="none" stroke="#A9DCC8" stroke-width="17"/>
+    <path d="M33 107A112 112 0 0 1-62 93" fill="none" stroke="#A9DCC8" stroke-width="17"/>
+    <path d="M-75 21A78 78 0 0 1 39-67M66-39A78 78 0 0 1 41 66M4 77A78 78 0 0 1-62 47" fill="none" stroke="#F2EEE5" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-108-58H-35V-105M-113 82H-46V112M51-113V-80H112M57 111V77H115" fill="none" stroke="#A9DCC8" stroke-opacity="0.65"/>
+    <circle cx="-35" cy="-105" r="7" fill="#E65D3F"/>
+    <circle cx="112" cy="-80" r="7" fill="#A9DCC8"/>
+    <circle cx="-46" cy="112" r="7" fill="#A9DCC8"/>
+    <circle cx="115" cy="77" r="7" fill="#F2EEE5"/>
+    <circle r="20" fill="#F2EEE5"/>
+    <circle r="7" fill="#0B4B50"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="100" y="693" fill="#A9DCC8" font-size="11" font-weight="700" letter-spacing="2.2">VOLUME ONE</text>
+    <text x="98" y="738" fill="#F7F1E6" font-size="37" font-weight="700" letter-spacing="-1.2">Regional</text>
+    <text x="98" y="778" fill="#F7F1E6" font-size="34" font-weight="700" letter-spacing="-1.3">Perspectives</text>
+    <rect x="100" y="793" width="46" height="4" fill="#E65D3F"/>
+  </g>
+
+  <!-- Volume 02 -->
+  <path d="M410 202L424 190V816L410 803Z" fill="#9E352E"/>
+  <path d="M410 803L424 816H728L714 804Z" fill="#D8D2C6"/>
+  <rect x="424" y="190" width="304" height="626" rx="2" fill="url(#red)" filter="url(#shadow)"/>
+  <g clip-path="url(#rightClip)">
+    <circle cx="438" cy="786" r="124" fill="none" stroke="#FFD0B5" stroke-opacity="0.08" stroke-width="42"/>
+    <path d="M424 648H728" stroke="#FFD0B5" stroke-opacity="0.16"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="449" y="224" fill="#FFE0CD" font-size="10" font-weight="700" letter-spacing="2.3">CONCEPT STUDY</text>
+    <text x="700" y="224" text-anchor="end" fill="#FFE0CD" font-size="10" font-weight="700" letter-spacing="1.5">VOL. 02</text>
+    <text x="448" y="281" fill="#FFF4E8" font-size="34" font-weight="700" letter-spacing="-1">Digital</text>
+    <text x="448" y="318" fill="#FFF4E8" font-size="34" font-weight="700" letter-spacing="-1">Inequality</text>
+    <text x="448" y="351" fill="#FFF4E8" font-size="25" font-weight="400">in Southeast Asia</text>
+    <path d="M448 376H702" stroke="#FFD0B5" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(576 521)">
+    <circle r="110" fill="#A8332E" fill-opacity="0.18"/>
+    <path d="M-104 42A112 112 0 0 1 62-93" fill="none" stroke="#FFD0B5" stroke-width="17"/>
+    <path d="M92-63A112 112 0 0 1 71 86" fill="none" stroke="#FFD0B5" stroke-width="17"/>
+    <path d="M33 107A112 112 0 0 1-62 93" fill="none" stroke="#FFD0B5" stroke-width="17"/>
+    <g fill="none" stroke="#FFF4E8" stroke-width="3">
+      <circle cx="-35" cy="-28" r="49"/>
+      <circle cx="34" cy="-28" r="49"/>
+      <circle cx="0" cy="35" r="49"/>
+    </g>
+    <circle cx="-35" cy="-28" r="17" fill="#FFD0B5"/>
+    <circle cx="34" cy="-28" r="17" fill="#F2B84B"/>
+    <circle cx="0" cy="35" r="17" fill="#FFF4E8"/>
+    <path d="M-35-105v24M110-76H83M-46 112V86M112 78H86" stroke="#FFD0B5" stroke-width="1.5"/>
+    <circle cx="-35" cy="-105" r="7" fill="#FFF4E8"/>
+    <circle cx="110" cy="-76" r="7" fill="#F2B84B"/>
+    <circle cx="-46" cy="112" r="7" fill="#FFD0B5"/>
+    <circle cx="112" cy="78" r="7" fill="#FFF4E8"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="448" y="693" fill="#FFE0CD" font-size="11" font-weight="700" letter-spacing="2.2">VOLUME TWO</text>
+    <text x="446" y="738" fill="#FFF4E8" font-size="37" font-weight="700" letter-spacing="-1.2">Community</text>
+    <text x="446" y="778" fill="#FFF4E8" font-size="37" font-weight="700" letter-spacing="-1.2">Voices</text>
+    <rect x="448" y="793" width="46" height="4" fill="#F2B84B"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#142F33">
+    <text x="76" y="895" font-size="11" font-weight="700" letter-spacing="2">OPEN STRUCTURE</text>
+    <text x="728" y="895" text-anchor="end" font-size="11" font-weight="700" letter-spacing="2">CONNECTED VOICES</text>
+    <text x="402" y="950" text-anchor="middle" font-size="10" letter-spacing="2.4" opacity="0.55">TWO VOLUMES · ONE SERIES</text>
+  </g>
+</svg>

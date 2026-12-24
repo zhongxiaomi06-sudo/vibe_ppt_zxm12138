@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200, initial-scale=1">
+<title>Member engagement and growth — Microsoft Dynamics 365 webinar</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;width:1200px;height:628px;overflow:hidden}body{font-family:"Segoe UI",Arial,Helvetica,sans-serif;background:#f8fafc;-webkit-font-smoothing:antialiased}main{position:relative;width:1200px;height:628px;overflow:hidden;background:#fbfcfe;color:#132d4b}h1,p{margin:0}.eyebrow{position:absolute;left:64px;top:57px;display:flex;align-items:center;gap:14px;font-size:12px;font-weight:600;line-height:20px;letter-spacing:1.9px;color:#245c9d}.eyebrow .dot{width:7px;height:7px;background:#1473d2;border-radius:50%;margin-right:1px}.eyebrow .divider{height:13px;width:1px;background:#b8c9dc}.eyebrow .sector{color:#62748b}h1{position:absolute;left:64px;top:143px;width:645px;font-size:64px;font-weight:600;line-height:1.075;letter-spacing:-2.9px}h1 span{display:block}h1 .growth{color:#0867c9}.subtitle{position:absolute;left:67px;top:390px;width:615px;font-size:21px;line-height:1.5;font-weight:400;letter-spacing:-.26px;color:#51647a}.audience{position:absolute;left:67px;top:553px;font-size:12px;font-weight:600;line-height:20px;letter-spacing:1.7px;color:#5a6d83}.diagram{position:absolute;left:717px;top:87px;width:455px;height:454px}.footer-rule{position:absolute;left:67px;top:525px;width:585px;height:1px;background:#d9e2ec}
+</style>
+</head>
+<body>
+<main aria-label="Online webinar for senior banking decision-makers: Deeper member connections. Stronger growth. Bring Microsoft Dynamics 365 and data together to deepen member engagement and drive growth.">
+<svg data-role="background" aria-hidden="true" width="1200" height="628" viewBox="0 0 1200 628" style="position:absolute;inset:0">
+<defs>
+<linearGradient id="field" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1f6fe"/><stop offset=".56" stop-color="#e5f0ff"/><stop offset="1" stop-color="#dceaff"/></linearGradient>
+<radialGradient id="light" cx="70%" cy="20%" r="90%"><stop stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d1e5ff" stop-opacity=".12"/><stop offset=".6" stop-color="#bfd9ff" stop-opacity=".46"/><stop offset="1" stop-color="#bbd8ff" stop-opacity=".04"/></linearGradient>
+</defs>
+<path d="M813 0H1200V628H723C672 539 687 450 736 351C784 254 819 125 813 0Z" fill="url(#field)"/>
+<path d="M813 0H1200V628H723C672 539 687 450 736 351C784 254 819 125 813 0Z" fill="url(#light)"/>
+<path d="M1109 -96C1248 64 1247 249 1100 372C980 473 934 556 968 713" fill="none" stroke="url(#ribbon)" stroke-width="95"/>
+<path d="M1179 -25C1291 155 1195 306 1068 414C1001 472 964 548 981 650" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="1064" cy="288" r="215" fill="none" stroke="#b8d5f8" stroke-opacity=".38" stroke-width="1"/>
+<circle cx="1064" cy="288" r="179" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="1"/>
+</svg>
+<div class="eyebrow" data-role="label" data-group="event"><span class="dot" aria-hidden="true"></span><span>ONLINE WEBINAR</span><span class="divider" aria-hidden="true"></span><span class="sector">BANKING</span></div>
+<h1 data-role="title" data-group="message"><span>Deeper member</span><span>connections.</span><span class="growth">Stronger growth.</span></h1>
+<p class="subtitle" data-role="subtitle" data-group="message">Bring Microsoft Dynamics 365 and data together<br>to deepen member engagement and drive growth.</p>
+<div class="footer-rule" data-role="decor" aria-hidden="true"></div>
+<p class="audience" data-role="meta" data-group="event">FOR SENIOR BANKING DECISION-MAKERS</p>
+<svg class="diagram" data-role="visual" data-group="concept" viewBox="0 0 455 454" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Connected data flows into member insight, enabling relevant engagement.">
+<defs>
+<linearGradient id="insight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0874d7"/><stop offset="1" stop-color="#084ca5"/></linearGradient>
+<linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+<linearGradient id="connector" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9abde7"/><stop offset="1" stop-color="#5d95d5"/></linearGradient>
+<filter id="smallShadow" x="-30%" y="-40%" width="170%" height="210%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1c4d8c" flood-opacity=".09"/></filter>
+<filter id="mainShadow" x="-25%" y="-35%" width="160%" height="200%"><feDropShadow dx="0" dy="16" stdDeviation="17" flood-color="#125bb5" flood-opacity=".21"/></filter>
+</defs>
+<g fill="none" stroke="url(#connector)" stroke-width="2">
+<path d="M147 110V128Q147 143 163 143H220Q236 143 236 159V176"/>
+<path d="M236 308V325Q236 341 253 341H286Q303 341 303 357V366"/>
+</g>
+<path d="M232 170L236 176L240 170" fill="none" stroke="#5d95d5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M299 360L303 366L307 360" fill="none" stroke="#5d95d5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="258" y="149" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.5" font-weight="600" fill="#5e7fa6">UNIFY</text>
+<text x="91" y="345" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.5" font-weight="600" fill="#5e7fa6">ACTIVATE</text>
+<g filter="url(#smallShadow)">
+<rect x="21" y="27" width="242" height="83" rx="12" fill="#fff" stroke="#e4edf8"/>
+</g>
+<rect x="39" y="44" width="48" height="48" rx="11" fill="#edf5ff"/>
+<g fill="none" stroke="#2679cf" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="63" cy="57" rx="11" ry="4"/>
+<path d="M52 57V77C52 82.5 74 82.5 74 77V57M52 64C52 69.5 74 69.5 74 64M52 71C52 76.5 74 76.5 74 71"/>
+</g>
+<text x="102" y="65" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#244361">Connected data</text>
+<text x="102" y="85" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#74869b">A clearer picture</text>
+<g filter="url(#mainShadow)">
+<rect x="66" y="176" width="337" height="132" rx="15" fill="url(#insight)"/>
+<rect x="66.5" y="176.5" width="336" height="131" rx="14.5" fill="none" stroke="#fff" stroke-opacity=".3"/>
+</g>
+<circle cx="127" cy="242" r="34" fill="url(#avatar)" stroke="#fff" stroke-opacity=".25"/>
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="127" cy="232" r="9"/>
+<path d="M111 260V256C111 247 118 244 127 244C136 244 143 247 143 256V260"/>
+</g>
+<text x="179" y="239" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="600" letter-spacing="-.5" fill="#fff">Member insight</text>
+<text x="180" y="263" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" fill="#d8eaff">Understand what matters</text>
+<g filter="url(#smallShadow)">
+<rect x="145" y="366" width="280" height="80" rx="12" fill="#fff" stroke="#e1ebf7"/>
+</g>
+<rect x="161" y="382" width="48" height="48" rx="11" fill="#edf5ff"/>
+<g fill="none" stroke="#2679cf" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M174 395H196V411H184L178 417V411H174Z"/>
+<path d="M180 401H190M180 406H186"/>
+</g>
+<text x="222" y="402" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#244361">Relevant engagement</text>
+<text x="222" y="422" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#74869b">Build stronger relationships</text>
+</svg>
+</main>
+</body>
+</html>

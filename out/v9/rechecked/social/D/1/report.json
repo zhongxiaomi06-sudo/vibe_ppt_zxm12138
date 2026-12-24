@@ -1,0 +1,113 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "verified",
+  "selected": "padding-authored",
+  "reason": "hard",
+  "width": 1080,
+  "height": 1350,
+  "alternatives": [
+    {
+      "name": "padding-authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "1d730c67dd9d19fd97c25a21f664b250cda998d5ba6d320aee2aa6780bb69ad8",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRRRDDDDUU",
+      "sha256": "c85f8cf20df9f65b290f6d4764792a83b4a084f1a8f17f023daa9fb9703107df",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 1,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 100.0,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 100.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4898,
+          0.5065
+        ],
+        "text_fill": 0.1971,
+        "detail": 0.3727,
+        "contrast_checked": 10,
+        "contrast_unknown": 0,
+        "min_contrast": 12.28
+      },
+      "issues": [
+        {
+          "kind": "overflow",
+          "ids": [
+            "n4"
+          ],
+          "amount": 17
+        }
+      ]
+    },
+    {
+      "name": "padding-authored",
+      "reasons": [
+        "overflow"
+      ],
+      "moves": {
+        "n4": {
+          "box": {
+            "x": 573,
+            "y": 338,
+            "w": 439,
+            "h": 498
+          }
+        }
+      },
+      "structure": "RRRRDDDDUU",
+      "sha256": "c85f8cf20df9f65b290f6d4764792a83b4a084f1a8f17f023daa9fb9703107df",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 100.0,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 100.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4898,
+          0.5065
+        ],
+        "text_fill": 0.1971,
+        "detail": 0.3727,
+        "contrast_checked": 10,
+        "contrast_unknown": 0,
+        "min_contrast": 12.28
+      },
+      "issues": []
+    }
+  ]
+}

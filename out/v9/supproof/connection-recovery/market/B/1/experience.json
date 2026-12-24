@@ -1,0 +1,40 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "a64d8ebb07a16737b444d80fece97c90b85c088fba5cdff8c2bf879d49ce2748"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "a64d8ebb07a16737b444d80fece97c90b85c088fba5cdff8c2bf879d49ce2748"
+  },
+  "action": "padding-authored",
+  "actual_changes": {
+    "n4": {
+      "box": {
+        "x": 51,
+        "y": 107,
+        "w": 898,
+        "h": 322
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "overflow",
+      "cause": "文字占用超过内容框",
+      "method": "扩大文字框并保留显式换行，再检查重叠",
+      "principle": "先保内容再调整字级",
+      "limits": "字体替换会改变行数",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

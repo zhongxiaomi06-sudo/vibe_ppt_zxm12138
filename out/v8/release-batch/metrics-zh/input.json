@@ -1,0 +1,52 @@
+{
+  "width": 1440,
+  "height": 600,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "小组阅读记录"
+    },
+    {
+      "id": "u1",
+      "role": "metric",
+      "text": "24 本",
+      "group": "books"
+    },
+    {
+      "id": "u2",
+      "role": "label",
+      "text": "借出图书",
+      "group": "books"
+    },
+    {
+      "id": "u3",
+      "role": "metric",
+      "text": "17 人",
+      "group": "members"
+    },
+    {
+      "id": "u4",
+      "role": "label",
+      "text": "到场人数",
+      "group": "members"
+    },
+    {
+      "id": "u5",
+      "role": "metric",
+      "text": "3 场",
+      "group": "events"
+    },
+    {
+      "id": "u6",
+      "role": "label",
+      "text": "共读活动",
+      "group": "events"
+    },
+    {
+      "id": "u7",
+      "role": "source",
+      "text": "合成示例"
+    }
+  ]
+}

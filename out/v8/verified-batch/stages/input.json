@@ -1,0 +1,47 @@
+{
+  "width": 1440,
+  "height": 600,
+  "nodes": [
+    {
+      "id": "u0",
+      "role": "title",
+      "text": "从草图到印刷"
+    },
+    {
+      "id": "u1",
+      "role": "step",
+      "text": "第一轮",
+      "group": "a"
+    },
+    {
+      "id": "u2",
+      "role": "body",
+      "text": "只检查信息是否齐全",
+      "group": "a"
+    },
+    {
+      "id": "u3",
+      "role": "step",
+      "text": "第二轮",
+      "group": "b"
+    },
+    {
+      "id": "u4",
+      "role": "body",
+      "text": "调整文字大小和留白",
+      "group": "b"
+    },
+    {
+      "id": "u5",
+      "role": "step",
+      "text": "第三轮",
+      "group": "c"
+    },
+    {
+      "id": "u6",
+      "role": "body",
+      "text": "核对纸张上的颜色",
+      "group": "c"
+    }
+  ]
+}

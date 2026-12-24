@@ -1,0 +1,94 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "74bae8a4660132f38b51a158f2ec8becf14841bc86b30c79e9a498091055395c"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "7089fda012118525b939911ac81fd85d04d3a2d05a7cc57c3b7de4ce3adca69d"
+  },
+  "action": "essential",
+  "actual_changes": {
+    "n1": {
+      "runColors": {
+        "0": "#636B68"
+      }
+    },
+    "n3": {
+      "runColors": {
+        "0": "#5F6A69"
+      }
+    },
+    "n5": {
+      "runColors": {
+        "0": "#696E69"
+      }
+    },
+    "n10": {
+      "runColors": {
+        "2": "#616B69"
+      }
+    },
+    "n11": {
+      "runColors": {
+        "2": "#616B69"
+      }
+    },
+    "n12": {
+      "runColors": {
+        "0": "#686F6B"
+      }
+    },
+    "n13": {
+      "runColors": {
+        "0": "#686B66"
+      }
+    },
+    "n14": {
+      "runColors": {
+        "0": "#686F6B"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "small",
+      "cause": "测量偏离建议范围，按画幅检查过小的文字",
+      "method": "扩大字号并重新度量",
+      "principle": "按画幅检查过小的文字",
+      "limits": "附记和来源可以采用较低字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

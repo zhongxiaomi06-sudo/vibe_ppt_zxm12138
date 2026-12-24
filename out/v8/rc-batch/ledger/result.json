@@ -1,0 +1,46 @@
+{
+  "id": "ledger",
+  "kind": "base",
+  "size": [
+    1440,
+    600
+  ],
+  "deliverable": true,
+  "structures": 3,
+  "text_ok": true,
+  "lock_ok": null,
+  "status": "verified",
+  "reason": "layout",
+  "variants": [
+    {
+      "name": "columns-1-4",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRLDDRDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-4-5",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "DDDDDDDDDD",
+      "hard": {},
+      "png_ok": true
+    },
+    {
+      "name": "stack-4-1",
+      "text_ok": true,
+      "lock_ok": true,
+      "resolved": true,
+      "structure": "RRRRDDLDLL",
+      "hard": {},
+      "png_ok": true
+    }
+  ],
+  "trials": 7,
+  "preview": "ledger/proof/index.png",
+  "seconds": 2.677
+}
