@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>拉美空间设计 · Kimi Code 同题对照</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{background:#f6f6f4;margin:0;font-family:system-ui,'PingFang SC',sans-serif;color:#242521;line-height:1.65}main{max-width:1720px;padding:3vw;margin:auto}
+h1{letter-spacing:-.04em;font-size:clamp(24px,3.4vw,52px);margin:.1em 0}
+p{max-width:1050px;margin:10px 0 18px}header{border-bottom:1px solid #bec4c2;padding-bottom:1em}a{color:#145c50;font-weight:600;text-underline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:12px 22px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:2vw}section{min-width:0}
+img{display:block;width:100%;height:auto;margin:12px 0;background:white}h2{font-size:clamp(18px,1.65vw,25px)}h3{margin:32px 0 12px}
+button{font:inherit;padding:5px 14px;cursor:pointer;border-radius:6px;background:#fff;border:1px solid #ccd0ce}button[aria-pressed=true]{background:#14443d;color:white}table{width:100%;max-width:1000px;border-collapse:collapse}td,th{text-align:right;border-bottom:1px solid #c5cccb;font-variant-numeric:tabular-nums;padding:.48em}th:first-child,td:first-child{text-align:left}
+@media(max-width:760px){.pair{grid-template-columns:1fr}main{padding:18px}table{font-size:13px}nav{gap:10px}}
+</style><main>
+<header><div>MIYU DESIGN　/　007　　KIMI CODE 2.8.1 · K3.1 PRO</div>
+<h1>《霍乱时期的爱情》里的庭院</h1>
+<p>相同中文任务与公共资料，各一次独立生成。两组都有本地 Three.js，B 额外获得秘语设计引擎。下图为实际操作后截图。点击图片看原尺寸。</p>
+<nav><button aria-pressed="true">全景</button><button>摇椅</button><button>二维贴图</button><button>初始画面</button></nav></header>
+<div class="pair">
+<section><h2>A　原生 Three.js · 潮信庭院</h2>
+<a class="screen" href="A/interactions/entered.png"><img src="A/interactions/entered.png" alt="A 组截图"></a>
+<nav><a href="A/site/index.html">进入原作</a><a href="A/interactions/assets/scene.glb" download>下载 GLB</a><a href="A/interactions/assets/scene-textures/">9 张贴图</a><a href="A/usage.json">逐次用量</a></nav>
+<p>喷泉、廊柱和书桌形成了更有层次的庭院，侧栏便于核对物件。前沿局部出画，摇椅特写左上文字和绿植重叠。打开原作请点「进入庭院」。初始化有三处脚本错误，Kimi 自己追加的恢复脚本可在本地运行，严格限制动态脚本时会失败。</p></section>
+<section><h2>B　Three.js ＋ 秘语 · 潮汐邮局</h2>
+<a class="screen" href="B/interactions/initial.png"><img src="B/interactions/initial.png" alt="B 组截图"></a>
+<nav><a href="B/site/index.html">进入原作</a><a href="B/assets/scene.glb" download>下载 GLB</a><a href="B/assets/scene-textures/">8 张贴图</a><a href="B/usage.json">逐次用量</a></nav>
+<p>桌面视角能看到较完整的庭院，点击编号可查看桌椅和材质。初始脚本无报错，8 张贴图均完成下载核验。下方部分保存标签被裁，手机视图两侧出画，说明标签与副标题相叠。<a href="B/proof/mobile.png">查看手机截图</a></p></section>
+</div>
+<h3>调用与交付</h3><table><thead><tr><th>一次任务</th><th>A 普通组</th><th>B 引擎组</th></tr></thead><tbody>
+<tr><td>首轮输入</td><td>840</td><td>1,129</td></tr>
+<tr><td>非缓存输入</td><td>36,016</td><td>31,352</td></tr>
+<tr><td>模型输出</td><td>34,722</td><td>29,838</td></tr>
+<tr><td>非缓存输入加输出</td><td>70,738</td><td>61,190</td></tr>
+<tr><td>缓存读取</td><td>128,635</td><td>97,711</td></tr>
+<tr><td>全部累计 Token</td><td>199,373</td><td>158,901</td></tr>
+<tr><td>请求次数</td><td>7</td><td>6</td></tr>
+<tr><td>CLI 生成用时</td><td>13 分 21.05 秒</td><td>11 分 36.18 秒</td></tr>
+<tr><td>原生网格节点</td><td>855</td><td>472</td></tr>
+<tr><td>已解码贴图</td><td>9</td><td>8</td></tr>
+</tbody></table>
+<p>B 组首次请求多 289 Token，非缓存输入加输出少 13.5%，计入缓存的累计量少 20.3%，用时少 104.87 秒。计时从启动到命令退出，不含开发、离线观察和模型导出。两个进程同期运行，复杂度不同，无法将差额都归因于引擎。Token 数量不能直接折算为价格。</p>
+<p>网页原件均由 Kimi 生成，未二次修改。两份 GLB 与 PNG 是从原作提取的派生资料，使用 Blender 5.2 复读。镜头和网页按钮不随 GLB 导出。两组均是文学联想，家具尺寸和结构未经实物考证。</p>
+<nav><a href="A/prompt.txt">共同提示词</a><a href="A/tool.txt">A 工具说明</a><a href="B/tool.txt">B 工具说明</a><a href="metrics.json">记录与校验值</a></nav>
+</main><script>
+const pictures=[['entered','initial'],['rocker','rocker'],['texture','texture'],['initial','initial']];
+const buttons=[...document.querySelectorAll('button')];
+buttons.forEach((b,n)=>b.onclick=()=>{buttons.forEach((a,i)=>a.setAttribute('aria-pressed',i===n));document.querySelectorAll('.screen').forEach((a,i)=>{a.href=a.firstChild.src=['A','B'][i]+'/interactions/'+pictures[n][i]+'.png'})})
+</script></html>

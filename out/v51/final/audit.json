@@ -1,0 +1,597 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "pages": [
+    {
+      "page": 1,
+      "layout": {
+        "before_objects": 0,
+        "after_objects": 9,
+        "moved": 0,
+        "unmatched": 9,
+        "max_edge_shift": 0,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 11,
+        "verified": 11,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 2,
+      "layout": {
+        "before_objects": 0,
+        "after_objects": 8,
+        "moved": 0,
+        "unmatched": 8,
+        "max_edge_shift": 0,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 11,
+        "verified": 11,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 3,
+      "layout": {
+        "before_objects": 0,
+        "after_objects": 11,
+        "moved": 0,
+        "unmatched": 11,
+        "max_edge_shift": 0,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 13,
+        "verified": 13,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 4,
+      "layout": {
+        "before_objects": 0,
+        "after_objects": 11,
+        "moved": 0,
+        "unmatched": 11,
+        "max_edge_shift": 0,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 13,
+        "verified": 13,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 5,
+      "layout": {
+        "before_objects": 1,
+        "after_objects": 6,
+        "moved": 1,
+        "unmatched": 5,
+        "max_edge_shift": 0.356,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 7,
+        "verified": 7,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 3,
+          "labels_in_pdf": 3
+        }
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "part": "ppt/charts/chart1.xml",
+      "page": 5,
+      "series": 1,
+      "plots": 1,
+      "formulas": 3,
+      "caches": 3,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ],
+      "result_rect_pt": [
+        48.0,
+        135.36,
+        618.2818897637795,
+        478.0
+      ],
+      "probe": "edited"
+    }
+  ],
+  "tables": [],
+  "sha256": {
+    "source": "53ad3a84929517146a4a3664166e3133f3e3ab6ece24e3d209eb10a21e6c3e3a",
+    "result": "3294b02108288413a88f8b22c75371d80b6ee4e8e1992769b43dd888af5229ce",
+    "pdf": "1e6825354c115f89ef56200b53382a6877b4b5b791896da17bb605a62704833f"
+  },
+  "workbooks": {
+    "source": 1,
+    "result": 1,
+    "byte_equal": true,
+    "sha256": {
+      "ppt/embeddings/Microsoft_Excel_Sheet1.xlsx": "634c594b2b00e84f687b1770b8ec70a578ceeda85f29c58e5857979be0e8bd50"
+    },
+    "different": []
+  },
+  "pdf": {
+    "ok": true,
+    "pages": [
+      {
+        "text_chars": 125,
+        "median_pt": 20.0,
+        "largest_pt": 46.0,
+        "hierarchy": 2.3,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 1,
+        "occupancy": "7e0000007e0000007ffffe006ffffc007000e000000000007c00f0007f80ff007f80ff00010001007000e0007000e0007800f0007fc0ff007fc0ff0000000000400000007ffffffe",
+        "pixel_sha256": "1f309ab7cd3ea9f23c738c228e665b89a963b3c362b5767a7dba29f75f6fea9b",
+        "quiet_ratio": 0.6736,
+        "editable_text_boxes": 11,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 134,
+        "median_pt": 20.0,
+        "largest_pt": 45.0,
+        "hierarchy": 2.25,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 2,
+        "occupancy": "000000007e0000007e077f8000077fc000070000520000007e077f807f877fe07f8000007f867fc07e077fc000077f800000000000077ff060077ff000072900000400007ffffffe",
+        "pixel_sha256": "6b809bc0595eba052a23d5fbbf090ed1e2911e8cbad34cceae10cc424f75d48a",
+        "quiet_ratio": 0.6493,
+        "editable_text_boxes": 11,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 123,
+        "median_pt": 20.0,
+        "largest_pt": 36.0,
+        "hierarchy": 1.8,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 3,
+        "occupancy": "7c0000007c0000007fbfc0007fffc000000000007fdffbfe40500a027c5f0be27c5f0be27e7fcff27c7fefe27f5f8bfa7f5f8bfe40500a027fdffbfe000000007f8000024f800000",
+        "pixel_sha256": "31d2f090c6039147225814a85cc025b76f0156803422b9aa0160fbe72c6fa054",
+        "quiet_ratio": 0.5556,
+        "editable_text_boxes": 13,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 153,
+        "median_pt": 18.0,
+        "largest_pt": 36.0,
+        "hierarchy": 2.0,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 4,
+        "occupancy": "7c0000007c0000007ffff8007ffff8001ffffff81e7ff8081ffffff8000180001ffffff81e7ffe081e7e00081ffffff8000180001e7ffc081e7fc0081ffffff87f8000024f800000",
+        "pixel_sha256": "7e40953286f3e02b1e574fea3c163b229efb2f856bd0a89d0faa44e221893136",
+        "quiet_ratio": 0.5174,
+        "editable_text_boxes": 13,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 103,
+        "median_pt": 20.0,
+        "largest_pt": 46.0,
+        "hierarchy": 2.3,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 5,
+        "occupancy": "7e0000007e0000007fffc0006ffdc0000000070001fe00003ffff8003fffff803fefff803fffff8039ffbfe039fffff839fffff839fffff07ffff8000638e0004000000040000000",
+        "pixel_sha256": "630644acbfd7a4c56622699d7502b63794ed1329190ee4f92b55ba1b52539679",
+        "quiet_ratio": 0.5347,
+        "editable_text_boxes": 7,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      }
+    ],
+    "repeated": [],
+    "design": {
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "title_box": [
+            0.0469,
+            0.0981,
+            0.9062,
+            0.1044
+          ],
+          "body_chars": 101,
+          "body_units": 101,
+          "body_zones": 8,
+          "body_median_pt": 20.0,
+          "body_max_pt": 26.0,
+          "small_body_chars": 0,
+          "known_size_chars": 101,
+          "panel_count": 0,
+          "flow": "grid",
+          "anchors": [
+            [
+              0.267,
+              0.356,
+              0.434,
+              0.065
+            ],
+            [
+              0.267,
+              0.459,
+              0.434,
+              0.097
+            ],
+            [
+              0.267,
+              0.686,
+              0.434,
+              0.065
+            ],
+            [
+              0.267,
+              0.789,
+              0.434,
+              0.097
+            ],
+            [
+              0.732,
+              0.356,
+              0.436,
+              0.065
+            ],
+            [
+              0.732,
+              0.459,
+              0.436,
+              0.097
+            ],
+            [
+              0.732,
+              0.686,
+              0.436,
+              0.065
+            ],
+            [
+              0.732,
+              0.789,
+              0.436,
+              0.097
+            ]
+          ],
+          "contrast_checked_chars": 125,
+          "contrast_unknown_chars": 0,
+          "min_contrast": 4.92,
+          "low_contrast_shape_ids": [],
+          "unresolved_objects": 0,
+          "signals": []
+        },
+        {
+          "page": 2,
+          "title_box": null,
+          "body_chars": 133,
+          "body_units": 132.5,
+          "body_zones": 10,
+          "body_median_pt": 20.0,
+          "body_max_pt": 45.0,
+          "small_body_chars": 0,
+          "known_size_chars": 133,
+          "panel_count": 0,
+          "flow": "split",
+          "anchors": [
+            [
+              0.195,
+              0.12,
+              0.319,
+              0.041
+            ],
+            [
+              0.195,
+              0.458,
+              0.325,
+              0.296
+            ],
+            [
+              0.477,
+              0.179,
+              0.104,
+              0.117
+            ],
+            [
+              0.477,
+              0.382,
+              0.104,
+              0.117
+            ],
+            [
+              0.477,
+              0.586,
+              0.104,
+              0.117
+            ],
+            [
+              0.477,
+              0.792,
+              0.104,
+              0.117
+            ],
+            [
+              0.756,
+              0.179,
+              0.401,
+              0.097
+            ],
+            [
+              0.756,
+              0.382,
+              0.401,
+              0.097
+            ],
+            [
+              0.756,
+              0.586,
+              0.401,
+              0.097
+            ],
+            [
+              0.756,
+              0.792,
+              0.401,
+              0.097
+            ]
+          ],
+          "contrast_checked_chars": 134,
+          "contrast_unknown_chars": 0,
+          "min_contrast": 4.92,
+          "low_contrast_shape_ids": [],
+          "unresolved_objects": 0,
+          "signals": []
+        },
+        {
+          "page": 3,
+          "title_box": [
+            0.05,
+            0.1093,
+            0.9,
+            0.1148
+          ],
+          "body_chars": 83,
+          "body_units": 83,
+          "body_zones": 9,
+          "body_median_pt": 20.0,
+          "body_max_pt": 25.0,
+          "small_body_chars": 0,
+          "known_size_chars": 83,
+          "panel_count": 3,
+          "flow": "row",
+          "anchors": [
+            [
+              0.177,
+              0.554,
+              0.254,
+              0.53
+            ],
+            [
+              0.5,
+              0.554,
+              0.254,
+              0.53
+            ],
+            [
+              0.823,
+              0.554,
+              0.254,
+              0.53
+            ]
+          ],
+          "contrast_checked_chars": 123,
+          "contrast_unknown_chars": 0,
+          "min_contrast": 4.89,
+          "low_contrast_shape_ids": [],
+          "unresolved_objects": 0,
+          "signals": []
+        },
+        {
+          "page": 4,
+          "title_box": [
+            0.05,
+            0.1093,
+            0.9,
+            0.1148
+          ],
+          "body_chars": 111,
+          "body_units": 111,
+          "body_zones": 9,
+          "body_median_pt": 18.0,
+          "body_max_pt": 23.0,
+          "small_body_chars": 0,
+          "known_size_chars": 111,
+          "panel_count": 3,
+          "flow": "stack",
+          "anchors": [
+            [
+              0.5,
+              0.304,
+              0.806,
+              0.141
+            ],
+            [
+              0.5,
+              0.548,
+              0.806,
+              0.141
+            ],
+            [
+              0.5,
+              0.793,
+              0.806,
+              0.141
+            ]
+          ],
+          "contrast_checked_chars": 153,
+          "contrast_unknown_chars": 0,
+          "min_contrast": 4.89,
+          "low_contrast_shape_ids": [],
+          "unresolved_objects": 0,
+          "signals": []
+        },
+        {
+          "page": 5,
+          "title_box": [
+            0.0469,
+            0.0981,
+            0.9062,
+            0.1044
+          ],
+          "body_chars": 43,
+          "body_units": 42.5,
+          "body_zones": 4,
+          "body_median_pt": 20.0,
+          "body_max_pt": 26.0,
+          "small_body_chars": 0,
+          "known_size_chars": 43,
+          "panel_count": 0,
+          "flow": "chart",
+          "anchors": [],
+          "contrast_checked_chars": 64,
+          "contrast_unknown_chars": 0,
+          "min_contrast": 4.92,
+          "low_contrast_shape_ids": [],
+          "unresolved_objects": 0,
+          "signals": []
+        }
+      ],
+      "runs": [
+        {
+          "kind": "title",
+          "start": 3,
+          "end": 5,
+          "length": 3,
+          "warning": false,
+          "panel_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "summary": {
+        "pages": 5,
+        "panel_count": 6,
+        "panel_pages": 2,
+        "dense_pages": 0,
+        "small_text_pages": 0,
+        "flat_pages": 0,
+        "low_contrast_pages": 0,
+        "flows": {
+          "grid": 1,
+          "split": 1,
+          "row": 1,
+          "stack": 1,
+          "chart": 1
+        },
+        "max_title_run": 3,
+        "max_flow_run": 0,
+        "max_panel_run": 0,
+        "unresolved_objects": 0,
+        "contrast_unknown_chars": 0
+      }
+    },
+    "claims": [],
+    "bar_directions": {
+      "ok": true,
+      "charts": [
+        {
+          "page": 5,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 244.54,
+          "bars": 3,
+          "zero_label": true
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "summary": {
+    "pages": 5,
+    "major_changes": 5,
+    "body_changes": 5,
+    "projected_blocks": 55,
+    "verified_blocks": 55,
+    "native_charts": 1,
+    "chart_edits": 1,
+    "combo_checks": 0,
+    "table_edits": 0
+  }
+}

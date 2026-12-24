@@ -1,0 +1,211 @@
+{
+  "version": "5.2.0 LTS",
+  "meshes": 472,
+  "textures": 8,
+  "imageNodes": 9,
+  "texturedObjects": 207,
+  "texturedUV": 207,
+  "materials": 25,
+  "images": [
+    {
+      "name": "Image_0",
+      "users": 1,
+      "loaded": false,
+      "size": [
+        1024,
+        1024
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.8509804606437683,
+        0.803921639919281,
+        0.6901960968971252,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_1",
+      "users": 1,
+      "loaded": false,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.7921569347381592,
+        0.5921568870544434,
+        0.4117647409439087,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_2",
+      "users": 2,
+      "loaded": false,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.4117647409439087,
+        0.2705882489681244,
+        0.18039216101169586,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_3",
+      "users": 1,
+      "loaded": false,
+      "size": [
+        1024,
+        256
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.09019608050584793,
+        0.24313727021217346,
+        0.22745099663734436,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_4",
+      "users": 1,
+      "loaded": false,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.9098039865493774,
+        0.847058892250061,
+        0.6784313917160034,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_5",
+      "users": 1,
+      "loaded": false,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.8666667342185974,
+        0.7411764860153198,
+        0.49803924560546875,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_6",
+      "users": 1,
+      "loaded": false,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.16078431904315948,
+        0.3333333432674408,
+        0.3176470696926117,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_7",
+      "users": 1,
+      "loaded": false,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.3450980484485626,
+        0.5529412031173706,
+        0.5333333611488342,
+        1.0
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "material": "Material_13",
+      "image": "Image_4",
+      "linked": true,
+      "usedBy": 5
+    },
+    {
+      "material": "Material_15",
+      "image": "Image_5",
+      "linked": true,
+      "usedBy": 4
+    },
+    {
+      "material": "Material_16",
+      "image": "Image_6",
+      "linked": true,
+      "usedBy": 2
+    },
+    {
+      "material": "Material_2",
+      "image": "Image_0",
+      "linked": true,
+      "usedBy": 1
+    },
+    {
+      "material": "Material_24",
+      "image": "Image_7",
+      "linked": true,
+      "usedBy": 1
+    },
+    {
+      "material": "Material_3",
+      "image": "Image_1",
+      "linked": true,
+      "usedBy": 6
+    },
+    {
+      "material": "Material_5",
+      "image": "Image_2",
+      "linked": true,
+      "usedBy": 19
+    },
+    {
+      "material": "Material_6",
+      "image": "Image_2",
+      "linked": true,
+      "usedBy": 44
+    },
+    {
+      "material": "Material_9",
+      "image": "Image_3",
+      "linked": true,
+      "usedBy": 1
+    }
+  ]
+}

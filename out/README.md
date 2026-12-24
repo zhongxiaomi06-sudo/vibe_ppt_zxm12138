@@ -13,3 +13,7 @@
 - [构图与字体对照](v10/delivery/) · [多尺寸重排](v11/reflow/) · [设计规则分析](research-constraint-audit/)
 - [PosterReward-Lite 文件清单](v13/reward/manifest.json)只记录文件名和大小，未附模型权重。
 - [早期排版对照](v8/delivery/) · [后续对比](v9/delivery/) · [构图分析](v8/composition-audit.md)。早期盲评实验的去标识前输入以 `study-inputs` 目录保存，仅含设计任务、作品、计量与排版数据。历史清单中的原路径不一定能直接跳转。
+- [加勒比界面与三维场景](v7/trial/) · [虚构名牌](v6/reuse/) · [图表样例](v5/chartlab/) · [局部重排样例](v51/final/)
+- [日元演示稿对照](v5/release/) · [前一轮样例](v4/release/) · [多场景 PPT](demo-v2/) · [阅读讲稿](skill-smoke/reading.md)
+
+测试文件的早期格式和历史脚本可能需要对应版本的环境。第三方文章全文、私人活动素材、原始会话、安装环境和重复压缩包没有纳入。

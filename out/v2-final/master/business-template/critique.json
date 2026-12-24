@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "pages": [
+    {
+      "text_chars": 26,
+      "median_pt": 16.5,
+      "largest_pt": 39.0,
+      "hierarchy": 2.36,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 1,
+      "occupancy": "000000000000000000000000000000000000000070000000000000007ffc00007ffc0000000000007fc0000000000000000000000000000000000000000000000000000000000000",
+      "pixel_sha256": "2902e9d9f26e66f196f839949bbcfd49eb0bc1133da6f09c5a1c9f230fcd28bf",
+      "quiet_ratio": 0.934,
+      "editable_text_boxes": 2,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 120,
+      "median_pt": 12.0,
+      "largest_pt": 21.0,
+      "hierarchy": 1.75,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 2,
+      "occupancy": "00000000000000007ff000007ff0000000000000700003fc3618e3fc7f3df0007925100079251000792510007925100079251000192510003ffffbc00618c3c00000000078000002",
+      "pixel_sha256": "c6edfa7e66d0e9ef396068ebac800693706efef6492ba6d45d5e209bf6e929d9",
+      "quiet_ratio": 0.7292,
+      "editable_text_boxes": 5,
+      "charts": 1,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 35,
+      "median_pt": 16.5,
+      "largest_pt": 27.0,
+      "hierarchy": 1.64,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 3,
+      "occupancy": "000000007fe000007fe00000000180003001e0003001e0003e01fe003e01fe0000018000000180000001800000018000000180000001800000018000000180000001800000000000",
+      "pixel_sha256": "b9976b21df28cd8a42a5328be010181c8938aab930fafb357521e034dbf1d7d8",
+      "quiet_ratio": 0.8646,
+      "editable_text_boxes": 5,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 103,
+      "median_pt": 12.0,
+      "largest_pt": 21.0,
+      "hierarchy": 1.75,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 4,
+      "occupancy": "00000000000000007fc000007fc0000000000000700003f83000c3f87019f0003f3d100039251000392510003925100039251000192510003ffffbc00618c3c00000000078000002",
+      "pixel_sha256": "ba3143a3513f89e4069a809d9b886727d8cc8cb958cfd98ab939776c17d0c5de",
+      "quiet_ratio": 0.7604,
+      "editable_text_boxes": 5,
+      "charts": 1,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 35,
+      "median_pt": 15.0,
+      "largest_pt": 33.0,
+      "hierarchy": 2.2,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 5,
+      "occupancy": "0000000000000000000000000000000000000000000000000000000070000000000000007fff00007fff00007fe000007ff000000000000000000000000000000000000000000000",
+      "pixel_sha256": "563dbfe6ec7f43f1fd542d1588b73d6e6df002971463835cf5e6acec9b24226d",
+      "quiet_ratio": 0.9062,
+      "editable_text_boxes": 2,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    }
+  ],
+  "repeated": [
+    {
+      "pages": [
+        2,
+        4
+      ],
+      "similarity": 0.9116
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "1 对页面构图接近，请检查重复是否服务于连续讲解"
+  ]
+}

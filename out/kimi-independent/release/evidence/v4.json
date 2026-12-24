@@ -1,0 +1,20 @@
+{
+  "pages": 17,
+  "notes": 17,
+  "objects": {
+    "AUTO_SHAPE (1)": 50,
+    "FREEFORM (5)": 27,
+    "TEXT_BOX (17)": 186,
+    "CHART (3)": 8,
+    "TABLE (19)": 1
+  },
+  "native_charts": 8,
+  "workbooks": 8,
+  "med_chars": 151,
+  "median_per_page_font_pt": 15.5,
+  "errors": [],
+  "warnings": [],
+  "close_pairs": [],
+  "sha256": "59fd8f5d0357b3c56f7df3d90babdd67708f146ae6db176fd4cd3d19cf6aec96",
+  "pdf_sha256": "888bae0f902097dc810f56d09c69e36ad0ccf1bd3af49e64d990cd6885b2a950"
+}

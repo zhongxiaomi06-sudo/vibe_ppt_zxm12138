@@ -1,0 +1,431 @@
+{
+  "sha256": "a3209cd954cbb16e0f5a6a80dd6ae1a79abecfe37cde1eee8d2ea3a3be327ca6",
+  "targets": {
+    "desktop": {
+      "initial": "6686069d795aad0522775f7692d281b815075a97635175cd4a832d88d2a522a8",
+      "surface": {
+        "version": "surface/1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "checked": {
+          "text": 64,
+          "controls": 29,
+          "contrast": 1,
+          "unknownContrast": 63
+        },
+        "issues": [
+          {
+            "kind": "overflow",
+            "target": "button@21",
+            "amount": 70
+          },
+          {
+            "kind": "hit",
+            "target": "button@21",
+            "amount": 2,
+            "need": 32
+          },
+          {
+            "kind": "overflow",
+            "target": "button@22",
+            "amount": 80
+          },
+          {
+            "kind": "hit",
+            "target": "button@22",
+            "amount": 2,
+            "need": 32
+          },
+          {
+            "kind": "overflow",
+            "target": "button@23",
+            "amount": 70
+          },
+          {
+            "kind": "hit",
+            "target": "button@23",
+            "amount": 2,
+            "need": 32
+          },
+          {
+            "kind": "overflow",
+            "target": "button@24",
+            "amount": 70
+          },
+          {
+            "kind": "hit",
+            "target": "button@24",
+            "amount": 2,
+            "need": 32
+          },
+          {
+            "kind": "overflow",
+            "target": "button@25",
+            "amount": 70
+          },
+          {
+            "kind": "hit",
+            "target": "button@25",
+            "amount": 2,
+            "need": 32
+          },
+          {
+            "kind": "overflow",
+            "target": "b@110",
+            "amount": 9
+          },
+          {
+            "kind": "hit",
+            "target": "button@113",
+            "amount": 12,
+            "need": 32
+          },
+          {
+            "kind": "hit",
+            "target": "button@121",
+            "amount": 12,
+            "need": 32
+          },
+          {
+            "kind": "hit",
+            "target": "button@129",
+            "amount": 12,
+            "need": 32
+          },
+          {
+            "kind": "hit",
+            "target": "button@137",
+            "amount": 12,
+            "need": 32
+          }
+        ],
+        "changes": []
+      },
+      "canvases": [
+        {
+          "x": 0,
+          "y": 70,
+          "width": 1440,
+          "height": 830
+        }
+      ],
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "three": "160",
+      "spaces": [
+        {
+          "ok": true,
+          "issues": [],
+          "width": 1440,
+          "height": 830,
+          "meshes": 451,
+          "triangles": 45262,
+          "clipped": 0,
+          "coverage": [
+            0.62498,
+            0.76442
+          ],
+          "bounds": [
+            15.34372,
+            6.33,
+            14.125
+          ],
+          "textures": 7,
+          "materials": 23,
+          "zoom": 1
+        }
+      ],
+      "changes": [
+        {
+          "target": "h1@28",
+          "property": "font-size",
+          "from": "",
+          "to": "24.0234px"
+        },
+        {
+          "target": "button@81",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@89",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@97",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@105",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        }
+      ],
+      "drag": {
+        "x": 720,
+        "y": 485,
+        "hit": "CANVAS",
+        "before": "3dcb60cebfa9b30aa55c268648307ef1a4b015a70a1359f9688dae1ffeb09e9f",
+        "after": "8de62b519d33fd51f219e270c2937cc5bcddd076ce0c976dd7fa176b534b1c04"
+      },
+      "errors": [],
+      "blocked": 0
+    },
+    "mobile": {
+      "initial": "44fd25ddda5b136bf17a4008213040939664b76b77ef2a10c610614e88ff97f3",
+      "surface": {
+        "version": "surface/1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "checked": {
+          "text": 37,
+          "controls": 30,
+          "contrast": 1,
+          "unknownContrast": 36
+        },
+        "issues": [
+          {
+            "kind": "hit",
+            "target": "button@21",
+            "amount": 5,
+            "need": 32
+          },
+          {
+            "kind": "hit",
+            "target": "button@22",
+            "amount": 5,
+            "need": 32
+          },
+          {
+            "kind": "hit",
+            "target": "button@23",
+            "amount": 5,
+            "need": 32
+          },
+          {
+            "kind": "viewport",
+            "target": "button@24",
+            "amount": 2.73
+          },
+          {
+            "kind": "hit",
+            "target": "button@24",
+            "amount": 5,
+            "need": 32
+          },
+          {
+            "kind": "hit",
+            "target": "button@25",
+            "amount": 5,
+            "need": 32
+          },
+          {
+            "kind": "viewport",
+            "target": "button@91",
+            "amount": 40
+          },
+          {
+            "kind": "viewport",
+            "target": "b@94",
+            "amount": 97
+          },
+          {
+            "kind": "viewport",
+            "target": "button@97",
+            "amount": 97
+          },
+          {
+            "kind": "viewport",
+            "target": "button@99",
+            "amount": 172
+          },
+          {
+            "kind": "viewport",
+            "target": "b@102",
+            "amount": 229
+          },
+          {
+            "kind": "viewport",
+            "target": "button@105",
+            "amount": 229
+          },
+          {
+            "kind": "viewport",
+            "target": "button@107",
+            "amount": 304
+          },
+          {
+            "kind": "viewport",
+            "target": "b@110",
+            "amount": 361
+          },
+          {
+            "kind": "overflow",
+            "target": "b@110",
+            "amount": 10
+          },
+          {
+            "kind": "viewport",
+            "target": "button@113",
+            "amount": 361
+          },
+          {
+            "kind": "viewport",
+            "target": "button@115",
+            "amount": 436
+          },
+          {
+            "kind": "viewport",
+            "target": "b@118",
+            "amount": 493
+          },
+          {
+            "kind": "viewport",
+            "target": "button@121",
+            "amount": 493
+          },
+          {
+            "kind": "viewport",
+            "target": "button@123",
+            "amount": 568
+          },
+          {
+            "kind": "viewport",
+            "target": "b@126",
+            "amount": 625
+          },
+          {
+            "kind": "viewport",
+            "target": "button@129",
+            "amount": 625
+          },
+          {
+            "kind": "viewport",
+            "target": "button@131",
+            "amount": 700
+          },
+          {
+            "kind": "viewport",
+            "target": "b@134",
+            "amount": 757
+          },
+          {
+            "kind": "viewport",
+            "target": "button@137",
+            "amount": 757
+          }
+        ],
+        "changes": []
+      },
+      "canvases": [
+        {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 784
+        }
+      ],
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 844,
+      "three": "160",
+      "spaces": [
+        {
+          "ok": false,
+          "issues": [
+            "clipped"
+          ],
+          "width": 390,
+          "height": 784,
+          "meshes": 451,
+          "triangles": 45262,
+          "clipped": 155,
+          "coverage": [
+            2.17971,
+            0.76442
+          ],
+          "bounds": [
+            15.34372,
+            6.33,
+            14.125
+          ],
+          "textures": 7,
+          "materials": 23,
+          "zoom": 1
+        }
+      ],
+      "changes": [
+        {
+          "target": "#storyToggle",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@81",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@89",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@97",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@105",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@113",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@121",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@129",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        },
+        {
+          "target": "button@137",
+          "property": "min-height",
+          "from": "",
+          "to": "32px"
+        }
+      ],
+      "errors": [],
+      "blocked": 0
+    }
+  },
+  "browser": "148.0.7778.96"
+}

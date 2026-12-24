@@ -1,0 +1,1232 @@
+{
+  "version": "scene/1",
+  "source_sha256": "a0d5af14aa68604dd51edde6b1b57b53b03200ebc3468730e65bc3316ebdbce7",
+  "scenes": [
+    {
+      "page": 1,
+      "purpose": "从提交代码到拿到测试结果，先看哪段时间可以省下来？",
+      "background": "24263B",
+      "notes": "本次报告用一组模拟数据讨论决策。从提交代码到拿到测试结果，先看哪段时间可以省下来？",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "开源项目 · 持续集成周报",
+          "box": [
+            54,
+            67,
+            820,
+            35
+          ],
+          "size": 18,
+          "color": "FFFFFF",
+          "role": "caption",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "一次构建要等多久？",
+          "box": [
+            50,
+            172,
+            852,
+            100
+          ],
+          "size": 58,
+          "color": "FFFFFF",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "从提交代码到拿到测试结果，先看哪段时间可以省下来？",
+          "box": [
+            54,
+            296,
+            820,
+            58
+          ],
+          "size": 23,
+          "color": "FFFFFF",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "教学演示 · 模拟数据",
+          "box": [
+            54,
+            470,
+            500,
+            30
+          ],
+          "size": 14,
+          "color": "FFFFFF",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "purpose": "周一的慢构建，先看排队",
+      "background": "EBEFF8",
+      "notes": "模拟案例。这是当日的一次基准运行。共享执行器满载，等待分配用了八分钟。下载依赖并核对版本，共用了六分钟。编译和回归测试一共用了四分钟。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "开源项目 · 持续集成周报",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "3B49AD",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "周一的慢构建，先看排队",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            46,
+            147,
+            298,
+            309
+          ],
+          "color": "3B49AD"
+        },
+        {
+          "kind": "text",
+          "text": "{{v:7:1:1:1}}",
+          "box": [
+            66,
+            210,
+            255,
+            104
+          ],
+          "size": 80,
+          "color": "FFFFFF",
+          "role": "figure",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "分钟 · 周一耗时",
+          "box": [
+            66,
+            330,
+            253,
+            52
+          ],
+          "size": 19,
+          "color": "FFFFFF",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            147,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "排队",
+          "box": [
+            390,
+            155,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "共享执行器满载，等待分配用了八分钟。",
+          "box": [
+            390,
+            186,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            256,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "安装",
+          "box": [
+            390,
+            264,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "下载依赖并核对版本，共用了六分钟。",
+          "box": [
+            390,
+            295,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            365,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "执行",
+          "box": [
+            390,
+            373,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "编译和回归测试一共用了四分钟。",
+          "box": [
+            390,
+            404,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "2",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "purpose": "周三的提速来自更短的队列",
+      "background": "EBEFF8",
+      "notes": "模拟案例。这是当日的一次基准运行。把定时检查移到午后，提交任务只排了三分钟。锁文件变化触发了重新安装，这一段仍需六分钟。沿用相同的回归任务，编译和测试合计四分钟。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "开源项目 · 持续集成周报",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "3B49AD",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "周三的提速来自更短的队列",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            46,
+            147,
+            298,
+            309
+          ],
+          "color": "3B49AD"
+        },
+        {
+          "kind": "text",
+          "text": "{{v:7:1:1:3}}",
+          "box": [
+            66,
+            210,
+            255,
+            104
+          ],
+          "size": 80,
+          "color": "FFFFFF",
+          "role": "figure",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "分钟 · 周三耗时",
+          "box": [
+            66,
+            330,
+            253,
+            52
+          ],
+          "size": 19,
+          "color": "FFFFFF",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            147,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "错峰执行",
+          "box": [
+            390,
+            155,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "把定时检查移到午后，提交任务只排了三分钟。",
+          "box": [
+            390,
+            186,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            256,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "缓存失效",
+          "box": [
+            390,
+            264,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "锁文件变化触发了重新安装，这一段仍需六分钟。",
+          "box": [
+            390,
+            295,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            365,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "测试范围",
+          "box": [
+            390,
+            373,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "沿用相同的回归任务，编译和测试合计四分钟。",
+          "box": [
+            390,
+            404,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "3",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "purpose": "周五的缓存让安装少等三分钟",
+      "background": "EBEFF8",
+      "notes": "模拟案例。这是当日的一次基准运行。提交后等待分配的时间与周三相同，仍是三分钟。锁文件没有变化，恢复缓存并校验依赖耗时三分钟。编译和测试总计四分钟，没有删减用例。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "开源项目 · 持续集成周报",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "3B49AD",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "周五的缓存让安装少等三分钟",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            46,
+            147,
+            298,
+            309
+          ],
+          "color": "3B49AD"
+        },
+        {
+          "kind": "text",
+          "text": "{{v:7:1:1:5}}",
+          "box": [
+            66,
+            210,
+            255,
+            104
+          ],
+          "size": 80,
+          "color": "FFFFFF",
+          "role": "figure",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "分钟 · 周五耗时",
+          "box": [
+            66,
+            330,
+            253,
+            52
+          ],
+          "size": 19,
+          "color": "FFFFFF",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            147,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "队列保持稳定",
+          "box": [
+            390,
+            155,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "提交后等待分配的时间与周三相同，仍是三分钟。",
+          "box": [
+            390,
+            186,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            256,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "依赖命中",
+          "box": [
+            390,
+            264,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "锁文件没有变化，恢复缓存并校验依赖耗时三分钟。",
+          "box": [
+            390,
+            295,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            368,
+            365,
+            544,
+            91
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "回归任务",
+          "box": [
+            390,
+            373,
+            493,
+            29
+          ],
+          "size": 19,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "编译和测试总计四分钟，没有删减用例。",
+          "box": [
+            390,
+            404,
+            493,
+            44
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "4",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "purpose": "安装方式的差别在于何时复用依赖",
+      "background": "EBEFF8",
+      "notes": "模拟案例。保持测试内容相同，仅比较两种安装方式。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "开源项目 · 持续集成周报",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "3B49AD",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "安装方式的差别在于何时复用依赖",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            155,
+            422,
+            291
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "每次重装",
+          "box": [
+            74,
+            174,
+            369,
+            55
+          ],
+          "size": 26,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "每次都下载并核对依赖，便于独立复现失败任务。",
+          "box": [
+            74,
+            244,
+            369,
+            95
+          ],
+          "size": 19,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "网络波动会拉长等待时间。",
+          "box": [
+            74,
+            362,
+            369,
+            60
+          ],
+          "size": 16,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            490,
+            155,
+            422,
+            291
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "优先复用",
+          "box": [
+            516,
+            174,
+            369,
+            55
+          ],
+          "size": 26,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "先对照锁文件，匹配时恢复依赖，失败时回到完整安装。",
+          "box": [
+            516,
+            244,
+            369,
+            95
+          ],
+          "size": 19,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "需要维护缓存过期和清理规则。",
+          "box": [
+            516,
+            362,
+            369,
+            60
+          ],
+          "size": 16,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "5",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "purpose": "只在校验通过后复用缓存",
+      "background": "EBEFF8",
+      "notes": "模拟案例。每一步都有明确的输入，下一步依赖上一步的结果。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "开源项目 · 持续集成周报",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "3B49AD",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "只在校验通过后复用缓存",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            130,
+            132,
+            700,
+            78
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "读取锁文件版本和运行环境",
+          "box": [
+            155,
+            142,
+            650,
+            58
+          ],
+          "size": 21,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "kind": "text",
+          "text": "↓",
+          "box": [
+            455,
+            210,
+            50,
+            45
+          ],
+          "size": 27,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            130,
+            255,
+            700,
+            78
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "匹配已保存的缓存记录",
+          "box": [
+            155,
+            265,
+            650,
+            58
+          ],
+          "size": 21,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "kind": "text",
+          "text": "↓",
+          "box": [
+            455,
+            333,
+            50,
+            45
+          ],
+          "size": 27,
+          "color": "3B49AD",
+          "role": "body",
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            130,
+            378,
+            700,
+            78
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "恢复后检查完整性，失败则重装",
+          "box": [
+            155,
+            388,
+            650,
+            58
+          ],
+          "size": 21,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "6",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "purpose": "周五用时最短，仍需分清排队与安装",
+      "background": "EBEFF8",
+      "notes": "模拟案例。每个工作日选取一次基准运行。五个点不能代表每次提交的等待时间，后续还要收集更多记录。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "开源项目 · 持续集成周报",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "3B49AD",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "周五用时最短，仍需分清排队与安装",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "chart",
+          "box": [
+            44,
+            139,
+            580,
+            323
+          ],
+          "index": 1
+        },
+        {
+          "kind": "text",
+          "text": "{{v:7:1:1:1}} → {{v:7:1:1:5}}",
+          "box": [
+            651,
+            164,
+            258,
+            98
+          ],
+          "size": 43,
+          "color": "3B49AD",
+          "role": "figure",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "分钟",
+          "box": [
+            653,
+            269,
+            245,
+            34
+          ],
+          "size": 19,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "每个工作日选取一次基准运行。下周将分别记录排队、依赖安装与执行耗时。",
+          "box": [
+            653,
+            322,
+            244,
+            129
+          ],
+          "size": 16,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "7",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    }
+  ]
+}

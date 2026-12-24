@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Arial, PingFang SC" data-pptx-page-role="content">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background"/>
+  <line id="master-header-rule" x1="48" y1="64" x2="1232" y2="64" stroke="#E2E8F0" stroke-width="1" data-pptx-role="decoration"/>
+  <line id="master-footer-rule" x1="48" y1="664" x2="1232" y2="664" stroke="#E2E8F0" stroke-width="1" data-pptx-role="decoration"/>
+  <rect id="chart-insight-chart-panel" x="48" y="176" width="800" height="464" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" data-pptx-role="decoration"/>
+  <rect id="chart-insight-insight-panel" x="872" y="176" width="360" height="464" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" data-pptx-role="decoration"/>
+  <g id="chart-insight-title-slot" data-pptx-bounds="48 88 1184 56">
+    <text id="chart-insight-title-carrier" x="48" y="130" fill="#1E293B" font-size="28" font-weight="700">这一项包括广告、云服务和数字内容等多种业务</text>
+  </g>
+  <g id="chart-insight-chart-slot" data-pptx-bounds="68 196 760 424">
+    <g id="series" data-pptx-bounds="68 196 760 424" font-size="16" fill="#132D42" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" font-family="Arial, PingFang SC" data-pptx-fallback-sha256="3c0c508df14e49629f93051a8586fb1c725d9964706819ac5b63433716cd1d13"><metadata type="application/json">{"style":{"colors":["#2B6CB0"],"font_family":"Arial, PingFang SC","axis_font_size":16,"axis_title_font_size":16,"legend_font_size":16},"categories":["2022","2023","2024"],"plot_area":{"x":121.73,"y":210.4,"width":690.27,"height":373.6},"axes":{"category":{"label_position":"low","color":"#132D42"},"value":{"minimum":0.0,"maximum":1250.0,"major_unit":250.0,"number_format":"0","label_position":"low","major_gridlines":true,"color":"#506578","cross_between":"between"}},"type":"column","grouping":"clustered","gap_width":80,"overlap":-12,"series":[{"name":"服务收入（亿美元）","values":[781.29,852.0,961.69]}],"data_labels":{"show_value":true,"number_format":"0.00","position":"outside_end","font_size":16,"color":"#132D42","bold":true},"x":68.0,"y":196.0,"width":760.0,"height":424.0,"name":"series"}</metadata><g id="series-chartArea"><!-- chart-plot-area: object=series x=121.73 y=210.4 width=690.27 height=373.6 --><g id="series-value-axis"><text x="111.33" y="588" text-anchor="end" fill="#506578">0</text><line x1="121.73" x2="812" y1="584" y2="584" stroke="#506578" stroke-width="1.35"/><text x="111.33" y="513.28" text-anchor="end" fill="#506578">250</text><text x="111.33" y="438.56" text-anchor="end" fill="#506578">500</text><text x="111.33" y="363.84" text-anchor="end" fill="#506578">750</text><text x="111.33" y="289.12" text-anchor="end" fill="#506578">1000</text><text x="111.33" y="214.4" text-anchor="end" fill="#506578">1250</text></g><g id="series-grid" stroke="#D5DADF" stroke-opacity="0.14"><line x1="121.73" x2="812" y1="509.28" y2="509.28"/><line x1="121.73" x2="812" y1="434.56" y2="434.56"/><line x1="121.73" x2="812" y1="359.84" y2="359.84"/><line x1="121.73" x2="812" y1="285.12" y2="285.12"/><line x1="121.73" x2="812" y1="210.4" y2="210.4"/></g><g id="series-categories" text-anchor="middle"><text x="236.78" y="609.6">2022</text><text x="466.87" y="609.6">2023</text><text x="696.96" y="609.6">2024</text></g><g id="series-bars"><rect x="172.86" y="350.49" width="127.83" height="233.51" fill="#2B6CB0"/><rect x="402.95" y="329.35" width="127.83" height="254.65" fill="#2B6CB0"/><rect x="633.04" y="296.57" width="127.83" height="287.43" fill="#2B6CB0"/><text x="236.78" y="338.49" text-anchor="middle" font-weight="bold">781.29</text><text x="466.87" y="317.35" text-anchor="middle" font-weight="bold">852.00</text><text x="696.96" y="284.57" text-anchor="middle" font-weight="bold">961.69</text></g></g></g></g>
+  <g id="chart-insight-insight-slot" data-pptx-bounds="896 200 312 336">
+    <text id="chart-insight-insight-carrier" x="896" y="244" fill="#334155" font-size="20" font-weight="700">服务收入连续两个财年增长。</text>
+  </g>
+  <g id="chart-insight-source-slot" data-pptx-bounds="896 580 312 32">
+    <text id="chart-insight-source-carrier" x="896" y="604" fill="#475569" font-size="13">服务收入（亿美元）</text>
+  </g>
+  <g id="chart-insight-footer-slot" data-pptx-bounds="48 676 900 32">
+    <text id="chart-insight-footer-carrier" x="48" y="698" fill="#475569" font-size="12">苹果的增长从哪里来？</text>
+  </g>
+  <g id="chart-insight-pagenum-slot" data-pptx-bounds="1112 676 120 32">
+    <text id="chart-insight-pagenum-carrier" x="1232" y="698" text-anchor="end" fill="#475569" font-size="12">4</text>
+  </g>
+</svg>

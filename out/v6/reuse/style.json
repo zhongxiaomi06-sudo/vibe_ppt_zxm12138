@@ -1,0 +1,31 @@
+{
+  "version": "identity/1",
+  "motif": "playful-night",
+  "pink": "F74496",
+  "blue": "3884F8",
+  "mint": "4ECB8D",
+  "orange": "F28C2E",
+  "aqua": "4CC1B5",
+  "seeds": {
+    "alias": {
+      "main_cap": 174.0,
+      "detail_cap": 68.0,
+      "tracking": 19.0
+    },
+    "bilingual": {
+      "main_cap": 174.0,
+      "detail_cap": 68.0,
+      "tracking": 19.0
+    },
+    "handle": {
+      "main_cap": 128.18,
+      "detail_cap": 0.0,
+      "tracking": 4.26
+    },
+    "single": {
+      "main_cap": 204.0,
+      "detail_cap": 0.0,
+      "tracking": 19.0
+    }
+  }
+}

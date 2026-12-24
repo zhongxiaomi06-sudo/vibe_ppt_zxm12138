@@ -1,0 +1,27 @@
+{
+  "revision": 2,
+  "can_undo": true,
+  "single_field_change": true,
+  "native_text_changes": [
+    [
+      2,
+      "阅读论文的三个步骤",
+      "从摘要追到证据"
+    ]
+  ],
+  "edited_text_runs": [
+    3,
+    14,
+    4
+  ],
+  "changed_regions": [
+    null,
+    [
+      53,
+      103,
+      446,
+      145
+    ],
+    null
+  ]
+}

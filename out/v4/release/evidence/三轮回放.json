@@ -1,0 +1,31 @@
+{
+  "synthetic_edits_in_temporary_directory": true,
+  "baseline_reproducible": true,
+  "rounds": [
+    {
+      "page": 7,
+      "parts_changed": [
+        "ppt/slides/slide7.xml"
+      ],
+      "new_value_read": true,
+      "position_verified": true
+    },
+    {
+      "page": 10,
+      "parts_changed": [
+        "ppt/slides/slide10.xml"
+      ],
+      "new_value_read": true,
+      "position_verified": false
+    },
+    {
+      "page": 15,
+      "parts_changed": [
+        "ppt/slides/slide15.xml"
+      ],
+      "new_value_read": true,
+      "position_verified": true
+    }
+  ],
+  "unchanged_source": true
+}

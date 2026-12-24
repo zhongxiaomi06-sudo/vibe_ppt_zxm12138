@@ -1,0 +1,46 @@
+{
+  "program": "Kimi Code CLI",
+  "version": "2.8.1",
+  "engine": "miyu-ppt 0.4.0",
+  "source_url": "https://www.rieti.go.jp/en/papers/contribution/willem-thorbecke/21.html",
+  "source_sha256": "9571ba0b87ee0e7846e090cb41c87082b36c8ca09de41196b206b310ae714732",
+  "bridge_sha256": "25277fa49d869415aa5561037be9431eff6045d956b6da487d21df13b80fef43",
+  "prompt_sha256": "cd8482992a01b2ec5568db831067140bc0c0e4c86afe71079eeca2a0a740efc6",
+  "started": "2026-12-19T14:12:21+00:00",
+  "elapsed_s": 400.7,
+  "exit": 0,
+  "locked": true,
+  "events": {
+    "ready": 1,
+    "miyu": 2,
+    "blank": 1,
+    "write_scene": 12,
+    "locked": 1
+  },
+  "raw_requests": 12,
+  "page_writes": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1
+  },
+  "compiler_calls": 1,
+  "compiler_failures": 0,
+  "first_success_sha256": "94d2538462747594e44f201a7bc63452ae809dd4b6ae899980be293ff16ad42d",
+  "delivered_sha256": "94d2538462747594e44f201a7bc63452ae809dd4b6ae899980be293ff16ad42d",
+  "checks": {
+    "blank_contains_only_requested_source_charts": true,
+    "plan_matches_last_scene_submissions": true,
+    "source_request_and_workbook_series_match": true,
+    "unchanged_since_first_success": true,
+    "only_one_successful_compile": true
+  }
+}

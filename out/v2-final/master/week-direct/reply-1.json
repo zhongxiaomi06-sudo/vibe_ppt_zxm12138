@@ -1,0 +1,16 @@
+{
+  "model": "qwen2.5:0.5b",
+  "created_at": "2026-12-19T12:57:58.304499Z",
+  "message": {
+    "role": "assistant",
+    "content": "```xml\n<svg xmlns=\"http://www.w3.org/2000/svg\" lang=\"zh-CN\" width=\"1280\" height=\"720\" viewBox=\"0 0 1280 720\" data-pptx-page-role=\"cover\">\n    <defs>\n        <!-- Define the font family -->\n        <linearGradient id=\"fontFamily\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n            <stop offset=\"0%\" style=\"color: #4a87e9; stop-color: #3b65c9;\"></stop>\n            <stop offset=\"100%\" style=\"color: #4a87e9; stop-color: #3b65c9;\"></stop>\n        </linearGradient>\n    </defs>\n\n    <!-- Define the text -->\n    <text x=\"20\" y=\"100\" font-family=\"Arial, PingFang SC\" fill=\"#fff\">\n        秘语项目周报\n    </text>\n\n    <!-- Define the rect and line elements -->\n    <rect width=\"1280\" height=\"720\" x=\"0\" y=\"0\" fill=\"#4a87e9\"></rect>\n    <line x1=\"0\" y1=\"0\" x2=\"1280\" y2=\"720\" stroke=\"#fff\" stroke-width=\"3\"></line>\n\n    <!-- Define the circle and ellipse elements -->\n    <circle cx=\"640\" cy=\"500\" r=\"30\" fill=\"#e9f2ff\"></circle>\n    <ellipse cx=\"180\" cy=\"700\" rx=\"100\" ry=\"50\" fill=\"#fff\"></ellipse>\n\n    <!-- Define the text -->\n    <text x=\"640\" y=\"500\" font-family=\"Arial, PingFang SC\" fill=\"#3b65c9\">\n        首版\n    </text>\n</svg>\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 10125080375,
+  "load_duration": 255406458,
+  "prompt_eval_count": 1267,
+  "prompt_eval_duration": 573696000,
+  "eval_count": 434,
+  "eval_duration": 9280923000
+}

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="presentation_core_master" data-pptx-master-name="Presentation Core" data-pptx-layout="comparison" data-pptx-layout-name="Comparison" lang="zh-CN" font-family="PingFang SC">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#0F1C2B" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="comparison-left-panel" x="64" y="152" width="552" height="504" rx="12" fill="#16283C" stroke="#4A7BA7" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="comparison-right-panel" x="664" y="152" width="552" height="504" rx="12" fill="#16283C" stroke="#4A7BA7" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="comparison-divider" x="638" y="184" width="4" height="440" rx="2" fill="#4FC9E8" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="comparison-title-slot" data-pptx-placeholder="title" data-pptx-bounds="64 40 1152 72">
+    <text id="comparison-title-carrier" data-pptx-carrier="true" x="64" y="90" fill="#E6EDF5" font-size="36" font-weight="700">为什么换了主题，预览却没变？</text>
+  </g>
+  <g id="comparison-left-title-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="88 176 504 56">
+    <text id="comparison-left-title-carrier" data-pptx-carrier="true" x="88" y="214" fill="#4FC9E8" font-size="24" font-weight="700">用户输入</text>
+  </g>
+  <g id="comparison-left-content-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-bounds="88 248 504 376">
+    <text id="comparison-left-content-carrier" data-pptx-carrier="true" x="88" y="286" fill="#4A7BA7" font-size="22">天文观察</text>
+  </g>
+  <g id="comparison-right-title-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="688 176 504 56">
+    <text id="comparison-right-title-carrier" data-pptx-carrier="true" x="688" y="214" fill="#4FC9E8" font-size="24" font-weight="700">预览显示</text>
+  </g>
+  <g id="comparison-right-content-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="688 248 504 376">
+    <text id="comparison-right-content-carrier" data-pptx-carrier="true" x="688" y="286" fill="#4A7BA7" font-size="22">人工智能发展史</text>
+  </g>
+<text x="64" y="135" fill="#E6EDF5" font-size="19">进度条由定时器驱动，标题则直接写在页面代码里。</text></svg>

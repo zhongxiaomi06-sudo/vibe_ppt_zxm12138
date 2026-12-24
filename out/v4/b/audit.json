@@ -1,0 +1,1041 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "第 2 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 3 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 5 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 6 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 8 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 9 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 11 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 15 页 字多且字号中位数偏小，请检查投影可读性"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "layout": {
+        "before_objects": 4,
+        "after_objects": 4,
+        "moved": 4,
+        "unmatched": 0,
+        "max_edge_shift": 0.6,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 5,
+        "verified": 5,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 0,
+          "labels_in_pdf": 0
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": {
+        "before_objects": 12,
+        "after_objects": 6,
+        "moved": 5,
+        "unmatched": 6,
+        "max_edge_shift": 0.379,
+        "changed_ratio": 0.9167,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 9,
+        "verified": 9,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 7,
+          "labels_in_pdf": 7
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": {
+        "before_objects": 9,
+        "after_objects": 7,
+        "moved": 7,
+        "unmatched": 2,
+        "max_edge_shift": 0.7819,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 10,
+        "verified": 10,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 12,
+          "labels_in_pdf": 12
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": {
+        "before_objects": 16,
+        "after_objects": 8,
+        "moved": 8,
+        "unmatched": 8,
+        "max_edge_shift": 0.2281,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 11,
+        "verified": 11,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 5,
+      "layout": {
+        "before_objects": 11,
+        "after_objects": 8,
+        "moved": 8,
+        "unmatched": 3,
+        "max_edge_shift": 0.3429,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 10,
+        "verified": 10,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 5,
+          "labels_in_pdf": 5
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": {
+        "before_objects": 12,
+        "after_objects": 7,
+        "moved": 5,
+        "unmatched": 5,
+        "max_edge_shift": 0.1481,
+        "changed_ratio": 0.8333,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 10,
+        "verified": 10,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 10,
+          "labels_in_pdf": 10
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": {
+        "before_objects": 27,
+        "after_objects": 16,
+        "moved": 16,
+        "unmatched": 11,
+        "max_edge_shift": 0.0838,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 20,
+        "verified": 20,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 8,
+      "layout": {
+        "before_objects": 8,
+        "after_objects": 4,
+        "moved": 4,
+        "unmatched": 4,
+        "max_edge_shift": 0.6002,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 6,
+        "verified": 6,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 6,
+          "labels_in_pdf": 6
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": {
+        "before_objects": 8,
+        "after_objects": 5,
+        "moved": 5,
+        "unmatched": 3,
+        "max_edge_shift": 0.6521,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 7,
+        "verified": 7,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 6,
+          "labels_in_pdf": 6
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": {
+        "before_objects": 12,
+        "after_objects": 9,
+        "moved": 9,
+        "unmatched": 3,
+        "max_edge_shift": 0.4989,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 12,
+        "verified": 12,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 11,
+      "layout": {
+        "before_objects": 14,
+        "after_objects": 7,
+        "moved": 7,
+        "unmatched": 7,
+        "max_edge_shift": 0.5763,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 9,
+        "verified": 9,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": [
+        {
+          "visible_marks": true,
+          "axis_labels": 10,
+          "labels_in_pdf": 10
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout": {
+        "before_objects": 12,
+        "after_objects": 10,
+        "moved": 9,
+        "unmatched": 2,
+        "max_edge_shift": 0.4783,
+        "changed_ratio": 0.9167,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 15,
+        "verified": 15,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 13,
+      "layout": {
+        "before_objects": 8,
+        "after_objects": 2,
+        "moved": 1,
+        "unmatched": 7,
+        "max_edge_shift": 0.3715,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 16,
+        "verified": 16,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 14,
+      "layout": {
+        "before_objects": 20,
+        "after_objects": 9,
+        "moved": 9,
+        "unmatched": 11,
+        "max_edge_shift": 0.144,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 12,
+        "verified": 12,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 15,
+      "layout": {
+        "before_objects": 17,
+        "after_objects": 20,
+        "moved": 17,
+        "unmatched": 3,
+        "max_edge_shift": 0.4727,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 23,
+        "verified": 23,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 16,
+      "layout": {
+        "before_objects": 7,
+        "after_objects": 4,
+        "moved": 4,
+        "unmatched": 3,
+        "max_edge_shift": 0.7781,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 4,
+        "verified": 4,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    },
+    {
+      "page": 17,
+      "layout": {
+        "before_objects": 13,
+        "after_objects": 15,
+        "moved": 13,
+        "unmatched": 2,
+        "max_edge_shift": 0.7469,
+        "changed_ratio": 1.0,
+        "major_change": true,
+        "body_changed": true
+      },
+      "text": {
+        "blocks": 19,
+        "verified": 19,
+        "spatial": 0,
+        "failed": []
+      },
+      "chart_regions": []
+    }
+  ],
+  "charts": [
+    {
+      "part": "ppt/charts/chart1.xml",
+      "page": 1,
+      "series": 1,
+      "plots": 1,
+      "formulas": 3,
+      "caches": 3,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        0.0,
+        338.4,
+        959.9759842519685,
+        540.0
+      ],
+      "result_rect_pt": [
+        34.999055118110235,
+        391.99015748031496,
+        383.9903149606299,
+        493.98755905511814
+      ],
+      "probe": "edited"
+    },
+    {
+      "part": "ppt/charts/chart2.xml",
+      "page": 2,
+      "series": 1,
+      "plots": 1,
+      "formulas": 3,
+      "caches": 3,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        43.2,
+        331.2,
+        590.4000000000001,
+        493.2
+      ],
+      "result_rect_pt": [
+        406.98976377952755,
+        201.99488188976378,
+        927.9766929133857,
+        439.9888976377953
+      ],
+      "probe": "edited"
+    },
+    {
+      "part": "ppt/charts/chart3.xml",
+      "page": 3,
+      "series": 1,
+      "plots": 1,
+      "formulas": 3,
+      "caches": 3,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        43.2,
+        118.8,
+        604.8000000000001,
+        482.40000000000003
+      ],
+      "result_rect_pt": [
+        37.99897637795276,
+        136.99653543307087,
+        922.9767716535433,
+        372.9906299212598
+      ],
+      "probe": "edited"
+    },
+    {
+      "part": "ppt/charts/chart4.xml",
+      "page": 5,
+      "series": 4,
+      "plots": 2,
+      "formulas": 12,
+      "caches": 12,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        43.2,
+        129.6,
+        626.4000000000001,
+        460.79999999999995
+      ],
+      "result_rect_pt": [
+        37.99897637795276,
+        158.9959842519685,
+        585.9851968503937,
+        451.98858267716537
+      ],
+      "probe": "combination_preserved"
+    },
+    {
+      "part": "ppt/charts/chart5.xml",
+      "page": 6,
+      "series": 1,
+      "plots": 1,
+      "formulas": 3,
+      "caches": 3,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        43.2,
+        129.6,
+        633.6,
+        468.0
+      ],
+      "result_rect_pt": [
+        31.999133858267715,
+        183.99535433070866,
+        693.9825196850393,
+        453.98858267716537
+      ],
+      "probe": "edited"
+    },
+    {
+      "part": "ppt/charts/chart6.xml",
+      "page": 8,
+      "series": 1,
+      "plots": 1,
+      "formulas": 3,
+      "caches": 3,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        43.2,
+        133.2,
+        576.0,
+        450.0
+      ],
+      "result_rect_pt": [
+        449.9887401574803,
+        82.99787401574802,
+        921.9769291338582,
+        413.98952755905515
+      ],
+      "probe": "edited"
+    },
+    {
+      "part": "ppt/charts/chart7.xml",
+      "page": 9,
+      "series": 1,
+      "plots": 1,
+      "formulas": 3,
+      "caches": 3,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        43.2,
+        140.4,
+        640.8000000000001,
+        450.0
+      ],
+      "result_rect_pt": [
+        426.9892913385827,
+        104.99732283464567,
+        922.9768503937007,
+        435.9889763779528
+      ],
+      "probe": "edited"
+    },
+    {
+      "part": "ppt/charts/chart8.xml",
+      "page": 11,
+      "series": 1,
+      "plots": 1,
+      "formulas": 3,
+      "caches": 3,
+      "checks": {
+        "order": true,
+        "names": true,
+        "categories": true,
+        "values": true,
+        "formulas": true,
+        "caches": true,
+        "workbook": true,
+        "plot_series": true,
+        "same_page": true,
+        "linked": true,
+        "in_frame": true
+      },
+      "source_rect_pt": [
+        43.2,
+        133.2,
+        561.6,
+        403.2
+      ],
+      "result_rect_pt": [
+        419.98944881889764,
+        179.99543307086614,
+        924.9767716535433,
+        405.98976377952755
+      ],
+      "probe": "edited"
+    }
+  ],
+  "tables": [
+    {
+      "page": 13,
+      "shape": 4,
+      "cells": 12,
+      "edited": true
+    }
+  ],
+  "sha256": {
+    "source": "c7b944511f35ae25ea60c362b52682d6067ce3a9a37c98ef3261d9a4a8e474cf",
+    "result": "3e8b5297a042671f4faaebf2219cf149168fffcc1e0028c4a60958a22c4545ac",
+    "pdf": "4f4161e1862b32959925408082b147f1b1b9faee482b03f160b2c70175d4897d"
+  },
+  "workbooks": {
+    "source": 8,
+    "result": 8,
+    "byte_equal": true,
+    "sha256": {
+      "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx": "6363126e3faae8305bcdd5e44d9f94f7e307c0d4b78bcb544601afd106ff93ad",
+      "ppt/embeddings/Microsoft_Excel_Worksheet2.xlsx": "4e65d1b033aedcbb2ca54d42c135a1683702d728c8a33d1fe78e51eb9ac71cd0",
+      "ppt/embeddings/Microsoft_Excel_Worksheet3.xlsx": "44181eaf266a95ca83b557b66db8e3baee49c3d69f7a87a1e1d29b30c8cdc771",
+      "ppt/embeddings/Microsoft_Excel_Worksheet4.xlsx": "5307627290f4bf056eba4e9bdee1eb180ec00aa9b7364be68e0901cdf9532d8f",
+      "ppt/embeddings/Microsoft_Excel_Worksheet5.xlsx": "cbf6a722a9add4259de765b10e2a683b2f9d0e11f33c1d4e867b44deec71673b",
+      "ppt/embeddings/Microsoft_Excel_Worksheet6.xlsx": "a522db6a585ca8325304c72e1cc0e06abdb4dc0b092ebc331149b2880130a36c",
+      "ppt/embeddings/Microsoft_Excel_Worksheet7.xlsx": "b58708e9670acb22b5c4797bdce9695f729a660d49b78ee0ff3d77ae5629c106",
+      "ppt/embeddings/Microsoft_Excel_Worksheet8.xlsx": "96c39eabf1014509c4ba1701035a4225c23fea35dd23edecf49deae65dc583c8"
+    },
+    "different": []
+  },
+  "pdf": {
+    "ok": true,
+    "pages": [
+      {
+        "text_chars": 65,
+        "median_pt": 13.0,
+        "largest_pt": 72.0,
+        "hierarchy": 5.53,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 1,
+        "occupancy": "000000007f0003ce00000e70047818187ffc10087ffc300c7ffc20047fe027c47fe03fec00201ff87ff87ffe7ff9dffb7003fff0039fffff7ff9ffff18001fff7f0000007f000000",
+        "pixel_sha256": "72917089145e5bec1427302956d4161e6cc036ba12342e634dc50ee134040174",
+        "quiet_ratio": 0.5191,
+        "editable_text_boxes": 5,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 229,
+        "median_pt": 11.0,
+        "largest_pt": 108.0,
+        "hierarchy": 9.82,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 2,
+        "occupancy": "0008000070080000000fffc0000fffc0000ffff07feffff07fea00007fef00fe7c0b03be7c0f7e00000b70007fefc0007f8b00007f8ffffe0009aff4000ffe007f0800067f080006",
+        "pixel_sha256": "123c91dae101e7f1f6064565a0602758a7132c290310e06828afbe7dbfe6c3d8",
+        "quiet_ratio": 0.5781,
+        "editable_text_boxes": 9,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 156,
+        "median_pt": 11.0,
+        "largest_pt": 43.0,
+        "hierarchy": 3.91,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 3,
+        "occupancy": "7e0000007e0000007effff007ffd7f0060000000600038006003fc0c7f0e077863fc01c060800000600000007ffffffe1ebf5ebc7ffffffe771def780701e0787ffe80067fff8006",
+        "pixel_sha256": "0a6a3e7afc55f0c49073f2c16437cdf77cfbdcdfe10e64f4a7b1b8c5f9c57def",
+        "quiet_ratio": 0.5538,
+        "editable_text_boxes": 10,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 135,
+        "median_pt": 19.0,
+        "largest_pt": 52.0,
+        "hierarchy": 2.74,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 4,
+        "occupancy": "0000000000000fc07ff00fc07ffc0fc07ffc187000003010000020187fe0e39c7ff0f7dc0000f7dc000060187ffc2018780030307fe01fe004000fc000000fc07ffc00067ffc0006",
+        "pixel_sha256": "756599f9d3beadd48ff69b00050219a0d360d89a9a1421a14d187479f524fae2",
+        "quiet_ratio": 0.6372,
+        "editable_text_boxes": 11,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 153,
+        "median_pt": 11.0,
+        "largest_pt": 110.0,
+        "hierarchy": 10.0,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 5,
+        "occupancy": "000000007feff0007ffff0000000000078f7880060000be060000bf07fc00bf0707e0bf06007eb80600008006000ebfc61ffcb7c7fffebe062333bc0000008007fff00067fff0006",
+        "pixel_sha256": "0ac49bd58c62a5d77e829d8a390f5828b8fc22660b9ef3299b9fcc87a37747a7",
+        "quiet_ratio": 0.6146,
+        "editable_text_boxes": 10,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 164,
+        "median_pt": 11.0,
+        "largest_pt": 43.0,
+        "hierarchy": 3.91,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 6,
+        "occupancy": "00000000700000007dff5e007ffffff07fff3ec0ffffffff600000e061f000e07f1800e0700c00e060061cf06003f0f0600000e0600000f07ffffef0000000007fffe0067fffe006",
+        "pixel_sha256": "b785d138103af6fefa86e747b7fde37bd61c03f9e104611d8b4c4cadb51d2c70",
+        "quiet_ratio": 0.5868,
+        "editable_text_boxes": 10,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 173,
+        "median_pt": 16.0,
+        "largest_pt": 42.0,
+        "hierarchy": 2.63,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 7,
+        "occupancy": "000000007e0000007ffff0007ffff00060c0000e60e0000e7cffe00e7cffe00e00fff0007cfff00e00ffe0007cfffc0e000000007cffff8e00ffff8e7ffe00007fffc0067fffc006",
+        "pixel_sha256": "68f9458c857db6bfccf99c58c2f3b0ba5d1315798c07498beda0ac1b376b437d",
+        "quiet_ratio": 0.5503,
+        "editable_text_boxes": 20,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 155,
+        "median_pt": 11.0,
+        "largest_pt": 49.0,
+        "hierarchy": 4.46,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 8,
+        "occupancy": "000000007000000070000000000180007b01800c7f8180187ff980707ffd81c07fd987000001fc00000180007ff180007ff9fffe00005ebc00003fe0000000007ff000067ff00006",
+        "pixel_sha256": "4bf4b2dea91dd813297a7c9736ab9031d716e6c009122cd2f140288ce1522b57",
+        "quiet_ratio": 0.6944,
+        "editable_text_boxes": 6,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 155,
+        "median_pt": 12.0,
+        "largest_pt": 116.0,
+        "hierarchy": 9.67,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 9,
+        "occupancy": "000000000001ff007fc1ff007fc300007fe300007ee3c0007f81400000034000000370007f817fa07fc37bfc7fe37bdc7fe37bdc7fe3fffe7fe0f7bc7f8000007ffc00067ffc0006",
+        "pixel_sha256": "80c2c3a2bbb78570af82570c67ca9e210a5f31aa3d2d1c95499b8f815900fd98",
+        "quiet_ratio": 0.5573,
+        "editable_text_boxes": 7,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 125,
+        "median_pt": 20.0,
+        "largest_pt": 43.0,
+        "hierarchy": 2.15,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 10,
+        "occupancy": "000000007ff7fc007ff7fe007ff7fc007ff80000000000000003e0000007fdfc000fe1fc7f1800007ff000007c3800007c0ff8000007fdfc0003e1fc000000007ff800067ffc0006",
+        "pixel_sha256": "49539d6746e33c99f1669eb5335d604a6341a4341ffd7af8932d799a1a583033",
+        "quiet_ratio": 0.6406,
+        "editable_text_boxes": 12,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 295,
+        "median_pt": 11.0,
+        "largest_pt": 40.0,
+        "hierarchy": 3.64,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 11,
+        "occupancy": "000000007ffffc007ffffc007ffffffe7c03ff007c03ff007ff3e0007ff3f0007e033e1e00030bf87ff301e07fa300007f83fffe0000fffe7fc3ffc07f0000007fff00067fff0006",
+        "pixel_sha256": "4bac39114a10d6359a9d535545ea07d2f0b5addc846fcd84e668ab7f8da0440b",
+        "quiet_ratio": 0.4931,
+        "editable_text_boxes": 9,
+        "charts": 1,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 156,
+        "median_pt": 16.0,
+        "largest_pt": 96.0,
+        "hierarchy": 6.01,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 12,
+        "occupancy": "000000007000000000000000000060fe7fc07fe07fe07fe07ff800007ff8607e0000607e00007fe06f807fe03fc000007fc0603e0000003e7f007fc0000000007fff80067fff8006",
+        "pixel_sha256": "bd8a88947ad77837c087cd1277b8e0ca73259ba6d50c1fa1097bab2644b5ec13",
+        "quiet_ratio": 0.6545,
+        "editable_text_boxes": 15,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 156,
+        "median_pt": 19.0,
+        "largest_pt": 45.0,
+        "hierarchy": 2.37,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 13,
+        "occupancy": "000000007cbe60007fffe0007ffc00007ffc00000000000063803800638038007ffffffe7bfc3fc0000000007bf83f80000000007bfc3fe07ffffffe000000007ff800067ff80006",
+        "pixel_sha256": "71b2f542397c95e00d05d5135046dfbc2d72f1e901a63fde67f05ebf80bdaf05",
+        "quiet_ratio": 0.6181,
+        "editable_text_boxes": 16,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 119,
+        "median_pt": 21.0,
+        "largest_pt": 42.0,
+        "hierarchy": 2.0,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 14,
+        "occupancy": "000000007dffc0007fffc0007cfb80000000000061f8ffe061f87fe0000000000000000079fcfff001fc3ff000000000000000007bfcfff801fc3ff0000000007ffe00067ffe0006",
+        "pixel_sha256": "80dc5f92bfaf4d20b0a68a4bb62cac549fd8927a4128475e055362210b846d82",
+        "quiet_ratio": 0.658,
+        "editable_text_boxes": 12,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 157,
+        "median_pt": 14.0,
+        "largest_pt": 60.0,
+        "hierarchy": 4.29,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 15,
+        "occupancy": "000000007ffff0007ffff000000000007fe0008000ccccb87c89c8807c89c8bc708888bc70bff88078bff8fc00a898fc60888efc7e8888bc00000080000000007ff800067ff80006",
+        "pixel_sha256": "a065417e3acfd0963650320c86029661f9b0a500b6fcd428cb890d4751a6a2eb",
+        "quiet_ratio": 0.6372,
+        "editable_text_boxes": 23,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 57,
+        "median_pt": 21.0,
+        "largest_pt": 46.0,
+        "hierarchy": 2.19,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 16,
+        "occupancy": "00000000000000707f0001dc7f8001047fffe1047fffe104000001040000018c7ffc00f87ffc07e000001c3c0000f807000fa000e1f9fe003f0f01e07ff8003ff800000600000000",
+        "pixel_sha256": "8a834b51b339ce7db2007d69777b1b84e12867010984c021ba36e35cfa000e8b",
+        "quiet_ratio": 0.6771,
+        "editable_text_boxes": 4,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      },
+      {
+        "text_chars": 236,
+        "median_pt": 16.0,
+        "largest_pt": 40.0,
+        "hierarchy": 2.5,
+        "outside_glyphs": 0,
+        "flat_glyphs": 0,
+        "collision_pairs": 0,
+        "issue_boxes_pt": {},
+        "page": 17,
+        "occupancy": "000000007fe000007fe000fe040000007ffffffe79fff07e0000000079ffe01e0000000079ffe0067800000079ff800e79ff800e79fff00e7ffffffe000000007ff800067ffc0006",
+        "pixel_sha256": "506e7af607c1b84c4efb8b79b9038cd2213fd3f28a28f9e2bb61a8aa036048db",
+        "quiet_ratio": 0.5903,
+        "editable_text_boxes": 19,
+        "charts": 0,
+        "pictures": 0,
+        "missing_chars": 0
+      }
+    ],
+    "repeated": [],
+    "errors": [],
+    "warnings": [
+      "第 2 页 字多且字号中位数偏小，请检查投影可读性",
+      "第 3 页 字多且字号中位数偏小，请检查投影可读性",
+      "第 5 页 字多且字号中位数偏小，请检查投影可读性",
+      "第 6 页 字多且字号中位数偏小，请检查投影可读性",
+      "第 8 页 字多且字号中位数偏小，请检查投影可读性",
+      "第 9 页 字多且字号中位数偏小，请检查投影可读性",
+      "第 11 页 字多且字号中位数偏小，请检查投影可读性",
+      "第 15 页 字多且字号中位数偏小，请检查投影可读性"
+    ]
+  },
+  "summary": {
+    "pages": 17,
+    "major_changes": 17,
+    "body_changes": 17,
+    "projected_blocks": 198,
+    "verified_blocks": 198,
+    "native_charts": 8,
+    "chart_edits": 7,
+    "combo_checks": 1,
+    "table_edits": 1
+  }
+}

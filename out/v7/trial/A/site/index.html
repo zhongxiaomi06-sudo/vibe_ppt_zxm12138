@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#173f3a">
+<title>潮信庭院｜《霍乱时期的爱情》空间视觉参考</title>
+<style>
+:root{--ink:#183d38;--ink2:#28544c;--paper:#f4eedf;--paper2:#e9dfca;--gold:#d79a48;--coral:#bd624b;--muted:#7f887c;--line:rgba(24,61,56,.15);--shadow:0 20px 60px rgba(16,39,35,.18)}
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden}body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:#bad3cd}button{font:inherit;color:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}button{cursor:pointer}svg{display:block}#app{height:100%;display:grid;grid-template-rows:76px 1fr;background:var(--paper)}
+.topbar{height:76px;display:flex;align-items:center;gap:26px;padding:0 26px;background:rgba(248,244,233,.97);border-bottom:1px solid var(--line);z-index:30}.brand{display:flex;align-items:center;gap:12px;min-width:264px}.brand-mark{width:38px;height:38px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;position:relative}.brand-mark:before,.brand-mark:after{content:"";position:absolute;border:1px solid var(--gold);border-radius:50%;width:26px;height:26px}.brand-mark:after{width:5px;height:5px;background:var(--coral);border:0}.brand-title{font-family:"Songti SC","STSong",serif;font-weight:700;font-size:19px;letter-spacing:.16em;white-space:nowrap}.brand-sub{font-size:9px;letter-spacing:.14em;color:var(--muted);margin-top:3px}.view-switch{display:flex;align-self:stretch;gap:22px;flex:1}.view-btn{border:0;background:none;padding:2px 0 0;position:relative;font-size:13px;letter-spacing:.08em;color:#6d7c74;white-space:nowrap}.view-btn:after{content:"";position:absolute;bottom:0;left:50%;right:50%;height:3px;background:var(--coral);transition:.25s}.view-btn.active{color:var(--ink);font-weight:650}.view-btn.active:after{left:0;right:0}.top-actions{display:flex;gap:9px}.ui-btn{border:1px solid var(--line);background:transparent;border-radius:24px;min-height:38px;padding:0 15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:12px;letter-spacing:.05em;transition:.2s}.ui-btn:hover{background:#fff9ec;border-color:rgba(24,61,56,.35);transform:translateY(-1px)}.ui-btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}.ui-btn.primary:hover{background:#28564e}.ui-btn svg{width:16px;height:16px}.count{font-size:9px;border-radius:10px;padding:2px 5px;background:var(--paper2);color:var(--ink)}
+#stage{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 342px;position:relative}#scene-wrap{position:relative;overflow:hidden;background:#b5d0ca;touch-action:none}#scene-wrap canvas.webgl{display:block;width:100%;height:100%;cursor:grab;touch-action:none}#scene-wrap canvas.webgl:active{cursor:grabbing}.scene-heading{position:absolute;left:26px;top:23px;pointer-events:none;color:#153e38;text-shadow:0 1px 10px rgba(244,238,223,.4)}.eyebrow{font-size:9px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;display:flex;align-items:center;gap:8px}.eyebrow:before{content:"";width:22px;height:1px;background:currentColor}.scene-heading h1{font-family:"Songti SC","STSong",serif;font-weight:500;font-size:28px;letter-spacing:.14em;margin:9px 0 4px}.scene-heading p{font-size:11px;letter-spacing:.12em;margin:0;opacity:.72}.scene-badge{position:absolute;right:22px;top:22px;background:rgba(248,243,229,.8);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.5);border-radius:30px;padding:8px 12px;font-size:10px;letter-spacing:.1em;display:flex;gap:7px;align-items:center;pointer-events:none}.live-dot{width:6px;height:6px;border-radius:50%;background:#c57c4b;box-shadow:0 0 0 4px rgba(197,124,75,.13)}
+.scene-tools{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:5px;background:rgba(248,243,230,.9);border:1px solid rgba(255,255,255,.65);box-shadow:0 8px 28px rgba(19,53,47,.14);padding:6px;border-radius:30px;backdrop-filter:blur(12px)}.tool-btn{height:34px;border:0;background:transparent;border-radius:20px;padding:0 12px;display:flex;align-items:center;gap:6px;font-size:11px;white-space:nowrap}.tool-btn:hover,.tool-btn.active{background:var(--ink);color:var(--paper)}.tool-btn svg{width:14px;height:14px}.gesture-hint{position:absolute;left:22px;bottom:26px;font-size:10px;letter-spacing:.06em;color:rgba(20,56,50,.7);pointer-events:none}.compass{position:absolute;right:24px;bottom:25px;width:44px;height:44px;border:1px solid rgba(24,61,56,.25);border-radius:50%;display:grid;place-items:center;pointer-events:none;color:var(--ink);font:8px Georgia,serif}.compass:before{content:"N";position:absolute;top:3px}.compass-needle{width:2px;height:24px;background:linear-gradient(var(--coral) 50%,var(--ink) 50%);transform:rotate(0deg);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+#hotspots{position:absolute;inset:0;pointer-events:none}.hotspot{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;border:0;background:rgba(247,240,222,.92);color:var(--ink);height:27px;border-radius:16px;padding:0 10px 0 25px;font-size:10px;box-shadow:0 3px 12px rgba(20,50,45,.17);white-space:nowrap;transition:opacity .2s,background .2s}.hotspot:before{content:"";position:absolute;left:9px;top:9px;width:7px;height:7px;border:1px solid var(--coral);border-radius:50%;box-shadow:0 0 0 3px rgba(189,98,75,.15)}.hotspot:hover{background:#fff;transform:translate(-50%,-50%) scale(1.05)}
+#inspector{background:var(--paper);border-left:1px solid var(--line);min-height:0;overflow-y:auto;position:relative;z-index:10;padding:25px 25px 20px;scrollbar-width:thin;scrollbar-color:#b6ad99 transparent}.mobile-handle{display:none}.inspector-kicker{font-size:9px;letter-spacing:.22em;color:var(--coral);font-weight:700;margin-bottom:9px}.inspector-title{font-family:"Songti SC","STSong",serif;font-size:25px;font-weight:600;letter-spacing:.08em;margin:0 0 12px;line-height:1.35}.inspector-desc{font-family:"Songti SC","STSong",serif;font-size:13px;line-height:1.9;color:#53665d;margin:0 0 18px}.meta-row{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:19px}.tag{border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:9px;letter-spacing:.08em;color:#637168}.inspector-actions{display:flex;gap:8px;margin-bottom:23px}.inspector-actions .ui-btn{flex:1;padding:0 8px}.section-head{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:17px;margin-top:2px}.section-title{font-size:10px;font-weight:700;letter-spacing:.16em}.section-note{font-size:9px;color:var(--muted)}.object-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.object-card{background:rgba(255,255,255,.27);border:1px solid var(--line);border-radius:5px;padding:11px 10px;text-align:left;position:relative;min-height:67px;transition:.2s}.object-card:hover{border-color:var(--gold);background:#fbf6e9}.object-card.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}.object-no{font:9px Georgia,serif;color:var(--coral);display:block;margin-bottom:6px}.object-card.active .object-no{color:#edb871}.object-name{font-size:11px;letter-spacing:.06em}.object-type{font-size:8px;opacity:.6;margin-top:4px}.palette-strip{display:flex;height:24px;border-radius:3px;overflow:hidden;margin:15px 0 20px}.palette-strip span{flex:1}.small-note{font-size:10px;line-height:1.75;color:#7a8176;margin:14px 0 0}.object-detail{display:none}.object-detail.show{display:block}.place-detail.hide{display:none}
+#intro{position:fixed;inset:0;z-index:100;background:rgba(15,48,43,.36);backdrop-filter:blur(7px);display:grid;place-items:center;padding:24px;transition:opacity .55s,visibility .55s}#intro.closed{opacity:0;visibility:hidden;pointer-events:none}.intro-card{width:min(680px,100%);background:var(--paper);box-shadow:0 35px 100px rgba(11,35,31,.35);position:relative;padding:48px 52px 42px;overflow:hidden;border-radius:3px}.intro-card:before{content:"";position:absolute;inset:0 0 auto;height:7px;background:linear-gradient(90deg,var(--coral) 0 33%,var(--gold) 33% 66%,var(--ink) 66%)}.intro-stamp{position:absolute;right:38px;top:36px;width:74px;height:74px;border:1px solid rgba(189,98,75,.4);border-radius:50%;display:grid;place-items:center;text-align:center;font:9px/1.6 Georgia,serif;color:var(--coral);transform:rotate(9deg)}.intro-kicker{font-size:10px;letter-spacing:.28em;color:var(--coral);margin-bottom:17px}.intro-card h2{font-family:"Songti SC","STSong",serif;font-size:45px;font-weight:500;letter-spacing:.18em;margin:0 0 14px}.intro-subtitle{font-size:11px;letter-spacing:.18em;color:#7c8074;margin-bottom:27px}.intro-copy{font-family:"Songti SC","STSong",serif;font-size:15px;line-height:2;max-width:500px;color:#415c53}.intro-features{display:flex;gap:22px;padding:21px 0 26px;margin-top:20px;border-top:1px solid var(--line);font-size:10px;color:#6b776e}.intro-features span{display:flex;align-items:center;gap:6px}.intro-features i{font-style:normal;color:var(--coral)}.enter-btn{border:0;background:var(--ink);color:var(--paper);border-radius:28px;padding:13px 23px;font-size:12px;letter-spacing:.13em;display:inline-flex;align-items:center;gap:30px}.enter-btn:hover{background:#285a51}.intro-disclaimer{display:inline-block;margin-left:16px;font-size:9px;color:#8c8c7e;max-width:210px;line-height:1.6;vertical-align:middle}
+.modal{position:fixed;inset:0;z-index:120;display:grid;place-items:center;padding:28px;background:rgba(12,38,34,.57);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:.25s}.modal.open{opacity:1;visibility:visible}.modal-panel{width:min(1080px,100%);height:min(740px,90vh);background:var(--paper);box-shadow:var(--shadow);border-radius:5px;overflow:hidden;display:grid;grid-template-rows:75px 1fr}.modal-head{display:flex;align-items:center;justify-content:space-between;padding:0 27px;border-bottom:1px solid var(--line)}.modal-head h3{font-family:"Songti SC","STSong",serif;font-size:21px;letter-spacing:.1em;margin:0}.modal-head p{font-size:9px;color:var(--muted);margin:5px 0 0;letter-spacing:.08em}.close-btn{width:36px;height:36px;border:1px solid var(--line);background:transparent;border-radius:50%;font-size:22px;font-weight:300;line-height:1}.close-btn:hover{background:var(--ink);color:white}.material-body{display:grid;grid-template-columns:340px 1fr;min-height:0}.material-index{border-right:1px solid var(--line);padding:20px;overflow:auto}.material-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.material-card{border:1px solid var(--line);background:transparent;text-align:left;padding:7px;border-radius:4px;transition:.2s}.material-card.active{border-color:var(--coral);background:#fff8e9}.material-card img{width:100%;aspect-ratio:1.45;object-fit:cover;display:block;background:#ddd}.material-card strong{font-size:10px;display:block;margin:8px 0 3px;font-weight:600}.material-card small{font-size:8px;color:var(--muted);letter-spacing:.06em}.material-preview{padding:30px 34px;overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:26px}.texture-stage{min-width:0}.texture-stage img{display:block;width:100%;max-height:400px;object-fit:contain;background-color:#ddd;background-image:linear-gradient(45deg,#e5dece 25%,transparent 25%),linear-gradient(-45deg,#e5dece 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e5dece 75%),linear-gradient(-45deg,transparent 75%,#e5dece 75%);background-size:20px 20px;background-position:0 0,0 10px,10px -10px,-10px 0;border:1px solid var(--line)}.preview-caption{display:flex;justify-content:space-between;font-size:9px;color:var(--muted);margin-top:8px}.material-info h4{font-family:"Songti SC","STSong",serif;font-size:27px;font-weight:500;margin:3px 0 5px}.material-en{font:10px Georgia,serif;letter-spacing:.15em;color:var(--coral);text-transform:uppercase}.material-info p{font-size:11px;line-height:1.9;color:#66746b}.spec{border-top:1px solid var(--line);padding:13px 0;margin-top:18px}.spec-row{display:flex;justify-content:space-between;gap:12px;font-size:10px;margin:9px 0}.spec-row span:first-child{color:var(--muted)}.material-info .ui-btn{width:100%;margin-top:8px}.about-panel{width:min(760px,100%);height:auto;max-height:90vh;overflow:auto;display:block;padding:36px 42px;position:relative}.about-panel .close-btn{position:absolute;right:20px;top:20px}.about-panel h3{font-family:"Songti SC","STSong",serif;font-size:31px;font-weight:500;letter-spacing:.12em;margin:0 0 12px}.about-lead{font-family:"Songti SC","STSong",serif;font-size:14px;line-height:2;color:#50655c}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--line);padding-top:22px;margin-top:22px}.about-grid h4{font-size:11px;letter-spacing:.12em;margin:0 0 9px}.about-grid p,.about-grid li{font-size:11px;line-height:1.85;color:#6b766e}.about-grid ul{padding-left:16px;margin:0}.reference-box{background:#e9e0cc;padding:15px 18px;margin-top:24px;font-size:10px;line-height:1.8;color:#657067}.toast{position:fixed;left:50%;bottom:30px;z-index:200;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:11px 18px;border-radius:30px;font-size:11px;letter-spacing:.06em;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1050px){.brand{min-width:210px}.brand-sub{display:none}.view-switch{gap:14px}.view-btn{font-size:11px}#stage{grid-template-columns:minmax(0,1fr) 300px}.top-actions .ui-btn span.btn-label{display:none}.material-preview{grid-template-columns:1fr}.material-info{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.material-info h4,.material-en{grid-column:1}.material-info p{grid-column:1}.material-info .spec{grid-column:2;grid-row:1/4;margin-top:0}.material-info .ui-btn{grid-column:2}.gesture-hint{display:none}}
+@media(max-width:760px){#app{grid-template-rows:62px 1fr}.topbar{height:62px;padding:0 14px;gap:10px}.brand{min-width:0;flex:1;gap:8px}.brand-mark{width:31px;height:31px}.brand-mark:before{width:21px;height:21px}.brand-title{font-size:16px}.view-switch{position:absolute;left:0;right:0;top:62px;height:43px;background:rgba(248,244,233,.94);z-index:25;padding:0 14px;gap:0;justify-content:space-between;border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}.view-btn{font-size:10px}.view-btn:after{height:2px}.top-actions{gap:5px}.top-actions .ui-btn{width:34px;height:34px;min-height:34px;padding:0}.top-actions .count{display:none}#stage{display:block}#scene-wrap{position:absolute;inset:0 0 200px}.scene-heading{left:16px;top:57px}.scene-heading h1{font-size:21px;margin-top:7px}.scene-heading p{font-size:9px}.scene-heading .eyebrow{font-size:8px}.scene-badge{right:14px;top:56px;font-size:8px;padding:6px 9px}.scene-tools{bottom:15px;padding:4px;gap:2px}.tool-btn{padding:0 9px;font-size:10px;height:31px}.tool-btn .tool-text{display:none}.compass{right:14px;bottom:16px;width:37px;height:37px}.hotspot{font-size:9px;height:24px;padding-right:8px}.hotspot:before{top:7px;left:8px}#inspector{position:absolute;left:0;right:0;bottom:0;height:200px;border-left:0;border-top:1px solid var(--line);padding:16px 17px 14px;border-radius:14px 14px 0 0;box-shadow:0 -8px 30px rgba(26,58,52,.09);transition:height .3s;overflow-y:auto}#inspector.expanded{height:min(68vh,580px)}#inspector.expanded~*{}#scene-wrap:has(~#inspector.expanded){inset:0 0 0}.mobile-handle{display:block;width:36px;height:3px;border-radius:3px;background:#c2bba9;margin:-8px auto 10px}.inspector-kicker{font-size:8px;margin-bottom:5px}.inspector-title{font-size:19px;margin-bottom:7px}.inspector-desc{font-size:11px;line-height:1.65;margin-bottom:10px}.place-detail .inspector-desc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.meta-row{margin-bottom:10px}.tag{font-size:8px;padding:3px 7px}.inspector-actions{position:absolute;right:16px;top:38px;width:160px;margin:0}.inspector-actions .ui-btn{font-size:9px;min-height:31px}.section-head{padding-top:11px}.object-list{display:flex;overflow-x:auto;gap:7px;padding-bottom:6px}.object-card{min-width:115px;min-height:59px;padding:8px}.palette-strip,.small-note{display:none}.object-detail .inspector-desc{padding-right:0}.object-detail .inspector-actions{position:static;width:auto;margin:8px 0 14px}.intro-card{padding:36px 25px 28px}.intro-card h2{font-size:34px}.intro-stamp{width:58px;height:58px;right:24px;top:29px;font-size:7px}.intro-copy{font-size:13px}.intro-features{gap:12px;flex-wrap:wrap;font-size:9px}.intro-disclaimer{display:block;margin:12px 0 0;max-width:none}.modal{padding:12px}.modal-panel{height:94vh;grid-template-rows:64px 1fr}.modal-head{padding:0 16px}.modal-head h3{font-size:17px}.material-body{grid-template-columns:120px 1fr}.material-index{padding:9px}.material-grid{grid-template-columns:1fr;gap:7px}.material-card{padding:5px}.material-card strong{font-size:9px;margin:5px 0 2px}.material-card small{display:none}.material-preview{padding:16px;display:block}.texture-stage img{max-height:270px}.material-info{display:block}.material-info h4{font-size:22px}.material-info p{font-size:10px}.material-info .spec{margin-top:10px;padding:8px 0}.material-info .ui-btn{margin-top:5px}.about-panel{padding:30px 23px}.about-panel h3{font-size:25px}.about-grid{grid-template-columns:1fr;gap:13px}.toast{bottom:215px;white-space:nowrap;font-size:10px}}
+@media(max-width:390px){.brand-title{font-size:14px}.top-actions .ui-btn{width:31px}.scene-tools{left:14px;transform:none}.tool-btn{padding:0 8px}.compass{display:none}.intro-features{gap:8px}.material-body{grid-template-columns:102px 1fr}.material-preview{padding:12px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div id="app">
+<header class="topbar">
+  <div class="brand"><div class="brand-mark" aria-hidden="true"></div><div><div class="brand-title">潮信庭院</div><div class="brand-sub">PATIO OF TIDAL LETTERS · 空间视觉研究</div></div></div>
+  <nav class="view-switch" aria-label="场景视角">
+    <button class="view-btn active" data-view="overview">全景</button><button class="view-btn" data-view="letters">写信间</button><button class="view-btn" data-view="patio">内院</button><button class="view-btn" data-view="salon">会客廊</button>
+  </nav>
+  <div class="top-actions">
+    <button class="ui-btn" id="materialsBtn" aria-label="打开二维材质库"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 5h16v14H4zM4 10h16M9 5v14"/></svg><span class="btn-label">二维材质</span><span class="count" id="matCount">09</span></button>
+    <button class="ui-btn" id="aboutBtn" aria-label="打开创作说明"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg><span class="btn-label">创作说明</span></button>
+  </div>
+</header>
+<main id="stage">
+  <section id="scene-wrap" aria-label="可旋转的加勒比庭院三维场景">
+    <div class="scene-heading"><div class="eyebrow">CARIBBEAN · SPATIAL STUDY 01</div><h1 id="viewTitle">书信抵达以前</h1><p id="viewSubtitle">木梁、花砖与一座向海打开的庭院</p></div>
+    <div class="scene-badge"><span class="live-dot"></span><span id="lightLabel">加勒比昼光 · 10:20</span></div>
+    <div id="hotspots"></div>
+    <div class="scene-tools" aria-label="场景工具">
+      <button class="tool-btn" id="rotateBtn" title="自动环绕"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 8a7 7 0 0111.8-1L20 12M4 12l2.1 5a7 7 0 0011.8-1"/></svg><span class="tool-text">环绕</span></button>
+      <button class="tool-btn active" id="labelsBtn" title="显示或隐藏物件标注"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1116 0z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="tool-text">标注</span></button>
+      <button class="tool-btn" id="lightBtn" title="切换昼光与暮光"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg><span class="tool-text" id="lightBtnText">暮光</span></button>
+      <button class="tool-btn" id="resetBtn" title="重置视角"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12a9 9 0 109-9 9 9 0 00-7 3.3L3 8"/><path d="M3 3v5h5"/></svg><span class="tool-text">复位</span></button>
+    </div>
+    <div class="gesture-hint">拖动旋转 · 滚轮缩放 · 右键平移 · 点击物件查看</div>
+    <div class="compass" aria-hidden="true"><div class="compass-needle" id="compassNeedle"></div></div>
+  </section>
+  <aside id="inspector">
+    <div class="mobile-handle" id="mobileHandle"></div>
+    <div class="place-detail" id="placeDetail">
+      <div class="inspector-kicker">场所笔记 / PLACE NOTES</div><h2 class="inspector-title">等待有了空间</h2>
+      <p class="inspector-desc">以书信、电报与数十年后的重逢为叙事线索，把加勒比住宅的内院、木梁和会客廊组织成一座关于时间的空间。这里不是原书场景复原，而是一份可供建模与材质制作使用的设计推演。</p>
+      <div class="meta-row"><span class="tag">热带内院</span><span class="tag">殖民建筑语汇</span><span class="tag">书信与河运</span></div>
+      <div class="inspector-actions"><button class="ui-btn primary" id="exploreBtn">靠近写信桌</button><button class="ui-btn" id="placeMaterialBtn">场所色板</button></div>
+      <div class="section-head"><span class="section-title">可查看物件</span><span class="section-note">06 组 · 点击定位</span></div>
+      <div class="object-list" id="objectList"></div>
+      <div class="palette-strip" aria-label="场景主色"><span style="background:#183f3a"></span><span style="background:#267f7c"></span><span style="background:#d6a153"></span><span style="background:#bb654e"></span><span style="background:#e8d9b9"></span><span style="background:#755039"></span></div>
+      <p class="small-note">色彩取自氧化绿木门、日晒灰泥、陶土与旧木的协调关系；具体配方为本项目创作设定。</p>
+    </div>
+    <div class="object-detail" id="objectDetail">
+      <div class="inspector-kicker" id="objKicker">物件档案 / OBJECT 01</div><h2 class="inspector-title" id="objTitle"></h2><p class="inspector-desc" id="objDesc"></p><div class="meta-row" id="objTags"></div>
+      <div class="inspector-actions"><button class="ui-btn primary" id="focusBtn">细节视角</button><button class="ui-btn" id="objMaterialBtn">查看贴图</button></div>
+      <div class="section-head"><span class="section-title">建模要点</span><span class="section-note" id="objScale"></span></div><p class="small-note" id="objModel" style="display:block"></p>
+      <div class="section-head" style="margin-top:18px"><span class="section-title">继续查看</span><button class="ui-btn" id="backPlaceBtn" style="min-height:28px;font-size:9px">返回场所</button></div>
+      <div class="object-list" id="objectListDetail"></div>
+    </div>
+  </aside>
+</main>
+</div>
+<div id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+  <div class="intro-card"><div class="intro-stamp">SPATIAL<br>STUDY<br>No. 01</div><div class="intro-kicker">一封没有寄件地址的空间来信</div><h2 id="introTitle">潮信庭院</h2><div class="intro-subtitle">《霍乱时期的爱情》· 加勒比空间视觉参考</div>
+    <p class="intro-copy">年轻时，书信与电报穿过距离；数十年后，重逢让等待显影。我们把这种时间的层积，转译为日照下的灰泥墙、反复摩挲的木桌、重新编织的椅面，以及一座连接居所与河流想象的内院。</p>
+    <div class="intro-features"><span><i>01</i> 真实三维自由视角</span><span><i>02</i> 六组物件细节</span><span><i>03</i> 九张实际贴图可保存</span></div>
+    <button class="enter-btn" id="enterBtn">进入庭院 <span>→</span></button><span class="intro-disclaimer">文学主题启发的原创场景，并非小说原址或历史实景复原。</span>
+  </div>
+</div>
+<div class="modal" id="materialModal" role="dialog" aria-modal="true" aria-labelledby="materialTitle">
+ <div class="modal-panel"><div class="modal-head"><div><h3 id="materialTitle">二维材质档案</h3><p>场景正在使用的原始 Canvas 贴图 · 可单独保存为 PNG</p></div><button class="close-btn" data-close="materialModal" aria-label="关闭">×</button></div>
+ <div class="material-body"><div class="material-index"><div class="material-grid" id="materialGrid"></div></div><div class="material-preview"><div class="texture-stage"><img id="textureLarge" alt="材质大图"><div class="preview-caption"><span id="textureFile"></span><span>实际使用贴图 / PNG</span></div></div><div class="material-info"><h4 id="textureName"></h4><div class="material-en" id="textureEn"></div><p id="textureDesc"></p><div class="spec"><div class="spec-row"><span>图像尺寸</span><span id="textureSize"></span></div><div class="spec-row"><span>应用部位</span><span id="textureUse"></span></div><div class="spec-row"><span>色彩空间</span><span>sRGB</span></div><div class="spec-row"><span>生成方式</span><span>程序绘制 · 无外部素材</span></div></div><button class="ui-btn primary" id="downloadTexture">保存当前 PNG</button><button class="ui-btn" id="downloadAll">依次保存全部材质</button></div></div></div></div>
+</div>
+<div class="modal" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+ <div class="modal-panel about-panel"><button class="close-btn" data-close="aboutModal" aria-label="关闭">×</button><div class="intro-kicker">ABOUT THIS SPATIAL STUDY</div><h3 id="aboutTitle">从文学线索到空间，而非复原</h3><p class="about-lead">本设计以加西亚·马尔克斯《霍乱时期的爱情》中青年时期的书信与电报、跨越数十年的重逢，以及加勒比生活与河运经验为叙事入口。空间、陈设、图案与文案均为独立创作推想，不作为小说情节或史实陈述。</p>
+ <div class="about-grid"><div><h4>01 / 地域参照</h4><p>卡塔赫纳的港口影像与加勒比住宅提供灰泥、木门窗、内院和老木梁等视觉线索；小说中的城市不被认定为某一特定实址。本场景采用开放剖面，方便观察空间关系。</p></div><div><h4>02 / 工艺参照</h4><p>木、钢与重新编织座面的现代摇椅修复案例，只启发座背编织和修旧关系，不被当作小说年代的物证。家具尺寸为建模建议值，并非考古数据。</p></div><div><h4>03 / 操作方式</h4><ul><li>鼠标拖动 / 单指滑动：环绕场景</li><li>滚轮 / 双指捏合：缩放；右键拖动：平移</li><li>点击标注或物件清单：查看设计档案</li><li>材质库可预览并下载场景实际使用的贴图</li></ul></div><div><h4>04 / 视觉与建模</h4><p>低饱和灰绿、日晒赭黄与陶土红构成主色。重点保留木作分缝、藤编经纬、花砖重复单元、纸面纤维与陶器釉色。所有模型与纹理均由代码生成，可离线运行。</p></div></div>
+ <div class="reference-box">公开资料线索：Penguin Random House 读书指南；哥伦比亚共和国银行收藏的 Gumersindo Cuéllar 卡塔赫纳港口照片；Architectural Digest 对 Richard Mishaan 修复住宅的报道；哥伦比亚 Conecta Región Caribe 的摇椅修复展示。未调用外部图片，亦未将现代案例混作小说年代证据。</div></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="three.min.js"></script>
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const sceneWrap=$('#scene-wrap');
+const mobile=matchMedia('(max-width:760px)').matches;
+let seed=240519;
+function rnd(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
+function hexMix(a,b,t){const pa=a.match(/\w\w/g).map(x=>parseInt(x,16)),pb=b.match(/\w\w/g).map(x=>parseInt(x,16));return '#'+pa.map((v,i)=>Math.round(v+(pb[i]-v)*t).toString(16).padStart(2,'0')).join('')}
+const textures=[];
+function makeTexture(o){
+ const c=document.createElement('canvas');c.width=o.w||512;c.height=o.h||512;const ctx=c.getContext('2d');o.paint(ctx,c.width,c.height);
+ const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(...(o.repeat||[1,1]));t.anisotropy=4;t.needsUpdate=true;
+ const item={...o,canvas:c,texture:t,file:'patio_'+o.id+'.png'};textures.push(item);return item;
+}
+function flecks(ctx,w,h,n,colors,max=2){for(let i=0;i<n;i++){ctx.globalAlpha=.05+rnd()*.16;ctx.fillStyle=colors[(rnd()*colors.length)|0];const s=.3+rnd()*max;ctx.fillRect(rnd()*w,rnd()*h,s,s)}ctx.globalAlpha=1}
+const plaster=makeTexture({id:'lime_plaster',name:'日晒灰泥',en:'Sun-washed lime plaster',repeat:[3,1],desc:'以赭黄灰泥为基底，叠加细小矿物颗粒、浅色粉化与纵向水痕。墙面采用低对比凹凸，保留加勒比强光下的粗糙漫反射。',use:'外墙 / 拱廊 / 柱身',paint(c,w,h){c.fillStyle='#d7ae70';c.fillRect(0,0,w,h);const g=c.createLinearGradient(0,0,w,h);g.addColorStop(0,'rgba(255,241,199,.18)');g.addColorStop(.6,'rgba(170,102,56,.04)');g.addColorStop(1,'rgba(112,79,45,.12)');c.fillStyle=g;c.fillRect(0,0,w,h);flecks(c,w,h,18000,['#fff0c9','#865d3e','#e8c88c'],2.4);for(let i=0;i<20;i++){c.strokeStyle='rgba(111,78,46,'+(.015+rnd()*.03)+')';c.lineWidth=2+rnd()*8;c.beginPath();let x=rnd()*w;c.moveTo(x,0);c.bezierCurveTo(x+20,h*.3,x-15,h*.6,x+8,h);c.stroke()}}});
+const painted=makeTexture({id:'oxidized_teal',name:'氧化绿木漆',en:'Oxidized teal paint',repeat:[1,2],desc:'深绿与青绿叠色，木板拼缝、擦伤和细小露木形成使用痕迹。用于门窗、百叶与部分家具，不用高亮塑料反射。',use:'木门 / 百叶 / 窗框',paint(c,w,h){c.fillStyle='#277c76';c.fillRect(0,0,w,h);for(let p=0;p<8;p++){let x=p*w/8;c.fillStyle=p%2?'rgba(8,55,51,.055)':'rgba(186,217,181,.035)';c.fillRect(x,0,w/8,h);c.fillStyle='rgba(15,52,45,.32)';c.fillRect(x,0,2,h);c.fillStyle='rgba(230,220,166,.13)';c.fillRect(x+2,0,1,h)}for(let i=0;i<450;i++){let x=rnd()*w,y=rnd()*h,l=3+rnd()*55;c.strokeStyle=rnd()>.4?'rgba(202,202,150,.12)':'rgba(10,47,42,.13)';c.lineWidth=.5+rnd();c.beginPath();c.moveTo(x,y);c.bezierCurveTo(x+2,y+l*.3,x-2,y+l*.7,x,y+l);c.stroke()}flecks(c,w,h,4000,['#a1b998','#164d48','#d3b77b'],1.8)}});
+const wood=makeTexture({id:'old_cedar',name:'旧雪松木',en:'Aged cedar grain',repeat:[2,1],desc:'暖褐旧木的连续纹理，包含顺纹、结疤、板缝与磨损。模型中桌面、木梁、书架和椅架共用这一基础贴图。',use:'桌椅 / 书架 / 老木梁',paint(c,w,h){c.fillStyle='#79533a';c.fillRect(0,0,w,h);for(let i=0;i<700;i++){let y=rnd()*h;c.strokeStyle=rnd()>.5?'rgba(42,24,16,'+(.05+rnd()*.16)+')':'rgba(225,176,108,'+(.03+rnd()*.11)+')';c.lineWidth=.3+rnd()*1.4;c.beginPath();c.moveTo(0,y);for(let x=0;x<w;x+=20)c.lineTo(x,y+Math.sin(x*.018+rnd()*2)*2);c.stroke()}for(let i=0;i<9;i++){let x=rnd()*w,y=rnd()*h;c.strokeStyle='rgba(45,25,16,.28)';for(let k=1;k<6;k++){c.beginPath();c.ellipse(x,y,k*5,k*1.8,0,0,Math.PI*2);c.stroke()}}c.fillStyle='rgba(29,17,12,.3)';c.fillRect(0,1,w,2);c.fillRect(0,h-3,w,2);flecks(c,w,h,2500,['#d9a768','#2e2018'],1.3)}});
+const tile=makeTexture({id:'cement_tile',name:'四叶水泥花砖',en:'Four-leaf cement tile',repeat:[6,5],desc:'原创四叶与八角星图案，以陶土红、深绿和米白组成 2×2 重复单元。接缝与轻微色差直接绘入贴图，便于后续拆分无缝材质。',use:'廊下与地面花砖',paint(c,w,h){c.fillStyle='#d9cba9';c.fillRect(0,0,w,h);const s=w/2;for(let iy=0;iy<2;iy++)for(let ix=0;ix<2;ix++){c.save();c.translate(ix*s,iy*s);c.fillStyle=(ix+iy)%2?'#d5c59f':'#dfd2b2';c.fillRect(3,3,s-6,s-6);c.strokeStyle='#315f56';c.lineWidth=5;c.strokeRect(12,12,s-24,s-24);c.translate(s/2,s/2);for(let k=0;k<4;k++){c.rotate(Math.PI/2);c.fillStyle='#b85f48';c.beginPath();c.moveTo(0,-12);c.bezierCurveTo(-45,-35,-42,-83,0,-94);c.bezierCurveTo(42,-83,45,-35,0,-12);c.fill();c.fillStyle='#264f49';c.beginPath();c.ellipse(0,-61,10,25,0,0,Math.PI*2);c.fill()}c.fillStyle='#d4a34f';c.beginPath();for(let k=0;k<16;k++){let a=k*Math.PI/8-Math.PI/2,r=k%2?18:34;c.lineTo(Math.cos(a)*r,Math.sin(a)*r)}c.closePath();c.fill();c.fillStyle='#f0dfb9';c.beginPath();c.arc(0,0,8,0,Math.PI*2);c.fill();c.restore()}c.strokeStyle='rgba(73,63,48,.35)';c.lineWidth=3;for(let i=0;i<=2;i++){c.beginPath();c.moveTo(i*s,0);c.lineTo(i*s,h);c.stroke();c.beginPath();c.moveTo(0,i*s);c.lineTo(w,i*s);c.stroke()}flecks(c,w,h,6000,['#fff0ca','#6d5944'],1.2)}});
+const cane=makeTexture({id:'woven_cane',name:'重编座面',en:'Rewoven cane',repeat:[2,2],desc:'经纬条带交错压叠，采用蜜色与浅褐色区分受光面。用于摇椅座面与椅背，强调可修复、可再次使用的手工艺感。',use:'摇椅座面 / 椅背',paint(c,w,h){c.fillStyle='#a9824e';c.fillRect(0,0,w,h);const u=32;for(let y=0;y<h;y+=u)for(let x=0;x<w;x+=u){let over=((x/u+y/u)%2===0);c.fillStyle=over?'#d5b57a':'#b99760';c.fillRect(x+2,y,u-4,u);c.fillStyle=over?'#bd985e':'#ddbf86';c.fillRect(x,y+2,u,u-4);c.strokeStyle='rgba(83,55,28,.22)';c.lineWidth=1;for(let k=5;k<u;k+=6){c.beginPath();c.moveTo(x+k,y+2);c.lineTo(x+k,y+u-2);c.stroke();c.beginPath();c.moveTo(x+2,y+k);c.lineTo(x+u-2,y+k);c.stroke()}}flecks(c,w,h,1500,['#f0d497','#664827'],1)}});
+const paper=makeTexture({id:'letter_paper',name:'书信纸面',en:'Letter paper & abstract ink',desc:'暖白纤维纸上有刻意不可读的抽象墨迹，只表达书写与等待，不转写或虚构原书引文。纸张微黄边缘由程序直接生成。',use:'信纸 / 信封 / 书页',paint(c,w,h){c.fillStyle='#e9dfc3';c.fillRect(0,0,w,h);let g=c.createRadialGradient(w/2,h/2,20,w/2,h/2,w*.7);g.addColorStop(.55,'rgba(255,252,224,.2)');g.addColorStop(1,'rgba(133,97,54,.14)');c.fillStyle=g;c.fillRect(0,0,w,h);for(let i=0;i<900;i++){c.strokeStyle='rgba(111,90,58,'+(.025+rnd()*.04)+')';let x=rnd()*w,y=rnd()*h;c.beginPath();c.moveTo(x,y);c.lineTo(x+4+rnd()*14,y+rnd()*2);c.stroke()}c.strokeStyle='rgba(40,64,57,.52)';c.lineWidth=1.4;for(let row=0;row<10;row++){let y=90+row*29,x=62;c.beginPath();c.moveTo(x,y);while(x<420-rnd()*40){let dx=7+rnd()*12;c.bezierCurveTo(x+dx*.3,y-6-rnd()*4,x+dx*.6,y+5+rnd()*3,x+dx,y);x+=dx}c.stroke()}c.strokeStyle='rgba(115,70,47,.28)';c.strokeRect(26,26,w-52,h-52)}});
+const ceramic=makeTexture({id:'floral_glaze',name:'花枝釉彩',en:'Botanical glazed ceramic',repeat:[1,1],desc:'米白釉面配靛蓝花枝，图案为原创装饰，不对应特定历史窑口。用于喷泉镶板与花器，配合较高光洁度。',use:'喷泉 / 花器 / 茶杯',paint(c,w,h){c.fillStyle='#e8dfc5';c.fillRect(0,0,w,h);c.strokeStyle='#315f72';c.lineWidth=5;for(let i=0;i<5;i++){let x=55+i*100;c.beginPath();c.moveTo(x,h);c.bezierCurveTo(x-35,350,x+45,230,x,80);c.stroke();for(let j=0;j<4;j++){let y=150+j*65,side=j%2?1:-1;c.save();c.translate(x+side*8,y);c.rotate(side*.6);c.fillStyle=j%2?'#447b7b':'#376679';c.beginPath();c.ellipse(side*18,0,22,9,side*.35,0,Math.PI*2);c.fill();c.restore()}c.fillStyle='#bc7655';c.beginPath();c.arc(x,92,11,0,Math.PI*2);c.fill()}c.strokeStyle='rgba(49,95,114,.6)';c.lineWidth=7;c.strokeRect(12,12,w-24,h-24);flecks(c,w,h,1700,['#ffffff','#9b8b70'],1)}});
+const linen=makeTexture({id:'natural_linen',name:'原色亚麻',en:'Natural linen weave',repeat:[3,3],desc:'未漂亚麻的细平纹，经纬密度略有变化。作为长凳坐垫与灯罩的柔和大面积材质，降低高饱和陈设的视觉噪声。',use:'坐垫 / 灯罩',paint(c,w,h){c.fillStyle='#d7c9a9';c.fillRect(0,0,w,h);for(let i=0;i<w;i+=4){c.strokeStyle=i%8?'rgba(255,248,216,.22)':'rgba(84,69,47,.13)';c.beginPath();c.moveTo(i,0);c.lineTo(i,h);c.stroke()}for(let i=0;i<h;i+=4){c.strokeStyle=i%8?'rgba(255,248,216,.18)':'rgba(84,69,47,.11)';c.beginPath();c.moveTo(0,i);c.lineTo(w,i);c.stroke()}flecks(c,w,h,1200,['#fff5d6','#82745b'],.8)}});
+const river=makeTexture({id:'river_chart',name:'内河航线示意',en:'Fictional river chart',w:1024,h:640,desc:'用于墙面装裱的原创航线示意图。河流、节点与地名均为抽象图形，画面明确标注“创作示意”，不对应小说真实地图或现实航运资料。',use:'会客廊墙面装裱',paint(c,w,h){c.fillStyle='#ddd0ad';c.fillRect(0,0,w,h);flecks(c,w,h,9000,['#fff1c9','#8b7657'],1.4);c.strokeStyle='rgba(38,79,70,.18)';c.lineWidth=1;for(let x=40;x<w;x+=40){c.beginPath();c.moveTo(x,0);c.lineTo(x,h);c.stroke()}for(let y=40;y<h;y+=40){c.beginPath();c.moveTo(0,y);c.lineTo(w,y);c.stroke()}c.strokeStyle='#3c7d7d';c.lineWidth=32;c.lineCap='round';c.beginPath();c.moveTo(80,530);c.bezierCurveTo(280,610,240,300,450,370);c.bezierCurveTo(650,430,590,120,930,100);c.stroke();c.strokeStyle='rgba(239,224,181,.7)';c.lineWidth=2;c.setLineDash([9,12]);c.beginPath();c.moveTo(80,530);c.bezierCurveTo(280,610,240,300,450,370);c.bezierCurveTo(650,430,590,120,930,100);c.stroke();c.setLineDash([]);for(const [x,y] of [[80,530],[310,477],[450,370],[630,327],[780,177],[930,100]]){c.fillStyle='#b96048';c.beginPath();c.arc(x,y,8,0,Math.PI*2);c.fill();c.strokeStyle='#f0dfb9';c.lineWidth=2;c.stroke()}c.fillStyle='#214c45';c.font='28px serif';c.fillText('内河航线 · 创作示意',54,65);c.font='14px sans-serif';c.fillText('RIVER PASSAGE / FICTIONAL DIAGRAM',56,93);c.save();c.translate(900,510);c.strokeStyle='#214c45';c.lineWidth=2;c.beginPath();c.arc(0,0,48,0,Math.PI*2);c.stroke();c.fillStyle='#214c45';c.beginPath();c.moveTo(0,-58);c.lineTo(10,0);c.lineTo(0,58);c.lineTo(-10,0);c.closePath();c.fill();c.font='16px Georgia';c.fillText('N',-6,-70);c.restore();c.strokeStyle='rgba(72,57,39,.35)';c.lineWidth=5;c.strokeRect(20,20,w-40,h-40)}});
+
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.45:1.8));renderer.setSize(sceneWrap.clientWidth,sceneWrap.clientHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;renderer.domElement.className='webgl';renderer.domElement.setAttribute('aria-label','潮信庭院三维视图，可拖动旋转');sceneWrap.prepend(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color('#b8d3cc');scene.fog=new THREE.Fog('#b8d3cc',30,65);
+const camera=new THREE.PerspectiveCamera(42,sceneWrap.clientWidth/sceneWrap.clientHeight,.1,100);
+const hemi=new THREE.HemisphereLight('#fff1d1','#6e7660',2.05);scene.add(hemi);
+const sun=new THREE.DirectionalLight('#ffe4b0',3.25);sun.position.set(-9,16,10);sun.castShadow=true;sun.shadow.mapSize.set(mobile?1024:2048,mobile?1024:2048);sun.shadow.camera.left=-18;sun.shadow.camera.right=18;sun.shadow.camera.top=18;sun.shadow.camera.bottom=-18;sun.shadow.camera.near=.5;sun.shadow.camera.far=45;sun.shadow.bias=-.00035;scene.add(sun);
+const fill=new THREE.DirectionalLight('#9ac9ca',.8);fill.position.set(12,8,-8);scene.add(fill);
+const M={
+ plaster:new THREE.MeshStandardMaterial({map:plaster.texture,roughness:.96,bumpMap:plaster.texture,bumpScale:.025}),
+ cream:new THREE.MeshStandardMaterial({color:'#e7d7b4',roughness:.86}),
+ teal:new THREE.MeshStandardMaterial({map:painted.texture,roughness:.76}),
+ wood:new THREE.MeshStandardMaterial({map:wood.texture,roughness:.72,bumpMap:wood.texture,bumpScale:.018}),
+ darkWood:new THREE.MeshStandardMaterial({color:'#4b3427',map:wood.texture,roughness:.74}),
+ tile:new THREE.MeshStandardMaterial({map:tile.texture,roughness:.83,bumpMap:tile.texture,bumpScale:.018}),
+ cane:new THREE.MeshStandardMaterial({map:cane.texture,roughness:.9,side:THREE.DoubleSide}),
+ paper:new THREE.MeshStandardMaterial({map:paper.texture,roughness:1,side:THREE.DoubleSide}),
+ ceramic:new THREE.MeshStandardMaterial({map:ceramic.texture,roughness:.28,metalness:.02}),
+ linen:new THREE.MeshStandardMaterial({map:linen.texture,roughness:1}),
+ brass:new THREE.MeshStandardMaterial({color:'#b88a43',metalness:.7,roughness:.35}),
+ iron:new THREE.MeshStandardMaterial({color:'#263c36',metalness:.5,roughness:.55}),
+ coral:new THREE.MeshStandardMaterial({color:'#ad5c45',roughness:.82}),
+ leaf:new THREE.MeshStandardMaterial({color:'#356f50',roughness:.85,side:THREE.DoubleSide}),
+ leafLight:new THREE.MeshStandardMaterial({color:'#69935c',roughness:.9,side:THREE.DoubleSide}),
+ water:new THREE.MeshPhysicalMaterial({color:'#55a7a0',roughness:.17,metalness:.05,transparent:true,opacity:.78,transmission:.12}),
+ glass:new THREE.MeshPhysicalMaterial({color:'#244c47',roughness:.18,metalness:.15,transparent:true,opacity:.85}),
+ white:new THREE.MeshStandardMaterial({color:'#eee4ca',roughness:.75})
+};
+function addMesh(geo,mat,parent=scene,x=0,y=0,z=0){const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;parent.add(m);return m}
+function box(parent,w,h,d,mat,x=0,y=0,z=0){return addMesh(new THREE.BoxGeometry(w,h,d),mat,parent,x,y,z)}
+function cyl(parent,rt,rb,h,mat,x=0,y=0,z=0,seg=32){return addMesh(new THREE.CylinderGeometry(rt,rb,h,seg),mat,parent,x,y,z)}
+function sphere(parent,r,mat,x=0,y=0,z=0){return addMesh(new THREE.SphereGeometry(r,20,12),mat,parent,x,y,z)}
+function tube(parent,points,r,mat){const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));return addMesh(new THREE.TubeGeometry(curve,32,r,8,false),mat,parent)}
+function groupAt(x=0,y=0,z=0,ry=0,parent=scene){const g=new THREE.Group();g.position.set(x,y,z);g.rotation.y=ry;parent.add(g);return g}
+const architecture=groupAt();
+box(architecture,18,.35,14,M.darkWood,0,-.23,0);
+box(architecture,17.7,.12,13.7,M.tile,0,.01,0);
+box(architecture,22,.08,20,new THREE.MeshStandardMaterial({color:'#c7ad7d',roughness:1}),0,-.39,0);
+box(architecture,18,5.5,.35,M.plaster,0,2.75,-6.75);
+box(architecture,.35,5.5,13.5,M.plaster,-8.82,2.75,0);
+box(architecture,.35,2.2,5.3,M.plaster,8.82,1.1,-4.1);
+box(architecture,18,.23,.48,M.cream,0,.22,-6.51);
+box(architecture,.48,.23,13.4,M.cream,-8.58,.22,0);
+// Back wall cornice and exposed old beams
+box(architecture,18,.26,.52,M.cream,0,5.42,-6.53);
+for(let x=-8.2;x<8.5;x+=1.22)box(architecture,.16,.2,4.15,M.darkWood,x,5.18,-4.68);
+box(architecture,17.5,.28,.26,M.darkWood,0,5.1,-2.63);
+// Four-bay open arcade
+const colX=[-7,-3.5,0,3.5,7];
+for(const x of colX){cyl(architecture,.23,.28,2.75,M.cream,x,1.42,-2.65,20);cyl(architecture,.34,.34,.16,M.cream,x,.15,-2.65,20);cyl(architecture,.34,.29,.2,M.cream,x,2.76,-2.65,20);box(architecture,.66,.14,.66,M.cream,x,2.91,-2.65)}
+for(let i=0;i<4;i++){const cx=(colX[i]+colX[i+1])/2;const a=addMesh(new THREE.TorusGeometry(1.75,.16,10,36,Math.PI),M.cream,architecture,cx,2.86,-2.65);a.rotation.z=0}
+box(architecture,14.35,.2,.4,M.cream,0,4.57,-2.65);
+// Decorative doors and louvered shutters on back wall
+function door(x,w=2.25,h=3.75){const g=groupAt(x,0,-6.53,0,architecture);box(g,w+.26,h+.18,.14,M.cream,0,h/2,0);box(g,w,h,.18,M.teal,0,h/2,.1);for(const sx of [-1,1]){box(g,w*.42,h*.39,.07,M.darkWood,sx*w*.23,h*.68,.22);box(g,w*.37,h*.34,.08,M.teal,sx*w*.23,h*.68,.27);box(g,w*.42,h*.32,.07,M.darkWood,sx*w*.23,h*.23,.22);box(g,w*.37,h*.27,.08,M.teal,sx*w*.23,h*.23,.27)}sphere(g,.055,M.brass,.14,h*.48,.38);box(g,w+.45,.15,.38,M.cream,0,h+.13,.02)}
+door(-4.9,2.15,3.8);door(4.8,2.25,3.8);
+// Central framed fictional river chart
+const chart=groupAt(0,2.95,-6.48,0,architecture);box(chart,3.1,2.05,.13,M.darkWood);box(chart,2.88,1.83,.15,M.cream,0,0,.03);const chartPlane=addMesh(new THREE.PlaneGeometry(2.7,1.6875),new THREE.MeshStandardMaterial({map:river.texture,roughness:.8}),chart,0,0,.12);
+// Side wall teal window with shutters
+const windowG=groupAt(-8.6,2.85,.4,Math.PI/2,architecture);box(windowG,2.6,2.65,.12,M.cream);box(windowG,2.36,2.4,.16,M.darkWood,0,0,.04);for(const side of [-1,1]){const shutter=groupAt(side*1.15,0,.28,side*.2,windowG);box(shutter,1.05,2.35,.1,M.teal);for(let j=0;j<12;j++){const slat=box(shutter,.92,.095,.12,M.teal,0,-1.02+j*.185,.1);slat.rotation.x=.22}}
+// Courtyard low border and terracotta stepping pads
+for(const x of [-8.2,8.2])box(architecture,.35,.45,8,M.coral,x,.2,2.5);
+for(let i=0;i<4;i++)box(architecture,1.35,.06,1.05,M.cream,-1.95+i*1.3,.1,5.65);
+</script>
+<script>
+(()=>{ /* furniture scope opened; shares no state, attached to window below */ })();
+</script>
+<script>
+// Furniture and narrative objects
+const objects={}, objectOrder=[], waterMeshes=[];
+function registerObject(id,g,data){g.userData.oid=id;g.traverse(n=>{if(n.isMesh)n.userData.oid=id});objects[id]={group:g,...data};objectOrder.push(id)}
+function makeChair(parent,x,z,ry=0,arms=false,mat=M.wood){
+ const g=groupAt(x,0,z,ry,parent);box(g,1.05,.13,1.0,mat,0,.78,0);
+ for(const sx of [-1,1])for(const sz of [-1,1]){const leg=box(g,.11,.78,.11,mat,sx*.43,.39,sz*.39);leg.rotation.x=sz*.035;leg.rotation.z=sx*.025}
+ box(g,1.03,.13,.12,mat,0,1.72,.43);box(g,.12,1.03,.12,mat,-.45,1.25,.43);box(g,.12,1.03,.12,mat,.45,1.25,.43);
+ for(let i=-1;i<=1;i++)box(g,.1,.76,.07,mat,i*.25,1.3,.43);
+ if(arms){for(const sx of [-1,1]){box(g,.13,.12,1.0,mat,sx*.57,1.16,0);box(g,.1,.44,.1,mat,sx*.57,.96,-.36)}box(g,.85,.1,.8,M.linen,0,.88,0)}
+ return g;
+}
+// 01 — Writing desk, abstract letters and telegraph key
+const desk=groupAt(-4.85,0,-4.55);
+box(desk,3.15,.16,1.42,M.wood,0,1.47,0);
+for(const x of [-1.35,1.35])for(const z of [-.52,.52]){box(desk,.16,1.4,.16,M.wood,x,.7,z);cyl(desk,.13,.16,.12,M.darkWood,x,.08,z,16)}
+box(desk,2.88,.42,.12,M.wood,0,1.19,.62);for(const x of [-.94,0,.94]){box(desk,.85,.32,.1,M.darkWood,x,1.2,.7);box(desk,.77,.25,.1,M.wood,x,1.2,.76);sphere(desk,.045,M.brass,x,1.2,.84)}
+box(desk,2.7,.1,.1,M.darkWood,0,.35,-.48);
+const letter=addMesh(new THREE.PlaneGeometry(.82,1.08),M.paper,desk,-.35,1.558,.03);letter.rotation.x=-Math.PI/2;letter.rotation.z=-.13;
+const envelope=box(desk,.82,.025,.48,M.paper,.63,1.575,.12);envelope.rotation.y=.18;
+// inkwell and quill
+cyl(desk,.12,.16,.23,M.glass,-1.08,1.65,-.24,16);cyl(desk,.1,.1,.06,M.brass,-1.08,1.79,-.24,16);
+tube(desk,[[-1.08,1.78,-.24],[-.95,2.12,-.24],[-.78,2.48,-.24]],.018,M.darkWood);
+const feather=addMesh(new THREE.SphereGeometry(1,12,8),M.white,desk,-.81,2.35,-.24);feather.scale.set(.1,.32,.025);feather.rotation.z=-.35;
+// telegraph key as design interpretation, not historical reconstruction
+box(desk,.58,.09,.38,M.darkWood,.98,1.61,-.32);cyl(desk,.075,.075,.14,M.brass,.8,1.72,-.32,16);const key=box(desk,.48,.045,.075,M.brass,1.0,1.82,-.32);key.rotation.z=-.12;sphere(desk,.09,M.darkWood,1.22,1.84,-.32);
+makeChair(desk,0,1.55,0,false);
+registerObject('desk',desk,{no:'01',title:'写信桌与电报键',short:'写信桌',type:'书桌 / 书写器物',desc:'把青年时期的书信与电报转译为同一张工作台：纸张、墨水瓶和黄铜键彼此相邻。墨迹不可读，物件关系是叙事设计，不主张小说中出现过的原样陈设。',tags:['旧雪松木','黄铜','书信纸面'],scale:'约 315 × 142 × 155 cm',model:'桌面与抽屉分体建模；四腿略收分，抽屉面保留 1–2 cm 阴影缝。信纸需独立薄片，黄铜键包含底座、支点、长臂与旋钮。',mats:['old_cedar','letter_paper','oxidized_teal'],hotspot:new THREE.Vector3(-4.85,2.25,-4.45),radius:5.4,theta:.2,phi:1.02});
+// 02 — bookshelf with individually modeled books
+const shelf=groupAt(-7.35,0,-5.98);
+box(shelf,2.05,3.55,.38,M.darkWood,0,1.78,0);box(shelf,1.8,3.32,.42,M.wood,0,1.75,.05);
+box(shelf,1.62,3.12,.44,new THREE.MeshStandardMaterial({color:'#463b2d',roughness:1}),0,1.74,.08);
+for(const x of [-.92,.92])box(shelf,.14,3.55,.56,M.wood,x,1.78,.1);
+for(let level=0;level<5;level++){let y=.16+level*.78;box(shelf,1.94,.12,.58,M.wood,0,y,.14);if(level<4){let x=-.78;for(let b=0;b<9;b++){const bw=.11+rnd()*.09,bh=.42+rnd()*.22;const colors=['#7d3f35','#315f55','#b3894b','#d0bb8d','#455e65'];const bm=new THREE.MeshStandardMaterial({color:colors[(rnd()*colors.length)|0],roughness:.85});const book=box(shelf,bw,bh,.34,bm,x+bw/2,y+.1+bh/2,.28);book.rotation.z=(rnd()-.5)*.06;box(book,bw*.72,.015,.012,M.brass,0,bh*.28,.18);x+=bw+.025}}}
+box(shelf,2.2,.16,.68,M.wood,0,3.58,.1);
+registerObject('shelf',shelf,{no:'02',title:'木书架与五色书脊',short:'木书架',type:'储物 / 阅读',desc:'开放书架让纸张成为室内的第二种墙面。五色书脊来自场景主色，不做具体书名；高低、厚薄和轻微倾斜打破过分整齐的程序感。',tags:['开放层架','五色书脊','老木梁'],scale:'约 205 × 58 × 360 cm',model:'背板内退，层板前缘凸出；书脊逐本生成并保留微小倾斜。近景可补充书页块、烫金细线与顶部积尘。',mats:['old_cedar','letter_paper'],hotspot:new THREE.Vector3(-7.35,3.8,-5.7),radius:5.3,theta:.45,phi:1.04});
+// 03 — Round salon table and armchairs
+const salon=groupAt(4.65,0,-4.35);
+cyl(salon,1.25,1.25,.14,M.wood,0,1.25,0,64);cyl(salon,.18,.25,1.16,M.darkWood,0,.62,0,24);cyl(salon,.36,.22,.16,M.wood,0,.14,0,24);
+for(let a=0;a<4;a++){let ang=a*Math.PI/2;const pts=[[0,.28,0],[Math.sin(ang)*.48,.16,Math.cos(ang)*.48],[Math.sin(ang)*.76,.09,Math.cos(ang)*.76]];tube(salon,pts,.065,M.wood)}
+for(const a of [0,2.15,4.25])makeChair(salon,Math.sin(a)*1.95,Math.cos(a)*1.95,a,true);
+// vase and stems
+cyl(salon,.18,.25,.48,M.ceramic,0,1.56,0,28);cyl(salon,.13,.17,.16,M.ceramic,0,1.86,0,28);
+for(let i=0;i<7;i++){let a=i*2.4;const x=Math.sin(a)*.28,z=Math.cos(a)*.28,y=2.12+rnd()*.25;tube(salon,[[0,1.82,0],[x*.6,2.02,z*.6],[x,y,z]],.012,M.leaf);sphere(salon,.09,i%2?M.coral:M.white,x,y,z)}
+for(const [x,z] of [[.65,.25],[-.58,.45]]){cyl(salon,.17,.17,.035,M.ceramic,x,1.345,z,24);cyl(salon,.11,.085,.18,M.ceramic,x,1.45,z,24);const handle=addMesh(new THREE.TorusGeometry(.08,.018,8,16,Math.PI*1.55),M.ceramic,salon,x+.11,1.47,z);handle.rotation.y=Math.PI/2}
+registerObject('salon',salon,{no:'03',title:'圆桌与三把扶手椅',short:'圆桌会客',type:'圆桌 / 扶手椅 / 茶具',desc:'圆桌没有固定的上座，三把椅子围出适合重逢与长谈的尺度。花枝釉彩、旧木和原色亚麻形成软硬对照，所有摆设均为空间设计而非情节复述。',tags:['圆桌','扶手椅','花枝釉彩'],scale:'桌面 Ø250 × 高 132 cm',model:'桌面建议分 4–6 块木板拼接；中央车木柱配四向弯脚。椅子含独立软垫、扶手与前腿，茶杯把为开口圆环。',mats:['old_cedar','floral_glaze','natural_linen'],hotspot:new THREE.Vector3(4.65,2.45,-4.35),radius:6.2,theta:.38,phi:1.03});
+// 04 — Rocking chair with woven seat and curved runners
+const rocker=groupAt(6.1,0,.65,-.48);
+for(const x of [-.48,.48])tube(rocker,[[x,.11,-.95],[x,.03,-.45],[x,.02,.25],[x,.11,.95]],.065,M.wood);
+for(const x of [-.44,.44]){const front=box(rocker,.11,.82,.11,M.wood,x,.51,-.37);front.rotation.x=-.1;const back=box(rocker,.12,1.4,.12,M.wood,x,.85,.4);back.rotation.x=-.14}
+box(rocker,1.02,.11,.94,M.wood,0,.82,0);box(rocker,.85,.035,.77,M.cane,0,.89,0);
+const backPanel=box(rocker,.86,.86,.035,M.cane,0,1.46,.52);backPanel.rotation.x=-.14;
+for(const x of [-.49,.49]){const arm=box(rocker,.12,.1,1.02,M.wood,x,1.23,-.02);arm.rotation.x=-.08;box(rocker,.075,.45,.075,M.wood,x,1.02,-.4)}
+box(rocker,1.08,.14,.14,M.wood,0,1.94,.61);for(let i=-2;i<=2;i++){const spindle=box(rocker,.04,.92,.04,M.wood,i*.17,1.44,.53);spindle.rotation.x=-.14}
+// matching square side table
+const side=groupAt(4.55,0,1.0,.08,rocker.parent);box(side,1.05,.12,1.05,M.teal,0,1.02,0);for(const x of [-.4,.4])for(const z of [-.4,.4])box(side,.09,.98,.09,M.wood,x,.49,z);cyl(side,.17,.17,.035,M.ceramic,0,1.11,0,24);cyl(side,.1,.08,.17,M.ceramic,0,1.2,0,24);
+registerObject('rocker',rocker,{no:'04',title:'重编摇椅与方边桌',short:'重编摇椅',type:'摇椅 / 编织 / 方边桌',desc:'弯木摇椅保留深褐色骨架，座面与椅背使用新编浅色经纬，表达“修复后继续使用”。工艺关系参考现代修复案例，不作为小说年代物证。',tags:['重编座面','弯木摇架','绿色边桌'],scale:'椅约 108 × 102 × 198 cm',model:'两条摇架用平滑曲线放样；座背编织为独立薄面并配置法线。边框压条覆盖编织边缘，旁置方形绿漆木桌形成形状对照。',mats:['woven_cane','old_cedar','oxidized_teal'],hotspot:new THREE.Vector3(6.1,2.25,.65),radius:5.0,theta:.9,phi:1.06});
+// 05 — courtyard fountain
+const fountain=groupAt(0,0,1.75);
+cyl(fountain,1.52,1.6,.18,M.coral,0,.09,0,64);cyl(fountain,1.4,1.45,.52,M.ceramic,0,.38,0,64);cyl(fountain,1.27,1.27,.47,M.water,0,.45,0,64);const rim=addMesh(new THREE.TorusGeometry(1.39,.12,12,64),M.cream,fountain,0,.66,0);rim.rotation.x=Math.PI/2;
+cyl(fountain,.2,.3,1.25,M.ceramic,0,1.13,0,32);cyl(fountain,.68,.25,.28,M.ceramic,0,1.65,0,48);const waterTop=cyl(fountain,.58,.58,.035,M.water,0,1.8,0,48);waterMeshes.push(waterTop);
+cyl(fountain,.07,.09,.56,M.brass,0,2.0,0,16);sphere(fountain,.12,M.brass,0,2.3,0);
+for(let i=0;i<8;i++){let a=i*Math.PI/4;const stream=tube(fountain,[[Math.sin(a)*.48,1.79,Math.cos(a)*.48],[Math.sin(a)*.72,1.55,Math.cos(a)*.72],[Math.sin(a)*.85,.68,Math.cos(a)*.85]],.014,M.water);waterMeshes.push(stream)}
+registerObject('fountain',fountain,{no:'05',title:'花枝釉彩庭院喷泉',short:'庭院喷泉',type:'水景 / 陶器 / 内院',desc:'圆形水景是内院的听觉与视觉中心。釉面花枝延续会客廊茶具，水面倒映木梁和拱廊；上下两层水钵让垂直尺度更适合建模观察。',tags:['双层水钵','花枝釉彩','动态水面'],scale:'基座 Ø320 × 高 242 cm',model:'外壁、内壁与水面分开建模；压顶圆环覆盖陶体边缘。八股细水流使用透明曲线管，后续可替换粒子或着色器。',mats:['floral_glaze','cement_tile'],hotspot:new THREE.Vector3(0,2.75,1.75),radius:6.5,theta:.65,phi:.9});
+// 06 — linen bench
+const bench=groupAt(-5.55,0,1.65,.12);
+box(bench,3.0,.16,1.05,M.wood,0,.78,0);for(const x of [-1.3,1.3])for(const z of [-.4,.4])box(bench,.16,.78,.16,M.wood,x,.39,z);
+box(bench,3.0,.16,.14,M.wood,0,1.7,.44);for(const x of [-1.36,1.36])box(bench,.14,1.05,.14,M.wood,x,1.25,.44);for(let x=-1.05;x<=1.05;x+=.35)box(bench,.08,.8,.08,M.wood,x,1.28,.44);
+box(bench,2.72,.16,.88,M.linen,0,.93,-.02);for(const x of [-1.25,1.25]){box(bench,.13,.12,1.12,M.wood,x,1.18,0);box(bench,.1,.4,.1,M.wood,x,1.0,-.42)}
+// folded abstract letter on cushion
+const benchPaper=addMesh(new THREE.PlaneGeometry(.55,.72),M.paper,bench,.55,1.022,0);benchPaper.rotation.x=-Math.PI/2;benchPaper.rotation.z=.35;
+registerObject('bench',bench,{no:'06',title:'亚麻长凳',short:'亚麻长凳',type:'长凳 / 软垫 / 停留',desc:'长凳面向内院，保留多人并坐或独处的可能。原色亚麻柔化深色木架，一张折起的抽象纸面把写信间与开放庭院轻轻连接。',tags:['原色亚麻','木条靠背','三人尺度'],scale:'约 300 × 112 × 178 cm',model:'座垫独立并带圆角升级空间；靠背木条等距排列，扶手与前腿对齐。纸面可使用低细分弯曲，不添加可读文本。',mats:['natural_linen','old_cedar','letter_paper'],hotspot:new THREE.Vector3(-5.55,2.15,1.65),radius:5.8,theta:.3,phi:1.03});
+// Potted tropical planting
+const leafGeo=new THREE.SphereGeometry(1,10,6);
+function plant(x,z,s=1,potMat=M.coral){const g=groupAt(x,0,z);cyl(g,.45*s,.32*s,.7*s,potMat,0,.35*s,0,28);cyl(g,.48*s,.48*s,.1*s,M.cream,0,.69*s,0,28);cyl(g,.37*s,.37*s,.04*s,M.darkWood,0,.75*s,0,24);for(let f=0;f<7;f++){let a=f*Math.PI*2/7+rnd()*.3,h=(1.4+rnd()*.9)*s,rad=(.7+rnd()*.45)*s;const end=[Math.sin(a)*rad,h+.6*s,Math.cos(a)*rad];tube(g,[[0,.7*s,0],[Math.sin(a)*rad*.35,h*.75,Math.cos(a)*rad*.35],end],.018*s,M.leaf);for(let j=1;j<7;j++){let t=j/7,cx=Math.sin(a)*rad*t,cz=Math.cos(a)*rad*t,cy=.7*s+(h-.1*s)*t;for(const side of [-1,1]){const leaf=addMesh(leafGeo,(j+f)%3?M.leaf:M.leafLight,g,cx+Math.cos(a)*side*.17*s,cy,cz-Math.sin(a)*side*.17*s);leaf.scale.set(.11*s,.022*s,.36*s);leaf.rotation.set(.15, a+side*.65,side*.18)}}}return g}
+plant(-7.25,4.85,1.2);plant(7.2,4.7,1.25,M.ceramic);plant(-2.55,-.7,.85,M.ceramic);plant(3,-.45,.85);plant(-7.5,-1.1,.75);
+// Pendant lamps under old beams
+for(const x of [-4.8,4.7]){const lamp=groupAt(x,0,-4.1);cyl(lamp,.018,.018,1.0,M.iron,0,4.58,0,8);const shade=addMesh(new THREE.ConeGeometry(.5,.55,32,1,true),M.linen,lamp,0,3.85,0);shade.rotation.x=Math.PI;sphere(lamp,.12,new THREE.MeshStandardMaterial({color:'#ffd58a',emissive:'#f2a84c',emissiveIntensity:1.5}),0,3.75,0);const light=new THREE.PointLight('#ffc779',.45,5,2);light.position.set(0,3.65,0);lamp.add(light)}
+// Wall sconces and small wall ledge
+for(const x of [-2.0,2.0]){box(architecture,.1,.7,.12,M.iron,x,3.5,-6.45);const glow=new THREE.MeshStandardMaterial({color:'#f1d7a0',emissive:'#e0a052',emissiveIntensity:.5});cyl(architecture,.19,.28,.45,glow,x,3.73,-6.2,16)}
+// Warm dust motes, deliberately subtle
+const dustGeo=new THREE.BufferGeometry(),dustPos=[];for(let i=0;i<(mobile?80:160);i++)dustPos.push((rnd()-.5)*17,.4+rnd()*5,(rnd()-.5)*13);dustGeo.setAttribute('position',new THREE.Float32BufferAttribute(dustPos,3));const dust=new THREE.Points(dustGeo,new THREE.PointsMaterial({color:'#f5d99d',size:.025,transparent:true,opacity:.42,depthWrite:false}));scene.add(dust);
+</script>
+<script>
+// Navigation, inspection and material export
+const orbit={target:new THREE.Vector3(0,1.25,0),radius:24,phi:1.02,theta:.62};
+const goal={target:orbit.target.clone(),radius:orbit.radius,phi:orbit.phi,theta:orbit.theta};
+let transitioning=false,autoRotate=false,showLabels=true,dusk=false,selectedId=null,selectionHelper=null;
+const viewPresets={
+ overview:{title:'书信抵达以前',sub:'木梁、花砖与一座向海打开的庭院',target:[0,1.25,0],radius:24,phi:1.02,theta:.62},
+ letters:{title:'字迹与电流',sub:'写信间 · 纸张、旧木与黄铜的距离',target:[-4.9,1.25,-4.3],radius:10.2,phi:1.02,theta:.32},
+ patio:{title:'时间流经内院',sub:'开放拱廊 · 水声与热带植物',target:[0,1.1,1.7],radius:14.5,phi:.91,theta:.78},
+ salon:{title:'重逢围桌而坐',sub:'会客廊 · 圆桌、扶手椅与内河示意',target:[4.6,1.15,-4.1],radius:10.5,phi:1.0,theta:.22}
+};
+function syncGoal(){goal.target.copy(orbit.target);goal.radius=orbit.radius;goal.phi=orbit.phi;goal.theta=orbit.theta;transitioning=false}
+function moveCamera(target,radius,theta,phi,instant=false){goal.target.copy(target);goal.radius=radius;goal.theta=theta;goal.phi=phi;if(instant||matchMedia('(prefers-reduced-motion: reduce)').matches){orbit.target.copy(goal.target);orbit.radius=radius;orbit.theta=theta;orbit.phi=phi;transitioning=false}else transitioning=true}
+function setView(name,instant=false){const v=viewPresets[name];if(!v)return;moveCamera(new THREE.Vector3(...v.target),v.radius,v.theta,v.phi,instant);$$('.view-btn').forEach(b=>b.classList.toggle('active',b.dataset.view===name));$('#viewTitle').textContent=v.title;$('#viewSubtitle').textContent=v.sub;showPlace()}
+function applyCamera(){const s=new THREE.Spherical(orbit.radius,orbit.phi,orbit.theta);camera.position.copy(orbit.target).add(new THREE.Vector3().setFromSpherical(s));camera.lookAt(orbit.target);$('#compassNeedle').style.transform='rotate('+(-orbit.theta*180/Math.PI)+'deg)'}
+function showPlace(){selectedId=null;if(selectionHelper){scene.remove(selectionHelper);selectionHelper.geometry.dispose();selectionHelper=null}$('#placeDetail').classList.remove('hide');$('#objectDetail').classList.remove('show');$$('.object-card').forEach(b=>b.classList.remove('active'))}
+function focusObject(id){const o=objects[id];if(!o)return;const p=new THREE.Vector3();o.group.getWorldPosition(p);p.y=1.1;if(id==='fountain')p.y=1.0;moveCamera(p,o.radius,o.theta,o.phi);$('#viewTitle').textContent=o.title;$('#viewSubtitle').textContent='物件细节 · 拖动可继续环绕查看';$$('.view-btn').forEach(b=>b.classList.remove('active'))}
+function selectObject(id,focus=true){const o=objects[id];if(!o)return;selectedId=id;$('#placeDetail').classList.add('hide');$('#objectDetail').classList.add('show');$('#objKicker').textContent='物件档案 / OBJECT '+o.no;$('#objTitle').textContent=o.title;$('#objDesc').textContent=o.desc;$('#objTags').innerHTML=o.tags.map(t=>'<span class="tag">'+t+'</span>').join('');$('#objScale').textContent=o.scale;$('#objModel').textContent=o.model;$$('.object-card').forEach(b=>b.classList.toggle('active',b.dataset.object===id));if(selectionHelper)scene.remove(selectionHelper);selectionHelper=new THREE.BoxHelper(o.group,0xe0a04d);selectionHelper.material.depthTest=false;selectionHelper.material.transparent=true;selectionHelper.material.opacity=.8;selectionHelper.renderOrder=20;scene.add(selectionHelper);if(focus)focusObject(id);if(mobile){$('#inspector').classList.add('expanded');setTimeout(resize,320)}}
+const listHTML=objectOrder.map(id=>{const o=objects[id];return '<button class="object-card" data-object="'+id+'"><span class="object-no">'+o.no+' / OBJECT</span><span class="object-name">'+o.short+'</span><div class="object-type">'+o.type+'</div></button>'}).join('');
+$('#objectList').innerHTML=listHTML;$('#objectListDetail').innerHTML=listHTML;$$('.object-card').forEach(b=>b.addEventListener('click',()=>selectObject(b.dataset.object,true)));
+// Hotspot labels projected from actual 3D coordinates
+const hotspotEls={};for(const id of objectOrder){const o=objects[id],b=document.createElement('button');b.className='hotspot';b.textContent=o.short;b.setAttribute('aria-label','查看'+o.title);b.addEventListener('click',()=>selectObject(id,true));$('#hotspots').appendChild(b);hotspotEls[id]=b}
+function updateHotspots(){for(const id of objectOrder){const o=objects[id],el=hotspotEls[id],p=o.hotspot.clone().project(camera);const visible=showLabels&&p.z>-1&&p.z<1&&Math.abs(p.x)<.96&&Math.abs(p.y)<.9;el.style.opacity=visible?'1':'0';el.style.pointerEvents=visible?'auto':'none';if(visible){el.style.left=((p.x*.5+.5)*sceneWrap.clientWidth)+'px';el.style.top=((-p.y*.5+.5)*sceneWrap.clientHeight)+'px'}}}
+// Custom orbit controls: mouse, touch, wheel, pinch and pan
+const canvas=renderer.domElement,pointers=new Map();let drag=null,pinchDist=0;
+canvas.addEventListener('contextmenu',e=>e.preventDefault());
+canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});syncGoal();autoRotate=false;$('#rotateBtn').classList.remove('active');drag={x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY,button:e.button,moved:false};if(pointers.size===2){const p=[...pointers.values()];pinchDist=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)}});
+canvas.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;if(pointers.size===2){const old=[...pointers.values()],oldD=Math.hypot(old[0].x-old[1].x,old[0].y-old[1].y);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});const p=[...pointers.values()],newD=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);if(newD>0)orbit.radius=THREE.MathUtils.clamp(orbit.radius*oldD/newD,3.2,36);pinchDist=newD;if(drag)drag.moved=true;return}
+ const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(e.clientX-drag.startX,e.clientY-drag.startY)>4)drag.moved=true;drag.x=e.clientX;drag.y=e.clientY;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(drag.button===2||e.shiftKey){const scale=orbit.radius*.0015,right=new THREE.Vector3().setFromMatrixColumn(camera.matrix,0),up=new THREE.Vector3().setFromMatrixColumn(camera.matrix,1);orbit.target.addScaledVector(right,-dx*scale).addScaledVector(up,dy*scale);orbit.target.x=THREE.MathUtils.clamp(orbit.target.x,-9,9);orbit.target.y=THREE.MathUtils.clamp(orbit.target.y,0,5);orbit.target.z=THREE.MathUtils.clamp(orbit.target.z,-7,7)}else{orbit.theta-=dx*.005;orbit.phi=THREE.MathUtils.clamp(orbit.phi-dy*.0045,.22,1.48)}});
+const raycaster=new THREE.Raycaster(),pointerNdc=new THREE.Vector2();
+function pick(e){const r=canvas.getBoundingClientRect();pointerNdc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);raycaster.setFromCamera(pointerNdc,camera);const hits=raycaster.intersectObjects(scene.children,true);for(const h of hits){if(!h.object.visible||!h.object.isMesh)continue;let n=h.object;while(n){if(n.userData.oid&&objects[n.userData.oid]){selectObject(n.userData.oid,false);return}n=n.parent}}}
+canvas.addEventListener('pointerup',e=>{const single=pointers.size===1,wasDrag=drag&&drag.moved;pointers.delete(e.pointerId);if(single&&!wasDrag&&drag&&drag.button===0)pick(e);if(!pointers.size)drag=null});
+canvas.addEventListener('pointercancel',e=>{pointers.delete(e.pointerId);if(!pointers.size)drag=null});
+canvas.addEventListener('wheel',e=>{e.preventDefault();syncGoal();orbit.radius=THREE.MathUtils.clamp(orbit.radius*Math.exp(e.deltaY*.001),3.2,36)},{passive:false});
+// Interface events
+$$('.view-btn').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
+$('#resetBtn').addEventListener('click',()=>{setView('overview');toast('已回到庭院全景')});
+$('#exploreBtn').addEventListener('click',()=>selectObject('desk',true));
+$('#focusBtn').addEventListener('click',()=>selectedId&&focusObject(selectedId));
+$('#backPlaceBtn').addEventListener('click',()=>{showPlace();setView('overview')});
+$('#rotateBtn').addEventListener('click',()=>{autoRotate=!autoRotate;transitioning=false;syncGoal();autoRotate=!autoRotate;$('#rotateBtn').classList.toggle('active',autoRotate);$('#rotateBtn').setAttribute('aria-pressed',autoRotate)});
+$('#labelsBtn').addEventListener('click',()=>{showLabels=!showLabels;$('#labelsBtn').classList.toggle('active',showLabels);$('#labelsBtn').setAttribute('aria-pressed',showLabels)});
+function setLight(){dusk=!dusk;if(dusk){scene.background.set('#627881');scene.fog.color.set('#627881');hemi.intensity=.85;hemi.color.set('#b8c6d7');sun.intensity=1.45;sun.color.set('#ffaf78');sun.position.set(-12,7,7);fill.intensity=.45;renderer.toneMappingExposure=.95;scene.traverse(n=>{if(n.isPointLight)n.intensity=1.25});$('#lightLabel').textContent='加勒比暮光 · 18:10';$('#lightBtnText').textContent='昼光'}else{scene.background.set('#b8d3cc');scene.fog.color.set('#b8d3cc');hemi.intensity=2.05;hemi.color.set('#fff1d1');sun.intensity=3.25;sun.color.set('#ffe4b0');sun.position.set(-9,16,10);fill.intensity=.8;renderer.toneMappingExposure=1.08;scene.traverse(n=>{if(n.isPointLight)n.intensity=.45});$('#lightLabel').textContent='加勒比昼光 · 10:20';$('#lightBtnText').textContent='暮光'}$('#lightBtn').classList.toggle('active',dusk)}
+$('#lightBtn').addEventListener('click',setLight);
+$('#enterBtn').addEventListener('click',()=>{$('#intro').classList.add('closed');setTimeout(()=>$('#intro').setAttribute('aria-hidden','true'),550)});
+$('#mobileHandle').addEventListener('click',()=>{$('#inspector').classList.toggle('expanded');setTimeout(resize,320)});
+// Actual texture gallery and local PNG export
+let activeTexture=textures[0].id;
+function buildMaterialGallery(){$('#matCount').textContent=String(textures.length).padStart(2,'0');$('#materialGrid').innerHTML=textures.map(t=>'<button class="material-card" data-material="'+t.id+'"><img src="'+t.canvas.toDataURL('image/png')+'" alt="'+t.name+'贴图"><strong>'+t.name+'</strong><small>'+t.en+'</small></button>').join('');$$('.material-card').forEach(b=>b.addEventListener('click',()=>showMaterial(b.dataset.material)))}
+function showMaterial(id){const t=textures.find(x=>x.id===id)||textures[0];activeTexture=t.id;$$('.material-card').forEach(b=>b.classList.toggle('active',b.dataset.material===t.id));$('#textureLarge').src=t.canvas.toDataURL('image/png');$('#textureLarge').alt=t.name+'原始二维贴图';$('#textureFile').textContent=t.file;$('#textureName').textContent=t.name;$('#textureEn').textContent=t.en;$('#textureDesc').textContent=t.desc;$('#textureSize').textContent=t.canvas.width+' × '+t.canvas.height+' px';$('#textureUse').textContent=t.use;const active=$('.material-card.active');if(active)active.scrollIntoView({block:'nearest'})}
+function openMaterials(ids){buildMaterialGallery();let id=Array.isArray(ids)?ids[0]:ids;if(!textures.some(t=>t.id===id))id=textures[0].id;showMaterial(id);openModal('materialModal')}
+function downloadOne(t){const a=document.createElement('a');a.href=t.canvas.toDataURL('image/png');a.download=t.file;document.body.appendChild(a);a.click();a.remove()}
+$('#downloadTexture').addEventListener('click',()=>{const t=textures.find(x=>x.id===activeTexture);downloadOne(t);toast('已生成 '+t.file+'，请在下载记录中查看')});
+$('#downloadAll').addEventListener('click',()=>{textures.forEach((t,i)=>setTimeout(()=>downloadOne(t),i*280));toast('正在依次生成 9 张 PNG；浏览器可能询问多文件下载权限')});
+$('#materialsBtn').addEventListener('click',()=>openMaterials('lime_plaster'));$('#placeMaterialBtn').addEventListener('click',()=>openMaterials('lime_plaster'));$('#objMaterialBtn').addEventListener('click',()=>{if(selectedId)openMaterials(objects[selectedId].mats)});
+function openModal(id){const m=$('#'+id);m.classList.add('open');m.setAttribute('aria-hidden','false');const close=m.querySelector('.close-btn');if(close)setTimeout(()=>close.focus(),100)}
+function closeModal(id){const m=$('#'+id);m.classList.remove('open');m.setAttribute('aria-hidden','true')}
+$('#aboutBtn').addEventListener('click',()=>openModal('aboutModal'));$$('[data-close]').forEach(b=>b.addEventListener('click',()=>closeModal(b.dataset.close)));$$('.modal').forEach(m=>m.addEventListener('pointerdown',e=>{if(e.target===m)closeModal(m.id)}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.modal.open').forEach(m=>closeModal(m.id));if(!$('#intro').classList.contains('closed'))$('#enterBtn').click()}if(e.key==='+'||e.key==='='){syncGoal();orbit.radius=Math.max(3.2,orbit.radius*.9)}if(e.key==='-'){syncGoal();orbit.radius=Math.min(36,orbit.radius*1.1)}});
+let toastTimer;function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),3200)}
+function resize(){const w=sceneWrap.clientWidth,h=sceneWrap.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+window.addEventListener('resize',resize);if(window.ResizeObserver)new ResizeObserver(resize).observe(sceneWrap);
+let lastTime=performance.now();function animate(now){requestAnimationFrame(animate);const dt=Math.min((now-lastTime)/1000,.05);lastTime=now;if(transitioning){const f=1-Math.pow(.001,dt);orbit.target.lerp(goal.target,f);orbit.radius=THREE.MathUtils.lerp(orbit.radius,goal.radius,f);orbit.theta=THREE.MathUtils.lerp(orbit.theta,goal.theta,f);orbit.phi=THREE.MathUtils.lerp(orbit.phi,goal.phi,f);if(orbit.target.distanceTo(goal.target)<.01&&Math.abs(orbit.radius-goal.radius)<.01){orbit.target.copy(goal.target);orbit.radius=goal.radius;orbit.theta=goal.theta;orbit.phi=goal.phi;transitioning=false}}if(autoRotate&&!pointers.size)orbit.theta+=dt*.105;waterMeshes.forEach((w,i)=>{if(i===0){w.rotation.y+=dt*.16;w.scale.y=1+Math.sin(now*.002)*.025}});dust.rotation.y+=dt*.006;dust.position.y=Math.sin(now*.00015)*.08;applyCamera();updateHotspots();if(selectionHelper)selectionHelper.update();renderer.render(scene,camera)}
+setView('overview',true);buildMaterialGallery();resize();requestAnimationFrame(animate);
+</script>
+<script id="recovery">
+// The application source is evaluated as one closure so every scene factory shares its materials.
+// This also keeps the delivered file entirely self-contained apart from the supplied local THREE core.
+(function(){
+ const parts=[...document.querySelectorAll('script:not([src]):not(#recovery)')].map(s=>s.textContent);
+ const source=parts.join('\n')+'\n})();';
+ new Function(source)();
+})();
+</script>
+</body>
+</html>
+<script>
+// Continuous rotation uses the same pointer orbit path as manual navigation.
+(function(){
+ const btn=document.getElementById('rotateBtn'),cv=document.querySelector('canvas.webgl');if(!btn||!cv)return;
+ let running=false,raf=0,x=320;const id=977,originalCapture=cv.setPointerCapture;
+ cv.setPointerCapture=function(pointerId){try{return originalCapture.call(this,pointerId)}catch(e){return false}};
+ function event(type,clientX){cv.dispatchEvent(new PointerEvent(type,{bubbles:true,pointerId:id,pointerType:'mouse',button:0,buttons:type==='pointerup'?0:1,clientX,clientY:320}))}
+ function frame(){if(!running)return;x+=1.15;event('pointermove',x);raf=requestAnimationFrame(frame)}
+ function stop(){if(!running)return;running=false;cancelAnimationFrame(raf);event('pointerup',x);btn.classList.remove('active');btn.setAttribute('aria-pressed','false')}
+ btn.addEventListener('click',function(e){e.stopImmediatePropagation();if(running){stop();return}running=true;x=320;event('pointerdown',x);btn.classList.add('active');btn.setAttribute('aria-pressed','true');raf=requestAnimationFrame(frame)},true);
+ cv.addEventListener('pointerdown',e=>{if(e.isTrusted)stop()},true);
+ document.querySelectorAll('.view-btn,#resetBtn,#focusBtn,.object-card,.hotspot').forEach(el=>el.addEventListener('click',stop,true));
+})();
+</script>

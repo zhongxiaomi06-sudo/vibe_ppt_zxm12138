@@ -1,0 +1,199 @@
+{
+  "direction": {
+    "engine": "studio/2",
+    "model": "qwen2.5:0.5b",
+    "brief": "给工程团队做代码走查，解释原型里的输入与预览为什么不一致。",
+    "style": "technical",
+    "decisions": [
+      {
+        "page": "s2",
+        "sentences": [
+          "复现这个问题只需要换一次主题。",
+          "输入框里的字变了，右侧的标题却留在原地。",
+          "先把两处文字并排放在一起。"
+        ],
+        "lead": 1,
+        "support": 1,
+        "intent": "explain",
+        "snippet": "",
+        "tokens": 19
+      },
+      {
+        "page": "s3",
+        "sentences": [
+          "进度条跟着时钟走。",
+          "计时器在固定间隔内增加进度，预览标题则直接写在组件里。",
+          "进度走完也不能证明文稿已经生成。"
+        ],
+        "lead": 1,
+        "support": 2,
+        "intent": "explain",
+        "snippet": "const next = Math.min(value + 9, 100)",
+        "tokens": 18
+      },
+      {
+        "page": "s4",
+        "sentences": [
+          "让导出文件读到同一份内容。",
+          "沿着文稿的生命周期追一次，看看输入在哪一步变成了可编辑的对象。",
+          "生成结果保存在本地项目中。"
+        ],
+        "lead": 1,
+        "support": 2,
+        "intent": "explain",
+        "snippet": "",
+        "tokens": 14
+      },
+      {
+        "page": "s5",
+        "sentences": [
+          "怎样证明改动真的保存了？",
+          "只改第二页的标题，再关闭项目。",
+          "重新打开以后，检查新标题，也逐页核对其余内容。"
+        ],
+        "lead": 1,
+        "support": 2,
+        "intent": "explain",
+        "snippet": "",
+        "tokens": 15
+      }
+    ],
+    "motif": [
+      {
+        "label": "用户输入",
+        "text": "天文观察"
+      },
+      {
+        "label": "页面预览",
+        "text": "人工智能发展史"
+      }
+    ],
+    "series": ""
+  },
+  "schema_version": 1,
+  "title": "输入变了，预览为什么没变？",
+  "theme": "miyu",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "code.md",
+      "text": "# 输入变了，预览为什么没变？\n\n复现这个问题只需要换一次主题。输入框里的字变了，右侧的标题却留在原地。先把两处文字并排放在一起。\n- 用户输入 | 天文观察\n- 页面预览 | 人工智能发展史\n\n进度条跟着时钟走。计时器在固定间隔内增加进度，预览标题则直接写在组件里。进度走完也不能证明文稿已经生成。\n![原型节选](prototype.jsx)\n\n让导出文件读到同一份内容。沿着文稿的生命周期追一次，看看输入在哪一步变成了可编辑的对象。生成结果保存在本地项目中。\n- 读取材料 | 分配来源标识\n- 组织文稿 | 按页保存正文与引用\n- 导出文件 | 写入文本框与图表\n\n怎样证明改动真的保存了？只改第二页的标题，再关闭项目。重新打开以后，检查新标题，也逐页核对其余内容。",
+      "url": "",
+      "image": "",
+      "chart": null
+    },
+    {
+      "id": "s2",
+      "label": "prototype.jsx",
+      "text": "if (workspaceMode === 'generating') {\n      timer = window.setInterval(() => {\n        setProgress((value) => {\n          const next = Math.min(value + 9, 100)\n          if (next >= 100) {\n            window.clearInterval(timer)\n            setWorkspaceMode('done')\n                    <h3>人工智能发展史</h3>",
+      "url": "",
+      "image": "",
+      "chart": null
+    }
+  ],
+  "slides": [
+    {
+      "composition": "",
+      "detail": null,
+      "highlight": "",
+      "id": "s1",
+      "layout": "cover",
+      "title": "输入变了，预览为什么没变？",
+      "kicker": "",
+      "body": "",
+      "items": [],
+      "notes": "输入框里的字变了，右侧的标题却留在原地",
+      "refs": [
+        "s1"
+      ],
+      "visual": ""
+    },
+    {
+      "composition": "",
+      "detail": null,
+      "highlight": "",
+      "id": "s2",
+      "layout": "compare",
+      "title": "输入框里的字变了，右侧的标题却留在原地",
+      "kicker": "",
+      "body": "",
+      "items": [
+        {
+          "label": "用户输入",
+          "text": "天文观察"
+        },
+        {
+          "label": "页面预览",
+          "text": "人工智能发展史"
+        }
+      ],
+      "notes": "复现这个问题只需要换一次主题。输入框里的字变了，右侧的标题却留在原地。先把两处文字并排放在一起。\n用户输入　天文观察\n页面预览　人工智能发展史",
+      "refs": [
+        "s1"
+      ],
+      "visual": ""
+    },
+    {
+      "composition": "",
+      "detail": null,
+      "highlight": "",
+      "id": "s3",
+      "layout": "focus",
+      "title": "进度条跟着时钟走",
+      "kicker": "",
+      "body": "进度走完也不能证明文稿已经生成。",
+      "items": [],
+      "notes": "进度条跟着时钟走。计时器在固定间隔内增加进度，预览标题则直接写在组件里。进度走完也不能证明文稿已经生成。",
+      "refs": [
+        "s1",
+        "s2"
+      ],
+      "visual": ""
+    },
+    {
+      "composition": "",
+      "detail": null,
+      "highlight": "",
+      "id": "s4",
+      "layout": "list",
+      "title": "让导出文件读到同一份内容",
+      "kicker": "",
+      "body": "",
+      "items": [
+        {
+          "label": "读取材料",
+          "text": "分配来源标识"
+        },
+        {
+          "label": "组织文稿",
+          "text": "按页保存正文与引用"
+        },
+        {
+          "label": "导出文件",
+          "text": "写入文本框与图表"
+        }
+      ],
+      "notes": "让导出文件读到同一份内容。沿着文稿的生命周期追一次，看看输入在哪一步变成了可编辑的对象。生成结果保存在本地项目中。\n读取材料　分配来源标识\n组织文稿　按页保存正文与引用\n导出文件　写入文本框与图表",
+      "refs": [
+        "s1"
+      ],
+      "visual": ""
+    },
+    {
+      "composition": "",
+      "detail": null,
+      "highlight": "",
+      "id": "s5",
+      "layout": "closing",
+      "title": "怎样证明改动真的保存了？",
+      "kicker": "",
+      "body": "重新打开以后，检查新标题，也逐页核对其余内容。",
+      "items": [],
+      "notes": "怎样证明改动真的保存了？只改第二页的标题，再关闭项目。重新打开以后，检查新标题，也逐页核对其余内容。",
+      "refs": [
+        "s1"
+      ],
+      "visual": ""
+    }
+  ]
+}

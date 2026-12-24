@@ -1,0 +1,41 @@
+{
+  "pages": 12,
+  "notes": 12,
+  "objects": {
+    "AUTO_SHAPE (1)": 42,
+    "TEXT_BOX (17)": 185,
+    "CHART (3)": 1
+  },
+  "native_charts": 1,
+  "workbooks": 1,
+  "med_chars": 205.5,
+  "median_per_page_font_pt": 19.5,
+  "errors": [],
+  "warnings": [
+    "第 1 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 2 页 正文较密，可把解释移至讲者备注",
+    "第 4 页 正文较密，可把解释移至讲者备注",
+    "第 5 页 正文较密，可把解释移至讲者备注，文字与实色背景对比较低，请核对配色",
+    "第 6 页 文字与实色背景对比较低，请核对配色",
+    "第 8 页 正文较密，可把解释移至讲者备注",
+    "第 9 页 正文较密，可把解释移至讲者备注",
+    "第 10 页 正文较密，可把解释移至讲者备注，文字与实色背景对比较低，请核对配色",
+    "第 11 页 正文较密，可把解释移至讲者备注",
+    "第 12 页 正文较密，可把解释移至讲者备注",
+    "第 3 页 大幅变化未见明确比较基准，请复核起止值、分母和比率方向。"
+  ],
+  "close_pairs": [],
+  "sha256": "ae02c1c889057bf3196fc57e3d66a2e1068ccc46c2d1bf44eff5141cf7ccf153",
+  "pdf_sha256": "56aa9684cd55f319df280578b8d3f680e544e72eac5f94ee9340ec3636e743e7",
+  "probes": {
+    "pages": 12,
+    "major_changes": 12,
+    "body_changes": 12,
+    "projected_blocks": 185,
+    "verified_blocks": 185,
+    "native_charts": 1,
+    "chart_edits": 1,
+    "combo_checks": 0,
+    "table_edits": 0
+  }
+}

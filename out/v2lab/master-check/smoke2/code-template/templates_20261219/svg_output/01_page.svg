@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="presentation_core_master" data-pptx-master-name="Presentation Core" data-pptx-layout="title_slide" data-pptx-layout-name="Title Slide" lang="zh-CN" font-family="PingFang SC">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#0F1C2B" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="title-slide-accent" x="64" y="216" width="8" height="192" rx="4" fill="#4FC9E8" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="title-slide-title-slot" data-pptx-placeholder="title" data-pptx-bounds="112 216 1056 116">
+    <text id="title-slide-title-carrier" data-pptx-carrier="true" x="112" y="292" fill="#E6EDF5" font-size="54" font-weight="700">秘语 PPT 如何走出原型？</text>
+  </g>
+  <g id="title-slide-subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="112 350 880 64">
+    <text id="title-slide-subtitle-carrier" data-pptx-carrier="true" x="112" y="376.3" fill="#E6EDF5" font-size="24">换了题目，幻灯片却纹丝不动。<tspan x="112" dy="31.4">我们从这里开始重做秘语 PPT。</tspan></text>
+  </g>
+</svg>

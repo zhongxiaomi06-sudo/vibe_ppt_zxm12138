@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "title": "秘语 PPT 如何走出原型？",
+  "theme": "miyu",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "秘语 PPT 代码走查与重构记录",
+      "text": "原型演示时，用户在输入框里写下了“天文观察”。\n预览区却一直显示“人工智能发展史”。原因是标题写死在界面里，进度条由定时器驱动。\n\n重构后的秘语 PPT 有一条独立的制作流程。\n读取材料时，程序为每段资料分配来源标识。\n组织内容时，本地模型根据资料安排讲述顺序。\n导出时，排版程序把正文写成文字框，把数据写成可编辑的图表。\n\n现场验证时，只改第二页的标题。关闭后重新打开文稿，确认其他页面未变。",
+      "url": "https://github.com/zhongxiaomi06-sudo/vibe_ppt_zxm12138/blob/fb9441f42730986667506185574c35a5d5ffba0a/src/App.jsx",
+      "image": "",
+      "chart": null
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "layout": "cover",
+      "title": "秘语 PPT 如何走出原型？",
+      "kicker": "",
+      "body": "",
+      "items": [],
+      "notes": "介绍主题",
+      "refs": [
+        "s1"
+      ],
+      "visual": ""
+    },
+    {
+      "id": "s2",
+      "layout": "compare",
+      "title": "用户输入 vs 预览显示",
+      "kicker": "",
+      "body": "天文观察 ≠ 人工智能发展史",
+      "items": [
+        {
+          "label": "用户输入",
+          "text": "天文观察"
+        },
+        {
+          "label": "预览显示",
+          "text": "人工智能发展史"
+        }
+      ],
+      "notes": "对比原型问题",
+      "refs": [
+        "s1"
+      ],
+      "visual": ""
+    },
+    {
+      "id": "s3",
+      "layout": "steps",
+      "title": "重构流程：读取、组织与导出",
+      "kicker": "",
+      "body": "读材料，组内容，导文件",
+      "items": [
+        {
+          "label": "读取材料",
+          "text": "为资料分配来源"
+        },
+        {
+          "label": "组织内容",
+          "text": "本地模型安排顺序"
+        },
+        {
+          "label": "导出文件",
+          "text": "排版成文字框与图表"
+        }
+      ],
+      "notes": "展示重构步骤",
+      "refs": [
+        "s1"
+      ],
+      "visual": ""
+    },
+    {
+      "id": "s4",
+      "layout": "closing",
+      "title": "现场验证：仅改标题",
+      "kicker": "",
+      "body": "确认其他页面未变",
+      "items": [],
+      "notes": "提出验证问题",
+      "refs": [
+        "s1"
+      ],
+      "visual": ""
+    }
+  ]
+}

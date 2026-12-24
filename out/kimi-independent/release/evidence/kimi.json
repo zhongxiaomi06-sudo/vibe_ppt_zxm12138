@@ -1,0 +1,39 @@
+{
+  "pages": 12,
+  "notes": 12,
+  "objects": {
+    "AUTO_SHAPE (1)": 64,
+    "TEXT_BOX (17)": 197,
+    "CHART (3)": 1
+  },
+  "native_charts": 1,
+  "workbooks": 1,
+  "med_chars": 249.5,
+  "median_per_page_font_pt": 14.0,
+  "errors": [],
+  "warnings": [
+    "第 1 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 2 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 3 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 4 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 5 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 6 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 7 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 8 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 11 页 字多且字号中位数偏小，请检查投影可读性"
+  ],
+  "close_pairs": [],
+  "sha256": "94d2538462747594e44f201a7bc63452ae809dd4b6ae899980be293ff16ad42d",
+  "pdf_sha256": "d12a4f5174584de2a4ebdf155d9bf7e4a631365fb0be045900f7032e634b9fd0",
+  "probes": {
+    "pages": 12,
+    "major_changes": 12,
+    "body_changes": 12,
+    "projected_blocks": 197,
+    "verified_blocks": 197,
+    "native_charts": 1,
+    "chart_edits": 1,
+    "combo_checks": 0,
+    "table_edits": 0
+  }
+}

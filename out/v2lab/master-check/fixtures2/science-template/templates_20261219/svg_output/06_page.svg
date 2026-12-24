@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Arial, PingFang SC" data-pptx-page-role="ending">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#0F172A" data-pptx-role="background"/>
+  <rect id="full-statement-accent" x="80" y="272" width="96" height="8" rx="4" fill="#475569" data-pptx-role="decoration"/>
+  <g id="full-statement-message-slot" data-pptx-bounds="80 328 1120 200">
+    <text id="full-statement-message-carrier" x="80" y="408" fill="#F8FAFC" font-size="64" font-weight="700">只量出影长，能算出高度吗？</text>
+  </g>
+  <g id="full-statement-support-slot" data-pptx-bounds="80 556 880 56">
+    <text id="full-statement-support-carrier" x="80" y="594" fill="#CBD5E1" font-size="22">还要知道阳光和环面的夹角。</text>
+  </g>
+</svg>

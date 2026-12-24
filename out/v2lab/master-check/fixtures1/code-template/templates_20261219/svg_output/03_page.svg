@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Arial, PingFang SC" data-pptx-page-role="content">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#0F1C2B" data-pptx-role="background"/>
+  <rect id="hero-statement-field" x="64" y="96" width="1152" height="528" rx="20" fill="#16283C" data-pptx-role="decoration"/>
+  <rect id="hero-statement-accent" x="96" y="144" width="160" height="6" rx="3" fill="#4FC9E8" data-pptx-role="decoration"/>
+  <g id="hero-statement-title-slot" data-pptx-bounds="96 184 1088 208">
+    <text id="hero-statement-title-carrier" x="96" y="304" fill="#E6EDF5" font-size="68" font-weight="700">进度条跟着时钟走</text>
+  </g>
+  <g id="hero-statement-subtitle-slot" data-pptx-bounds="96 424 760 72">
+    <text id="hero-statement-subtitle-carrier" x="96" y="454.5" fill="#E6EDF5" font-size="25">const next = Math.min(value + 9, 100)<tspan x="96" dy="32.8">计时器在固定间隔内增加进度，预览标题则直接写在组件里。</tspan></text>
+  </g>
+</svg>

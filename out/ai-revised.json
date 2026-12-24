@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "title": "第一次重构？真的有必要吗？",
+  "theme": "miyu",
+  "sources": [
+    {
+      "id": "review",
+      "label": "秘语 PPT 代码走查及重构说明",
+      "text": "秘语 PPT 的原始工作台允许输入主题、切换主题色和打开命令面板。\n选中模板后，定时器累加进度。即使把输入从人工智能换成天文观察，预览仍然显示人工智能发展史。导出按钮没有绑定处理函数。\n我们希望把演示稿从界面状态中独立出来。每页都有稳定的标识，正文和图表各自引用原始资料。\n使用者能把新主题和材料交给本地模型，也能在代码里直接指定每页讲什么。模型负责组织叙事，排版程序把文字和数据写成可编辑的幻灯片。\n检查时，先修改其中一页并重新打开文稿，确认其他页仍然保留。再用演示软件打开导出文件，确认图表数据能继续修改。",
+      "url": "https://github.com/zhongxiaomi06-sudo/vibe_ppt_zxm12138/blob/fb9441f42730986667506185574c35a5d5ffba0a/src/App.jsx",
+      "image": "",
+      "chart": null
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "layout": "cover",
+      "title": "第一次重构？真的有必要吗？",
+      "kicker": "",
+      "body": "",
+      "items": [],
+      "notes": "",
+      "refs": [
+        "review"
+      ],
+      "visual": ""
+    },
+    {
+      "id": "s2",
+      "layout": "compare",
+      "title": "输入 vs 实际预览",
+      "kicker": "",
+      "body": "输入：人工智能发展史\n实际：天文观察",
+      "items": [
+        {
+          "label": "输入",
+          "text": "用户输入主题"
+        },
+        {
+          "label": "实际预览",
+          "text": "显示为天文观察"
+        }
+      ],
+      "notes": "",
+      "refs": [
+        "review"
+      ],
+      "visual": ""
+    },
+    {
+      "id": "s3",
+      "layout": "steps",
+      "title": "重构流程：从材料到导出",
+      "kicker": "",
+      "body": "",
+      "items": [
+        {
+          "label": "材料准备",
+          "text": "选择模板，输入内容"
+        },
+        {
+          "label": "编排设计",
+          "text": "定时器更新进度"
+        },
+        {
+          "label": "导出幻灯片",
+          "text": "模型生成可编辑文件"
+        }
+      ],
+      "notes": "",
+      "refs": [
+        "review"
+      ],
+      "visual": ""
+    },
+    {
+      "id": "s4",
+      "layout": "list",
+      "title": "动手验证",
+      "kicker": "",
+      "body": "",
+      "items": [
+        {
+          "label": "修改一页",
+          "text": "重新打开文稿，检查其他页"
+        },
+        {
+          "label": "导出文件",
+          "text": "用演示软件确认可编辑"
+        }
+      ],
+      "notes": "",
+      "refs": [
+        "review"
+      ],
+      "visual": ""
+    },
+    {
+      "id": "s5",
+      "layout": "closing",
+      "title": "改完一页，其他页还在吗？",
+      "kicker": "",
+      "body": "修改任意一页，重新打开文稿，确认其他页面内容不变。",
+      "items": [],
+      "notes": "",
+      "refs": [
+        "review"
+      ],
+      "visual": ""
+    }
+  ]
+}

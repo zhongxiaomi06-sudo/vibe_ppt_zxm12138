@@ -1,0 +1,40 @@
+{
+  "arm": "A",
+  "source": "dd65de6272a98cc19d3310c4080fe2d88235c3439a7395b57d9575c064b47626",
+  "errors": [
+    "SyntaxError: Unexpected end of input",
+    "ReferenceError: groupAt is not defined\n    at index.html:193:12",
+    "ReferenceError: $ is not defined\n    at index.html:282:1"
+  ],
+  "logs": [
+    "Scripts \"build/three.js\" and \"build/three.min.js\" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.ht",
+    "[.WebGL-0x13c0052f200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x13c0052f200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x13c0052f200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x13c0052f200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "blocks": [],
+  "steps": [
+    {
+      "name": "initial",
+      "title": "潮信庭院｜《霍乱时期的爱情》空间视觉参考",
+      "three": "160",
+      "canvases": [
+        [
+          "webgl",
+          1098,
+          824
+        ]
+      ],
+      "intro": "",
+      "introHidden": null,
+      "active": "overview",
+      "textures": 9,
+      "texture": "",
+      "img": 0,
+      "sha256": "6a61bd48c55fd51bb77e3fc6519f94a46473cddeaf11421ca99fbb62f85ae34b"
+    }
+  ],
+  "failure": "TimeoutError: locator.click: Timeout 9500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#enterBtn')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"enterBtn\" class=\"enter-btn\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n",
+  "unchanged": true
+}

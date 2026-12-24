@@ -1,0 +1,23 @@
+{
+  "model": "qwen2.5:0.5b",
+  "style": "editorial",
+  "attempts": [
+    {
+      "seconds": 14.45,
+      "tokens": 542,
+      "reason": "stop",
+      "exported": false,
+      "problem": "只接受 SVG 基本图形和文字"
+    },
+    {
+      "seconds": 12.14,
+      "tokens": 536,
+      "reason": "stop",
+      "exported": false,
+      "problem": "只接受 SVG 基本图形和文字"
+    }
+  ],
+  "mode": "direct",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "0abda56e86a6ad2568544080eda4aa68b91f38235c77669e998f5dcba9035f60"
+}

@@ -1,0 +1,54 @@
+{
+  "version": "2.8.1",
+  "prompt_sha256": "8801d5376991eaeda9f91f0a1bacb4acc8bce297c048908a918f60a697169933",
+  "model": "kimi-code/k3.1-pro",
+  "program": "Kimi Code",
+  "A": {
+    "sha256": "dd65de6272a98cc19d3310c4080fe2d88235c3439a7395b57d9575c064b47626",
+    "elapsed_s": 801.05,
+    "writes": 5,
+    "first_request_input": 840,
+    "usage": {
+      "status": "observed",
+      "calls": 7,
+      "models": [
+        "kimi-code/k3.1-pro"
+      ],
+      "inputOther": 36016,
+      "output": 34722,
+      "inputCacheRead": 128635,
+      "inputCacheCreation": 0
+    },
+    "all_tokens": 199373,
+    "uncached_input_plus_output": 70738,
+    "bytes": 73758,
+    "browser": "148.0.7778.96"
+  },
+  "B": {
+    "sha256": "a3209cd954cbb16e0f5a6a80dd6ae1a79abecfe37cde1eee8d2ea3a3be327ca6",
+    "elapsed_s": 696.18,
+    "writes": 4,
+    "first_request_input": 1129,
+    "usage": {
+      "status": "observed",
+      "calls": 6,
+      "models": [
+        "kimi-code/k3.1-pro"
+      ],
+      "inputOther": 31352,
+      "output": 29838,
+      "inputCacheRead": 97711,
+      "inputCacheCreation": 0
+    },
+    "all_tokens": 158901,
+    "uncached_input_plus_output": 61190,
+    "bytes": 53571,
+    "browser": "148.0.7778.96"
+  },
+  "change_percent_B_vs_A": {
+    "all_tokens": -20.3,
+    "uncached_input_plus_output": -13.5,
+    "elapsed_s": -13.09,
+    "bytes": -27.37
+  }
+}

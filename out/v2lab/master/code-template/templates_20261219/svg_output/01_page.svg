@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Arial, PingFang SC" data-pptx-page-role="cover">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#0F1C2B" data-pptx-role="background"/>
+  <rect id="title-slide-accent" x="64" y="216" width="8" height="192" rx="4" fill="#4FC9E8" data-pptx-role="decoration"/>
+  <g id="title-slide-title-slot" data-pptx-bounds="112 216 1056 116">
+    <text id="title-slide-title-carrier" x="112" y="292" fill="#E6EDF5" font-size="54" font-weight="700">输入变了，预览为什么没变？</text>
+  </g>
+  <g id="title-slide-subtitle-slot" data-pptx-bounds="112 350 880 64">
+    <text id="title-slide-subtitle-carrier" x="112" y="393" fill="#E6EDF5" font-size="26">输入框里的字变了，右侧的标题却留在原地</text>
+  </g>
+</svg>

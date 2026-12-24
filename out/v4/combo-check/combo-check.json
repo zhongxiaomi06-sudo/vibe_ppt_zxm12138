@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "source_sha256": "b80b47feea2c336982c15095e9fc8f0b727cf8ff52efe9e90e207ab6e63ab90d",
+  "slide": 5,
+  "edits_on_temporary_copy_only": true,
+  "method": "lxml OOXML edit of a single Excel cell and its numeric cache, reopened using python-pptx, then LibreOffice Impress rendered both copies. No PowerPoint UI automation.",
+  "office": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+  "chart": "ppt/charts/chart4.xml",
+  "workbook": "ppt/embeddings/Microsoft_Excel_Worksheet4.xlsx",
+  "point": "Sheet1!D4",
+  "before": 0.25,
+  "synthetic_after": 2.25,
+  "other_parts_and_styles_unchanged": true,
+  "workbook_and_cache_reopened": true,
+  "visible_change": {
+    "render_scale": 2,
+    "changed_rect_px": [
+      406,
+      629,
+      1065,
+      782
+    ],
+    "chart_rect_px": [
+      76,
+      318,
+      1172,
+      904
+    ],
+    "upward_shift_px_across_red_series": [
+      0.0,
+      0.0,
+      122.0,
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Arial, PingFang SC" data-pptx-page-role="ending">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#1E293B" data-pptx-role="background"/>
+  <rect id="closing-accent" x="48" y="280" width="88" height="6" rx="3" fill="#64748B" data-pptx-role="decoration"/>
+  <g id="closing-message-slot" data-pptx-bounds="48 330 1184 96">
+    <text id="closing-message-carrier" x="48" y="400" fill="#F8FAFC" font-size="44" font-weight="700">这里比较的是净销售额，判断利润还要把成本也算进去</text>
+  </g>
+  <g id="closing-contact-slot" data-pptx-bounds="48 452 900 48">
+    <text id="closing-contact-carrier" x="48" y="488" fill="#CBD5E1" font-size="20">服务的增量覆盖了产品的降幅。</text>
+  </g>
+</svg>

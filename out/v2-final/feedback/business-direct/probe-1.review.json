@@ -1,0 +1,49 @@
+{
+  "ok": false,
+  "pages": [
+    {
+      "text_chars": 26,
+      "median_pt": 12.0,
+      "largest_pt": 12.0,
+      "hierarchy": 1.0,
+      "outside_glyphs": 0,
+      "flat_glyphs": 10,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {
+        "flat": [
+          [
+            180.6,
+            229.9,
+            191.4,
+            240.9
+          ],
+          [
+            192.4,
+            230.5,
+            203.6,
+            240.9
+          ],
+          [
+            205.0,
+            229.8,
+            215.1,
+            240.7
+          ]
+        ]
+      },
+      "page": 1,
+      "occupancy": "00000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000000fe0000007e000000000000000000000000000000000000000000000",
+      "pixel_sha256": "fa86523be93a53809e623db21c5099a7954b219246b10a1f8b0f6e1d43ea0438",
+      "quiet_ratio": 0.9219,
+      "editable_text_boxes": 2,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    }
+  ],
+  "repeated": [],
+  "errors": [
+    "第 1 页 10 个字形区域近乎纯色，请检查遮挡或低对比度"
+  ],
+  "warnings": []
+}

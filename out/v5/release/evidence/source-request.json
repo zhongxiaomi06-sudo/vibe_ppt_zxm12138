@@ -1,0 +1,39 @@
+{
+  "pages": 11,
+  "charts": [
+    {
+      "page": 5,
+      "type": "COLUMN_CLUSTERED",
+      "categories": [
+        "访日游客\n2024上半年 vs 2019上半年",
+        "日本人出境\n2024上半年 vs 2019上半年",
+        "访日游客消费\n2024Q1 vs 2019Q1"
+      ],
+      "series": [
+        {
+          "name": "变化率（%）",
+          "values": [
+            10,
+            -35,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "type": "BAR_CLUSTERED",
+      "categories": [
+        "日元出口价格相对日元成本"
+      ],
+      "series": [
+        {
+          "name": "2007—2012年变化（%）",
+          "values": [
+            -35
+          ]
+        }
+      ]
+    }
+  ]
+}

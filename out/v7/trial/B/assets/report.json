@@ -1,0 +1,160 @@
+{
+  "revision": 160,
+  "viewport": [
+    1440,
+    900
+  ],
+  "source": {
+    "index.html": "a3209cd954cbb16e0f5a6a80dd6ae1a79abecfe37cde1eee8d2ea3a3be327ca6",
+    "three.min.js": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+    "miyu.js": "a57b62730b68f6809643775c6531dc6d03b335f4710fa049294d5aa1c757c994"
+  },
+  "scenes": [
+    {
+      "file": "scene.json",
+      "stats": {
+        "meshes": 472,
+        "visibleMeshes": 472,
+        "instances": 472,
+        "lines": 0,
+        "points": 0,
+        "sprites": 0,
+        "materials": 25,
+        "textures": 8,
+        "geometries": 254,
+        "canvases": 8
+      },
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024,
+          "visible": true,
+          "maps": [
+            "660acb63-7cbd-4b10-bcdc-bc2d023a911c"
+          ],
+          "slots": [
+            "map"
+          ],
+          "file": "scene-textures/001.png",
+          "sha256": "facd222dc49a7b74f89e499f2f7653740969574929be7282aa56c3ac3f5b9423"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "visible": true,
+          "maps": [
+            "7620da63-4785-4fa7-ae78-a35af9f37abc"
+          ],
+          "slots": [
+            "map"
+          ],
+          "file": "scene-textures/002.png",
+          "sha256": "eb721a52f2dbe2a3d340a359651dc6d5f1feffe775b627a5a6e3952ffe3a383f"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "visible": true,
+          "maps": [
+            "10b0baed-33ca-4350-b304-f07cec244ab1"
+          ],
+          "slots": [
+            "map"
+          ],
+          "file": "scene-textures/003.png",
+          "sha256": "1952916c2fecb15e334dfaccb0139eccc593fe18d3441d50d37d2df2aecfeaf0"
+        },
+        {
+          "width": 1024,
+          "height": 256,
+          "visible": true,
+          "maps": [
+            "bda8883f-e9a6-47d5-859b-d7790e89bc2b"
+          ],
+          "slots": [
+            "map"
+          ],
+          "file": "scene-textures/004.png",
+          "sha256": "c451e04f8d244175cf0ffa0b2d13fb61fd1963b3cfa39777d466900231b88236"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "visible": true,
+          "maps": [
+            "210a89eb-0b68-4725-831d-9f9b3e57b016"
+          ],
+          "slots": [
+            "map"
+          ],
+          "file": "scene-textures/005.png",
+          "sha256": "36641744af8b48049e38caa840a01575d071fab0d7f064c9444b4aad44da3d80"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "visible": true,
+          "maps": [
+            "85fbbb40-3a99-446c-89ae-a5809685773f"
+          ],
+          "slots": [
+            "map"
+          ],
+          "file": "scene-textures/006.png",
+          "sha256": "dbb64877abfd32894a546b8aca330b835274805fe36d31ce9c61b0fcfae6cd31"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "visible": true,
+          "maps": [
+            "8f913db2-ae87-47c8-8806-b2223daa0af9"
+          ],
+          "slots": [
+            "map"
+          ],
+          "file": "scene-textures/007.png",
+          "sha256": "b6b0cfdd61564e5ab71091a5bb2b8e9f3e23adf56a5dc2e9f4b0ea166cfa218d"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "visible": true,
+          "maps": [
+            "1ac0aae9-4ef9-4e81-b7e0-391c4a6e2f3d"
+          ],
+          "slots": [
+            "map"
+          ],
+          "file": "scene-textures/008.png",
+          "sha256": "e08c2788c13a3048beeac19a1fa944114d9f03fef602a9ae9c166939e65938f0"
+        }
+      ],
+      "glb": {
+        "file": "scene.glb",
+        "sha256": "0ebce8da6f11747841c91e88c7c045055d7422379f182d1287a6022835949379",
+        "bytes": 3035936,
+        "readable": true,
+        "meshes": 472,
+        "lines": 0,
+        "points": 0,
+        "materials": 25,
+        "textures": 8,
+        "images": 8,
+        "limitations": []
+      },
+      "warnings": [
+        "THREE.GLTFExporter: Only directional, point, and spot lights are supported. HemisphereLight",
+        "THREE.GLTFExporter: Light direction may be lost. For best results, make light.target a child of the light with position 0,0,-1."
+      ]
+    }
+  ],
+  "sourceLoad": {
+    "blocked": 0,
+    "errors": 0
+  },
+  "converterLoad": {
+    "blocked": 0,
+    "errors": 0
+  }
+}

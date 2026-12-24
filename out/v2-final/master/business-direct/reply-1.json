@@ -1,0 +1,16 @@
+{
+  "model": "qwen2.5:0.5b",
+  "created_at": "2026-12-19T12:57:34.005325Z",
+  "message": {
+    "role": "assistant",
+    "content": "```xml\n<svg xmlns=\"http://www.w3.org/2000/svg\" lang=\"zh-CN\" width=\"1280\" height=\"720\" viewBox=\"0 0 1280 720\">\n    <rect x=\"0\" y=\"0\" width=\"1280\" height=\"720\" fill=\"#F56C4E\"/>\n    <text x=\"320\" y=\"320\" font-family=\"Arial, PingFang SC\" text-anchor=\"middle\">苹果的增长从哪里来？</text>\n    <rect x=\"0\" y=\"180\" width=\"1280\" height=\"720\" fill=\"#E6A53B\"/>\n    <text x=\"320\" y=\"480\" font-family=\"Arial, PingFang SC\" text-anchor=\"middle\">苹果在 2024 财年的营收重新增长</text>\n</svg>\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 5417313291,
+  "load_duration": 194527166,
+  "prompt_eval_count": 1269,
+  "prompt_eval_duration": 697238000,
+  "eval_count": 212,
+  "eval_duration": 4509108000
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173e3a">
+<title>潮汐邮局｜《霍乱时期的爱情》空间视觉提案</title>
+<style>
+:root{--ink:#173e3a;--ink2:#28534c;--paper:#f4efdf;--paper2:#e8dfc9;--rust:#c6603f;--gold:#d8a64e;--muted:#6d776b;--line:rgba(23,62,58,.16);--shadow:0 16px 50px rgba(20,42,36,.16)}
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden}body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--paper)}button,a{font:inherit}button{color:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--rust);outline-offset:3px}button{cursor:pointer}.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif}
+#topbar{height:70px;position:fixed;z-index:30;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 26px;background:rgba(244,239,223,.97);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}.brandmark{width:38px;height:38px;flex:0 0 auto;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;position:relative}.brandmark:before{content:"";width:19px;height:19px;border:1px solid var(--rust);border-radius:50%;box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px var(--rust)}.brandmark:after{content:"";position:absolute;width:48px;height:1px;background:var(--ink);transform:rotate(-35deg)}.brandname{font-size:18px;font-weight:700;letter-spacing:.16em;white-space:nowrap}.brandsub{font-size:10px;letter-spacing:.09em;color:var(--muted);margin-top:3px;white-space:nowrap}.topmeta{font-size:11px;letter-spacing:.15em;color:var(--muted);display:flex;align-items:center;gap:10px}.topmeta i{display:block;width:26px;height:1px;background:var(--rust)}
+.topactions{display:flex;gap:8px}.ui-btn{border:1px solid var(--line);background:transparent;min-height:36px;padding:7px 12px;border-radius:3px;font-size:12px;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:.2s}.ui-btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}.ui-btn.icon{width:38px;padding:0;font-size:16px}.ui-btn.accent{background:var(--ink);color:var(--paper);border-color:var(--ink)}.ui-btn.accent:hover{background:var(--rust);border-color:var(--rust)}
+#stage{position:fixed;inset:70px 0 0;overflow:hidden;background:radial-gradient(circle at 68% 18%,#f7e8bd 0,#dfe2cb 36%,#bdcec0 100%);transition:background 1s}#stage.dusk{background:radial-gradient(circle at 65% 20%,#9c8779 0,#526f70 40%,#294e52 100%)}#view{position:absolute;inset:0}#view canvas{display:block;width:100%;height:100%;touch-action:none}
+.card{background:rgba(244,239,223,.93);border:1px solid rgba(255,255,255,.5);box-shadow:var(--shadow);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#story{position:absolute;z-index:8;left:24px;top:24px;width:314px;padding:22px 22px 18px;border-radius:4px}.kicker{display:flex;align-items:center;gap:8px;text-transform:uppercase;font-size:10px;font-weight:700;letter-spacing:.17em;color:var(--rust)}.kicker:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--rust)}#story h1{font-size:31px;line-height:1.2;font-weight:600;letter-spacing:.05em;margin:12px 0 9px}#story .en{font-size:10px;letter-spacing:.19em;color:var(--muted);margin-bottom:16px}.story-copy{font-size:12px;line-height:1.85;color:#405950;margin:0}.story-copy strong{color:var(--ink);font-weight:600}.story-rule{height:1px;background:var(--line);margin:15px 0 12px}.story-foot{display:flex;justify-content:space-between;gap:10px;font-size:10px;line-height:1.5;color:var(--muted)}#storyToggle{display:none;border:0;background:none;padding:4px 0;color:var(--rust);font-size:11px}
+#detail{position:absolute;z-index:9;right:24px;top:24px;width:286px;padding:20px;border-radius:4px;transform:translateX(calc(100% + 40px));opacity:0;transition:.35s ease;pointer-events:none}#detail.open{transform:none;opacity:1;pointer-events:auto}.detail-close{position:absolute;right:10px;top:9px;border:0;background:transparent;font-size:20px;width:32px;height:32px}.detail-no{font-size:10px;letter-spacing:.17em;color:var(--rust);font-weight:700}#detail h2{font-size:23px;line-height:1.3;margin:10px 28px 12px 0;font-weight:600}.detail-desc{font-size:12px;line-height:1.8;color:#405950}.specs{margin:15px 0;border-top:1px solid var(--line)}.spec{display:grid;grid-template-columns:62px 1fr;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:10px;line-height:1.5}.spec dt{color:var(--muted)}.spec dd{margin:0}.detail-note{font-size:10px;line-height:1.65;color:var(--muted);margin:10px 0 14px}.detail-actions{display:flex;gap:7px}.detail-actions .ui-btn{flex:1}
+#viewbar{position:absolute;z-index:10;left:50%;bottom:151px;transform:translateX(-50%);display:flex;gap:5px;padding:5px;background:rgba(244,239,223,.9);border:1px solid rgba(255,255,255,.5);box-shadow:0 8px 30px rgba(20,42,36,.12);border-radius:4px;max-width:calc(100% - 48px)}.view-btn{white-space:nowrap;border:0;background:transparent;border-radius:2px;padding:8px 13px;font-size:11px;min-height:34px;transition:.2s}.view-btn:hover{background:rgba(23,62,58,.08)}.view-btn.active{background:var(--ink);color:var(--paper)}.view-btn span{font-size:9px;opacity:.6;margin-right:5px}
+#materialDock{position:absolute;z-index:11;left:24px;right:24px;bottom:18px;height:118px;background:rgba(23,62,58,.96);color:var(--paper);border:1px solid rgba(255,255,255,.14);border-radius:5px;box-shadow:0 16px 50px rgba(20,42,36,.24);display:flex;padding:13px 14px;gap:14px}.dock-title{width:130px;flex:0 0 auto;padding:6px 10px 0 3px;border-right:1px solid rgba(255,255,255,.15)}.dock-title small{font-size:9px;letter-spacing:.17em;color:#d7b979}.dock-title h2{font-size:18px;font-weight:500;letter-spacing:.08em;margin:7px 0 6px}.dock-title p{font-size:9px;line-height:1.5;opacity:.65;margin:0}#textureTrack{display:flex;gap:9px;overflow-x:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#799088 transparent;padding-bottom:2px}.texture-card{position:relative;width:146px;min-width:146px;height:90px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.055);border-radius:3px;display:grid;grid-template-columns:65px 1fr;align-items:center;padding:7px;gap:8px;transition:.2s}.texture-card:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35)}.texture-open{border:0;padding:0;background:#d8cfb9;width:63px;height:72px;overflow:hidden;border-radius:2px}.texture-open img{width:100%;height:100%;object-fit:cover;display:block}.texture-info{min-width:0}.texture-info b{font-size:11px;font-weight:500;display:block;margin-bottom:5px;white-space:nowrap}.texture-info small{font-size:8px;line-height:1.45;opacity:.6;display:block}.texture-save{border:0;border-top:1px solid rgba(255,255,255,.14);background:transparent;color:#e6c886;padding:6px 0 0;margin-top:7px;width:100%;text-align:left;font-size:9px}.texture-save:hover{color:#fff}
+#markers{position:absolute;inset:0;z-index:6;pointer-events:none}.marker{position:absolute;left:0;top:0;width:30px;height:30px;border:1px solid rgba(255,255,255,.9);border-radius:50%;background:rgba(23,62,58,.87);color:#fff;box-shadow:0 3px 15px rgba(0,0,0,.25);font-size:9px;pointer-events:auto;display:grid;place-items:center;transition:background .2s,opacity .2s;will-change:transform}.marker:hover,.marker.active{background:var(--rust);transform-origin:center}.marker:after{content:attr(data-label);position:absolute;left:36px;top:3px;white-space:nowrap;background:rgba(23,62,58,.92);color:#fff;padding:5px 8px;border-radius:2px;font-size:10px;opacity:0;transform:translateX(-4px);transition:.2s;pointer-events:none}.marker:hover:after{opacity:1;transform:none}
+#hint{position:absolute;right:27px;bottom:151px;z-index:5;color:rgba(23,62,58,.7);font-size:9px;letter-spacing:.08em;display:flex;gap:12px;align-items:center}#hint span{display:flex;align-items:center;gap:4px}#hint i{font-style:normal;border:1px solid rgba(23,62,58,.25);border-radius:2px;padding:2px 4px}
+.modal{position:fixed;z-index:100;inset:0;background:rgba(10,31,29,.72);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:28px;opacity:0;visibility:hidden;transition:.25s}.modal.open{opacity:1;visibility:visible}.modal-box{position:relative;background:var(--paper);width:min(850px,100%);max-height:min(760px,92vh);overflow:auto;border-radius:6px;box-shadow:0 30px 90px rgba(0,0,0,.35)}.modal-close{position:absolute;z-index:2;right:14px;top:14px;width:36px;height:36px;border:1px solid var(--line);background:var(--paper);border-radius:50%;font-size:20px}.texture-modal-grid{display:grid;grid-template-columns:1.15fr 1fr;min-height:480px}.texture-preview{padding:36px;background-color:#ded8c8;background-image:linear-gradient(45deg,#cbc4b5 25%,transparent 25%),linear-gradient(-45deg,#cbc4b5 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#cbc4b5 75%),linear-gradient(-45deg,transparent 75%,#cbc4b5 75%);background-size:24px 24px;background-position:0 0,0 12px,12px -12px,-12px 0;display:grid;place-items:center}.texture-preview img{display:block;max-width:100%;max-height:480px;width:auto;height:auto;box-shadow:0 12px 35px rgba(23,37,32,.25);image-rendering:auto}.texture-meta{padding:48px 34px 34px}.texture-meta h2{font-size:30px;margin:12px 0 4px;font-weight:500}.texture-meta .file{font-size:10px;color:var(--muted);letter-spacing:.06em}.texture-meta p{font-size:12px;line-height:1.85;color:#405950;margin:22px 0}.texture-meta .ui-btn{width:100%;margin-top:12px}.texture-facts{border-top:1px solid var(--line);margin-top:18px}.texture-facts .spec{grid-template-columns:76px 1fr;font-size:11px}.notes-box{padding:44px;max-width:720px}.notes-box h2{font-size:30px;font-weight:500;margin:12px 0 22px}.notes-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.notes-grid h3{font-size:13px;margin:0 0 8px;color:var(--rust)}.notes-grid p,.notes-full{font-size:12px;line-height:1.85;color:#405950;margin:0}.notes-full{border-top:1px solid var(--line);padding-top:18px;margin-top:24px}.keylist{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.keylist span{font-size:10px;border:1px solid var(--line);padding:5px 8px;border-radius:2px}
+#toast{position:fixed;z-index:150;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:11px 18px;border-radius:3px;font-size:11px;opacity:0;pointer-events:none;transition:.25s;box-shadow:var(--shadow)}#toast.show{opacity:1;transform:translate(-50%,0)}#loading{position:fixed;z-index:200;inset:0;background:var(--paper);display:grid;place-items:center;transition:opacity .5s}.loader{text-align:center}.loader-mark{width:52px;height:52px;border:1px solid var(--ink);border-top-color:var(--rust);border-radius:50%;margin:0 auto 17px;animation:spin 1.4s linear infinite}.loader p{font-size:11px;letter-spacing:.18em}.loader small{font-size:9px;color:var(--muted)}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:1050px){.topmeta{display:none}#story{width:280px}.dock-title{width:105px}#detail{width:260px}.view-btn{padding:8px 10px}#hint{display:none}}
+@media(max-width:700px){#topbar{height:60px;padding:0 12px}.brand{gap:9px}.brandmark{width:30px;height:30px}.brandmark:before{width:15px;height:15px}.brandmark:after{width:37px}.brandname{font-size:15px}.brandsub{display:none}.topactions{gap:5px}.topactions .ui-btn{min-height:34px;padding:5px 9px}.topactions .btn-label{display:none}#stage{inset:60px 0 0}#story{left:12px;top:12px;width:min(274px,calc(100% - 24px));padding:14px 15px 12px}#story h1{font-size:23px;margin:8px 0 5px}#story .en{margin-bottom:6px}.story-copy,.story-rule,.story-foot{display:none}#story.expanded .story-copy,#story.expanded .story-rule,#story.expanded .story-foot{display:block}#story.expanded .story-copy{margin-top:12px}#storyToggle{display:block;position:absolute;right:13px;bottom:12px}#detail{left:12px;right:12px;top:auto;bottom:224px;width:auto;max-height:47vh;overflow:auto;transform:translateY(30px);padding:17px}#detail.open{transform:none}#detail h2{font-size:20px;margin:7px 25px 8px 0}.detail-note{margin-bottom:8px}.specs{margin:10px 0}.detail-desc{line-height:1.65}#viewbar{left:12px;right:12px;bottom:122px;transform:none;max-width:none;overflow-x:auto;justify-content:flex-start;padding:4px}.view-btn{padding:7px 11px;min-height:32px}.view-btn span{display:none}#materialDock{left:10px;right:10px;bottom:9px;height:102px;padding:9px;gap:9px}.dock-title{width:78px;padding:4px 7px 0 2px}.dock-title small{font-size:8px}.dock-title h2{font-size:15px;margin:6px 0}.dock-title p{font-size:8px}.texture-card{width:123px;min-width:123px;height:82px;grid-template-columns:53px 1fr;padding:6px;gap:6px}.texture-open{width:52px;height:66px}.texture-info b{font-size:10px}.texture-info small{display:none}.texture-save{font-size:8px;margin-top:10px}.marker{width:27px;height:27px;font-size:8px}.marker:after{display:none}.modal{padding:12px}.texture-modal-grid{grid-template-columns:1fr;min-height:0}.texture-preview{padding:28px;min-height:270px}.texture-preview img{max-height:310px}.texture-meta{padding:25px 23px}.texture-meta h2{font-size:25px}.texture-meta p{margin:14px 0}.notes-box{padding:35px 24px 25px}.notes-box h2{font-size:25px}.notes-grid{grid-template-columns:1fr;gap:16px}.notes-full{margin-top:18px}#toast{bottom:125px;white-space:nowrap}}
+@media(max-height:690px) and (min-width:701px){#story{top:15px;padding:16px 18px}#story h1{font-size:25px;margin:8px 0}.story-copy{line-height:1.6}.story-rule{margin:10px 0}#detail{top:15px;max-height:calc(100% - 165px);overflow:auto}#viewbar{bottom:140px}#materialDock{height:108px;bottom:12px}.texture-card{height:80px}.texture-open{height:62px}}
+</style>
+</head>
+<body>
+<header id="topbar">
+  <div class="brand"><div class="brandmark" aria-hidden="true"></div><div><div class="brandname serif" data-fit="12">潮汐邮局</div><div class="brandsub">《霍乱时期的爱情》· 空间视觉提案</div></div></div>
+  <div class="topmeta"><span>加勒比地域想象</span><i></i><span>场景编号 01</span></div>
+  <div class="topactions">
+    <button class="ui-btn" id="lightBtn" data-hit="32" aria-pressed="false" title="切换午后与蓝调时刻">◐ <span class="btn-label">蓝调时刻</span></button>
+    <button class="ui-btn" id="notesBtn" data-hit="32">◎ <span class="btn-label">设计说明</span></button>
+    <button class="ui-btn icon" id="resetBtn" data-hit="32" title="复位视角（R）" aria-label="复位视角">↺</button>
+  </div>
+</header>
+<main id="stage">
+  <div id="view" aria-label="可拖动旋转、滚轮或双指缩放的三维庭院场景"></div>
+  <div id="markers" aria-label="场景物件热点"></div>
+  <section id="story" class="card">
+    <div class="kicker">文学空间转译 · 非原景复原</div>
+    <h1 class="serif" data-fit="12">雨停之前</h1>
+    <div class="en">A HOUSE BETWEEN LETTER &amp; RIVER</div>
+    <p class="story-copy">把<strong>漫长的等待、书信与河运</strong>转译成一座向庭院敞开的热带房子。信件停在圆桌上，电报朝向港河，空摇椅保留人的尺度；让时间不是被讲述，而是留在磨损、潮气与重复的花砖里。</p>
+    <div class="story-rule"></div>
+    <div class="story-foot"><span>创作旁白与空间均为推想<br>不对应小说中的确定实址</span><span>拖动环视<br>点击编号看细部</span></div>
+    <button id="storyToggle" data-hit="32" aria-expanded="false">读创作说明 ↓</button>
+  </section>
+  <aside id="detail" class="card" aria-live="polite">
+    <button class="detail-close" id="detailClose" data-hit="32" aria-label="关闭物件详情">×</button>
+    <div class="detail-no" id="detailNo"></div><h2 class="serif" id="detailTitle" data-fit="12"></h2>
+    <div class="detail-desc" id="detailDesc"></div>
+    <dl class="specs" id="detailSpecs"></dl>
+    <p class="detail-note" id="detailNote"></p>
+    <div class="detail-actions"><button class="ui-btn accent" id="focusBtn" data-hit="32">聚焦此物件</button><button class="ui-btn" id="detailTexture" data-hit="32">查看材质</button></div>
+  </aside>
+  <nav id="viewbar" aria-label="预设观察角度">
+    <button class="view-btn active" data-view="overview" data-hit="32"><span>01</span>庭院全景</button>
+    <button class="view-btn" data-view="letters" data-hit="32"><span>02</span>书信圆桌</button>
+    <button class="view-btn" data-view="telegraph" data-hit="32"><span>03</span>电报书桌</button>
+    <button class="view-btn" data-view="rocker" data-hit="32"><span>04</span>空摇椅</button>
+    <button class="view-btn" data-view="arcade" data-hit="32"><span>05</span>拱廊与河</button>
+  </nav>
+  <div id="hint"><span><i>拖</i> 环视</span><span><i>滚</i> 缩放</span><span><i>双击</i> 复位</span></div>
+  <section id="materialDock" aria-label="实际使用的二维贴图">
+    <div class="dock-title"><small>TEXTURE ARCHIVE</small><h2 class="serif">材质标本</h2><p>场景内实际使用的贴图<br>点开查看 · 单独保存 PNG</p></div>
+    <div id="textureTrack"></div>
+  </section>
+</main>
+<div class="modal" id="textureModal" role="dialog" aria-modal="true" aria-labelledby="textureTitle">
+  <div class="modal-box"><button class="modal-close" data-close="textureModal" data-hit="32" aria-label="关闭">×</button><div class="texture-modal-grid">
+    <div class="texture-preview"><img id="textureLarge" alt="贴图大图"></div>
+    <div class="texture-meta"><div class="kicker">实际场景贴图</div><h2 class="serif" id="textureTitle" data-fit="12"></h2><div class="file" id="textureFile"></div><p id="textureDesc"></p>
+      <dl class="texture-facts" id="textureFacts"></dl><button class="ui-btn accent" id="downloadTexture" data-hit="32">↓ 保存这张 PNG</button>
+    </div>
+  </div></div>
+</div>
+<div class="modal" id="notesModal" role="dialog" aria-modal="true" aria-labelledby="notesTitle">
+  <div class="modal-box notes-box"><button class="modal-close" data-close="notesModal" data-hit="32" aria-label="关闭">×</button>
+    <div class="kicker">DESIGN NOTES / 视觉参考</div><h2 class="serif" id="notesTitle">等待，被做成一种空间</h2>
+    <div class="notes-grid"><div><h3>01 / 叙事切入</h3><p>以书信、电报、河流三种不同的速度组织动线。圆桌是私密通信，书桌是压缩距离的装置，拱廊之外的河面则引向更缓慢的时间。</p></div><div><h3>02 / 地域与建筑</h3><p>加勒比参照落在深檐、内院、彩色灰泥、木百叶、花砖与高湿度的材料变化上。建筑为开放式剖切模型，便于建模参考，并非历史宅邸测绘。</p></div><div><h3>03 / 构图与色彩</h3><p>主视角由暖亮庭院望向阴凉的青绿拱廊，旧木与赭色家具构成中景。圆桌、方桌、扶手椅、摇椅和书架形成高低错落的家具样本。</p></div><div><h3>04 / 材质与图案</h3><p>花砖以八角星与四瓣花组织重复单元；灰泥、木纹、编藤和织物均由程序绘制。材质册展示的就是三维表面当前使用的同一张图。</p></div></div>
+    <p class="notes-full">依据边界：本作品仅借小说的通信、时间、加勒比生活与河运主题进行创作。卡塔赫纳仅作为地域气质参照，不将小说城市认定为特定实址；现代住宅与修复家具案例只启发了内院、木梁、桌椅、书架和编织座面的形式，不作为小说年代的物证。场景中的招牌、信面文字及陈设均为虚构设计，没有使用或仿造原文引句。</p>
+    <div class="keylist"><span>快捷键 1—5：切换视角</span><span>R：复位</span><span>Esc：关闭面板</span><span>触屏：单指环视 / 双指缩放</span></div>
+  </div>
+</div>
+<div id="toast" role="status"></div>
+<div id="loading"><div class="loader"><div class="loader-mark"></div><p>正在点亮庭院</p><small>生成纹样 · 摆放家具 · 调校潮光</small></div></div>
+<script src="three.min.js"></script>
+<script src="miyu.js"></script>
+<script>
+(()=>{'use strict';
+const $=q=>document.querySelector(q), $$=q=>[...document.querySelectorAll(q)];
+const s=Miyu.space({mount:'#view',eye:[15,11,17],fov:42,lights:true,shadows:true});
+s.renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.8));
+s.renderer.toneMapping=THREE.ACESFilmicToneMapping;s.renderer.toneMappingExposure=1.08;
+s.renderer.outputColorSpace=THREE.SRGBColorSpace;s.renderer.shadowMap.enabled=true;s.renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+s.scene.fog=new THREE.Fog(0xcbd4bd,30,72);
+const house=s.group(0,0,0), land=s.group(0,0,0);
+const pickables=[], textures=[], lanterns=[];
+let seed=73421;const R=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+function makeTex(id,name,w,h,draw,usage,desc,repeat=[1,1]){
+  seed=id.split('').reduce((a,c)=>a+c.charCodeAt(0),2718);
+  const texture=s.texture(w,h,(ctx)=>draw(ctx,w,h));
+  texture.colorSpace=THREE.SRGBColorSpace;texture.wrapS=texture.wrapT=THREE.RepeatWrapping;texture.repeat.set(...repeat);
+  texture.anisotropy=Math.min(8,s.renderer.capabilities.getMaxAnisotropy());texture.needsUpdate=true;
+  const url=s.png(texture);textures.push({id,name,w,h,texture,url,usage,desc,filename:String(textures.length+1).padStart(2,'0')+'_'+name+'.png'});return texture;
+}
+function speckle(ctx,w,h,n,colors){for(let i=0;i<n;i++){ctx.fillStyle=colors[(R()*colors.length)|0];const r=R()*2.2+.2;ctx.globalAlpha=.08+R()*.2;ctx.fillRect(R()*w,R()*h,r,r)}ctx.globalAlpha=1}
+const stucco=makeTex('plaster','风化灰泥',512,512,(c,w,h)=>{
+  c.fillStyle='#d5a06f';c.fillRect(0,0,w,h);
+  for(let i=0;i<1300;i++){const x=R()*w,y=R()*h,r=4+R()*30;const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,R()>.5?'rgba(255,235,188,.09)':'rgba(85,68,48,.07)');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(x-r,y-r,r*2,r*2)}
+  c.strokeStyle='rgba(92,70,48,.16)';c.lineWidth=1;for(let i=0;i<13;i++){let x=R()*w,y=R()*h;c.beginPath();c.moveTo(x,y);for(let j=0;j<5;j++){x+=(R()-.5)*25;y+=R()*18;c.lineTo(x,y)}c.stroke()}
+  speckle(c,w,h,6500,['#5d4c3b','#fff0ca','#b67b52']);
+},'拱廊外墙、侧墙与檐口','以低对比斑驳、细裂纹与雨蚀颗粒表现热带旧灰泥；叠加暖赭色，保留大尺度墙面上的轻微不均匀。');
+const tiles=makeTex('tile','八角星花砖',1024,1024,(c,w,h)=>{
+  const n=8,k=w/n;c.fillStyle='#d9cdb0';c.fillRect(0,0,w,h);
+  for(let y=0;y<n;y++)for(let x=0;x<n;x++){const ox=x*k,oy=y*k,cx=ox+k/2,cy=oy+k/2;c.fillStyle=(x+y)%2?'#e5d9ba':'#ded1b2';c.fillRect(ox+2,oy+2,k-4,k-4);c.strokeStyle='rgba(58,78,66,.26)';c.lineWidth=2;c.strokeRect(ox+4,oy+4,k-8,k-8);
+    c.save();c.translate(cx,cy);c.rotate(((x+y)%2)*Math.PI/4);c.fillStyle='#285e5a';c.beginPath();for(let i=0;i<16;i++){const a=i*Math.PI/8-Math.PI/2,r=i%2?k*.17:k*.35;c.lineTo(Math.cos(a)*r,Math.sin(a)*r)}c.closePath();c.fill();c.fillStyle='#bb603e';c.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4,r=i%2?k*.09:k*.22;c.lineTo(Math.cos(a)*r,Math.sin(a)*r)}c.closePath();c.fill();c.fillStyle='#e8d9b7';c.beginPath();c.arc(0,0,k*.065,0,Math.PI*2);c.fill();c.restore();
+    c.fillStyle='#ba6a44';[[12,12],[k-12,12],[12,k-12],[k-12,k-12]].forEach(p=>{c.beginPath();c.arc(ox+p[0],oy+p[1],3,0,7);c.fill()});
+  }speckle(c,w,h,18000,['#503f31','#fff4d5','#527368']);
+},'庭院与廊下地面','1024 像素无缝程序花砖：八角星、四向花瓣和角部钉点。重复铺设时保留清晰单元，便于后续烘焙与替换。',[2.3,2.1]);
+const wood=makeTex('wood','旧硬木',512,512,(c,w,h)=>{
+  c.fillStyle='#69452e';c.fillRect(0,0,w,h);
+  for(let i=0;i<105;i++){const y=R()*h;c.strokeStyle=R()>.4?'rgba(35,20,12,.22)':'rgba(226,163,96,.16)';c.lineWidth=.5+R()*2;c.beginPath();c.moveTo(0,y);for(let x=0;x<=w;x+=16)c.lineTo(x,y+Math.sin(x*.025+i)*3+Math.sin(x*.006+i)*7);c.stroke()}
+  for(let i=0;i<8;i++){const x=R()*w,y=R()*h;c.strokeStyle='rgba(30,17,10,.25)';for(let j=1;j<5;j++){c.beginPath();c.ellipse(x,y,j*8,j*2.5,0,0,7);c.stroke()}}speckle(c,w,h,1800,['#24170e','#d6a062']);
+},'桌椅、木梁、书架、门窗与百叶','纵向细纹理叠加木结与磨耗，整体压暗以承接暖光；实际用于庭院内绝大多数木构件。',[1.4,1.4]);
+const weave=makeTex('weave','重编座面',512,512,(c,w,h)=>{
+  c.fillStyle='#b9955f';c.fillRect(0,0,w,h);const step=24;
+  for(let i=-1;i<w/step+1;i++){c.fillStyle=i%2?'#c9aa74':'#aa8652';c.fillRect(i*step,0,step*.65,h);c.fillStyle='rgba(255,235,180,.22)';c.fillRect(i*step+2,0,3,h)}
+  for(let j=-1;j<h/step+1;j++){for(let i=-1;i<w/step+1;i++){c.fillStyle=(i+j)%2?'rgba(86,58,30,.3)':'rgba(238,207,143,.75)';c.fillRect(i*step,j*step,step,step*.58);c.fillStyle='rgba(70,47,25,.22)';c.fillRect(i*step,j*step+step*.52,step,2)}}
+  speckle(c,w,h,1800,['#573d25','#f0d18d']);
+},'摇椅座面与靠背、单椅座面','经纬带宽不同，交错处一明一暗，形成可辨认的手工重编秩序。它是现代形式启发，不被当作小说年代物证。',[2,2]);
+const paper=makeTex('paper','信面与潮时纸',512,512,(c,w,h)=>{
+  c.fillStyle='#e8d8ad';c.fillRect(0,0,w,h);for(let i=0;i<300;i++){c.fillStyle='rgba(116,80,43,.035)';c.beginPath();c.arc(R()*w,R()*h,R()*18,0,7);c.fill()}
+  c.strokeStyle='rgba(87,63,40,.12)';c.strokeRect(24,24,w-48,h-48);c.fillStyle='#38524a';c.font='24px "Songti SC",serif';c.fillText('潮时手记',48,68);c.font='13px "Songti SC",serif';c.fillStyle='rgba(40,59,51,.74)';['星期五，雨停以前。','把船期与风向留在另一页。','窗边的光正在向西移动。','此信属于虚构场景，不作原文。'].forEach((t,i)=>c.fillText(t,48,118+i*42));
+  c.strokeStyle='rgba(40,59,51,.45)';c.lineWidth=1;for(let i=0;i<7;i++){c.beginPath();c.moveTo(48,310+i*18);c.bezierCurveTo(130,300+i*18,210,324+i*18,320+R()*110,310+i*18);c.stroke()}
+  c.strokeStyle='rgba(164,65,43,.6)';c.lineWidth=4;c.beginPath();c.arc(408,91,42,0,7);c.stroke();c.font='12px serif';c.fillStyle='rgba(164,65,43,.65)';c.fillText('RÍO',390,96);speckle(c,w,h,2000,['#8c693f','#fff4d4']);
+},'圆桌信纸、书桌纸带、墙面潮时页','信面文字是本作品的虚构场景设计，明确标注非原文。纤维、淡墨与邮戳图形为镜头近看提供尺度。');
+const fabric=makeTex('fabric','深青织物',512,512,(c,w,h)=>{
+  c.fillStyle='#315f5a';c.fillRect(0,0,w,h);c.lineWidth=1;for(let y=0;y<h;y+=8)for(let x=0;x<w;x+=16){c.strokeStyle=(x/16+y/8)%2?'rgba(214,222,184,.13)':'rgba(4,36,34,.2)';c.beginPath();c.moveTo(x,y);c.lineTo(x+8,y+4);c.lineTo(x+16,y);c.stroke()}speckle(c,w,h,4500,['#bfd0a8','#0c3b38']);
+},'扶手椅坐垫与靠背','细小人字纹让大面积深青色在近景仍有织物质感，避免塑料般均匀反光。',[2,2]);
+const water=makeTex('water','河面流光',512,512,(c,w,h)=>{
+  c.fillStyle='#588d88';c.fillRect(0,0,w,h);for(let i=0;i<160;i++){const y=R()*h,x=R()*w,len=20+R()*130;c.strokeStyle=R()>.5?'rgba(229,220,163,.18)':'rgba(15,70,72,.2)';c.lineWidth=.5+R()*2;c.beginPath();c.moveTo(x,y);c.bezierCurveTo(x+len*.3,y-4,x+len*.6,y+4,x+len,y);c.stroke()}speckle(c,w,h,900,['#d9dbb1','#235d60']);
+},'拱廊外河面与小舟周围','水平方向的断续波纹只提供微差，不模拟实时反射；适合远景和低饱和环境。',[5,3]);
+const sign=makeTex('sign','邮政招牌',1024,256,(c,w,h)=>{
+  c.fillStyle='#173e3a';c.fillRect(0,0,w,h);c.strokeStyle='#d6b46e';c.lineWidth=5;c.strokeRect(14,14,w-28,h-28);c.lineWidth=1;c.strokeRect(25,25,w-50,h-50);c.textAlign='center';c.fillStyle='#f0dfb5';c.font='58px Georgia,serif';c.fillText('CORREO DEL RÍO',w/2,113);c.font='25px "Songti SC",serif';c.letterSpacing='8px';c.fillText('潮 汐 邮 政 · 创 作 场 景',w/2,172);c.beginPath();c.moveTo(180,202);c.lineTo(844,202);c.stroke();
+},'中央拱门上方字版','虚构的“河之邮局”招牌用于建立场所，不对应小说中的真实机构；双色字版可在材质册单独保存。');
+const M={plaster:s.mat({map:stucco,roughness:.96}),teal:s.mat({color:0x4f8077,roughness:.92}),cream:s.mat({color:0xe3cf9f,roughness:.9}),tile:s.mat({map:tiles,roughness:.82}),wood:s.mat({map:wood,roughness:.78}),darkwood:s.mat({color:0x412c21,map:wood,roughness:.8}),weave:s.mat({map:weave,roughness:.9,side:THREE.DoubleSide}),paper:s.mat({map:paper,roughness:1,side:THREE.DoubleSide}),fabric:s.mat({map:fabric,roughness:.92}),brass:s.mat({color:0xb88b45,metalness:.7,roughness:.32}),iron:s.mat({color:0x233a36,metalness:.6,roughness:.5}),terra:s.mat({color:0xa8583d,roughness:.9}),leaf:s.mat({color:0x315f43,roughness:.86,side:THREE.DoubleSide}),leaf2:s.mat({color:0x5c7d49,roughness:.86,side:THREE.DoubleSide}),water:s.mat({map:water,color:0x9ac0ac,roughness:.35,metalness:.08,transparent:true,opacity:.9}),sign:s.mat({map:sign,roughness:.7}),stone:s.mat({color:0x8e8c72,roughness:1}),sand:s.mat({color:0xb8b697,roughness:1}),dark:s.mat({color:0x142f2c,roughness:.9})};
+function finish(m,cast=true){m.castShadow=cast;m.receiveShadow=true;return m}
+function box(w,h,d,mat,x=0,y=0,z=0,p=house){return finish(s.box(w,h,d,mat,x,y,z,p))}
+function cyl(rt,rb,h,mat,x=0,y=0,z=0,p=house){return finish(s.cyl(rt,rb,h,mat,x,y,z,p))}
+function ball(r,mat,x=0,y=0,z=0,p=house){return finish(s.ball(r,mat,x,y,z,p))}
+function mesh(geo,mat,x=0,y=0,z=0,p=house){const m=finish(new THREE.Mesh(geo,mat));m.position.set(x,y,z);p.add(m);return m}
+function plane(w,h,mat,x=0,y=0,z=0,p=house){return mesh(new THREE.PlaneGeometry(w,h),mat,x,y,z,p)}
+function tag(g,id){g.userData.oid=id;g.traverse(o=>o.userData.oid=id);pickables.push(g)}
+// 地面与剖切式建筑
+box(15.3,.48,13.8,M.stone,0,-.28,-.25);box(14.9,.16,13.4,M.cream,0,.01,-.25);
+const floor=plane(14.7,13.25,M.tile,0,.101,-.25);floor.rotation.x=-Math.PI/2;
+const facade=new THREE.Shape();facade.moveTo(-7,0);facade.lineTo(7,0);facade.lineTo(7,5.8);facade.lineTo(-7,5.8);facade.closePath();
+[-4.4,0,4.4].forEach(cx=>{const r=1.5,sy=2.65,h=new THREE.Path();h.moveTo(cx-r,0);h.lineTo(cx-r,sy);h.absarc(cx,sy,r,Math.PI,0,true);h.lineTo(cx+r,0);h.closePath();facade.holes.push(h)});
+mesh(new THREE.ExtrudeGeometry(facade,{depth:.34,bevelEnabled:false,curveSegments:32}),M.plaster,0,0,-5.92);
+box(14,.22,.48,M.cream,0,5.7,-5.75);box(14,.25,.42,M.cream,0,.25,-5.7);
+box(.34,5.8,12.2,M.plaster,-7,2.9,.12);box(.48,.22,12.4,M.cream,-6.96,5.7,.12);box(.45,.25,12.2,M.cream,-6.78,.25,.12);
+box(14,5.75,.25,M.teal,0,2.88,-7.35);box(14.3,.18,1.85,M.darkwood,0,5.55,-6.55);
+[-6,-3,0,3,6].forEach(x=>box(.17,.2,2.25,M.wood,x,5.38,-6.35));
+[-4.4,0,4.4].forEach(cx=>{
+  const arc=mesh(new THREE.TorusGeometry(1.51,.075,8,48,Math.PI),M.cream,cx,2.65,-5.53);arc.castShadow=false;
+  [-1.52,1.52].forEach(dx=>{box(.13,2.65,.12,M.cream,cx+dx,1.33,-5.52);box(.26,.16,.25,M.cream,cx+dx,.2,-5.5)});
+  box(2.35,3.5,.12,M.darkwood,cx,1.76,-7.16);box(.045,3.4,.05,M.brass,cx,1.75,-7.07);
+  [-.58,.58].forEach(dx=>[.85,2.3].forEach(y=>{box(.88,1.08,.06,M.wood,cx+dx,y,-7.07);box(.72,.88,.04,M.darkwood,cx+dx,y,-7.025)}));
+  ball(.055,M.brass,cx-.13,1.72,-6.98);ball(.055,M.brass,cx+.13,1.72,-6.98);
+  box(2.25,.72,.08,M.dark,cx,4.28,-7.12);
+});
+const signboard=plane(3.65,.91,M.sign,0,4.96,-5.535);signboard.castShadow=false;
+// 左侧木百叶窗与木梁
+box(.12,2.55,2.7,M.dark,-6.77,2.95,1.0);[-1,1].forEach(side=>{const zz=1+side*.67;box(.16,2.43,1.25,M.wood,-6.66,2.95,zz);for(let j=0;j<13;j++){const slat=box(.18,.085,1.1,M.darkwood,-6.54,1.88+j*.175,zz);slat.rotation.z=.13}box(.19,2.52,.08,M.darkwood,-6.52,2.95,zz-side*.6)});
+[-3.8,3.4].forEach(z=>{box(.24,.24,2.2,M.wood,-6.6,5.35,z);const beam=box(13.4,.18,.2,M.wood,0,5.48,z);beam.rotation.y=0});
+// 墙脚花砖带
+for(let i=0;i<28;i++)box(.46,.35,.06,i%2?M.teal:M.cream,-6.75+i*.5,.38,-5.51);
+// 远景地面、河流与屋顶剪影
+const earth=plane(90,80,M.sand,0,-.54,-7,land);earth.rotation.x=-Math.PI/2;earth.receiveShadow=true;
+const river=plane(55,15,M.water,0,-.47,-13,land);river.rotation.x=-Math.PI/2;river.receiveShadow=false;
+for(let i=0;i<7;i++){const x=-18+i*6.1,h=1.5+R()*2;box(4.5,h,3.5,i%2?M.teal:M.plaster,x,h/2-.35,-20-R()*3,land);const roof=mesh(new THREE.ConeGeometry(3.5,1.25,4),M.terra,x,h+.25,-20-R()*3,land);roof.rotation.y=Math.PI/4}
+// 基础植物函数
+function potPlant(x,z,scale=1,palm=true,parent=house){const g=s.group(x,0,z,parent);g.scale.setScalar(scale);cyl(.58,.42,.8,M.terra,0,.42,0,g);cyl(.62,.62,.12,M.cream,0,.81,0,g);cyl(.52,.52,.03,M.dark,0,.88,0,g);
+  if(palm){for(let j=0;j<6;j++){const tr=cyl(.105-j*.008,.14-j*.008,.58,M.wood,.035*j,1.12+j*.51,0,g);tr.rotation.z=-.065}const top=new THREE.Vector3(.19,4.12,0);for(let i=0;i<10;i++){const sh=new THREE.Shape();sh.moveTo(0,0);sh.quadraticCurveTo(.32,.65,0,1.8);sh.quadraticCurveTo(-.32,.65,0,0);const leaf=mesh(new THREE.ShapeGeometry(sh,8),i%2?M.leaf:M.leaf2,top.x,top.y,top.z,g);leaf.rotation.order='YXZ';leaf.rotation.y=i*Math.PI*2/10;leaf.rotation.x=-Math.PI/2+.25+(i%3)*.12}return g}
+  for(let i=0;i<9;i++){const leaf=mesh(new THREE.SphereGeometry(.38,8,5),i%2?M.leaf:M.leaf2,Math.sin(i*2.4)*.35,1.15+(i%3)*.35,Math.cos(i*2.4)*.35,g);leaf.scale.set(.48,1.4,.25);leaf.rotation.z=(R()-.5)*1.2}return g}
+potPlant(5.95,-4.25,.95,true);potPlant(-5.9,4.6,.8,true);potPlant(6.35,.2,.62,false);potPlant(-5.95,-4.5,.58,false);
+// 小舟：河运只是远方比例线索
+const boat=s.group(5.5,-.25,-12.2,land);boat.rotation.y=-.28;const hull=cyl(.48,.7,2.8,M.darkwood,0,.28,0,boat);hull.rotation.z=Math.PI/2;hull.scale.z=.55;box(1.65,.06,1.05,M.wood,0,.58,0,boat);[-.62,.62].forEach(x=>box(.06,1.05,.06,M.wood,x,1.08,0,boat));box(1.6,.08,1.25,M.cream,0,1.62,0,boat);
+// 光线
+const hemi=new THREE.HemisphereLight(0xffedc6,0x53746c,2.25);s.scene.add(hemi);
+const sun=new THREE.DirectionalLight(0xffd899,3.25);sun.position.set(9,16,11);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=-16;sun.shadow.camera.right=16;sun.shadow.camera.top=16;sun.shadow.camera.bottom=-16;sun.shadow.camera.near=.5;sun.shadow.camera.far=50;sun.shadow.bias=-.0004;s.scene.add(sun);
+const fill=new THREE.DirectionalLight(0x8bbcb7,.8);fill.position.set(-8,7,5);s.scene.add(fill);
+// 家具一：书信圆桌
+const letterTable=s.group(1.05,0,1.15,house);letterTable.rotation.y=-.12;
+cyl(1.25,1.25,.14,M.wood,0,1.25,0,letterTable);cyl(1.17,1.2,.045,M.darkwood,0,1.34,0,letterTable);cyl(.17,.25,1.02,M.wood,0,.69,0,letterTable);cyl(.38,.25,.13,M.wood,0,.19,0,letterTable);
+for(let i=0;i<3;i++){const foot=box(.14,.13,.82,M.wood,0,.18,.38,letterTable);foot.rotation.y=i*Math.PI*2/3}
+const letter=plane(.72,.96,M.paper,-.28,1.37,.08,letterTable);letter.rotation.set(-Math.PI/2,0,-.27);
+const letter2=plane(.64,.86,M.paper,.34,1.385,-.16,letterTable);letter2.rotation.set(-Math.PI/2,0,.38);
+const envelope=plane(.66,.43,M.paper,.33,1.39,.46,letterTable);envelope.rotation.set(-Math.PI/2,0,-.12);
+const seal=ball(.07,M.terra,.37,1.405,.48,letterTable);seal.scale.y=.15;
+cyl(.1,.13,.2,M.dark,-.68,1.47,-.42,letterTable);cyl(.06,.08,.07,M.brass,-.68,1.6,-.42,letterTable);
+const quill=cyl(.012,.018,.72,M.cream,-.57,1.77,-.35,letterTable);quill.rotation.z=-1.05;
+const feather=mesh(new THREE.SphereGeometry(.13,8,5),M.cream,-.28,1.96,-.35,letterTable);feather.scale.set(.45,2.5,.12);feather.rotation.z=-1.03;
+cyl(.15,.12,.22,M.cream,.79,1.49,-.34,letterTable);cyl(.18,.18,.035,M.cream,.79,1.37,-.34,letterTable);
+tag(letterTable,'letters');
+// 家具二：电报方桌与纸带
+const telegraph=s.group(-3.75,0,-3.72,house);telegraph.rotation.y=.03;
+box(2.65,.16,1.28,M.wood,0,1.22,0,telegraph);[-1.12,1.12].forEach(x=>[-.45,.45].forEach(z=>{box(.13,1.16,.13,M.darkwood,x,.6,z,telegraph);cyl(.1,.13,.1,M.wood,x,.08,z,telegraph)}));
+box(1.2,.32,1.12,M.wood,.52,.98,0,telegraph);box(1.05,.23,.05,M.darkwood,.52,.98,.59,telegraph);ball(.045,M.brass,.52,.98,.64,telegraph);
+box(.83,.09,.48,M.dark,-.55,1.35,.05,telegraph);const lever=box(.58,.045,.07,M.brass,-.52,1.56,.05,telegraph);lever.rotation.z=-.15;cyl(.09,.09,.1,M.dark,-.24,1.66,.05,telegraph);[-.78,-.42].forEach(x=>cyl(.05,.06,.18,M.brass,x,1.45,.05,telegraph));
+box(.56,.12,.48,M.wood,.52,1.36,-.12,telegraph);[-.16,.16].forEach(x=>{const coil=cyl(.12,.12,.26,M.iron,.52+x,1.52,-.12,telegraph);coil.rotation.z=Math.PI/2;for(let j=0;j<5;j++){const ring=mesh(new THREE.TorusGeometry(.12,.012,5,18),M.brass,.42+x+j*.045,1.52,-.12,telegraph);ring.rotation.y=Math.PI/2}});
+const strip=plane(.38,1.15,M.paper,.1,1.315,.58,telegraph);strip.rotation.set(-Math.PI/2,0,Math.PI/2);
+const wireCurve=new THREE.CatmullRomCurve3([new THREE.Vector3(-.85,1.4,-.05),new THREE.Vector3(-1.2,1.25,-.35),new THREE.Vector3(-1.3,.65,-.57),new THREE.Vector3(-1.45,.12,-.62)]);mesh(new THREE.TubeGeometry(wireCurve,24,.016,5,false),M.iron,0,0,0,telegraph);
+// 方凳
+const stool=s.group(1.65,0,.65,telegraph);box(.72,.12,.66,M.wood,0,.69,0,stool);[-.26,.26].forEach(x=>[-.22,.22].forEach(z=>box(.09,.65,.09,M.darkwood,x,.34,z,stool)));box(.58,.07,.07,M.wood,0,.28,.23,stool);
+tag(telegraph,'telegraph');
+// 家具三：木构重编摇椅
+const rocker=s.group(4.35,0,2.85,house);rocker.rotation.y=-.48;
+[-.46,.46].forEach(x=>{const curve=new THREE.CatmullRomCurve3([new THREE.Vector3(x,.42,-.96),new THREE.Vector3(x,.18,-.58),new THREE.Vector3(x,.1,0),new THREE.Vector3(x,.18,.58),new THREE.Vector3(x,.43,.96)]);mesh(new THREE.TubeGeometry(curve,36,.052,8,false),M.darkwood,0,0,0,rocker);box(.09,.72,.09,M.wood,x,.52,-.43,rocker);box(.09,.72,.09,M.wood,x,.52,.43,rocker)});
+box(1.08,.13,.94,M.wood,0,.82,0,rocker);const wovenSeat=plane(.9,.78,M.weave,0,.9,.02,rocker);wovenSeat.rotation.x=-Math.PI/2;
+[-.48,.48].forEach(x=>{const post=box(.1,1.4,.1,M.wood,x,1.47,-.4,rocker);post.rotation.x=-.13;box(.1,.1,.95,M.wood,x,1.3,.03,rocker);cyl(.075,.075,.78,M.wood,x,1.12,.1,rocker).rotation.x=Math.PI/2});
+box(1.08,.12,.12,M.darkwood,0,2.13,-.51,rocker);box(1.02,.1,.1,M.wood,0,1.31,-.39,rocker);const wovenBack=plane(.86,.7,M.weave,0,1.72,-.445,rocker);wovenBack.rotation.x=-.13;
+for(let i=0;i<5;i++)box(.045,.74,.045,M.wood,-.38+i*.19,1.7,-.46,rocker);
+tag(rocker,'rocker');
+// 家具四：深青织物扶手椅
+function armchair(x,z,rot=0){const g=s.group(x,0,z,house);g.rotation.y=rot;[-.48,.48].forEach(xx=>[-.4,.4].forEach(zz=>box(.11,.58,.11,M.darkwood,xx,.3,zz,g)));box(1.22,.18,1.08,M.wood,0,.64,0,g);box(1.08,.23,.94,M.fabric,0,.79,.03,g);const back=box(1.15,1.12,.2,M.fabric,0,1.37,-.46,g);back.rotation.x=-.08;[-.61,.61].forEach(xx=>{box(.1,.75,.1,M.wood,xx,1.01,-.35,g);box(.13,.12,1.0,M.wood,xx,1.22,.02,g)});[-.3,.3].forEach(xx=>[1.22,1.56].forEach(y=>{const b=ball(.035,M.brass,xx,y,-.34,g);b.scale.z=.3}));return g}
+const lounge=armchair(-2.7,3.25,.78);tag(lounge,'lounge');
+const secondChair=armchair(3.35,-2.55,-1.9);secondChair.scale.setScalar(.86);
+// 家具五：木书架与五色书脊
+const shelf=s.group(-6.47,0,-1.55,house);shelf.rotation.y=Math.PI/2;
+box(2.85,3.65,.18,M.darkwood,0,1.84,-.25,shelf);[-1.4,1.4].forEach(x=>box(.16,3.8,.58,M.wood,x,1.9,0,shelf));[.12,1.05,2.0,2.95,3.78].forEach(y=>box(2.95,.13,.64,M.wood,0,y,0,shelf));
+const bookMats=[0x924d38,0x315f5a,0xb59150,0x694f46,0xc0aa76].map(color=>s.mat({color,roughness:.88}));
+for(let row=0;row<3;row++){let x=-1.22;for(let i=0;i<11;i++){const w=.13+R()*.12,h=.5+R()*.3;const bk=box(w,h,.38,bookMats[(i+row)%bookMats.length],x+w/2,1.12+row*.95+h/2,.06,shelf);bk.rotation.z=(i===10?.13:0);box(w*.7,.025,.012,M.brass,x+w/2,1.17+row*.95,.26,shelf);x+=w+.045;if(x>1.2)break}}
+// 顶层瓷瓶与叠放书
+cyl(.16,.24,.5,M.cream,-.85,4.1,0,shelf);cyl(.1,.13,.18,M.teal,-.85,4.42,0,shelf);for(let i=0;i<4;i++){const bk=box(.85,.09,.42,bookMats[i],.55,3.9+i*.1,.02,shelf);bk.rotation.y=(i-2)*.035}
+tag(shelf,'library');
+// 小方边桌、花瓶与长凳
+const side=s.group(3.7,0,-.35,house);box(.85,.11,.78,M.wood,0,.88,0,side);[-.31,.31].forEach(x=>[-.27,.27].forEach(z=>box(.075,.84,.075,M.darkwood,x,.43,z,side)));cyl(.13,.22,.44,M.terra,0,1.15,0,side);cyl(.09,.1,.17,M.terra,0,1.43,0,side);for(let i=0;i<5;i++){const stem=cyl(.008,.012,.65,M.leaf,0,1.8,0,side);stem.rotation.z=(i-2)*.13;const fl=ball(.075,i%2?M.cream:M.terra,(i-2)*.08,2.08-Math.abs(i-2)*.04,0,side);fl.scale.y=.55}
+const bench=s.group(3.7,0,-6.55,house);box(2.5,.14,.65,M.wood,0,.72,0,bench);[-1.02,1.02].forEach(x=>{box(.12,.67,.48,M.darkwood,x,.34,0,bench);box(.1,1.15,.1,M.wood,x,1.2,-.26,bench)});for(let i=0;i<8;i++)box(.17,.83,.08,M.wood,-.91+i*.26,1.25,-.28,bench);box(2.4,.12,.12,M.darkwood,0,1.7,-.29,bench);
+// 编藤单椅，补足家具类型样本
+const caneChair=s.group(-.85,0,-1.35,house);caneChair.rotation.y=2.25;[-.37,.37].forEach(x=>[-.34,.34].forEach(z=>box(.075,.75,.075,M.wood,x,.38,z,caneChair)));box(.9,.1,.82,M.wood,0,.77,0,caneChair);const cs=plane(.73,.65,M.weave,0,.83,0,caneChair);cs.rotation.x=-Math.PI/2;[-.38,.38].forEach(x=>box(.08,1.12,.08,M.wood,x,1.32,-.34,caneChair));const cb=plane(.68,.58,M.weave,0,1.46,-.35,caneChair);box(.86,.09,.09,M.darkwood,0,1.84,-.35,caneChair);
+// 墙面潮时页
+const chart=plane(1.45,1.75,M.paper,-6.56,3.25,-2.6);chart.rotation.y=Math.PI/2;box(.1,1.93,.08,M.wood,-6.51,3.25,-3.36);box(.1,1.93,.08,M.wood,-6.51,3.25,-1.84);box(.1,.08,1.6,M.wood,-6.51,4.19,-2.6);box(.1,.08,1.6,M.wood,-6.51,2.31,-2.6);
+// 廊灯：金属骨架、暖色玻璃与真实点光
+const lanternGlass=s.mat({color:0xecc877,emissive:0xf0a342,emissiveIntensity:.55,roughness:.3,transparent:true,opacity:.82});
+[-4.4,0,4.4].forEach((x,i)=>{cyl(.018,.018,.55,M.iron,x,4.9,-5.25);const glass=cyl(.17,.22,.52,lanternGlass,x,4.38,-5.25);cyl(.08,.25,.18,M.iron,x,4.72,-5.25);cyl(.25,.18,.12,M.iron,x,4.06,-5.25);for(let j=0;j<4;j++){const bar=box(.018,.56,.018,M.iron,x+Math.sin(j*Math.PI/2)*.18,4.38,-5.25+Math.cos(j*Math.PI/2)*.18);bar.rotation.y=j*Math.PI/2}const light=new THREE.PointLight(0xffb35f,.35,5,2);light.position.set(x,4.3,-4.9);s.scene.add(light);lanterns.push(light)});
+// 可检视物件的叙事与建模标注
+const objectInfo={
+ letters:{no:'01 / 通信',title:'圆桌 · 雨停前的信',desc:'圆桌偏离庭院中轴，令信面成为近景的视觉停顿。三足底座、圆形桌面与信封形成一组便于拆建的独立模块；墨瓶、羽笔和杯子提供尺度。',specs:[['构成','圆桌 / 信纸 / 信封 / 墨瓶'],['主材质','旧硬木、信面与潮时纸'],['建模提示','纸页离地 2—3 cm，避免共面闪烁']],note:'通信主题取自文学依据；桌面信文与陈设为本作虚构，不是原书引文。',target:[1.05,1.15,1.15],eye:[5.3,4.2,6.1],tex:'paper'},
+ telegraph:{no:'02 / 时间',title:'方桌 · 向河港的电报',desc:'厚重方桌与圆桌构成形状对照。黄铜键杆、双线圈、纸带和沿桌角落下的电线，把“远距离”压缩成可以检视的机械细节。',specs:[['构成','方桌 / 电键 / 双线圈 / 方凳'],['主材质','旧硬木、黄铜、信面纸'],['建模提示','金属仅小面积使用，控制高光']],note:'电报装置为视觉化创作模型，不宣称复原某一历史机型。',target:[-3.75,1.2,-3.72],eye:[1.0,3.9,1.25],tex:'wood'},
+ rocker:{no:'03 / 缺席',title:'摇椅 · 留白的位置',desc:'摇椅面向庭院而非墙面。弧形摇脚、扶手与重新编织的座靠形成清楚的正侧背三视图关系，空座把人的存在留在画面之外。',specs:[['构成','弯木摇脚 / 木框 / 编织座靠'],['主材质','旧硬木、重编座面'],['建模提示','摇脚用曲线管体，座靠分开贴图']],note:'编织形式只受现代修复案例启发，不作为小说年代的物证。',target:[4.35,1.05,2.85],eye:[8.3,3.8,7.25],tex:'weave'},
+ lounge:{no:'04 / 停留',title:'扶手椅 · 深青的阴面',desc:'低坐深扶手椅与浅色花砖形成明暗对比。人字织纹在近看时显现，铜色小钉作为极少量装饰，不破坏旧宅的朴素。',specs:[['构成','木框 / 厚坐垫 / 软包靠背'],['主材质','深青织物、旧硬木'],['建模提示','靠背略后仰，坐垫与木框分件']],note:'家具为本场景原创组合，用于后续建模比例和材质参考。',target:[-2.7,1.1,3.25],eye:[2.0,3.4,7.1],tex:'fabric'},
+ library:{no:'05 / 累积',title:'书架 · 时间的厚度',desc:'开放木书架贴着侧墙，五色书脊以不完全相同的高度排列。顶层瓷瓶与横放书打破网格，使“累积”看起来并非一次性陈设。',specs:[['构成','五层开放架 / 书脊 / 瓷瓶'],['主材质','旧硬木、低饱和书布'],['建模提示','书本成组实例化，保留少量倾斜']],note:'内院、木梁与书架形式受地域住宅案例启发，非小说原景测绘。',target:[-6.05,1.9,-1.55],eye:[-.6,4.0,2.4],tex:'wood'}
+};
+// 材质册：缩略图、独立大图与原始 PNG 均来自当前 CanvasTexture
+const track=$('#textureTrack');
+track.innerHTML=textures.map(t=>`<article class="texture-card"><button class="texture-open" data-texture="${t.id}" data-hit="32" aria-label="查看${t.name}大图"><img src="${t.url}" alt="${t.name}贴图缩略图"></button><div class="texture-info"><b data-fit="12">${t.name}</b><small>${t.w} × ${t.h}<br>PNG / 实际使用</small><button class="texture-save" data-save="${t.id}" data-hit="32">↓ 保存贴图</button></div></article>`).join('');
+let currentTexture=null,selectedId=null,currentView='overview',cameraTween=null,lastFocus=null;
+function toast(msg){const el=$('#toast');el.textContent=msg;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2200)}
+function openModal(id){lastFocus=document.activeElement;$('#'+id).classList.add('open');const close=$('#'+id).querySelector('.modal-close');setTimeout(()=>close.focus(),80)}
+function closeModal(id){$('#'+id).classList.remove('open');if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+function openTexture(id){const t=textures.find(v=>v.id===id);if(!t)return;currentTexture=t;$('#textureLarge').src=t.url;$('#textureLarge').alt=t.name+'完整二维贴图';$('#textureTitle').textContent=t.name;$('#textureFile').textContent=t.filename+'  ·  '+t.w+' × '+t.h+' px';$('#textureDesc').textContent=t.desc;$('#textureFacts').innerHTML=`<div class="spec"><dt>应用场景</dt><dd>${t.usage}</dd></div><div class="spec"><dt>色彩空间</dt><dd>sRGB / 不透明 PNG</dd></div><div class="spec"><dt>重复设置</dt><dd>U ${t.texture.repeat.x.toFixed(2)} / V ${t.texture.repeat.y.toFixed(2)}</dd></div>`;openModal('textureModal')}
+function saveTexture(id){const t=textures.find(v=>v.id===id);if(!t)return;const a=document.createElement('a');a.href=t.url;a.download=t.filename;document.body.appendChild(a);a.click();a.remove();toast('已请求保存：'+t.name+'.png')}
+track.addEventListener('click',e=>{const open=e.target.closest('[data-texture]'),save=e.target.closest('[data-save]');if(open)openTexture(open.dataset.texture);if(save)saveTexture(save.dataset.save)});
+$('#downloadTexture').addEventListener('click',()=>{if(currentTexture)saveTexture(currentTexture.id)});
+$$('[data-close]').forEach(b=>b.addEventListener('click',()=>closeModal(b.dataset.close)));
+$$('.modal').forEach(m=>m.addEventListener('pointerdown',e=>{if(e.target===m)closeModal(m.id)}));
+$('#notesBtn').addEventListener('click',()=>openModal('notesModal'));
+// 观察点与平滑镜头
+const views={
+ overview:{target:[0,1.65,-.35],eye:[15.2,11.2,17.4]},
+ letters:{...objectInfo.letters,id:'letters'},telegraph:{...objectInfo.telegraph,id:'telegraph'},rocker:{...objectInfo.rocker,id:'rocker'},
+ arcade:{target:[0,2.05,-5.7],eye:[10.8,6.5,10.6]}
+};
+function controlsTarget(){const c=s.controls||s.orbitControls||s.control;if(c&&c.target)return c.target;if(s.target&&s.target.isVector3)return s.target;return null}
+function setTarget(v){const c=controlsTarget();if(c)c.copy(v)}
+function goView(name,instant=false){const v=views[name];if(!v)return;currentView=name;const endPos=new THREE.Vector3(...v.eye),endTarget=new THREE.Vector3(...v.target);
+  $$('.view-btn').forEach(b=>b.classList.toggle('active',b.dataset.view===name));
+  if(instant){cameraTween=null;s.camera.position.copy(endPos);setTarget(endTarget);s.camera.lookAt(endTarget);s.render();return}
+  const startPos=s.camera.position.clone(),ct=controlsTarget(),startTarget=ct?ct.clone():new THREE.Vector3(0,1.5,0),start=performance.now(),dur=850;
+  cameraTween={tick(now){const p=Math.min(1,(now-start)/dur),e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;s.camera.position.lerpVectors(startPos,endPos,e);const tar=new THREE.Vector3().lerpVectors(startTarget,endTarget,e);setTarget(tar);s.camera.lookAt(tar);if(p>=1)cameraTween=null}};
+}
+function selectObject(id,focus=false){const o=objectInfo[id];if(!o)return;selectedId=id;$('#detailNo').textContent='物件 '+o.no;$('#detailTitle').textContent=o.title;$('#detailDesc').textContent=o.desc;$('#detailSpecs').innerHTML=o.specs.map(x=>`<div class="spec"><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('');$('#detailNote').textContent=o.note;$('#detail').classList.add('open');Object.entries(markerEls).forEach(([k,el])=>el.classList.toggle('active',k===id));if(focus){views.focus={target:o.target,eye:o.eye};goView('focus');$$('.view-btn').forEach(b=>b.classList.remove('active'))}}
+$('#detailClose').addEventListener('click',()=>{$('#detail').classList.remove('open');selectedId=null;Object.values(markerEls).forEach(el=>el.classList.remove('active'))});
+$('#focusBtn').addEventListener('click',()=>{if(selectedId)selectObject(selectedId,true)});
+$('#detailTexture').addEventListener('click',()=>{if(selectedId)openTexture(objectInfo[selectedId].tex)});
+$$('.view-btn').forEach(b=>b.addEventListener('click',()=>{const name=b.dataset.view;goView(name);if(objectInfo[name])selectObject(name,false);else{$('#detail').classList.remove('open');selectedId=null}}));
+$('#resetBtn').addEventListener('click',()=>{goView('overview');$('#detail').classList.remove('open');toast('已回到庭院全景')});
+// 三维热点：每帧从世界坐标投影到界面
+const markerEls={};Object.entries(objectInfo).forEach(([id,o],i)=>{const b=document.createElement('button');b.className='marker';b.dataset.label=o.title.split(' · ')[1]||o.title;b.dataset.hit='32';b.setAttribute('aria-label','查看'+o.title);b.textContent=String(i+1).padStart(2,'0');b.addEventListener('click',()=>selectObject(id,true));$('#markers').appendChild(b);markerEls[id]=b});
+const projected=new THREE.Vector3();function updateMarkers(){const w=$('#view').clientWidth,h=$('#view').clientHeight;Object.entries(objectInfo).forEach(([id,o])=>{projected.set(...o.target).project(s.camera);const el=markerEls[id],visible=projected.z>-1&&projected.z<1&&Math.abs(projected.x)<1.05&&Math.abs(projected.y)<1.05;el.style.opacity=visible?'1':'0';el.style.pointerEvents=visible?'auto':'none';if(visible){const x=(projected.x*.5+.5)*w,y=(-projected.y*.5+.5)*h;el.style.transform=`translate(${x-15}px,${y-24}px)`}})}
+// 直接点选三维网格
+const raycaster=new THREE.Raycaster(),pointer=new THREE.Vector2();let down={x:0,y:0};
+s.renderer.domElement.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY}});
+s.renderer.domElement.addEventListener('pointerup',e=>{if(Math.hypot(e.clientX-down.x,e.clientY-down.y)>6)return;const r=s.renderer.domElement.getBoundingClientRect();pointer.x=((e.clientX-r.left)/r.width)*2-1;pointer.y=-((e.clientY-r.top)/r.height)*2+1;raycaster.setFromCamera(pointer,s.camera);const hits=raycaster.intersectObjects(pickables,true);if(hits.length){let obj=hits[0].object,id=obj.userData.oid;while(!id&&obj.parent){obj=obj.parent;id=obj.userData.oid}if(id)selectObject(id,true)}});
+// 两种时刻：只切换照明与气氛，保留同一场景
+let dusk=false;$('#lightBtn').addEventListener('click',()=>{dusk=!dusk;$('#stage').classList.toggle('dusk',dusk);$('#lightBtn').setAttribute('aria-pressed',String(dusk));$('#lightBtn').innerHTML=dusk?'◑ <span class="btn-label">回到午后</span>':'◐ <span class="btn-label">蓝调时刻</span>';sun.intensity=dusk?.65:3.25;sun.color.set(dusk?0xe5a77b:0xffd899);hemi.intensity=dusk?.72:2.25;fill.intensity=dusk?.45:.8;lanterns.forEach(l=>l.intensity=dusk?2.1:.35);lanternGlass.emissiveIntensity=dusk?2.4:.55;s.scene.fog.color.set(dusk?0x385b5c:0xcbd4bd);s.renderer.toneMappingExposure=dusk?.88:1.08;s.render()});
+$('#storyToggle').addEventListener('click',()=>{const open=$('#story').classList.toggle('expanded');$('#storyToggle').textContent=open?'收起创作说明 ↑':'读创作说明 ↓';$('#storyToggle').setAttribute('aria-expanded',String(open))});
+window.addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.modal.open').forEach(m=>closeModal(m.id));$('#detail').classList.remove('open');return}if($$('.modal.open').length)return;const names=['overview','letters','telegraph','rocker','arcade'];if(/^[1-5]$/.test(e.key)){const name=names[Number(e.key)-1];goView(name);if(objectInfo[name])selectObject(name,false)}if(e.key.toLowerCase()==='r')goView('overview')});
+// 初始取景、尺寸检查和渲染循环
+s.fit(house,1.08);goView('overview',true);s.renderer.setClearColor(0x000000,0);s.render();
+let frame=0;function tick(now){if(cameraTween)cameraTween.tick(now);updateMarkers();water.offset.x=(now*.000003)%1;water.offset.y=Math.sin(now*.00008)*.015;if(frame++%2===0)s.render();requestAnimationFrame(tick)}requestAnimationFrame(tick);
+setTimeout(()=>{try{Miyu.repair();console.info('UI audit',Miyu.audit());console.info('Scene report',s.report())}catch(err){console.warn(err)}$('#loading').style.opacity='0';setTimeout(()=>$('#loading').remove(),520)},280);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Arial, PingFang SC" data-pptx-page-role="ending">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#0F1C2B" data-pptx-role="background"/>
+  <rect id="section-header-rail" x="64" y="144" width="8" height="432" rx="4" fill="#4FC9E8" data-pptx-role="decoration"/>
+  <circle id="section-header-anchor" cx="1128" cy="180" r="72" fill="#16283C" stroke="#4A7BA7" stroke-width="1" data-pptx-role="decoration"/>
+  <g id="section-header-title-slot" data-pptx-bounds="160 224 896 112">
+    <text id="section-header-title-carrier" x="160" y="298" fill="#E6EDF5" font-size="50" font-weight="700">怎样证明改动真的保存了？</text>
+  </g>
+  <g id="section-header-body-slot" data-pptx-bounds="160 356 800 92">
+    <text id="section-header-body-carrier" x="160" y="408" fill="#E6EDF5" font-size="24">只改第二页的标题，再关闭项目。</text>
+  </g>
+</svg>

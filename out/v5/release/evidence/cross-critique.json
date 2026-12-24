@@ -1,0 +1,936 @@
+{
+  "ok": false,
+  "pages": [
+    {
+      "text_chars": 153,
+      "median_pt": 14.0,
+      "largest_pt": 112.0,
+      "hierarchy": 8.0,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 1,
+      "occupancy": "80000000be000000be0001f88000030cbf8002f4bf800264bff80264bff802648200030cb80001f8bfc00000bfe000f0bfe000bc800003e8bffe0000bffe0000bfff800680000000",
+      "pixel_sha256": "1ca5fe76d1314beb70cdc3e66cb1f48963ff85058d8f763452e8e50dfc113082",
+      "quiet_ratio": 0.6701,
+      "editable_text_boxes": 9,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 222,
+      "median_pt": 14.0,
+      "largest_pt": 66.0,
+      "hierarchy": 4.71,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 2,
+      "occupancy": "00000000700000007fffe0007fffe0007ff800007fe000007e2f0380402fc3c07f2f83c07f2080207f20c0607f2440407fa7ff807f27f8007fe400003fff8000000000007f800006",
+      "pixel_sha256": "0161bd3fd526f28b1eda1f13d7ee8ef8ba7df570a4e9439700ee422724d29b13",
+      "quiet_ratio": 0.6354,
+      "editable_text_boxes": 18,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 270,
+      "median_pt": 15.0,
+      "largest_pt": 55.0,
+      "hierarchy": 3.67,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 3,
+      "occupancy": "00000000700000007fffc0007fffe0007ff800007ffff8007c09003e7f0bf77e7f0bdfbe7f08003e7f0800007f8be1c07febe1f07fcbc1f07ff800000007ff00000000007ff80006",
+      "pixel_sha256": "3b540e66a450e536605b61be3d8c20914f461e1548499ae038429cab9e8e09fc",
+      "quiet_ratio": 0.5781,
+      "editable_text_boxes": 19,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 250,
+      "median_pt": 15.0,
+      "largest_pt": 44.0,
+      "hierarchy": 2.93,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 4,
+      "occupancy": "00000000700000007fffe0007fffe0007ff80000000000003fe07fc03b8078f03bfc7ff030007bf0300078f03bfc7f803bf87f803fc07f003ffe00007ffffffe7ffffffe7f800006",
+      "pixel_sha256": "eead283f4dd857cdaf85f7c8c454f12b4ab65633d726c478eff664b82878acb0",
+      "quiet_ratio": 0.5451,
+      "editable_text_boxes": 17,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 295,
+      "median_pt": 15.0,
+      "largest_pt": 31.0,
+      "hierarchy": 2.07,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 5,
+      "occupancy": "00000000700000007ff800007ff800007ffc00007e0007fe00f807827fffffe27ffffff27fffbff27fefbc023ffffffa7fffffe27fffffe27ffffffe3fff0000000000007ffc0006",
+      "pixel_sha256": "e12a5e3967c582f4277758c367d02974c7cc0fd8d49b5fdc60f3042810e97a04",
+      "quiet_ratio": 0.4635,
+      "editable_text_boxes": 11,
+      "charts": 1,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 197,
+      "median_pt": 12.0,
+      "largest_pt": 34.0,
+      "hierarchy": 2.83,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 6,
+      "occupancy": "00000000700000007fffe0007fffe0007ffc000000000000380601803c0781f03c1785f0380701803e07c1e0000180000001800003ffffc0021ff84003ffffc0003ff8007f800006",
+      "pixel_sha256": "f084a4fb192f7e45e317d4f11c23a5fcb280c38ed57a2e61a9b7b41c2087859c",
+      "quiet_ratio": 0.6771,
+      "editable_text_boxes": 21,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 247,
+      "median_pt": 15.0,
+      "largest_pt": 31.0,
+      "hierarchy": 2.07,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 7,
+      "occupancy": "00000000700000007fffc0007fffc0007fff80007fc000000ff83f043ffb3ffc35ab3ffc35bb3fc435ff3ffc35ab7ffc3fff7fc47ffffffc000000003fff0000000000007ffc0006",
+      "pixel_sha256": "675a788fa18f2f8849fb87309f623800cb15cd26308286fa203130755ad53e00",
+      "quiet_ratio": 0.5295,
+      "editable_text_boxes": 10,
+      "charts": 1,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 245,
+      "median_pt": 15.0,
+      "largest_pt": 31.0,
+      "hierarchy": 2.07,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 8,
+      "occupancy": "00000000780000007ffc00007ffc00007fff00003f7073803ff07f803e0078003fe07c00000000007e0000007fdff8007ffbccf87fdbccf87ffffffe40ffff027ffffffe7f800006",
+      "pixel_sha256": "fb615974404e4d60b3340648940dec97c28f2a8cf2bda4ab36c759ab029dfe01",
+      "quiet_ratio": 0.5503,
+      "editable_text_boxes": 14,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 221,
+      "median_pt": 13.0,
+      "largest_pt": 31.0,
+      "hierarchy": 2.38,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 9,
+      "occupancy": "00000000780000007ffff8007ffff8007ff8000000000000304ff1fe3e6ff1fe3c3bf77a001bdf7a3e39d1fa3e6ff1fe38000000000000003ff00fe03ff00fc0000000007f800006",
+      "pixel_sha256": "f5aa951c0b66ec2a8a2f42e5acd1841a8ca7e6bf781c3edd70be261d8f5d3459",
+      "quiet_ratio": 0.6128,
+      "editable_text_boxes": 15,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 291,
+      "median_pt": 14.0,
+      "largest_pt": 30.0,
+      "hierarchy": 2.14,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 10,
+      "occupancy": "00000000700000007ffffc007ffff8007ff8000000ffff0000ffff007ffffffe7fc1ff827fc1ff827fc1ff827fc1fffa7fc1ff827f81ff827ffffffe007ffc00000000007f800006",
+      "pixel_sha256": "0e288baf04f3720b5a32bbc2341c9cfe0c516803f27592106906279c214afdd2",
+      "quiet_ratio": 0.4896,
+      "editable_text_boxes": 14,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 428,
+      "median_pt": 12.0,
+      "largest_pt": 31.0,
+      "hierarchy": 2.59,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 11,
+      "occupancy": "00000000780000007ff7f8007ffff8007ffe0000613803fe7fffffc27d3e030279be03f27d3e03fa79bf020279bf03fa71bf83fa79be03fa7ffffffe7ffffc007ff0000000000006",
+      "pixel_sha256": "b3c80fb425e79b5039101c60d51e0375a242fe87a749697fd8738edb94e77966",
+      "quiet_ratio": 0.5035,
+      "editable_text_boxes": 30,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    }
+  ],
+  "repeated": [],
+  "design": {
+    "warnings": [
+      "第 2–4 页连续使用多个载文色块，检查是否可用图形直接表达关系",
+      "第 8–10 页标题位置重复且连续使用多个载文色块，检查是否可用图形直接表达关系",
+      "第 1 页 正文中小字号占比较高，请复核远距阅读",
+      "第 2 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+      "第 3 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+      "第 4 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+      "第 5 页 正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+      "第 6 页 正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+      "第 7 页 正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+      "第 8 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，正文缺少明显字号层级，可突出主要证据，文字与实色背景对比较低，请核对配色",
+      "第 9 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+      "第 10 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+      "第 11 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色"
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "title_box": null,
+        "body_chars": 78,
+        "body_units": 72.0,
+        "body_zones": 7,
+        "body_median_pt": 19.0,
+        "body_max_pt": 112.0,
+        "small_body_chars": 32,
+        "known_size_chars": 78,
+        "panel_count": 0,
+        "flow": "split",
+        "anchors": [
+          [
+            0.337,
+            0.12,
+            0.542,
+            0.048
+          ],
+          [
+            0.337,
+            0.28,
+            0.542,
+            0.13
+          ],
+          [
+            0.356,
+            0.62,
+            0.578,
+            0.122
+          ],
+          [
+            0.369,
+            0.409,
+            0.604,
+            0.115
+          ],
+          [
+            0.426,
+            0.822,
+            0.719,
+            0.041
+          ],
+          [
+            0.815,
+            0.637,
+            0.255,
+            0.056
+          ]
+        ],
+        "contrast_checked_chars": 152,
+        "contrast_unknown_chars": 1,
+        "min_contrast": 6.03,
+        "low_contrast_shape_ids": [],
+        "unresolved_objects": 0,
+        "signals": [
+          "small"
+        ]
+      },
+      {
+        "page": 2,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8229,
+          0.0852
+        ],
+        "body_chars": 158,
+        "body_units": 148.0,
+        "body_zones": 14,
+        "body_median_pt": 15.0,
+        "body_max_pt": 66.0,
+        "small_body_chars": 123,
+        "known_size_chars": 158,
+        "panel_count": 4,
+        "flow": "split",
+        "anchors": [
+          [
+            0.194,
+            0.552,
+            0.287,
+            0.493
+          ],
+          [
+            0.505,
+            0.409,
+            0.269,
+            0.207
+          ],
+          [
+            0.658,
+            0.719,
+            0.475,
+            0.157
+          ],
+          [
+            0.809,
+            0.409,
+            0.281,
+            0.207
+          ]
+        ],
+        "contrast_checked_chars": 222,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 3.96,
+        "low_contrast_shape_ids": [
+          2,
+          4,
+          13,
+          15,
+          17,
+          27,
+          28
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "dense",
+          "small",
+          "contrast"
+        ]
+      },
+      {
+        "page": 3,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8542,
+          0.0815
+        ],
+        "body_chars": 193,
+        "body_units": 178.0,
+        "body_zones": 15,
+        "body_median_pt": 15.0,
+        "body_max_pt": 55.0,
+        "small_body_chars": 121,
+        "known_size_chars": 193,
+        "panel_count": 6,
+        "flow": "split",
+        "anchors": [
+          [
+            0.222,
+            0.552,
+            0.344,
+            0.519
+          ],
+          [
+            0.499,
+            0.443,
+            0.148,
+            0.152
+          ],
+          [
+            0.549,
+            0.693,
+            0.248,
+            0.237
+          ],
+          [
+            0.707,
+            0.443,
+            0.148,
+            0.152
+          ],
+          [
+            0.826,
+            0.693,
+            0.248,
+            0.237
+          ],
+          [
+            0.896,
+            0.443,
+            0.108,
+            0.152
+          ]
+        ],
+        "contrast_checked_chars": 270,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 3.53,
+        "low_contrast_shape_ids": [
+          2,
+          4,
+          6,
+          9,
+          30,
+          31
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "dense",
+          "small",
+          "contrast"
+        ]
+      },
+      {
+        "page": 4,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8646,
+          0.0815
+        ],
+        "body_chars": 185,
+        "body_units": 177.5,
+        "body_zones": 13,
+        "body_median_pt": 15.0,
+        "body_max_pt": 44.0,
+        "small_body_chars": 128,
+        "known_size_chars": 185,
+        "panel_count": 3,
+        "flow": "row",
+        "anchors": [
+          [
+            0.269,
+            0.554,
+            0.438,
+            0.522
+          ],
+          [
+            0.595,
+            0.498,
+            0.102,
+            0.137
+          ],
+          [
+            0.731,
+            0.554,
+            0.438,
+            0.522
+          ]
+        ],
+        "contrast_checked_chars": 245,
+        "contrast_unknown_chars": 5,
+        "min_contrast": 4.26,
+        "low_contrast_shape_ids": [
+          2,
+          4,
+          7,
+          12,
+          30,
+          31
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "dense",
+          "small",
+          "contrast"
+        ]
+      },
+      {
+        "page": 5,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8646,
+          0.0815
+        ],
+        "body_chars": 129,
+        "body_units": 114.0,
+        "body_zones": 7,
+        "body_median_pt": 13.0,
+        "body_max_pt": 26.0,
+        "small_body_chars": 92,
+        "known_size_chars": 129,
+        "panel_count": 1,
+        "flow": "chart",
+        "anchors": [],
+        "contrast_checked_chars": 203,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 4.37,
+        "low_contrast_shape_ids": [
+          4,
+          16,
+          17
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "small",
+          "contrast"
+        ]
+      },
+      {
+        "page": 6,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8854,
+          0.0815
+        ],
+        "body_chars": 132,
+        "body_units": 129.0,
+        "body_zones": 17,
+        "body_median_pt": 13.0,
+        "body_max_pt": 34.0,
+        "small_body_chars": 98,
+        "known_size_chars": 132,
+        "panel_count": 4,
+        "flow": "split",
+        "anchors": [
+          [
+            0.188,
+            0.472,
+            0.275,
+            0.333
+          ],
+          [
+            0.5,
+            0.8,
+            0.575,
+            0.107
+          ],
+          [
+            0.515,
+            0.472,
+            0.25,
+            0.333
+          ],
+          [
+            0.825,
+            0.472,
+            0.25,
+            0.333
+          ]
+        ],
+        "contrast_checked_chars": 197,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 2.29,
+        "low_contrast_shape_ids": [
+          4,
+          9,
+          10,
+          12,
+          15,
+          16,
+          18,
+          21,
+          26,
+          28,
+          29
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "small",
+          "contrast"
+        ]
+      },
+      {
+        "page": 7,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8854,
+          0.0815
+        ],
+        "body_chars": 117,
+        "body_units": 110.5,
+        "body_zones": 6,
+        "body_median_pt": 15.0,
+        "body_max_pt": 19.0,
+        "small_body_chars": 78,
+        "known_size_chars": 117,
+        "panel_count": 4,
+        "flow": "chart",
+        "anchors": [],
+        "contrast_checked_chars": 196,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 4.31,
+        "low_contrast_shape_ids": [
+          2,
+          4,
+          19,
+          20
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "small",
+          "contrast"
+        ]
+      },
+      {
+        "page": 8,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8854,
+          0.0815
+        ],
+        "body_chars": 183,
+        "body_units": 173.5,
+        "body_zones": 10,
+        "body_median_pt": 15.0,
+        "body_max_pt": 17.0,
+        "small_body_chars": 116,
+        "known_size_chars": 183,
+        "panel_count": 5,
+        "flow": "grid",
+        "anchors": [
+          [
+            0.177,
+            0.713,
+            0.254,
+            0.159
+          ],
+          [
+            0.269,
+            0.407,
+            0.438,
+            0.237
+          ],
+          [
+            0.502,
+            0.713,
+            0.254,
+            0.159
+          ],
+          [
+            0.731,
+            0.407,
+            0.438,
+            0.237
+          ],
+          [
+            0.825,
+            0.713,
+            0.25,
+            0.159
+          ]
+        ],
+        "contrast_checked_chars": 245,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 4.37,
+        "low_contrast_shape_ids": [
+          4,
+          23,
+          24
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "dense",
+          "small",
+          "flat",
+          "contrast"
+        ]
+      },
+      {
+        "page": 9,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8958,
+          0.0815
+        ],
+        "body_chars": 153,
+        "body_units": 149.0,
+        "body_zones": 11,
+        "body_median_pt": 13.0,
+        "body_max_pt": 22.0,
+        "small_body_chars": 111,
+        "known_size_chars": 153,
+        "panel_count": 6,
+        "flow": "split",
+        "anchors": [
+          [
+            0.165,
+            0.389,
+            0.229,
+            0.193
+          ],
+          [
+            0.165,
+            0.641,
+            0.229,
+            0.193
+          ],
+          [
+            0.324,
+            0.838,
+            0.548,
+            0.106
+          ],
+          [
+            0.509,
+            0.517,
+            0.215,
+            0.256
+          ],
+          [
+            0.786,
+            0.838,
+            0.327,
+            0.106
+          ],
+          [
+            0.836,
+            0.517,
+            0.227,
+            0.256
+          ]
+        ],
+        "contrast_checked_chars": 221,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 4.37,
+        "low_contrast_shape_ids": [
+          4,
+          25,
+          26
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "dense",
+          "small",
+          "contrast"
+        ]
+      },
+      {
+        "page": 10,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8854,
+          0.0815
+        ],
+        "body_chars": 222,
+        "body_units": 217.5,
+        "body_zones": 10,
+        "body_median_pt": 15.0,
+        "body_max_pt": 23.0,
+        "small_body_chars": 204,
+        "known_size_chars": 222,
+        "panel_count": 3,
+        "flow": "split",
+        "anchors": [
+          [
+            0.269,
+            0.607,
+            0.438,
+            0.415
+          ],
+          [
+            0.5,
+            0.319,
+            0.9,
+            0.078
+          ],
+          [
+            0.731,
+            0.607,
+            0.438,
+            0.415
+          ]
+        ],
+        "contrast_checked_chars": 291,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 3.91,
+        "low_contrast_shape_ids": [
+          11
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "dense",
+          "small",
+          "contrast"
+        ]
+      },
+      {
+        "page": 11,
+        "title_box": [
+          0.05,
+          0.1222,
+          0.8958,
+          0.0815
+        ],
+        "body_chars": 276,
+        "body_units": 182.5,
+        "body_zones": 6,
+        "body_median_pt": 9.0,
+        "body_max_pt": 22.0,
+        "small_body_chars": 272,
+        "known_size_chars": 276,
+        "panel_count": 2,
+        "flow": "table",
+        "anchors": [],
+        "contrast_checked_chars": 306,
+        "contrast_unknown_chars": 0,
+        "min_contrast": 4.31,
+        "low_contrast_shape_ids": [
+          2,
+          4,
+          14
+        ],
+        "unresolved_objects": 0,
+        "signals": [
+          "dense",
+          "small",
+          "contrast"
+        ]
+      }
+    ],
+    "runs": [
+      {
+        "kind": "title",
+        "start": 3,
+        "end": 5,
+        "length": 3,
+        "warning": false,
+        "panel_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "title",
+        "start": 6,
+        "end": 11,
+        "length": 6,
+        "warning": false,
+        "panel_pages": [
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "kind": "panels",
+        "start": 2,
+        "end": 4,
+        "length": 3,
+        "warning": true
+      },
+      {
+        "kind": "panels",
+        "start": 8,
+        "end": 10,
+        "length": 3,
+        "warning": true
+      }
+    ],
+    "summary": {
+      "pages": 11,
+      "panel_count": 38,
+      "panel_pages": 9,
+      "dense_pages": 7,
+      "small_text_pages": 11,
+      "flat_pages": 1,
+      "low_contrast_pages": 10,
+      "flows": {
+        "split": 6,
+        "row": 1,
+        "chart": 2,
+        "grid": 1,
+        "table": 1
+      },
+      "max_title_run": 6,
+      "max_flow_run": 0,
+      "max_panel_run": 3,
+      "unresolved_objects": 0,
+      "contrast_unknown_chars": 6
+    }
+  },
+  "claims": [
+    {
+      "page": 2,
+      "code": "missing_base",
+      "reason": "大幅变化未见明确比较基准，请复核起止值、分母和比率方向。"
+    }
+  ],
+  "bar_directions": {
+    "ok": false,
+    "charts": [
+      {
+        "page": 5,
+        "chart": 1,
+        "status": "mismatch",
+        "reason": "柱形方向与原生数据正负号不符"
+      },
+      {
+        "page": 7,
+        "chart": 1,
+        "status": "mismatch",
+        "reason": "未读到应有的柱形"
+      }
+    ],
+    "errors": [
+      "第 5 页第 1 图 柱形方向与原生数据正负号不符",
+      "第 7 页第 1 图 未读到应有的柱形"
+    ],
+    "warnings": []
+  },
+  "errors": [
+    "第 5 页第 1 图 柱形方向与原生数据正负号不符",
+    "第 7 页第 1 图 未读到应有的柱形"
+  ],
+  "warnings": [
+    "第 1 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 2 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 6 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 9 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 10 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 11 页 字多且字号中位数偏小，请检查投影可读性",
+    "第 2–4 页连续使用多个载文色块，检查是否可用图形直接表达关系",
+    "第 8–10 页标题位置重复且连续使用多个载文色块，检查是否可用图形直接表达关系",
+    "第 1 页 正文中小字号占比较高，请复核远距阅读",
+    "第 2 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 3 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 4 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 5 页 正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 6 页 正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 7 页 正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 8 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，正文缺少明显字号层级，可突出主要证据，文字与实色背景对比较低，请核对配色",
+    "第 9 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 10 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 11 页 正文较密，可把解释移至讲者备注，正文中小字号占比较高，请复核远距阅读，文字与实色背景对比较低，请核对配色",
+    "第 2 页 大幅变化未见明确比较基准，请复核起止值、分母和比率方向。"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "version": "scene/1",
+  "source_sha256": "398945c28f714c4d20e0331315b232683543c8ce80c358ebb53f7c3c9f6e3473",
+  "scenes": [
+    {
+      "page": 1,
+      "purpose": "从现象出发，确定要观察的指标",
+      "background": "F7F6F0",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "同一家店，今天为什么要多等这么久？",
+          "box": [
+            42,
+            30,
+            875,
+            85
+          ],
+          "size": 40,
+          "role": "headline",
+          "bold": true
+        },
+        {
+          "kind": "relation",
+          "box": [
+            45,
+            128,
+            870,
+            355
+          ],
+          "origin": "等待时间变长",
+          "context": "先排查两个方向",
+          "palette": [
+            "20655F",
+            "B93C23"
+          ],
+          "host_editable": true,
+          "links": [
+            {
+              "when": "来客增加",
+              "why": "更多人同时进店",
+              "result": "看每小时客流"
+            },
+            {
+              "when": "出餐变慢",
+              "why": "每单占用时间增加",
+              "result": "看每单耗时"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

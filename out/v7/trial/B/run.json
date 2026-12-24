@@ -1,0 +1,33 @@
+{
+  "arm": "B",
+  "program": "Kimi Code",
+  "model": "kimi-code/k3.1-pro",
+  "version": "2.8.1",
+  "prompt_sha256": "8801d5376991eaeda9f91f0a1bacb4acc8bce297c048908a918f60a697169933",
+  "inputs": {
+    "agent.md": "06ebfe8577a64f88311d0a3cd12e7ee055c0f63c636bc764eafacdd3fc9cfb61",
+    "transport.py": "dcf1819c30773b24a996740ae6da017040b7a8b82ec8d85068f086b7bfef28ff",
+    "tool.txt": "8cf2679e9a4a24e5bd3ad417f6cb93ca3bb797d2352195bd11bec643e554a7a4",
+    "prompt.txt": "cb99b75cc0c647a4a5b0a9dd1f5399311e289cb788269ec9712cad71c9fef98e",
+    "site/THREE-LICENSE.txt": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+    "site/three.min.js": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+    "site/miyu.js": "a57b62730b68f6809643775c6531dc6d03b335f4710fa049294d5aa1c757c994"
+  },
+  "started": "2026-12-19T15:49:39.963179+00:00",
+  "exit": 0,
+  "elapsed_s": 696.18,
+  "ended": "2026-12-19T16:01:16.138407+00:00",
+  "sealed": true,
+  "html_sha256": "a3209cd954cbb16e0f5a6a80dd6ae1a79abecfe37cde1eee8d2ea3a3be327ca6",
+  "usage": {
+    "status": "observed",
+    "calls": 6,
+    "models": [
+      "kimi-code/k3.1-pro"
+    ],
+    "inputOther": 31352,
+    "output": 29838,
+    "inputCacheRead": 97711,
+    "inputCacheCreation": 0
+  }
+}

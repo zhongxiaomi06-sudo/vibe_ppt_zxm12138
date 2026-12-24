@@ -1,0 +1,16 @@
+{
+  "model": "qwen2.5:0.5b",
+  "created_at": "2026-12-19T12:56:17.986228Z",
+  "message": {
+    "role": "assistant",
+    "content": "```xml\n<svg xmlns=\"http://www.w3.org/2000/svg\" lang=\"zh-CN\" width=\"1280\" height=\"720\" viewBox=\"0 0 1280 720\" data-pptx-page-role=\"cover\">\n    <rect x=\"0\" y=\"0\" width=\"1280\" height=\"720\" fill=\"#000000\"/>\n    <text x=\"50%\" y=\"360\" font-family=\"Arial, PingFang SC\">输入变了，预览为什么没变？</text>\n</svg>\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 6595652917,
+  "load_duration": 2284383542,
+  "prompt_eval_count": 1498,
+  "prompt_eval_duration": 1178190000,
+  "eval_count": 136,
+  "eval_duration": 3117723000
+}

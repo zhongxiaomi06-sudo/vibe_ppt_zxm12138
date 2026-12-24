@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Arial, PingFang SC" data-pptx-page-role="content">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#0F1C2B" data-pptx-role="background"/>
+  <rect id="three-card-panel-one" x="64" y="168" width="368" height="472" rx="16" fill="#16283C" stroke="#4A7BA7" stroke-width="1" data-pptx-role="decoration"/>
+  <rect id="three-card-panel-two" x="456" y="168" width="368" height="472" rx="16" fill="#16283C" stroke="#4A7BA7" stroke-width="1" data-pptx-role="decoration"/>
+  <rect id="three-card-panel-three" x="848" y="168" width="368" height="472" rx="16" fill="#16283C" stroke="#4A7BA7" stroke-width="1" data-pptx-role="decoration"/>
+  <g id="three-card-title-slot" data-pptx-bounds="64 48 1152 80">
+    <text id="three-card-title-carrier" x="64" y="102" fill="#E6EDF5" font-size="36" font-weight="700">让导出文件读到同一份内容</text>
+  </g>
+  <g id="three-card-one-slot" data-pptx-bounds="88 192 320 424">
+    <text id="three-card-one-carrier" x="88" y="230.0" fill="#E6EDF5" font-size="22">读取材料<tspan x="88" dy="28.8">分配来源标识</tspan></text>
+  </g>
+  <g id="three-card-two-slot" data-pptx-bounds="480 192 320 424">
+    <text id="three-card-two-carrier" x="480" y="230.0" fill="#E6EDF5" font-size="22">组织文稿<tspan x="480" dy="28.8">按页保存正文与引用</tspan></text>
+  </g>
+  <g id="three-card-three-slot" data-pptx-bounds="872 192 320 424">
+    <text id="three-card-three-carrier" x="872" y="230.0" fill="#E6EDF5" font-size="22">导出文件<tspan x="872" dy="28.8">写入文本框与图表</tspan></text>
+  </g>
+</svg>

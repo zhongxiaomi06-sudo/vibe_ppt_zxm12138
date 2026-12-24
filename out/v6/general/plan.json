@@ -1,0 +1,1276 @@
+{
+  "version": "scene/1",
+  "source_sha256": "53ad3a84929517146a4a3664166e3133f3e3ab6ece24e3d209eb10a21e6c3e3a",
+  "scenes": [
+    {
+      "page": 1,
+      "purpose": "第一次合排，换景时谁在等谁？",
+      "background": "FFFFFF",
+      "notes": "模拟案例。每位同学只记录自己被迫停下来的那一刻。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "校园剧社 · 换景排练",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "6B375F",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "第一次合排，换景时谁在等谁？",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "vector",
+          "name": "页底分隔线",
+          "box": [
+            36,
+            530,
+            888,
+            2
+          ],
+          "paths": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                888,
+                0
+              ]
+            ]
+          ],
+          "color": "6B375F",
+          "stroke": 2
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            143,
+            420,
+            146
+          ],
+          "color": "FAE8D8"
+        },
+        {
+          "kind": "text",
+          "text": "舞台左侧",
+          "box": [
+            68,
+            162,
+            380,
+            36
+          ],
+          "size": 19,
+          "color": "6B375F",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "桌子撤走后，布景组才发现下一幕还要用它。",
+          "box": [
+            68,
+            204,
+            380,
+            65
+          ],
+          "size": 13,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            492,
+            143,
+            420,
+            146
+          ],
+          "color": "E2EEF1"
+        },
+        {
+          "kind": "text",
+          "text": "舞台右侧",
+          "box": [
+            512,
+            162,
+            380,
+            36
+          ],
+          "size": 19,
+          "color": "6B375F",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "两张长椅外观一样，演员要翻过来找各自的编号。",
+          "box": [
+            512,
+            204,
+            380,
+            65
+          ],
+          "size": 13,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            309,
+            420,
+            146
+          ],
+          "color": "F2E6F5"
+        },
+        {
+          "kind": "text",
+          "text": "灯光台",
+          "box": [
+            68,
+            328,
+            380,
+            36
+          ],
+          "size": 19,
+          "color": "6B375F",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "工作人员看不到后台的手势，一直等到有人喊话。",
+          "box": [
+            68,
+            370,
+            380,
+            65
+          ],
+          "size": 13,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            492,
+            309,
+            420,
+            146
+          ],
+          "color": "E5EFD9"
+        },
+        {
+          "kind": "text",
+          "text": "音响台",
+          "box": [
+            512,
+            328,
+            380,
+            36
+          ],
+          "size": 19,
+          "color": "6B375F",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "同一段音乐存了两个版本，开场前还在核对文件名。",
+          "box": [
+            512,
+            370,
+            380,
+            65
+          ],
+          "size": 13,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "1",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "purpose": "把下一幕需要的东西留在手边",
+      "background": "FFFFFF",
+      "notes": "模拟案例。每组带一个明确的调整方案进入第二次合排。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "校园剧社 · 换景排练",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "6B375F",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "把下一幕需要的东西留在手边",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "vector",
+          "name": "页底分隔线",
+          "box": [
+            36,
+            530,
+            888,
+            2
+          ],
+          "paths": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                888,
+                0
+              ]
+            ]
+          ],
+          "color": "6B375F",
+          "stroke": 2
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            143,
+            420,
+            146
+          ],
+          "color": "FAE8D8"
+        },
+        {
+          "kind": "text",
+          "text": "桌子留场",
+          "box": [
+            68,
+            162,
+            380,
+            36
+          ],
+          "size": 19,
+          "color": "6B375F",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "桌面换一块布就能转场，省去先撤下再搬回的往返。",
+          "box": [
+            68,
+            204,
+            380,
+            65
+          ],
+          "size": 13,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            492,
+            143,
+            420,
+            146
+          ],
+          "color": "E2EEF1"
+        },
+        {
+          "kind": "text",
+          "text": "长椅分区",
+          "box": [
+            512,
+            162,
+            380,
+            36
+          ],
+          "size": 19,
+          "color": "6B375F",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "用不同颜色的贴纸标记左右两区的长椅和存放位置。",
+          "box": [
+            512,
+            204,
+            380,
+            65
+          ],
+          "size": 13,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            309,
+            420,
+            146
+          ],
+          "color": "F2E6F5"
+        },
+        {
+          "kind": "text",
+          "text": "统一报幕",
+          "box": [
+            68,
+            328,
+            380,
+            36
+          ],
+          "size": 19,
+          "color": "6B375F",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "场务在台侧确认布景就位后，通过耳机发出灯光口令。",
+          "box": [
+            68,
+            370,
+            380,
+            65
+          ],
+          "size": 13,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            492,
+            309,
+            420,
+            146
+          ],
+          "color": "E5EFD9"
+        },
+        {
+          "kind": "text",
+          "text": "音乐定版",
+          "box": [
+            512,
+            328,
+            380,
+            36
+          ],
+          "size": 19,
+          "color": "6B375F",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "只在播放列表保留确认过的版本，按幕次核对播放顺序。",
+          "box": [
+            512,
+            370,
+            380,
+            65
+          ],
+          "size": 13,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "2",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "purpose": "从落幕到开灯，口令如何传递？",
+      "background": "FFFFFF",
+      "notes": "模拟案例。上一个动作完成后再执行下一个动作。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "校园剧社 · 换景排练",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "6B375F",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "从落幕到开灯，口令如何传递？",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            156,
+            244,
+            286
+          ],
+          "color": "FAE8D8"
+        },
+        {
+          "kind": "text",
+          "text": "演员离场",
+          "box": [
+            66,
+            188,
+            208,
+            45
+          ],
+          "size": 15,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "收尾台词说完后撤到侧台。",
+          "box": [
+            66,
+            244,
+            208,
+            74
+          ],
+          "size": 11,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "场务接到退场确认。",
+          "box": [
+            66,
+            337,
+            208,
+            68
+          ],
+          "size": 10,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "vector",
+          "name": "先后顺序",
+          "box": [
+            302,
+            290,
+            46,
+            18
+          ],
+          "paths": [
+            [
+              [
+                0,
+                9
+              ],
+              [
+                46,
+                9
+              ]
+            ],
+            [
+              [
+                36,
+                0
+              ],
+              [
+                46,
+                9
+              ],
+              [
+                36,
+                18
+              ]
+            ]
+          ],
+          "color": "6B375F",
+          "stroke": 2
+        },
+        {
+          "kind": "rect",
+          "box": [
+            358,
+            156,
+            244,
+            286
+          ],
+          "color": "E2EEF1"
+        },
+        {
+          "kind": "text",
+          "text": "布景就位",
+          "box": [
+            376,
+            188,
+            208,
+            45
+          ],
+          "size": 15,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "换好桌布，把长椅放在标记处。",
+          "box": [
+            376,
+            244,
+            208,
+            74
+          ],
+          "size": 11,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "场务向灯光台发出就绪口令。",
+          "box": [
+            376,
+            337,
+            208,
+            68
+          ],
+          "size": 10,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "vector",
+          "name": "先后顺序",
+          "box": [
+            612,
+            290,
+            46,
+            18
+          ],
+          "paths": [
+            [
+              [
+                0,
+                9
+              ],
+              [
+                46,
+                9
+              ]
+            ],
+            [
+              [
+                36,
+                0
+              ],
+              [
+                46,
+                9
+              ],
+              [
+                36,
+                18
+              ]
+            ]
+          ],
+          "color": "6B375F",
+          "stroke": 2
+        },
+        {
+          "kind": "rect",
+          "box": [
+            668,
+            156,
+            244,
+            286
+          ],
+          "color": "F2E6F5"
+        },
+        {
+          "kind": "text",
+          "text": "灯光渐亮",
+          "box": [
+            686,
+            188,
+            208,
+            45
+          ],
+          "size": 15,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "灯光师按下一幕的预设开灯。",
+          "box": [
+            686,
+            244,
+            208,
+            74
+          ],
+          "size": 11,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "演员按灯光提示入场。",
+          "box": [
+            686,
+            337,
+            208,
+            68
+          ],
+          "size": 10,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "3",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "purpose": "音效出错时，如何重新接上这一幕？",
+      "background": "FFFFFF",
+      "notes": "模拟案例。上一个动作完成后再执行下一个动作。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "校园剧社 · 换景排练",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "6B375F",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "音效出错时，如何重新接上这一幕？",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            93,
+            126,
+            774,
+            76
+          ],
+          "color": "FAE8D8"
+        },
+        {
+          "kind": "text",
+          "text": "暂停播放",
+          "box": [
+            113,
+            144,
+            145,
+            40
+          ],
+          "size": 14,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "演员停在当前动作，音响师暂停错播的片段。",
+          "box": [
+            276,
+            132,
+            558,
+            28
+          ],
+          "size": 11,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "场务记下最后一句台词。",
+          "box": [
+            276,
+            164,
+            558,
+            26
+          ],
+          "size": 10,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "vector",
+          "name": "先后顺序",
+          "box": [
+            471,
+            207,
+            18,
+            46
+          ],
+          "paths": [
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                46
+              ]
+            ],
+            [
+              [
+                0,
+                36
+              ],
+              [
+                9,
+                46
+              ],
+              [
+                18,
+                36
+              ]
+            ]
+          ],
+          "color": "6B375F",
+          "stroke": 2
+        },
+        {
+          "kind": "rect",
+          "box": [
+            93,
+            258,
+            774,
+            76
+          ],
+          "color": "E2EEF1"
+        },
+        {
+          "kind": "text",
+          "text": "找回位置",
+          "box": [
+            113,
+            276,
+            145,
+            40
+          ],
+          "size": 14,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "音响师核对幕次和轨道，演员回到台词前的位置。",
+          "box": [
+            276,
+            264,
+            558,
+            28
+          ],
+          "size": 11,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "双方确认重来的起点。",
+          "box": [
+            276,
+            296,
+            558,
+            26
+          ],
+          "size": 10,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "vector",
+          "name": "先后顺序",
+          "box": [
+            471,
+            339,
+            18,
+            46
+          ],
+          "paths": [
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                46
+              ]
+            ],
+            [
+              [
+                0,
+                36
+              ],
+              [
+                9,
+                46
+              ],
+              [
+                18,
+                36
+              ]
+            ]
+          ],
+          "color": "6B375F",
+          "stroke": 2
+        },
+        {
+          "kind": "rect",
+          "box": [
+            93,
+            390,
+            774,
+            76
+          ],
+          "color": "F2E6F5"
+        },
+        {
+          "kind": "text",
+          "text": "继续排练",
+          "box": [
+            113,
+            408,
+            145,
+            40
+          ],
+          "size": 14,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "场务重新发出指令，演出台词和音效依次接入。",
+          "box": [
+            276,
+            396,
+            558,
+            28
+          ],
+          "size": 11,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "记录员在排练表上注明中断原因。",
+          "box": [
+            276,
+            428,
+            558,
+            26
+          ],
+          "size": 10,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "4",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "purpose": "哪一幕还需要再排一次？",
+      "background": "FFFFFF",
+      "notes": "模拟案例。用第二轮耗时减第一轮耗时。正值说明本次换景多用了一些时间。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "校园剧社 · 换景排练",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "6B375F",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "哪一幕还需要再排一次？",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "chart",
+          "index": 1,
+          "box": [
+            48,
+            142,
+            558,
+            310
+          ]
+        },
+        {
+          "kind": "rect",
+          "box": [
+            626,
+            142,
+            286,
+            310
+          ],
+          "color": "FAE8D8"
+        },
+        {
+          "kind": "text",
+          "text": "第二幕",
+          "box": [
+            646,
+            173,
+            242,
+            38
+          ],
+          "size": 14,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "多用 {{v:5:1:1:2}} 秒",
+          "box": [
+            646,
+            222,
+            242,
+            46
+          ],
+          "size": 13,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "下次单独记录灯光口令和音乐起点，查明等待发生在哪一步。",
+          "box": [
+            646,
+            286,
+            242,
+            69
+          ],
+          "size": 11,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "负数表示换景更快。",
+          "box": [
+            646,
+            374,
+            242,
+            32
+          ],
+          "size": 10,
+          "color": "B5B5BC",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "5",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    }
+  ]
+}

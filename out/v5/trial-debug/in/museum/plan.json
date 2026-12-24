@@ -1,0 +1,1224 @@
+{
+  "version": "scene/1",
+  "source_sha256": "b8555b2d535faa46b8977e363e4d40d7d3c28032a0885f948846340e21c0df43",
+  "scenes": [
+    {
+      "page": 1,
+      "purpose": "走进一座陌生的展馆，观众在哪里开始犹豫？",
+      "background": "94401B",
+      "notes": "本次报告用一组模拟数据讨论决策。走进一座陌生的展馆，观众在哪里开始犹豫？",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "博物馆 · 首次到访者观察",
+          "box": [
+            54,
+            67,
+            820,
+            35
+          ],
+          "size": 18,
+          "color": "FFFFFF",
+          "role": "caption",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "一张票，四个岔路口",
+          "box": [
+            50,
+            172,
+            852,
+            100
+          ],
+          "size": 58,
+          "color": "FFFFFF",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "走进一座陌生的展馆，观众在哪里开始犹豫？",
+          "box": [
+            54,
+            296,
+            820,
+            58
+          ],
+          "size": 23,
+          "color": "FFFFFF",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "教学演示 · 模拟数据",
+          "box": [
+            54,
+            470,
+            500,
+            30
+          ],
+          "size": 14,
+          "color": "FFFFFF",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "purpose": "在入口和转角，观众最容易停下来问路",
+      "background": "F5EEE7",
+      "notes": "模拟案例。请跟着一位初次到访者从进门走到纪念品店。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "博物馆 · 首次到访者观察",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "94401B",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "在入口和转角，观众最容易停下来问路",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            143,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            143,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "门外",
+          "box": [
+            68,
+            155,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "临展海报盖住了入口箭头。排队区和取票区又都挂着同色的旗子。",
+          "box": [
+            68,
+            199,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            143,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            143,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "大厅",
+          "box": [
+            511,
+            155,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "取票机背对入口，第一次来的观众要绕到柜台旁，才能看到操作界面。",
+          "box": [
+            511,
+            199,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            311,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            311,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "楼梯口",
+          "box": [
+            68,
+            323,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "向左走会到临展，向右走才是常设展。站在分叉处只能看到楼层编号。",
+          "box": [
+            68,
+            367,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            311,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            311,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "出口",
+          "box": [
+            511,
+            323,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "参观结束后，观众要原路折返找寄存柜，容易撞上刚进馆的人。",
+          "box": [
+            511,
+            367,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "2",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "purpose": "把提示移到决定方向之前",
+      "background": "F5EEE7",
+      "notes": "模拟案例。每个改动都对应一个可以在现场观察的动作。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "博物馆 · 首次到访者观察",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "94401B",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "把提示移到决定方向之前",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            143,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            143,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "看见入口",
+          "box": [
+            68,
+            155,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "将海报移到入口侧墙，排队线和取票线分别标明目的地，不单靠颜色区分。",
+          "box": [
+            68,
+            199,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            143,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            143,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "找到取票机",
+          "box": [
+            511,
+            155,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "调整机器朝向，让第一次进馆的观众从门口就能确认在哪里取票。",
+          "box": [
+            511,
+            199,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            311,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            311,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "选对楼梯",
+          "box": [
+            68,
+            323,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "在楼梯前放一张平面图，补上两个展厅的名称和各自所在的楼层。",
+          "box": [
+            68,
+            367,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            311,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            311,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "顺路取包",
+          "box": [
+            511,
+            323,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "在最后一个展厅前预告寄存区的位置，减少出口逆行和折返。",
+          "box": [
+            511,
+            367,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "3",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "purpose": "试行一天后，哪些行为值得复看？",
+      "background": "F5EEE7",
+      "notes": "模拟案例。各区域各观察一小时。相同动作只记一次，避免把一次咨询拆成多次。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "博物馆 · 首次到访者观察",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "94401B",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "试行一天后，哪些行为值得复看？",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            143,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            143,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "驻足",
+          "box": [
+            68,
+            155,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "只记录面向指示牌、停留超过十秒并开始寻找其他方向的观众。",
+          "box": [
+            68,
+            199,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            143,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            143,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "问路",
+          "box": [
+            511,
+            155,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "按出发点记录每次询问，同行的几个人如果一起问路，只计一次。",
+          "box": [
+            511,
+            199,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            311,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            311,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "折返",
+          "box": [
+            68,
+            323,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "观察进入错误通道后原路返回的行为，剔除主动回看展品的情况。",
+          "box": [
+            68,
+            367,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            311,
+            421,
+            148
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            491,
+            311,
+            6,
+            148
+          ],
+          "color": "94401B"
+        },
+        {
+          "kind": "text",
+          "text": "错过服务点",
+          "box": [
+            511,
+            323,
+            380,
+            38
+          ],
+          "size": 22,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "从大厅出口回到取票机的观众单独计数，避免与展厅折返混在一起。",
+          "box": [
+            511,
+            367,
+            380,
+            77
+          ],
+          "size": 15,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "4",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "purpose": "从任务单到出口访谈，怎样跟完一次参观？",
+      "background": "F5EEE7",
+      "notes": "模拟案例。三步连成同一次访问。访谈要在任务结束后进行，避免改变观众的行动。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "博物馆 · 首次到访者观察",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "94401B",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "从任务单到出口访谈，怎样跟完一次参观？",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            48,
+            164,
+            244,
+            256
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "入口取样",
+          "box": [
+            64,
+            186,
+            212,
+            54
+          ],
+          "size": 25,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "给第一次到访的观众一张任务单，记录进馆时刻。",
+          "box": [
+            64,
+            262,
+            212,
+            115
+          ],
+          "size": 17,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "→",
+          "box": [
+            298,
+            250,
+            54,
+            70
+          ],
+          "size": 36,
+          "color": "94401B",
+          "role": "body",
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            358,
+            164,
+            244,
+            256
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "沿途观察",
+          "box": [
+            374,
+            186,
+            212,
+            54
+          ],
+          "size": 25,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "在四个点记录问路与折返，观察员不主动指路。",
+          "box": [
+            374,
+            262,
+            212,
+            115
+          ],
+          "size": 17,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "→",
+          "box": [
+            608,
+            250,
+            54,
+            70
+          ],
+          "size": 36,
+          "color": "94401B",
+          "role": "body",
+          "bold": false,
+          "align": "center"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            668,
+            164,
+            244,
+            256
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "text": "出口访谈",
+          "box": [
+            684,
+            186,
+            212,
+            54
+          ],
+          "size": 25,
+          "color": "94401B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "请观众回忆最难走的一段路，并在平面图上标记。",
+          "box": [
+            684,
+            262,
+            212,
+            115
+          ],
+          "size": 17,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "5",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "purpose": "大厅问路减少，出口却增加了",
+      "background": "F5EEE7",
+      "notes": "模拟案例。记录的是相同观察时长下两次问路次数的差。负数表示问路减少，正数表示增加。客流量还需单独核对。",
+      "layers": [
+        {
+          "kind": "text",
+          "text": "博物馆 · 首次到访者观察",
+          "box": [
+            48,
+            24,
+            630,
+            22
+          ],
+          "size": 13,
+          "color": "94401B",
+          "role": "caption",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "大厅问路减少，出口却增加了",
+          "box": [
+            48,
+            59,
+            864,
+            62
+          ],
+          "size": 36,
+          "color": "24263B",
+          "role": "headline",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "chart",
+          "box": [
+            42,
+            151,
+            537,
+            301
+          ],
+          "index": 1,
+          "colors": [
+            "24263B",
+            "94401B",
+            "98603A"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "{{v:6:1:1:4}} 次",
+          "box": [
+            608,
+            176,
+            296,
+            102
+          ],
+          "size": 66,
+          "color": "94401B",
+          "role": "figure",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "出口比试行前多出的问路次数",
+          "box": [
+            608,
+            284,
+            296,
+            60
+          ],
+          "size": 18,
+          "color": "24263B",
+          "role": "body",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "下一轮请站在出口观察，确认观众是否看得见寄存柜的方向。",
+          "box": [
+            608,
+            357,
+            290,
+            90
+          ],
+          "size": 16,
+          "color": "24263B",
+          "role": "body",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "离线演示样例 · 全部记录为模拟数据",
+          "box": [
+            48,
+            494,
+            708,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "source",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "text": "6",
+          "box": [
+            850,
+            494,
+            62,
+            21
+          ],
+          "size": 12,
+          "color": "24263B",
+          "role": "caption",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    }
+  ]
+}

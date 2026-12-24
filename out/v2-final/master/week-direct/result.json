@@ -1,0 +1,23 @@
+{
+  "model": "qwen2.5:0.5b",
+  "style": "swiss-minimal",
+  "attempts": [
+    {
+      "seconds": 10.13,
+      "tokens": 434,
+      "reason": "stop",
+      "exported": false,
+      "problem": "只接受 SVG 基本图形和文字"
+    },
+    {
+      "seconds": 13.97,
+      "tokens": 434,
+      "reason": "stop",
+      "exported": false,
+      "problem": "只接受 SVG 基本图形和文字"
+    }
+  ],
+  "mode": "direct",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "1da2bb2f4f44913a67378265c1c9e7611fabb8d21fd1fd70d0c2c4fc28285e4c"
+}

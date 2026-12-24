@@ -1,0 +1,3387 @@
+{
+  "version": "scene/1",
+  "source_sha256": "d5538332718c6fbf39305086b7b1b69494d66d9a2da18fc53d58f33323e0ad5b",
+  "scenes": [
+    {
+      "page": 1,
+      "purpose": "封面：提出日元贬值是一场经济损益再分配，而非单一出口利好。",
+      "notes": "开场不急于判断贬值好坏。今天只沿着一篇文章，追踪它如何通过利差、进口成本、海外生产、旅游、半导体与亚洲供应链，重新分配日本经济的收益与压力。",
+      "background": "102833",
+      "layers": [
+        {
+          "kind": "rect",
+          "box": [
+            0,
+            0,
+            16,
+            540
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "oval",
+          "box": [
+            720,
+            0,
+            240,
+            240
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "oval",
+          "box": [
+            756,
+            34,
+            168,
+            168
+          ],
+          "color": "102833"
+        },
+        {
+          "kind": "text",
+          "box": [
+            64,
+            48,
+            560,
+            28
+          ],
+          "text": "ECONOMY CLASSROOM  /  汇率与日本经济",
+          "size": 13,
+          "bold": true,
+          "color": "D8B46A",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            64,
+            126,
+            650,
+            132
+          ],
+          "text": "日元贬值：\n一笔重新分配的经济账",
+          "size": 43,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.15,
+          "role": "headline"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            66,
+            284,
+            74,
+            4
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            64,
+            310,
+            620,
+            66
+          ],
+          "text": "从利差与家庭账单，到跨国公司、半导体\n以及亚洲供应链的连锁反应",
+          "size": 20,
+          "color": "DDE6E3",
+          "leading": 1.35
+        },
+        {
+          "kind": "text",
+          "box": [
+            64,
+            412,
+            560,
+            26
+          ],
+          "text": "课堂演示  ·  机制梳理  ·  政策选择",
+          "size": 13,
+          "color": "9EB3B4",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            756,
+            55,
+            168,
+            128
+          ],
+          "text": "¥",
+          "size": 104,
+          "bold": true,
+          "align": "center",
+          "color": "FFF9EE",
+          "role": "figure"
+        },
+        {
+          "kind": "text",
+          "box": [
+            718,
+            250,
+            214,
+            66
+          ],
+          "text": "WEAKER YEN\nWHO GAINS?",
+          "size": 16,
+          "bold": true,
+          "align": "right",
+          "color": "D8B46A",
+          "leading": 1.35
+        },
+        {
+          "kind": "text",
+          "box": [
+            64,
+            486,
+            750,
+            26
+          ],
+          "text": "依据：Willem Thorbecke，RIETI / East Asia Forum，2024年8月",
+          "size": 11,
+          "color": "AFC0BE",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            874,
+            490,
+            48,
+            20
+          ],
+          "text": "01 / 12",
+          "size": 10,
+          "align": "right",
+          "color": "AFC0BE",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "purpose": "总览全文核心判断与四条传导渠道。",
+      "notes": "先给出全课框架。弱日元不是一把简单的出口钥匙。它抬高进口成本，也未必带来出口量增长；但海外利润回流、旅游和半导体投资条件可能改善。后面逐条拆开。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            360,
+            20
+          ],
+          "text": "01  /  核心判断",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "弱日元不是“出口万能钥匙”",
+          "size": 32,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            112,
+            850,
+            30
+          ],
+          "text": "它更像一张损益重分配表：同一冲击，沿四条渠道落到不同主体。",
+          "size": 17,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            164,
+            408,
+            132
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            164,
+            6,
+            132
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            182,
+            56,
+            24
+          ],
+          "text": "01",
+          "size": 13,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            211,
+            340,
+            28
+          ],
+          "text": "进口账单变贵",
+          "size": 22,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            247,
+            350,
+            34
+          ],
+          "text": "能源与食品价格上升；低收入家庭承压更明显。",
+          "size": 14,
+          "color": "53656B",
+          "leading": 1.3
+        },
+        {
+          "kind": "rect",
+          "box": [
+            494,
+            164,
+            408,
+            132
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            494,
+            164,
+            6,
+            132
+          ],
+          "color": "8B9A9C"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            182,
+            56,
+            24
+          ],
+          "text": "02",
+          "size": 13,
+          "bold": true,
+          "color": "667C80"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            211,
+            340,
+            28
+          ],
+          "text": "出口量未必增加",
+          "size": 22,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            247,
+            350,
+            34
+          ],
+          "text": "生产早已外移，危机后弱日元对出口的刺激减弱。",
+          "size": 14,
+          "color": "53656B",
+          "leading": 1.3
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            318,
+            408,
+            132
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            318,
+            6,
+            132
+          ],
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            336,
+            56,
+            24
+          ],
+          "text": "03",
+          "size": 13,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            365,
+            350,
+            28
+          ],
+          "text": "海外利润与旅游改善",
+          "size": 22,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            401,
+            350,
+            34
+          ],
+          "text": "回流利润折算价值上升，访日消费与旅游余额改善。",
+          "size": 14,
+          "color": "53656B",
+          "leading": 1.3
+        },
+        {
+          "kind": "rect",
+          "box": [
+            494,
+            318,
+            408,
+            132
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            494,
+            318,
+            6,
+            132
+          ],
+          "color": "D4A548"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            336,
+            56,
+            24
+          ],
+          "text": "04",
+          "size": 13,
+          "bold": true,
+          "color": "B1842F"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            365,
+            350,
+            28
+          ],
+          "text": "半导体投资条件改善",
+          "size": 22,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            401,
+            350,
+            34
+          ],
+          "text": "利润空间有助于厂房、设备与研发，叠加芯片需求。",
+          "size": 14,
+          "color": "53656B",
+          "leading": 1.3
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            476,
+            830,
+            18
+          ],
+          "text": "阅读线索：谁承担成本？谁获得收入？谁有能力把利润变成下一轮投资？",
+          "size": 13,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "02 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "purpose": "说明2021年至2024年日元大幅贬值及美日利差背景。",
+      "notes": "文章给出的起点是：2021年1月至2024年6月，日元对美元贬值超过50%。主要原因不是日本出口突然变化，而是美国相对日本利率更高。只要两边政策目标与利率组合延续，日元就难以走强。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            360,
+            20
+          ],
+          "text": "02  /  起点：利差",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "先理解汇率为何承压",
+          "size": 32,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            142,
+            336,
+            276
+          ],
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            164,
+            286,
+            24
+          ],
+          "text": "2021.01 — 2024.06",
+          "size": 14,
+          "bold": true,
+          "color": "D8B46A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            208,
+            290,
+            92
+          ],
+          "text": "＞50%",
+          "size": 70,
+          "bold": true,
+          "color": "FFF9EE",
+          "role": "figure"
+        },
+        {
+          "kind": "text",
+          "box": [
+            80,
+            310,
+            274,
+            60
+          ],
+          "text": "日元兑美元\n累计贬值幅度",
+          "size": 20,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.25
+        },
+        {
+          "kind": "text",
+          "box": [
+            80,
+            382,
+            274,
+            18
+          ],
+          "text": "文章所述期间",
+          "size": 11,
+          "color": "AFC0BE",
+          "role": "caption"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            426,
+            142,
+            476,
+            122
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            450,
+            160,
+            130,
+            22
+          ],
+          "text": "美国",
+          "size": 14,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            450,
+            190,
+            400,
+            28
+          ],
+          "text": "美联储：以高利率抗通胀",
+          "size": 21,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            450,
+            228,
+            400,
+            18
+          ],
+          "text": "美国利率相对日本更高",
+          "size": 13,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            426,
+            296,
+            476,
+            122
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            450,
+            314,
+            130,
+            22
+          ],
+          "text": "日本",
+          "size": 14,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            450,
+            344,
+            400,
+            28
+          ],
+          "text": "日本银行：以低利率促通胀",
+          "size": 21,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            450,
+            382,
+            400,
+            18
+          ],
+          "text": "低利率政策继续，日元难以走强",
+          "size": 13,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            426,
+            444,
+            476,
+            38
+          ],
+          "color": "E9E1D2"
+        },
+        {
+          "kind": "text",
+          "box": [
+            446,
+            454,
+            438,
+            20
+          ],
+          "text": "主要原因：美国相对日本的利率更高",
+          "size": 15,
+          "bold": true,
+          "align": "center",
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "03 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "purpose": "分析进口价格上涨对家庭与不同规模企业的影响。",
+      "notes": "弱日元首先体现在进口能源和食品更贵。文章援引的一项估算设有明确条件：若2024年全年汇率接近160日元兑1美元，平均家庭比2023年多支出9万日元，约585美元。低收入消费者负担更重。企业方面，进口价格涨幅大于日本CPI，成本快于收入，中小企业因定价权较弱可能受伤更深。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            360,
+            20
+          ],
+          "text": "03  /  成本渠道",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "先落在家庭账单，再挤压企业利润",
+          "size": 32,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            138,
+            350,
+            322
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            160,
+            300,
+            22
+          ],
+          "text": "一项有条件的情景估算",
+          "size": 13,
+          "bold": true,
+          "color": "FFF2E8"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            200,
+            300,
+            66
+          ],
+          "text": "¥90,000",
+          "size": 48,
+          "bold": true,
+          "color": "FFFFFF",
+          "role": "figure"
+        },
+        {
+          "kind": "text",
+          "box": [
+            80,
+            270,
+            292,
+            24
+          ],
+          "text": "约合 US$585",
+          "size": 17,
+          "bold": true,
+          "color": "FFF2E8"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            316,
+            292,
+            68
+          ],
+          "text": "若2024年全年接近\n160日元 / 美元，平均家庭\n较2023年多支出的金额",
+          "size": 16,
+          "color": "FFFFFF",
+          "leading": 1.35
+        },
+        {
+          "kind": "rect",
+          "box": [
+            78,
+            405,
+            302,
+            1
+          ],
+          "color": "F2A08F"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            420,
+            300,
+            22
+          ],
+          "text": "较贫穷的消费者负担尤其沉重",
+          "size": 13,
+          "bold": true,
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            442,
+            142,
+            420,
+            26
+          ],
+          "text": "企业的利润挤压链条",
+          "size": 18,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            442,
+            186,
+            420,
+            58
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            462,
+            202,
+            380,
+            26
+          ],
+          "text": "进口能源、食品等价格上涨",
+          "size": 18,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            636,
+            249,
+            30,
+            24
+          ],
+          "text": "↓",
+          "size": 20,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            442,
+            278,
+            420,
+            58
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            462,
+            294,
+            380,
+            26
+          ],
+          "text": "进口价格涨幅 ＞ 日本CPI涨幅",
+          "size": 18,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            636,
+            341,
+            30,
+            24
+          ],
+          "text": "↓",
+          "size": 20,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            442,
+            370,
+            420,
+            90
+          ],
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            462,
+            386,
+            380,
+            26
+          ],
+          "text": "成本上升快于收入 → 利润率受压",
+          "size": 18,
+          "bold": true,
+          "color": "FFF9EE"
+        },
+        {
+          "kind": "text",
+          "box": [
+            462,
+            422,
+            380,
+            22
+          ],
+          "text": "定价权较弱的中小企业可能更受冲击",
+          "size": 14,
+          "color": "D8B46A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            482,
+            840,
+            18
+          ],
+          "text": "关键不是“物价都同样上涨”，而是进口成本与终端售价之间存在错位。",
+          "size": 13,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024；家庭支出为文中所引估算",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "04 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "purpose": "解释生产外移为何削弱汇率对出口量的刺激，并区分跨国公司利润收益。",
+      "notes": "传统直觉是贬值让出口更便宜、出口量增加。但文章强调，2007至2012年升值期间，日本跨国企业为维持价格竞争力把工厂转到海外。证据显示，全球金融危机后，弱日元不再刺激日本出口。不过，海外生产带来的回流利润会因贬值而升值，丰田和小松等企业因此受益。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            360,
+            20
+          ],
+          "text": "04  /  出口与海外生产",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "出口量的旧逻辑失灵，跨国公司却能受益",
+          "size": 30,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            140,
+            258,
+            142
+          ],
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            158,
+            216,
+            20
+          ],
+          "text": "2007—2012",
+          "size": 14,
+          "bold": true,
+          "color": "D8B46A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            190,
+            216,
+            28
+          ],
+          "text": "日元升值",
+          "size": 23,
+          "bold": true,
+          "color": "FFF9EE"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            230,
+            216,
+            34
+          ],
+          "text": "为维持价格竞争力，\n跨国企业把工厂移往海外",
+          "size": 14,
+          "color": "DDE6E3",
+          "leading": 1.3
+        },
+        {
+          "kind": "text",
+          "box": [
+            324,
+            194,
+            42,
+            42
+          ],
+          "text": "→",
+          "size": 30,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            376,
+            140,
+            258,
+            142
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            396,
+            158,
+            216,
+            20
+          ],
+          "text": "生产结构已经改变",
+          "size": 14,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            396,
+            190,
+            216,
+            28
+          ],
+          "text": "更多海外生产",
+          "size": 23,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            396,
+            230,
+            216,
+            34
+          ],
+          "text": "日本本土出口量对汇率的\n反应不再像过去那样直接",
+          "size": 14,
+          "color": "53656B",
+          "leading": 1.3
+        },
+        {
+          "kind": "text",
+          "box": [
+            646,
+            194,
+            42,
+            42
+          ],
+          "text": "→",
+          "size": 30,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            698,
+            140,
+            204,
+            142
+          ],
+          "color": "E9E1D2"
+        },
+        {
+          "kind": "text",
+          "box": [
+            716,
+            158,
+            168,
+            20
+          ],
+          "text": "金融危机后",
+          "size": 14,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            716,
+            190,
+            168,
+            54
+          ],
+          "text": "弱日元\n不再刺激出口",
+          "size": 21,
+          "bold": true,
+          "color": "142A38",
+          "leading": 1.2
+        },
+        {
+          "kind": "text",
+          "box": [
+            716,
+            250,
+            168,
+            18
+          ],
+          "text": "文章援引的证据",
+          "size": 11,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            314,
+            408,
+            142
+          ],
+          "color": "F0DDD5"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            334,
+            350,
+            24
+          ],
+          "text": "出口量：未必上升",
+          "size": 20,
+          "bold": true,
+          "color": "A74333"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            372,
+            350,
+            52
+          ],
+          "text": "“贬值 → 价格竞争力 → 日本出口量增加”\n不能再被当作自动成立的链条。",
+          "size": 15,
+          "color": "5D4A45",
+          "leading": 1.4
+        },
+        {
+          "kind": "rect",
+          "box": [
+            494,
+            314,
+            408,
+            142
+          ],
+          "color": "DCE9E4"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            334,
+            350,
+            24
+          ],
+          "text": "回流利润：折算价值上升",
+          "size": 20,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            372,
+            350,
+            52
+          ],
+          "text": "海外生产的利润汇回日本时，弱日元抬高其日元价值。\n文中举例：丰田、小松。",
+          "size": 15,
+          "color": "365A55",
+          "leading": 1.4
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            480,
+            840,
+            18
+          ],
+          "text": "同一家企业可以同时面对“本土出口反应弱”与“海外利润回流受益”。",
+          "size": 13,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024；全球金融危机指2007—2009年",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "05 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "purpose": "用可编辑图表比较2019与2024年旅游指标，并说明旅游出口地位。",
+      "notes": "三个百分比对应的比较期并不完全相同：访日游客人数与日本居民出境人数比较上半年，游客消费比较第一季度。2024年上半年访日游客比2019年同期多10%，日本居民出境少35%；2024年第一季度游客消费比2019年同期多52%。消费增速明显强于人数增速。文章还指出，2024年旅游是日本仅次于汽车的第二大出口类别。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            360,
+            20
+          ],
+          "text": "05  /  旅游渠道",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "旅游把汇率优势变成服务贸易收入",
+          "size": 32,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            122,
+            460,
+            24
+          ],
+          "text": "2024年相较2019年同期的变化",
+          "size": 16,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            160,
+            258,
+            246
+          ],
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            76,
+            180,
+            212,
+            22
+          ],
+          "text": "最显著的变化",
+          "size": 13,
+          "bold": true,
+          "color": "D8B46A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            216,
+            214,
+            70
+          ],
+          "text": "+52%",
+          "size": 52,
+          "bold": true,
+          "color": "FFF9EE",
+          "role": "figure"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            292,
+            208,
+            44
+          ],
+          "text": "访日游客消费\n第一季度同比基期比较",
+          "size": 16,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.3
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            356,
+            208,
+            32
+          ],
+          "text": "人数增长：+10%\n出境人数：−35%",
+          "size": 13,
+          "color": "DDE6E3",
+          "leading": 1.35
+        },
+        {
+          "kind": "chart",
+          "index": 1,
+          "box": [
+            338,
+            154,
+            564,
+            270
+          ],
+          "colors": [
+            "2A6F68",
+            "D85C45",
+            "D4A548"
+          ]
+        },
+        {
+          "kind": "text",
+          "box": [
+            348,
+            428,
+            548,
+            34
+          ],
+          "text": "注：人数指标比较上半年；消费指标比较第一季度。\n正值为增加，负值为减少。",
+          "size": 11,
+          "color": "68787B",
+          "leading": 1.3,
+          "role": "caption"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            432,
+            258,
+            48
+          ],
+          "color": "D4A548"
+        },
+        {
+          "kind": "text",
+          "box": [
+            68,
+            443,
+            230,
+            28
+          ],
+          "text": "2024年：第二大出口类别\n仅次于汽车",
+          "size": 13,
+          "bold": true,
+          "align": "center",
+          "color": "142A38",
+          "leading": 1.15
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            790,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024；图表数据均来自原文",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "06 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "purpose": "区分货物贸易差额与整体经常账户，说明逆差和顺差如何并存。",
+      "notes": "这里要避免把货物贸易与经常账户混为一谈。弱日元抬高能源和食品进口成本，带来货物贸易逆差；但旅游收入与海外回流收入增加，使文章所述的整体经常账户仍保持顺差。本页是方向性结构图，不表示各项规模。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            360,
+            20
+          ],
+          "text": "06  /  国际收支",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "货物贸易逆差，为何经常账户仍能顺差？",
+          "size": 30,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            152,
+            254,
+            248
+          ],
+          "color": "F0DDD5"
+        },
+        {
+          "kind": "text",
+          "box": [
+            76,
+            174,
+            210,
+            22
+          ],
+          "text": "压力项",
+          "size": 13,
+          "bold": true,
+          "color": "A74333"
+        },
+        {
+          "kind": "text",
+          "box": [
+            76,
+            214,
+            210,
+            60
+          ],
+          "text": "货物贸易\n逆差",
+          "size": 28,
+          "bold": true,
+          "color": "A74333",
+          "leading": 1.2
+        },
+        {
+          "kind": "rect",
+          "box": [
+            76,
+            292,
+            46,
+            4
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            76,
+            316,
+            210,
+            56
+          ],
+          "text": "弱日元抬高能源与食品\n进口成本",
+          "size": 16,
+          "color": "5D4A45",
+          "leading": 1.4
+        },
+        {
+          "kind": "text",
+          "box": [
+            318,
+            238,
+            30,
+            40
+          ],
+          "text": "+",
+          "size": 30,
+          "bold": true,
+          "align": "center",
+          "color": "8B9A9C"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            354,
+            152,
+            254,
+            248
+          ],
+          "color": "DCE9E4"
+        },
+        {
+          "kind": "text",
+          "box": [
+            376,
+            174,
+            210,
+            22
+          ],
+          "text": "支撑项",
+          "size": 13,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            376,
+            212,
+            210,
+            30
+          ],
+          "text": "旅游收入 ↑",
+          "size": 23,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            376,
+            258,
+            208,
+            1
+          ],
+          "color": "9FBFB5"
+        },
+        {
+          "kind": "text",
+          "box": [
+            376,
+            278,
+            210,
+            56
+          ],
+          "text": "海外回流收入 ↑\n跨国企业汇回利润",
+          "size": 17,
+          "bold": true,
+          "color": "2A6F68",
+          "leading": 1.45
+        },
+        {
+          "kind": "text",
+          "box": [
+            376,
+            354,
+            210,
+            22
+          ],
+          "text": "两项改善旅游与收入渠道",
+          "size": 12,
+          "color": "365A55"
+        },
+        {
+          "kind": "text",
+          "box": [
+            618,
+            238,
+            30,
+            40
+          ],
+          "text": "→",
+          "size": 30,
+          "bold": true,
+          "align": "center",
+          "color": "8B9A9C"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            654,
+            152,
+            248,
+            248
+          ],
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            676,
+            174,
+            204,
+            22
+          ],
+          "text": "整体结果",
+          "size": 13,
+          "bold": true,
+          "color": "D8B46A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            676,
+            216,
+            204,
+            64
+          ],
+          "text": "经常账户\n保持顺差",
+          "size": 27,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.2
+        },
+        {
+          "kind": "text",
+          "box": [
+            676,
+            314,
+            204,
+            52
+          ],
+          "text": "在文章所述情况下，\n支撑项抵消了货物端压力",
+          "size": 14,
+          "color": "DDE6E3",
+          "leading": 1.4
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            428,
+            848,
+            48
+          ],
+          "color": "E9E1D2"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            442,
+            808,
+            22
+          ],
+          "text": "概念提醒：货物贸易差额只是经常账户的一部分；本图仅表示方向，不表示规模。",
+          "size": 14,
+          "bold": true,
+          "align": "center",
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "07 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "purpose": "回顾2007至2012年强日元对电子零部件与半导体竞争力的损害。",
+      "notes": "理解今天为何要重建半导体，需要回看上一轮强日元。2007至2012年，电子零部件的日元出口价格相对日元成本下降35%。利润下滑使企业无法充分投入资本与研发，进而输给台湾和韩国生产者。文章另指出，包括半导体在内的电子零部件是日本第三大出口类别。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            420,
+            20
+          ],
+          "text": "07  /  半导体：历史教训",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "价格被压缩，也会透支下一轮竞争力",
+          "size": 32,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            140,
+            326,
+            306
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            160,
+            278,
+            22
+          ],
+          "text": "2007—2012  ·  日元升值期",
+          "size": 13,
+          "bold": true,
+          "color": "FFF2E8"
+        },
+        {
+          "kind": "text",
+          "box": [
+            76,
+            208,
+            280,
+            74
+          ],
+          "text": "−35%",
+          "size": 58,
+          "bold": true,
+          "color": "FFFFFF",
+          "role": "figure"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            294,
+            276,
+            74
+          ],
+          "text": "电子零部件的日元出口价格\n相对于日元成本的降幅",
+          "size": 18,
+          "bold": true,
+          "color": "FFFFFF",
+          "leading": 1.4
+        },
+        {
+          "kind": "rect",
+          "box": [
+            78,
+            386,
+            278,
+            1
+          ],
+          "color": "F2A08F"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            404,
+            278,
+            24
+          ],
+          "text": "包括半导体在内的电子零部件，\n是日本第三大出口类别",
+          "size": 12,
+          "color": "FFF2E8",
+          "leading": 1.25
+        },
+        {
+          "kind": "rect",
+          "box": [
+            420,
+            140,
+            482,
+            58
+          ],
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            442,
+            156,
+            438,
+            26
+          ],
+          "text": "强日元压缩出口价格与利润空间",
+          "size": 18,
+          "bold": true,
+          "color": "FFF9EE"
+        },
+        {
+          "kind": "text",
+          "box": [
+            654,
+            201,
+            30,
+            22
+          ],
+          "text": "↓",
+          "size": 18,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            420,
+            228,
+            482,
+            58
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            442,
+            244,
+            438,
+            26
+          ],
+          "text": "生产者利润大幅下滑",
+          "size": 18,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            654,
+            289,
+            30,
+            22
+          ],
+          "text": "↓",
+          "size": 18,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            420,
+            316,
+            482,
+            58
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            442,
+            332,
+            438,
+            26
+          ],
+          "text": "资本投入与研发不足",
+          "size": 18,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            654,
+            377,
+            30,
+            22
+          ],
+          "text": "↓",
+          "size": 18,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            420,
+            404,
+            482,
+            58
+          ],
+          "color": "E9E1D2"
+        },
+        {
+          "kind": "text",
+          "box": [
+            442,
+            420,
+            438,
+            26
+          ],
+          "text": "竞争力受损，输给台湾与韩国厂商",
+          "size": 18,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            480,
+            840,
+            18
+          ],
+          "text": "历史链条：当期利润 → 投资能力 → 长期竞争力。",
+          "size": 13,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "08 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "purpose": "说明日本半导体重建项目及弱日元改善盈利与投资能力的机制。",
+      "notes": "日本正在两条技术路线上重建半导体：政府补贴台积电在熊本建设两座使用成熟技术的工厂，同时投资Rapidus，尝试在北海道制造先进芯片。弱日元降低日本国内生产成本相对于出口收入的压力，改善盈利。对需要巨额厂房、设备和研发投入的前沿企业，这一点尤其关键。再叠加数据中心和人工智能带来的芯片需求，作者认为行业更有可能成功。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            420,
+            20
+          ],
+          "text": "08  /  半导体：重建条件",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "汇率是助力，盈利才是投资的燃料",
+          "size": 32,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            126,
+            390,
+            26
+          ],
+          "text": "日本政府支持的两条路线",
+          "size": 17,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            164,
+            382,
+            122
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            164,
+            6,
+            122
+          ],
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            182,
+            332,
+            24
+          ],
+          "text": "熊本  ·  台积电（TSMC）",
+          "size": 20,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            222,
+            332,
+            42
+          ],
+          "text": "政府补贴建设两座半导体工厂\n采用成熟技术",
+          "size": 15,
+          "color": "53656B",
+          "leading": 1.35
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            306,
+            382,
+            122
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            306,
+            6,
+            122
+          ],
+          "color": "D4A548"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            324,
+            332,
+            24
+          ],
+          "text": "北海道  ·  Rapidus",
+          "size": 20,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            364,
+            332,
+            42
+          ],
+          "text": "政府投资这家半导体制造商\n尝试制造先进芯片",
+          "size": 15,
+          "color": "53656B",
+          "leading": 1.35
+        },
+        {
+          "kind": "text",
+          "box": [
+            478,
+            126,
+            424,
+            26
+          ],
+          "text": "弱日元如何转化为竞争力",
+          "size": 17,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            478,
+            164,
+            424,
+            58
+          ],
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            498,
+            180,
+            384,
+            26
+          ],
+          "text": "国内生产成本 相对 出口收入下降",
+          "size": 18,
+          "bold": true,
+          "color": "FFF9EE"
+        },
+        {
+          "kind": "text",
+          "box": [
+            672,
+            225,
+            30,
+            20
+          ],
+          "text": "↓",
+          "size": 18,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            478,
+            250,
+            424,
+            58
+          ],
+          "color": "DCE9E4"
+        },
+        {
+          "kind": "text",
+          "box": [
+            498,
+            266,
+            384,
+            26
+          ],
+          "text": "盈利能力改善",
+          "size": 18,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            672,
+            311,
+            30,
+            20
+          ],
+          "text": "↓",
+          "size": 18,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            478,
+            336,
+            424,
+            92
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            498,
+            352,
+            384,
+            26
+          ],
+          "text": "更能承担新厂、设备与研发投入",
+          "size": 18,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            498,
+            390,
+            384,
+            20
+          ],
+          "text": "对投资规模巨大的前沿芯片企业尤其关键",
+          "size": 13,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            450,
+            848,
+            38
+          ],
+          "color": "D4A548"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            459,
+            808,
+            22
+          ],
+          "text": "外部助力：数据中心与人工智能应用带来强劲芯片需求",
+          "size": 15,
+          "bold": true,
+          "align": "center",
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "09 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "purpose": "展示东亚分工与美国需求构成的区域供应链传导。",
+      "notes": "弱日元即便不直接刺激日本货物出口，也可能通过区域分工扩大亚洲出口。日本提供关键资本品、零部件、化学品和材料，韩国与台湾提供必要零部件，中国和越南等地完成最终产品并出口美国。东亚供应链经济体的货币相对美元都偏弱时，最终产品更有价格竞争力。美国巨额财政赤字又刺激进口需求。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            420,
+            20
+          ],
+          "text": "09  /  亚洲供应链",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "汇率影响会沿区域分工扩散",
+          "size": 32,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            112,
+            850,
+            28
+          ],
+          "text": "弱日元未必直接推高日本货物出口，但可能与其他亚洲弱汇率共同推高亚洲出口。",
+          "size": 16,
+          "color": "53656B"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            42,
+            166,
+            194,
+            190
+          ],
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            60,
+            184,
+            158,
+            26
+          ],
+          "text": "日本",
+          "size": 22,
+          "bold": true,
+          "color": "D8B46A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            60,
+            228,
+            158,
+            88
+          ],
+          "text": "关键资本品\n零部件与组件\n化学品及其他材料",
+          "size": 16,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.55
+        },
+        {
+          "kind": "text",
+          "box": [
+            60,
+            328,
+            158,
+            16
+          ],
+          "text": "上游投入",
+          "size": 11,
+          "color": "AFC0BE"
+        },
+        {
+          "kind": "text",
+          "box": [
+            238,
+            236,
+            26,
+            32
+          ],
+          "text": "→",
+          "size": 24,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            266,
+            166,
+            194,
+            190
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            284,
+            184,
+            158,
+            26
+          ],
+          "text": "韩国 / 台湾",
+          "size": 21,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            284,
+            232,
+            158,
+            58
+          ],
+          "text": "提供必要的\n零部件与组件",
+          "size": 17,
+          "bold": true,
+          "color": "2A6F68",
+          "leading": 1.45
+        },
+        {
+          "kind": "text",
+          "box": [
+            284,
+            328,
+            158,
+            16
+          ],
+          "text": "关键投入",
+          "size": 11,
+          "color": "68787B"
+        },
+        {
+          "kind": "text",
+          "box": [
+            462,
+            236,
+            26,
+            32
+          ],
+          "text": "→",
+          "size": 24,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            490,
+            166,
+            194,
+            190
+          ],
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            508,
+            184,
+            158,
+            26
+          ],
+          "text": "中国 / 越南等",
+          "size": 20,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            508,
+            232,
+            158,
+            58
+          ],
+          "text": "组装最终产品\n然后出口",
+          "size": 17,
+          "bold": true,
+          "color": "2A6F68",
+          "leading": 1.45
+        },
+        {
+          "kind": "text",
+          "box": [
+            508,
+            328,
+            158,
+            16
+          ],
+          "text": "最终品生产",
+          "size": 11,
+          "color": "68787B"
+        },
+        {
+          "kind": "text",
+          "box": [
+            686,
+            236,
+            26,
+            32
+          ],
+          "text": "→",
+          "size": 24,
+          "bold": true,
+          "align": "center",
+          "color": "D85C45"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            714,
+            166,
+            204,
+            190
+          ],
+          "color": "D4A548"
+        },
+        {
+          "kind": "text",
+          "box": [
+            734,
+            184,
+            164,
+            26
+          ],
+          "text": "美国",
+          "size": 22,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "text",
+          "box": [
+            734,
+            232,
+            164,
+            58
+          ],
+          "text": "最终出口市场\n进口需求",
+          "size": 17,
+          "bold": true,
+          "color": "142A38",
+          "leading": 1.45
+        },
+        {
+          "kind": "text",
+          "box": [
+            734,
+            328,
+            164,
+            16
+          ],
+          "text": "终端需求",
+          "size": 11,
+          "color": "594D31"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            386,
+            408,
+            76
+          ],
+          "color": "DCE9E4"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            400,
+            368,
+            24
+          ],
+          "text": "东亚货币整体相对美元偏弱",
+          "size": 17,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            432,
+            368,
+            18
+          ],
+          "text": "→ 最终产品价格竞争力与出口提高",
+          "size": 14,
+          "color": "365A55"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            494,
+            386,
+            408,
+            76
+          ],
+          "color": "F0DDD5"
+        },
+        {
+          "kind": "text",
+          "box": [
+            514,
+            400,
+            368,
+            24
+          ],
+          "text": "美国巨额财政赤字",
+          "size": 17,
+          "bold": true,
+          "color": "A74333"
+        },
+        {
+          "kind": "text",
+          "box": [
+            514,
+            432,
+            368,
+            18
+          ],
+          "text": "→ 进一步刺激美国进口需求",
+          "size": 14,
+          "color": "5D4A45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            480,
+            840,
+            18
+          ],
+          "text": "分析单位从“日本一国”扩展为“跨国生产网络”。",
+          "size": 13,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "10 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "purpose": "比较保护主义与亚洲协调升值、美国减赤两种政策路径。",
+      "notes": "文章认为，亚洲经济体与美国之间的大额贸易逆差可能持续。传统处方包括支出转换和支出削减：亚洲货币相对美元升值，美国减少财政赤字。但当前政治气候下，逆差更可能引向保护主义；这不会提升美国制造商竞争力，却会削弱全球贸易体系。作者提出的更好结果是亚洲共同升值、美国减赤，并建议东亚将养老金和保险资金更多投向本地区资产，而非美国资产。",
+      "background": "F7F3EA",
+      "layers": [
+        {
+          "kind": "text",
+          "box": [
+            54,
+            28,
+            420,
+            20
+          ],
+          "text": "10  /  政策分岔",
+          "size": 12,
+          "bold": true,
+          "color": "D85C45",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            60,
+            850,
+            48
+          ],
+          "text": "贸易逆差的答案：保护主义，还是协调调整？",
+          "size": 30,
+          "bold": true,
+          "color": "142A38",
+          "role": "headline"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            124,
+            848,
+            66
+          ],
+          "color": "E9E1D2"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            138,
+            808,
+            20
+          ],
+          "text": "传统政策组合",
+          "size": 13,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            162,
+            808,
+            22
+          ],
+          "text": "支出转换：亚洲货币相对美元升值   ＋   支出削减：美国缩减财政赤字",
+          "size": 16,
+          "bold": true,
+          "color": "142A38"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            216,
+            408,
+            232
+          ],
+          "color": "F0DDD5"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            236,
+            356,
+            22
+          ],
+          "text": "当前政治气候下更可能出现",
+          "size": 13,
+          "bold": true,
+          "color": "A74333"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            272,
+            356,
+            34
+          ],
+          "text": "保护主义",
+          "size": 27,
+          "bold": true,
+          "color": "A74333"
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            324,
+            356,
+            64
+          ],
+          "text": "不会让美国制造商更有竞争力\n却会削弱全球贸易体系",
+          "size": 18,
+          "bold": true,
+          "color": "5D4A45",
+          "leading": 1.45
+        },
+        {
+          "kind": "text",
+          "box": [
+            78,
+            410,
+            356,
+            20
+          ],
+          "text": "作者对政策后果的判断",
+          "size": 12,
+          "color": "8C6259"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            494,
+            216,
+            408,
+            232
+          ],
+          "color": "DCE9E4"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            236,
+            356,
+            22
+          ],
+          "text": "作者设想的更好结果",
+          "size": 13,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            272,
+            356,
+            34
+          ],
+          "text": "亚洲共同升值 ＋ 美国减赤",
+          "size": 23,
+          "bold": true,
+          "color": "2A6F68"
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            320,
+            356,
+            58
+          ],
+          "text": "东亚可将养老金与保险资金\n转投国内或其他东亚资产，而非美国资产",
+          "size": 15,
+          "color": "365A55",
+          "leading": 1.4
+        },
+        {
+          "kind": "text",
+          "box": [
+            518,
+            396,
+            356,
+            34
+          ],
+          "text": "或能减缓美国的保护主义；\n亚洲政策制定者的行动能力不应被低估。",
+          "size": 12,
+          "color": "365A55",
+          "leading": 1.3
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            476,
+            840,
+            18
+          ],
+          "text": "核心分歧：用壁垒处理逆差，还是同时调整汇率与财政需求？",
+          "size": 13,
+          "bold": true,
+          "color": "53656B"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            514,
+            760,
+            12
+          ],
+          "text": "资料：Thorbecke，RIETI / East Asia Forum，2024；本页为作者政策主张的梳理",
+          "size": 9,
+          "color": "7B8888",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "11 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "7B8888",
+          "role": "caption"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "purpose": "总结四个课堂判断，提出讨论问题并完整保留文章来源。",
+      "notes": "收束为四点：利差是汇率承压的起点；家庭与中小企业承担成本；出口量不再自动响应，但跨国公司、旅游和经常账户有其他收益渠道；半导体与区域供应链把影响延伸到长期投资和政策。讨论时，请先识别生产地点、定价权和收入来源，再判断弱日元对某个主体是利好还是负担。",
+      "background": "102833",
+      "layers": [
+        {
+          "kind": "rect",
+          "box": [
+            0,
+            0,
+            16,
+            540
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            30,
+            400,
+            20
+          ],
+          "text": "SUMMARY  /  课堂收束",
+          "size": 12,
+          "bold": true,
+          "color": "D8B46A",
+          "role": "caption"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            64,
+            560,
+            48
+          ],
+          "text": "带走四个判断",
+          "size": 34,
+          "bold": true,
+          "color": "FFF9EE",
+          "role": "headline"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            132,
+            34,
+            30
+          ],
+          "text": "01",
+          "size": 14,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            100,
+            128,
+            500,
+            52
+          ],
+          "text": "起点在美日利差：\n政策组合不变，日元就难以走强。",
+          "size": 18,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.35
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            190,
+            548,
+            1
+          ],
+          "color": "36505A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            210,
+            34,
+            30
+          ],
+          "text": "02",
+          "size": 14,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            100,
+            206,
+            500,
+            52
+          ],
+          "text": "成本并不平均：\n低收入家庭与定价权弱的中小企业更脆弱。",
+          "size": 18,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.35
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            268,
+            548,
+            1
+          ],
+          "color": "36505A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            288,
+            34,
+            30
+          ],
+          "text": "03",
+          "size": 14,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            100,
+            284,
+            500,
+            52
+          ],
+          "text": "收益换了渠道：\n出口量未必增，海外利润与旅游却能改善。",
+          "size": 18,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.35
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            346,
+            548,
+            1
+          ],
+          "color": "36505A"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            366,
+            34,
+            30
+          ],
+          "text": "04",
+          "size": 14,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            100,
+            362,
+            500,
+            52
+          ],
+          "text": "更长的链条：\n半导体投资、亚洲供应链与政策协调决定后续影响。",
+          "size": 18,
+          "bold": true,
+          "color": "FFF9EE",
+          "leading": 1.35
+        },
+        {
+          "kind": "rect",
+          "box": [
+            638,
+            64,
+            284,
+            350
+          ],
+          "color": "F7F3EA"
+        },
+        {
+          "kind": "text",
+          "box": [
+            660,
+            86,
+            240,
+            22
+          ],
+          "text": "唯一资料来源",
+          "size": 13,
+          "bold": true,
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            660,
+            124,
+            240,
+            56
+          ],
+          "text": "Navigating the economic shifts of yen depreciation in Japan",
+          "size": 17,
+          "bold": true,
+          "color": "142A38",
+          "leading": 1.25
+        },
+        {
+          "kind": "text",
+          "box": [
+            660,
+            198,
+            240,
+            50
+          ],
+          "text": "Willem THORBECKE\nSenior Fellow, RIETI",
+          "size": 13,
+          "color": "53656B",
+          "leading": 1.4
+        },
+        {
+          "kind": "rect",
+          "box": [
+            660,
+            264,
+            240,
+            1
+          ],
+          "color": "D9D1C3"
+        },
+        {
+          "kind": "text",
+          "box": [
+            660,
+            282,
+            240,
+            52
+          ],
+          "text": "East Asia Forum：2024-08-28\nRIETI 页面：2024-08-29",
+          "size": 12,
+          "color": "53656B",
+          "leading": 1.4
+        },
+        {
+          "kind": "text",
+          "box": [
+            660,
+            348,
+            240,
+            48
+          ],
+          "text": "rieti.go.jp/en/papers/\ncontribution/willem-thorbecke/21.html",
+          "size": 11,
+          "color": "2A6F68",
+          "leading": 1.35,
+          "role": "source"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            54,
+            440,
+            868,
+            48
+          ],
+          "color": "D85C45"
+        },
+        {
+          "kind": "text",
+          "box": [
+            74,
+            451,
+            828,
+            26
+          ],
+          "text": "讨论：生产地点、定价权与收入来源不同，弱日元还会是同一个“利好”吗？",
+          "size": 16,
+          "bold": true,
+          "align": "center",
+          "color": "FFFFFF"
+        },
+        {
+          "kind": "text",
+          "box": [
+            54,
+            510,
+            720,
+            16
+          ],
+          "text": "本演示仅依据上述公开文章提炼；未引入其他数据、研究或引用。",
+          "size": 10,
+          "color": "AFC0BE",
+          "role": "source"
+        },
+        {
+          "kind": "text",
+          "box": [
+            850,
+            510,
+            52,
+            16
+          ],
+          "text": "12 / 12",
+          "size": 9,
+          "align": "right",
+          "color": "AFC0BE",
+          "role": "caption"
+        }
+      ]
+    }
+  ]
+}

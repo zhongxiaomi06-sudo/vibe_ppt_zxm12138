@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Arial, PingFang SC" data-pptx-page-role="content">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background"/>
+  <rect id="comparison-left-panel" x="64" y="152" width="552" height="504" rx="12" fill="#F4F6F8" stroke="#D6DCE3" stroke-width="1" data-pptx-role="decoration"/>
+  <rect id="comparison-right-panel" x="664" y="152" width="552" height="504" rx="12" fill="#F4F6F8" stroke="#D6DCE3" stroke-width="1" data-pptx-role="decoration"/>
+  <rect id="comparison-divider" x="638" y="184" width="4" height="440" rx="2" fill="#CBD5E1" data-pptx-role="decoration"/>
+  <g id="comparison-title-slot" data-pptx-bounds="64 40 1152 72">
+    <text id="comparison-title-carrier" x="64" y="90" fill="#1E293B" font-size="36" font-weight="700">如果从侧面看过去，巨大的环会变成一条极细的线</text>
+  </g>
+  <g id="comparison-left-title-slot" data-pptx-bounds="88 176 504 56">
+    <text id="comparison-left-title-carrier" x="88" y="214" fill="#334155" font-size="24" font-weight="700">约 28.2 万公里</text>
+  </g>
+  <g id="comparison-left-content-slot" data-pptx-bounds="88 248 504 376">
+    <text id="comparison-left-content-carrier" x="88" y="286" fill="#475569" font-size="22">环系向外延伸的距离</text>
+  </g>
+  <g id="comparison-right-title-slot" data-pptx-bounds="688 176 504 56">
+    <text id="comparison-right-title-carrier" x="688" y="214" fill="#334155" font-size="24" font-weight="700">约 10 米</text>
+  </g>
+  <g id="comparison-right-content-slot" data-pptx-bounds="688 248 504 376">
+    <text id="comparison-right-content-carrier" x="688" y="286" fill="#475569" font-size="22">主环通常的垂直厚度</text>
+  </g>
+</svg>

@@ -1,0 +1,838 @@
+{
+  "a": {
+    "status": {
+      "mismatch": 28,
+      "verified": 8,
+      "unverified": 4
+    },
+    "report": {
+      "ok": false,
+      "charts": [
+        {
+          "page": 1,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 2,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 3,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 4,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 5,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 386.65,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 6,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 7,
+          "chart": 1,
+          "status": "unverified",
+          "reason": "非单一簇状图"
+        },
+        {
+          "page": 8,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 9,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 10,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 488.86,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 11,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 12,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 13,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 14,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 15,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 839.37,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 16,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 17,
+          "chart": 1,
+          "status": "unverified",
+          "reason": "非单一簇状图"
+        },
+        {
+          "page": 18,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 19,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 20,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 488.86,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 21,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 22,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 23,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 24,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 25,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 223.94,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 26,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 27,
+          "chart": 1,
+          "status": "unverified",
+          "reason": "非单一簇状图"
+        },
+        {
+          "page": 28,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 29,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 30,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 269.66,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 31,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 32,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 33,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 34,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "柱形方向与原生数据正负号不符"
+        },
+        {
+          "page": 35,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 450.03,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 36,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 37,
+          "chart": 1,
+          "status": "unverified",
+          "reason": "非单一簇状图"
+        },
+        {
+          "page": 38,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 39,
+          "chart": 1,
+          "status": "mismatch",
+          "reason": "未读到应有的柱形"
+        },
+        {
+          "page": 40,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 269.66,
+          "bars": 3,
+          "zero_label": true
+        }
+      ],
+      "errors": [
+        "第 1 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 2 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 3 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 4 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 6 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 8 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 9 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 11 页第 1 图 未读到应有的柱形",
+        "第 12 页第 1 图 未读到应有的柱形",
+        "第 13 页第 1 图 未读到应有的柱形",
+        "第 14 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 16 页第 1 图 未读到应有的柱形",
+        "第 18 页第 1 图 未读到应有的柱形",
+        "第 19 页第 1 图 未读到应有的柱形",
+        "第 21 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 22 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 23 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 24 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 26 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 28 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 29 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 31 页第 1 图 未读到应有的柱形",
+        "第 32 页第 1 图 未读到应有的柱形",
+        "第 33 页第 1 图 未读到应有的柱形",
+        "第 34 页第 1 图 柱形方向与原生数据正负号不符",
+        "第 36 页第 1 图 未读到应有的柱形",
+        "第 38 页第 1 图 未读到应有的柱形",
+        "第 39 页第 1 图 未读到应有的柱形"
+      ],
+      "warnings": [
+        "第 7 页第 1 图 非单一簇状图",
+        "第 17 页第 1 图 非单一簇状图",
+        "第 27 页第 1 图 非单一簇状图",
+        "第 37 页第 1 图 非单一簇状图"
+      ]
+    }
+  },
+  "ac": {
+    "status": {
+      "verified": 36,
+      "unverified": 4
+    },
+    "report": {
+      "ok": true,
+      "charts": [
+        {
+          "page": 1,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 419.7,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 2,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 419.7,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 3,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 419.7,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 4,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 488.86,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 5,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 419.7,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 6,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 419.7,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 7,
+          "chart": 1,
+          "status": "unverified",
+          "reason": "非单一簇状图"
+        },
+        {
+          "page": 8,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 419.7,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 9,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 500.2,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 10,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 488.86,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 11,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 839.37,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 12,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 839.37,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 13,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 839.37,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 14,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 488.86,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 15,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 839.37,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 16,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 839.37,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 17,
+          "chart": 1,
+          "status": "unverified",
+          "reason": "非单一簇状图"
+        },
+        {
+          "page": 18,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 839.37,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 19,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 80.56,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 20,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 488.86,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 21,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 233.6,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 22,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 233.6,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 23,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 233.6,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 24,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 269.66,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 25,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 233.6,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 26,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 233.6,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 27,
+          "chart": 1,
+          "status": "unverified",
+          "reason": "非单一簇状图"
+        },
+        {
+          "page": 28,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 233.6,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 29,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 289.64,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 30,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 269.66,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 31,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 450.03,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 32,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 450.03,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 33,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 450.03,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 34,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 269.66,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 35,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 450.03,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 36,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 450.03,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 37,
+          "chart": 1,
+          "status": "unverified",
+          "reason": "非单一簇状图"
+        },
+        {
+          "page": 38,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 450.03,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 39,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 73.19,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 40,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 269.66,
+          "bars": 3,
+          "zero_label": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        "第 7 页第 1 图 非单一簇状图",
+        "第 17 页第 1 图 非单一簇状图",
+        "第 27 页第 1 图 非单一簇状图",
+        "第 37 页第 1 图 非单一簇状图"
+      ]
+    },
+    "values_and_workbooks_unchanged": true
+  },
+  "mc": {
+    "status": {
+      "verified": 16
+    },
+    "report": {
+      "ok": true,
+      "charts": [
+        {
+          "page": 1,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 263.82,
+          "bars": 6,
+          "zero_label": true
+        },
+        {
+          "page": 2,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 310.82,
+          "bars": 2,
+          "zero_label": true
+        },
+        {
+          "page": 3,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 642.76,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 4,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 308.92,
+          "bars": 6,
+          "zero_label": true
+        },
+        {
+          "page": 5,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 263.82,
+          "bars": 4,
+          "zero_label": true
+        },
+        {
+          "page": 6,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 406.94,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 7,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 422.65,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 8,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "bar",
+          "axis_pt": 642.76,
+          "bars": 1,
+          "zero_label": true
+        },
+        {
+          "page": 9,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 258.61,
+          "bars": 6,
+          "zero_label": true
+        },
+        {
+          "page": 10,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 242.5,
+          "bars": 2,
+          "zero_label": true
+        },
+        {
+          "page": 11,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 413.32,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 12,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 291.09,
+          "bars": 6,
+          "zero_label": true
+        },
+        {
+          "page": 13,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 258.61,
+          "bars": 4,
+          "zero_label": true
+        },
+        {
+          "page": 14,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 291.29,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 15,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 299.42,
+          "bars": 3,
+          "zero_label": true
+        },
+        {
+          "page": 16,
+          "chart": 1,
+          "status": "verified",
+          "orientation": "column",
+          "axis_pt": 413.32,
+          "bars": 1,
+          "zero_label": true
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    "values_and_workbooks_unchanged": true
+  }
+}

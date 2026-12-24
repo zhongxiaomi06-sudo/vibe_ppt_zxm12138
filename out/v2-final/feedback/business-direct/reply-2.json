@@ -1,0 +1,16 @@
+{
+  "model": "qwen2.5:0.5b",
+  "created_at": "2026-12-19T12:59:21.6955Z",
+  "message": {
+    "role": "assistant",
+    "content": "```xml\n<svg xmlns=\"http://www.w3.org/2000/svg\" lang=\"zh-CN\" width=\"1280\" height=\"720\" viewBox=\"0 0 1280 720\">\n    <rect x=\"0\" y=\"0\" width=\"1280\" height=\"720\" fill=\"#F56C4E\"/>\n</svg>\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2187975166,
+  "load_duration": 329754375,
+  "prompt_eval_count": 1538,
+  "prompt_eval_duration": 71571000,
+  "eval_count": 91,
+  "eval_duration": 1772825000
+}

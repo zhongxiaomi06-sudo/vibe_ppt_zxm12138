@@ -1,0 +1,1 @@
+{"ok":true,"checked":2,"failed":0,"tolerance_px":0.5,"results":[{"page":"02_page.svg","key":"series","status":"ok","type":"column","max_drift_px":0.001882},{"page":"04_page.svg","key":"series","status":"ok","type":"column","max_drift_px":0.00424}]}

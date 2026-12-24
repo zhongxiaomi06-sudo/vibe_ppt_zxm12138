@@ -1,0 +1,244 @@
+{
+  "version": "5.2.0 LTS",
+  "meshes": 856,
+  "textures": 9,
+  "imageNodes": 10,
+  "texturedObjects": 232,
+  "texturedUV": 232,
+  "materials": 62,
+  "images": [
+    {
+      "name": "Image_0",
+      "users": 2,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.4078431725502014,
+        0.2705882489681244,
+        0.1882353127002716,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_1",
+      "users": 1,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.5215686559677124,
+        0.4784314036369324,
+        0.38823533058166504,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_2",
+      "users": 1,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.8705883026123047,
+        0.729411780834198,
+        0.49803924560546875,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_3",
+      "users": 1,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.13333334028720856,
+        0.40392160415649414,
+        0.3686274588108063,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_4",
+      "users": 1,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        1024,
+        640
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.8666667342185974,
+        0.8156863451004028,
+        0.6784313917160034,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_5",
+      "users": 1,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.8549020290374756,
+        0.803921639919281,
+        0.686274528503418,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_6",
+      "users": 1,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.7764706611633301,
+        0.7254902124404907,
+        0.6039215922355652,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_7",
+      "users": 1,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.9098039865493774,
+        0.874509871006012,
+        0.7725490927696228,
+        1.0
+      ]
+    },
+    {
+      "name": "Image_8",
+      "users": 1,
+      "initiallyLoaded": false,
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "packed": true,
+      "source": "FILE",
+      "first_pixel": [
+        0.6627451181411743,
+        0.5098039507865906,
+        0.30588236451148987,
+        1.0
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "material": "Material_0",
+      "image": "Image_0",
+      "linked": true,
+      "usedBy": 44
+    },
+    {
+      "material": "Material_1",
+      "image": "Image_1",
+      "linked": true,
+      "usedBy": 1
+    },
+    {
+      "material": "Material_12",
+      "image": "Image_0",
+      "linked": true,
+      "usedBy": 120
+    },
+    {
+      "material": "Material_13",
+      "image": "Image_5",
+      "linked": true,
+      "usedBy": 3
+    },
+    {
+      "material": "Material_3",
+      "image": "Image_2",
+      "linked": true,
+      "usedBy": 3
+    },
+    {
+      "material": "Material_5",
+      "image": "Image_3",
+      "linked": true,
+      "usedBy": 37
+    },
+    {
+      "material": "Material_53",
+      "image": "Image_6",
+      "linked": true,
+      "usedBy": 6
+    },
+    {
+      "material": "Material_54",
+      "image": "Image_7",
+      "linked": true,
+      "usedBy": 15
+    },
+    {
+      "material": "Material_56",
+      "image": "Image_8",
+      "linked": true,
+      "usedBy": 2
+    },
+    {
+      "material": "Material_7",
+      "image": "Image_4",
+      "linked": true,
+      "usedBy": 1
+    }
+  ]
+}

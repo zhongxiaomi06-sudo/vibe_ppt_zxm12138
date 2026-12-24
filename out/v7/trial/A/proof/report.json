@@ -1,0 +1,249 @@
+{
+  "sha256": "dd65de6272a98cc19d3310c4080fe2d88235c3439a7395b57d9575c064b47626",
+  "targets": {
+    "desktop": {
+      "initial": "69eab1068e4b35c633ac0718e8ed50d4ca49975624fa809897724748daf4280b",
+      "surface": {
+        "version": "surface/1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "checked": {
+          "text": 43,
+          "controls": 13,
+          "contrast": 16,
+          "unknownContrast": 27
+        },
+        "issues": [
+          {
+            "kind": "contrast",
+            "target": "div@101",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "div@104",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "div@106",
+            "amount": 1.01,
+            "ratio": 3.49,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "span@109",
+            "amount": 0.46,
+            "ratio": 4.04,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "i@110",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "span@111",
+            "amount": 0.46,
+            "ratio": 4.04,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "i@112",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "span@113",
+            "amount": 0.46,
+            "ratio": 4.04,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "i@114",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "span@117",
+            "amount": 1.56,
+            "ratio": 2.94,
+            "threshold": 4.5
+          }
+        ],
+        "changes": []
+      },
+      "canvases": [],
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "three": "160",
+      "spaces": null,
+      "changes": null,
+      "errors": [
+        "Unexpected end of input",
+        "groupAt is not defined",
+        "$ is not defined",
+        "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: script-src 'self' 'unsafe-inline'\".\n"
+      ],
+      "blocked": 0
+    },
+    "mobile": {
+      "initial": "f16f3e9db1c94e746bb52d591a02899551e0d9484e423649c3ec701297ec541c",
+      "surface": {
+        "version": "surface/1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "checked": {
+          "text": 33,
+          "controls": 13,
+          "contrast": 15,
+          "unknownContrast": 18
+        },
+        "issues": [
+          {
+            "kind": "hit",
+            "target": "button@9",
+            "amount": 2.39,
+            "need": 24
+          },
+          {
+            "kind": "hit",
+            "target": "button@11",
+            "amount": 2.39,
+            "need": 24
+          },
+          {
+            "kind": "overflow",
+            "target": "p@63",
+            "amount": 18
+          },
+          {
+            "kind": "contrast",
+            "target": "div@101",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "div@104",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "div@106",
+            "amount": 1.01,
+            "ratio": 3.49,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "span@109",
+            "amount": 0.46,
+            "ratio": 4.04,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "i@110",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "span@111",
+            "amount": 0.46,
+            "ratio": 4.04,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "i@112",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "span@113",
+            "amount": 0.46,
+            "ratio": 4.04,
+            "threshold": 4.5
+          },
+          {
+            "kind": "contrast",
+            "target": "i@114",
+            "amount": 0.88,
+            "ratio": 3.62,
+            "threshold": 4.5
+          },
+          {
+            "kind": "collision",
+            "target": "#enterBtn",
+            "amount": 53.91,
+            "other": "#labelsBtn"
+          },
+          {
+            "kind": "collision",
+            "target": "#enterBtn",
+            "amount": 53.91,
+            "other": "#lightBtn"
+          },
+          {
+            "kind": "collision",
+            "target": "#enterBtn",
+            "amount": 53.91,
+            "other": "#resetBtn"
+          },
+          {
+            "kind": "contrast",
+            "target": "span@117",
+            "amount": 1.56,
+            "ratio": 2.94,
+            "threshold": 4.5
+          }
+        ],
+        "changes": []
+      },
+      "canvases": [],
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 844,
+      "three": "160",
+      "spaces": null,
+      "changes": null,
+      "errors": [
+        "Unexpected end of input",
+        "groupAt is not defined",
+        "$ is not defined",
+        "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: script-src 'self' 'unsafe-inline'\".\n"
+      ],
+      "blocked": 0
+    }
+  },
+  "browser": "148.0.7778.96"
+}

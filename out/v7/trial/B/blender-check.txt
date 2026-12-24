@@ -1,0 +1,1 @@
+BLENDER_VERIFIED {"version": "5.2.0 LTS", "meshes": 472, "faces": 45610, "materials": 25, "images": 0}

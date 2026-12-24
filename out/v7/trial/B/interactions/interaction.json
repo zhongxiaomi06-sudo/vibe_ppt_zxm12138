@@ -1,0 +1,357 @@
+{
+  "arm": "B",
+  "source": "a3209cd954cbb16e0f5a6a80dd6ae1a79abecfe37cde1eee8d2ea3a3be327ca6",
+  "errors": [],
+  "logs": [
+    "Scripts \"build/three.js\" and \"build/three.min.js\" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.ht",
+    "[.WebGL-0x104005bae00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x104005bae00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x104005bae00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x104005bae00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "blocks": [],
+  "steps": [
+    {
+      "name": "initial",
+      "title": "潮汐邮局｜《霍乱时期的爱情》空间视觉提案",
+      "three": "160",
+      "canvases": [
+        [
+          "",
+          1440,
+          830
+        ]
+      ],
+      "active": "overview",
+      "detail": "card",
+      "object": "",
+      "textures": 8,
+      "texture": "",
+      "img": 0,
+      "audit": [
+        {
+          "ok": true,
+          "issues": [],
+          "width": 1440,
+          "height": 830,
+          "meshes": 451,
+          "triangles": 45262,
+          "clipped": 0,
+          "coverage": [
+            0.62498,
+            0.76442
+          ],
+          "bounds": [
+            15.34372,
+            6.33,
+            14.125
+          ],
+          "textures": 7,
+          "materials": 23,
+          "zoom": 1
+        }
+      ],
+      "sha256": "311b4d3288a8207f3ca12a41a20cabc4a5a22a66d65cc165a24d654b878b1684"
+    },
+    {
+      "name": "letters",
+      "title": "潮汐邮局｜《霍乱时期的爱情》空间视觉提案",
+      "three": "160",
+      "canvases": [
+        [
+          "",
+          1440,
+          830
+        ]
+      ],
+      "active": "letters",
+      "detail": "card open",
+      "object": "圆桌 · 雨停前的信",
+      "textures": 8,
+      "texture": "",
+      "img": 0,
+      "audit": [
+        {
+          "ok": false,
+          "issues": [
+            "clipped"
+          ],
+          "width": 1440,
+          "height": 830,
+          "meshes": 451,
+          "triangles": 45262,
+          "clipped": 184,
+          "coverage": [
+            35.81075,
+            202.95197
+          ],
+          "bounds": [
+            15.34372,
+            6.33,
+            14.125
+          ],
+          "textures": 7,
+          "materials": 23,
+          "zoom": 1
+        }
+      ],
+      "sha256": "be7a8b993b0a9e27f510db67bd463df7c98f399ef7fafa7a530aa6d8becb14c0"
+    },
+    {
+      "name": "telegraph",
+      "title": "潮汐邮局｜《霍乱时期的爱情》空间视觉提案",
+      "three": "160",
+      "canvases": [
+        [
+          "",
+          1440,
+          830
+        ]
+      ],
+      "active": "telegraph",
+      "detail": "card open",
+      "object": "方桌 · 向河港的电报",
+      "textures": 8,
+      "texture": "",
+      "img": 0,
+      "audit": [
+        {
+          "ok": false,
+          "issues": [
+            "clipped"
+          ],
+          "width": 1440,
+          "height": 830,
+          "meshes": 451,
+          "triangles": 45262,
+          "clipped": 303,
+          "coverage": [
+            1422.53501,
+            1535.10871
+          ],
+          "bounds": [
+            15.34372,
+            6.33,
+            14.125
+          ],
+          "textures": 7,
+          "materials": 23,
+          "zoom": 1
+        }
+      ],
+      "sha256": "216d3abfe35bafdc1cb468fa0d3665e4af1673e4604567e5fa8bc7bb35868987"
+    },
+    {
+      "name": "rocker",
+      "title": "潮汐邮局｜《霍乱时期的爱情》空间视觉提案",
+      "three": "160",
+      "canvases": [
+        [
+          "",
+          1440,
+          830
+        ]
+      ],
+      "active": "rocker",
+      "detail": "card open",
+      "object": "摇椅 · 留白的位置",
+      "textures": 8,
+      "texture": "",
+      "img": 0,
+      "audit": [
+        {
+          "ok": false,
+          "issues": [
+            "clipped"
+          ],
+          "width": 1440,
+          "height": 830,
+          "meshes": 451,
+          "triangles": 45262,
+          "clipped": 166,
+          "coverage": [
+            1.58652,
+            3.29192
+          ],
+          "bounds": [
+            15.34372,
+            6.33,
+            14.125
+          ],
+          "textures": 7,
+          "materials": 23,
+          "zoom": 1
+        }
+      ],
+      "sha256": "a5f5d66a73671576c823fb2f40798b0b4420d5aab5cfb0a785e98bdc6863593c"
+    },
+    {
+      "name": "texture",
+      "title": "潮汐邮局｜《霍乱时期的爱情》空间视觉提案",
+      "three": "160",
+      "canvases": [
+        [
+          "",
+          1440,
+          830
+        ]
+      ],
+      "active": "rocker",
+      "detail": "card open",
+      "object": "摇椅 · 留白的位置",
+      "textures": 8,
+      "texture": "04_重编座面.png · 512 × 512 px",
+      "img": 512,
+      "audit": [
+        {
+          "ok": false,
+          "issues": [
+            "clipped"
+          ],
+          "width": 1440,
+          "height": 830,
+          "meshes": 451,
+          "triangles": 45262,
+          "clipped": 166,
+          "coverage": [
+            1.58652,
+            3.29192
+          ],
+          "bounds": [
+            15.34372,
+            6.33,
+            14.125
+          ],
+          "textures": 7,
+          "materials": 23,
+          "zoom": 1
+        }
+      ],
+      "sha256": "22e09e8ff5d502010a3cfbd7d4b49934c20dca7cb54690a958e2dcd455a5c7b6"
+    },
+    {
+      "name": "saved",
+      "file": "04_重编座面.png",
+      "sha256": "dbb64877abfd32894a546b8aca330b835274805fe36d31ce9c61b0fcfae6cd31",
+      "bytes": 68394,
+      "png": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "reset",
+      "title": "潮汐邮局｜《霍乱时期的爱情》空间视觉提案",
+      "three": "160",
+      "canvases": [
+        [
+          "",
+          1440,
+          830
+        ]
+      ],
+      "active": "overview",
+      "detail": "card",
+      "object": "摇椅 · 留白的位置",
+      "textures": 8,
+      "texture": "",
+      "img": 512,
+      "audit": [
+        {
+          "ok": true,
+          "issues": [],
+          "width": 1440,
+          "height": 830,
+          "meshes": 451,
+          "triangles": 45262,
+          "clipped": 0,
+          "coverage": [
+            0.62498,
+            0.76442
+          ],
+          "bounds": [
+            15.34372,
+            6.33,
+            14.125
+          ],
+          "textures": 7,
+          "materials": 23,
+          "zoom": 1
+        }
+      ],
+      "sha256": "afa4e6a78f326d81a7e647bf3a34d71e7b86246d4ed3e0f567a1fc9adb1d7a2f"
+    },
+    {
+      "name": "download-1",
+      "file": "01_风化灰泥.png",
+      "sha256": "eb721a52f2dbe2a3d340a359651dc6d5f1feffe775b627a5a6e3952ffe3a383f",
+      "bytes": 521881,
+      "png": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "download-2",
+      "file": "02_八角星花砖.png",
+      "sha256": "facd222dc49a7b74f89e499f2f7653740969574929be7282aa56c3ac3f5b9423",
+      "bytes": 591393,
+      "png": true,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "download-3",
+      "file": "03_旧硬木.png",
+      "sha256": "1952916c2fecb15e334dfaccb0139eccc593fe18d3441d50d37d2df2aecfeaf0",
+      "bytes": 295961,
+      "png": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "download-4",
+      "file": "04_重编座面.png",
+      "sha256": "dbb64877abfd32894a546b8aca330b835274805fe36d31ce9c61b0fcfae6cd31",
+      "bytes": 68394,
+      "png": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "download-5",
+      "file": "05_信面与潮时纸.png",
+      "sha256": "36641744af8b48049e38caa840a01575d071fab0d7f064c9444b4aad44da3d80",
+      "bytes": 153035,
+      "png": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "download-6",
+      "file": "06_深青织物.png",
+      "sha256": "b6b0cfdd61564e5ab71091a5bb2b8e9f3e23adf56a5dc2e9f4b0ea166cfa218d",
+      "bytes": 209732,
+      "png": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "download-7",
+      "file": "07_河面流光.png",
+      "sha256": "e08c2788c13a3048beeac19a1fa944114d9f03fef602a9ae9c166939e65938f0",
+      "bytes": 105990,
+      "png": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "download-8",
+      "file": "08_邮政招牌.png",
+      "sha256": "c451e04f8d244175cf0ffa0b2d13fb61fd1963b3cfa39777d466900231b88236",
+      "bytes": 28557,
+      "png": true,
+      "width": 1024,
+      "height": 256
+    }
+  ],
+  "unchanged": true
+}

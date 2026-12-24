@@ -1,0 +1,23 @@
+{
+  "model": "qwen2.5:0.5b",
+  "style": "data-journalism",
+  "attempts": [
+    {
+      "seconds": 18.88,
+      "tokens": 720,
+      "reason": "length",
+      "exported": false,
+      "problem": "unclosed token: line 4, column 12"
+    },
+    {
+      "seconds": 25.25,
+      "tokens": 720,
+      "reason": "length",
+      "exported": false,
+      "problem": "unclosed token: line 4, column 12"
+    }
+  ],
+  "mode": "direct",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "2f49af2d426f9c26733f007761a148f65be87267e073b48d5c5b8ada718b098f"
+}

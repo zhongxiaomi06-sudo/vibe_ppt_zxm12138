@@ -1,0 +1,905 @@
+{
+  "profile": {
+    "version": "identity/1",
+    "motif": "playful-night",
+    "pink": "F74496",
+    "blue": "3884F8",
+    "mint": "4ECB8D",
+    "orange": "F28C2E",
+    "aqua": "4CC1B5",
+    "seeds": {
+      "alias": {
+        "main_cap": 174.0,
+        "detail_cap": 68.0,
+        "tracking": 19.0
+      },
+      "bilingual": {
+        "main_cap": 174.0,
+        "detail_cap": 68.0,
+        "tracking": 19.0
+      },
+      "handle": {
+        "main_cap": 111.49,
+        "detail_cap": 0.0,
+        "tracking": 4.26
+      },
+      "single": {
+        "main_cap": 204.0,
+        "detail_cap": 0.0,
+        "tracking": 19.0
+      }
+    }
+  },
+  "reference": {
+    "source": "style"
+  },
+  "rules": [
+    {
+      "name": "primary",
+      "roles": "identity",
+      "when": "all",
+      "benefit": "优先保证远距可辨的主名",
+      "fail": "不能以超界、截字、遗漏换取放大",
+      "weight": 32,
+      "intent": ""
+    },
+    {
+      "name": "byline",
+      "roles": "identity",
+      "when": "alias bilingual",
+      "benefit": "次名独立成行，保持括号和单词",
+      "fail": "保留完整原始拼法，避免等大并排",
+      "weight": 20,
+      "intent": ""
+    },
+    {
+      "name": "continuous",
+      "roles": "identity",
+      "when": "handle",
+      "benefit": "保持长网名的完整阅读顺序",
+      "fail": "不按字数硬切或擅自缩写",
+      "weight": 10,
+      "intent": ""
+    },
+    {
+      "name": "breathing",
+      "roles": "identity",
+      "when": "all",
+      "benefit": "短姓名用字距和留白控制重心",
+      "fail": "不拉伸字形，给装饰让出安全区域",
+      "weight": 15,
+      "intent": ""
+    },
+    {
+      "name": "ink",
+      "roles": "identity",
+      "when": "all",
+      "benefit": "按渲染的墨迹中心和实测对比度修正",
+      "fail": "同时检查背景、主字边界和版面占比",
+      "weight": 18,
+      "intent": ""
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "role": "single",
+      "candidates": [
+        {
+          "route": "display-bold",
+          "size_pt": 86.74,
+          "issues": [],
+          "main": {
+            "left": 392,
+            "right": 807,
+            "top": 215,
+            "bottom": 405,
+            "height": 190,
+            "ink_fraction": 0.3395,
+            "optical_dx": 3.98
+          },
+          "secondary": null,
+          "contrast": 21.0,
+          "upper_gap": 101.48,
+          "stroke_gap": 38,
+          "penalties": {
+            "primary": 0.333,
+            "breathing": 0,
+            "ink": 1.99
+          },
+          "cost": 2.323,
+          "pixel_sha256": "8d442506827057283a6cfa932d95da8850e9700ed1b2c3b4f556ab456dc95c8f"
+        },
+        {
+          "route": "display-airy",
+          "size_pt": 75.69,
+          "issues": [],
+          "main": {
+            "left": 420,
+            "right": 779,
+            "top": 227,
+            "bottom": 392,
+            "height": 165,
+            "ink_fraction": 0.3433,
+            "optical_dx": 3.24
+          },
+          "secondary": null,
+          "contrast": 21.0,
+          "upper_gap": 113.48,
+          "stroke_gap": 34,
+          "penalties": {
+            "primary": 4.5,
+            "breathing": 0,
+            "ink": 1.62
+          },
+          "cost": 6.12,
+          "pixel_sha256": "9f5d529a2b5985473b7b7886176a55d70f4c895ab77f554d3b118beea234ea4f"
+        },
+        {
+          "route": "prior-single",
+          "size_pt": 86.74,
+          "issues": [],
+          "main": {
+            "left": 392,
+            "right": 807,
+            "top": 215,
+            "bottom": 405,
+            "height": 190,
+            "ink_fraction": 0.3395,
+            "optical_dx": 3.98
+          },
+          "secondary": null,
+          "contrast": 21.0,
+          "upper_gap": 101.48,
+          "stroke_gap": 38,
+          "penalties": {
+            "primary": 0.333,
+            "breathing": 0,
+            "ink": 1.99
+          },
+          "cost": 2.323,
+          "pixel_sha256": "8d442506827057283a6cfa932d95da8850e9700ed1b2c3b4f556ab456dc95c8f"
+        }
+      ],
+      "selected": "display-bold",
+      "adjusted": {
+        "route": "display-bold",
+        "size_pt": 86.74,
+        "issues": [],
+        "main": {
+          "left": 388,
+          "right": 803,
+          "top": 215,
+          "bottom": 405,
+          "height": 190,
+          "ink_fraction": 0.3395,
+          "optical_dx": -0.02
+        },
+        "secondary": null,
+        "contrast": 21.0,
+        "upper_gap": 101.48,
+        "stroke_gap": 38,
+        "penalties": {
+          "primary": 0.333,
+          "breathing": 0,
+          "ink": 0.01
+        },
+        "cost": 0.343,
+        "pixel_sha256": "0781799048b3ba5e38981feca93b8d021108ac5ab18e2eeda4bd0e3099f2742b"
+      },
+      "correction_accepted": true,
+      "layout": {
+        "identity": {
+          "raw": "小禾",
+          "primary": "小禾",
+          "join": "",
+          "secondary": "",
+          "role": "single"
+        },
+        "route": "display-bold",
+        "main": "小禾",
+        "sub": "",
+        "size": 204,
+        "tracking": 19,
+        "second_size": 0,
+        "center": 305,
+        "second_center": 0,
+        "accent": 456,
+        "shift": -4.0,
+        "second_shift": 0
+      },
+      "final": {
+        "route": "display-bold",
+        "size_pt": 86.74,
+        "issues": [],
+        "main": {
+          "left": 388,
+          "right": 803,
+          "top": 215,
+          "bottom": 405,
+          "height": 190,
+          "ink_fraction": 0.3395,
+          "optical_dx": -0.02
+        },
+        "secondary": null,
+        "contrast": 21.0,
+        "upper_gap": 101.48,
+        "stroke_gap": 38,
+        "penalties": {
+          "primary": 0.333,
+          "breathing": 0,
+          "ink": 0.01
+        },
+        "cost": 0.343,
+        "pixel_sha256": "0781799048b3ba5e38981feca93b8d021108ac5ab18e2eeda4bd0e3099f2742b"
+      }
+    },
+    {
+      "page": 2,
+      "role": "alias",
+      "candidates": [
+        {
+          "route": "stack-bold",
+          "size_pt": 73.98,
+          "issues": [],
+          "main": {
+            "left": 422,
+            "right": 767,
+            "top": 176,
+            "bottom": 338,
+            "height": 162,
+            "ink_fraction": 0.3964,
+            "optical_dx": -6.18
+          },
+          "secondary": {
+            "left": 509,
+            "right": 691,
+            "top": 373,
+            "bottom": 437,
+            "height": 64,
+            "ink_fraction": 0.3959,
+            "optical_dx": -0.44
+          },
+          "contrast": 21.0,
+          "upper_gap": 62.48,
+          "stroke_gap": 27,
+          "penalties": {
+            "primary": 0.582,
+            "byline": 0.101,
+            "breathing": 0,
+            "ink": 3.09
+          },
+          "cost": 3.773,
+          "pixel_sha256": "dc03d681d2ae3add9f1ec5814c4bd8e2bdc51eaebd65af6e05c8f90a187a40df"
+        },
+        {
+          "route": "stack-airy",
+          "size_pt": 65.06,
+          "issues": [],
+          "main": {
+            "left": 446,
+            "right": 745,
+            "top": 186,
+            "bottom": 327,
+            "height": 141,
+            "ink_fraction": 0.4081,
+            "optical_dx": -5.18
+          },
+          "secondary": {
+            "left": 519,
+            "right": 681,
+            "top": 377,
+            "bottom": 434,
+            "height": 57,
+            "ink_fraction": 0.3879,
+            "optical_dx": -0.14
+          },
+          "contrast": 21.0,
+          "upper_gap": 72.48,
+          "stroke_gap": 30,
+          "penalties": {
+            "primary": 4.655,
+            "byline": 0.285,
+            "breathing": 0,
+            "ink": 2.59
+          },
+          "cost": 7.53,
+          "pixel_sha256": "59a5bd2d176595c6b7905a3b2b0fce68f6be2b54eccb702daf7dd1c52c85a6f4"
+        },
+        {
+          "route": "prior-alias",
+          "size_pt": 73.98,
+          "issues": [],
+          "main": {
+            "left": 422,
+            "right": 767,
+            "top": 176,
+            "bottom": 338,
+            "height": 162,
+            "ink_fraction": 0.3964,
+            "optical_dx": -6.18
+          },
+          "secondary": {
+            "left": 509,
+            "right": 691,
+            "top": 373,
+            "bottom": 437,
+            "height": 64,
+            "ink_fraction": 0.3959,
+            "optical_dx": -0.44
+          },
+          "contrast": 21.0,
+          "upper_gap": 62.48,
+          "stroke_gap": 27,
+          "penalties": {
+            "primary": 0.582,
+            "byline": 0.101,
+            "breathing": 0,
+            "ink": 3.09
+          },
+          "cost": 3.773,
+          "pixel_sha256": "dc03d681d2ae3add9f1ec5814c4bd8e2bdc51eaebd65af6e05c8f90a187a40df"
+        }
+      ],
+      "selected": "stack-bold",
+      "adjusted": {
+        "route": "stack-bold",
+        "size_pt": 73.98,
+        "issues": [],
+        "main": {
+          "left": 428,
+          "right": 774,
+          "top": 176,
+          "bottom": 338,
+          "height": 162,
+          "ink_fraction": 0.3931,
+          "optical_dx": 0.19
+        },
+        "secondary": {
+          "left": 509,
+          "right": 691,
+          "top": 373,
+          "bottom": 437,
+          "height": 64,
+          "ink_fraction": 0.3959,
+          "optical_dx": -0.44
+        },
+        "contrast": 21.0,
+        "upper_gap": 62.48,
+        "stroke_gap": 27,
+        "penalties": {
+          "primary": 0.582,
+          "byline": 0.101,
+          "breathing": 0,
+          "ink": 0.095
+        },
+        "cost": 0.778,
+        "pixel_sha256": "9d5779f5cab0e1a6c7699bd99e491d5b99fc093980519145c4770cc3a631d7da"
+      },
+      "correction_accepted": true,
+      "layout": {
+        "identity": {
+          "raw": "远山（阿远）",
+          "primary": "远山",
+          "join": "",
+          "secondary": "（阿远）",
+          "role": "alias"
+        },
+        "route": "stack-bold",
+        "main": "远山",
+        "sub": "（阿远）",
+        "size": 174,
+        "tracking": 19,
+        "second_size": 68,
+        "center": 253,
+        "second_center": 404,
+        "accent": 477,
+        "shift": 6.2,
+        "second_shift": 0
+      },
+      "final": {
+        "route": "stack-bold",
+        "size_pt": 73.98,
+        "issues": [],
+        "main": {
+          "left": 428,
+          "right": 774,
+          "top": 176,
+          "bottom": 338,
+          "height": 162,
+          "ink_fraction": 0.3931,
+          "optical_dx": 0.19
+        },
+        "secondary": {
+          "left": 509,
+          "right": 691,
+          "top": 373,
+          "bottom": 437,
+          "height": 64,
+          "ink_fraction": 0.3959,
+          "optical_dx": -0.44
+        },
+        "contrast": 21.0,
+        "upper_gap": 62.48,
+        "stroke_gap": 27,
+        "penalties": {
+          "primary": 0.582,
+          "byline": 0.101,
+          "breathing": 0,
+          "ink": 0.095
+        },
+        "cost": 0.778,
+        "pixel_sha256": "9d5779f5cab0e1a6c7699bd99e491d5b99fc093980519145c4770cc3a631d7da"
+      }
+    },
+    {
+      "page": 3,
+      "role": "bilingual",
+      "candidates": [
+        {
+          "route": "stack-bold",
+          "size_pt": 73.98,
+          "issues": [],
+          "main": {
+            "left": 420,
+            "right": 773,
+            "top": 175,
+            "bottom": 338,
+            "height": 163,
+            "ink_fraction": 0.4275,
+            "optical_dx": 0.92
+          },
+          "secondary": {
+            "left": 528,
+            "right": 668,
+            "top": 383,
+            "bottom": 432,
+            "height": 49,
+            "ink_fraction": 0.4485,
+            "optical_dx": -2.95
+          },
+          "contrast": 21.0,
+          "upper_gap": 61.48,
+          "stroke_gap": 32,
+          "penalties": {
+            "primary": 0.388,
+            "byline": 1.788,
+            "breathing": 0,
+            "ink": 0.46
+          },
+          "cost": 2.636,
+          "pixel_sha256": "f7bf1388a295f7e19283589655840235f6108ba50336395570f898ca6b77c43b"
+        },
+        {
+          "route": "stack-airy",
+          "size_pt": 65.06,
+          "issues": [],
+          "main": {
+            "left": 444,
+            "right": 750,
+            "top": 184,
+            "bottom": 328,
+            "height": 144,
+            "ink_fraction": 0.4303,
+            "optical_dx": 0.59
+          },
+          "secondary": {
+            "left": 535,
+            "right": 661,
+            "top": 385,
+            "bottom": 429,
+            "height": 44,
+            "ink_fraction": 0.4419,
+            "optical_dx": -2.83
+          },
+          "contrast": 21.0,
+          "upper_gap": 70.48,
+          "stroke_gap": 35,
+          "penalties": {
+            "primary": 4.073,
+            "byline": 1.689,
+            "breathing": 0,
+            "ink": 0.295
+          },
+          "cost": 6.057,
+          "pixel_sha256": "d24a465a1f62dd86e534855c1b70f96cf776182abfa821437252aeb7fe5c5a6e"
+        },
+        {
+          "route": "prior-bilingual",
+          "size_pt": 73.98,
+          "issues": [],
+          "main": {
+            "left": 420,
+            "right": 773,
+            "top": 175,
+            "bottom": 338,
+            "height": 163,
+            "ink_fraction": 0.4275,
+            "optical_dx": 0.92
+          },
+          "secondary": {
+            "left": 528,
+            "right": 668,
+            "top": 383,
+            "bottom": 432,
+            "height": 49,
+            "ink_fraction": 0.4485,
+            "optical_dx": -2.95
+          },
+          "contrast": 21.0,
+          "upper_gap": 61.48,
+          "stroke_gap": 32,
+          "penalties": {
+            "primary": 0.388,
+            "byline": 1.788,
+            "breathing": 0,
+            "ink": 0.46
+          },
+          "cost": 2.636,
+          "pixel_sha256": "f7bf1388a295f7e19283589655840235f6108ba50336395570f898ca6b77c43b"
+        }
+      ],
+      "selected": "stack-bold",
+      "adjusted": {
+        "route": "stack-bold",
+        "size_pt": 73.98,
+        "issues": [],
+        "main": {
+          "left": 420,
+          "right": 773,
+          "top": 175,
+          "bottom": 338,
+          "height": 163,
+          "ink_fraction": 0.4275,
+          "optical_dx": 0.92
+        },
+        "secondary": {
+          "left": 531,
+          "right": 671,
+          "top": 383,
+          "bottom": 432,
+          "height": 49,
+          "ink_fraction": 0.4485,
+          "optical_dx": 0.05
+        },
+        "contrast": 21.0,
+        "upper_gap": 61.48,
+        "stroke_gap": 32,
+        "penalties": {
+          "primary": 0.388,
+          "byline": 1.788,
+          "breathing": 0,
+          "ink": 0.46
+        },
+        "cost": 2.636,
+        "pixel_sha256": "a47afc72bf75daf1ce25db16807b6db20e4782d2412dfda090b181e77c9a64f5"
+      },
+      "correction_accepted": true,
+      "layout": {
+        "identity": {
+          "raw": "木棉 Mira",
+          "primary": "木棉",
+          "join": " ",
+          "secondary": "Mira",
+          "role": "bilingual"
+        },
+        "route": "stack-bold",
+        "main": "木棉",
+        "sub": "Mira",
+        "size": 174,
+        "tracking": 19,
+        "second_size": 68,
+        "center": 253,
+        "second_center": 404,
+        "accent": 477,
+        "shift": 0,
+        "second_shift": 3.0
+      },
+      "final": {
+        "route": "stack-bold",
+        "size_pt": 73.98,
+        "issues": [],
+        "main": {
+          "left": 420,
+          "right": 773,
+          "top": 175,
+          "bottom": 338,
+          "height": 163,
+          "ink_fraction": 0.4275,
+          "optical_dx": 0.92
+        },
+        "secondary": {
+          "left": 531,
+          "right": 671,
+          "top": 383,
+          "bottom": 432,
+          "height": 49,
+          "ink_fraction": 0.4485,
+          "optical_dx": 0.05
+        },
+        "contrast": 21.0,
+        "upper_gap": 61.48,
+        "stroke_gap": 32,
+        "penalties": {
+          "primary": 0.388,
+          "byline": 1.788,
+          "breathing": 0,
+          "ink": 0.46
+        },
+        "cost": 2.636,
+        "pixel_sha256": "a47afc72bf75daf1ce25db16807b6db20e4782d2412dfda090b181e77c9a64f5"
+      }
+    },
+    {
+      "page": 4,
+      "role": "handle",
+      "candidates": [
+        {
+          "route": "wide-bold",
+          "size_pt": 56.37,
+          "issues": [],
+          "main": {
+            "left": 130,
+            "right": 1068,
+            "top": 245,
+            "bottom": 370,
+            "height": 125,
+            "ink_fraction": 0.4174,
+            "optical_dx": 2.39
+          },
+          "secondary": null,
+          "contrast": 21.0,
+          "upper_gap": 131.48,
+          "stroke_gap": 27,
+          "penalties": {
+            "primary": 11.167,
+            "continuous": 0,
+            "breathing": 2.794,
+            "ink": 1.195
+          },
+          "cost": 15.156,
+          "pixel_sha256": "72574099a2c0d2d84601e58c3a3a2958fdb0ba3fff9b31e8a930cb00b96a5e04"
+        },
+        {
+          "route": "wide-airy",
+          "size_pt": 51.15,
+          "issues": [],
+          "main": {
+            "left": 172,
+            "right": 1026,
+            "top": 251,
+            "bottom": 364,
+            "height": 113,
+            "ink_fraction": 0.4152,
+            "optical_dx": 2.23
+          },
+          "secondary": null,
+          "contrast": 21.0,
+          "upper_gap": 137.48,
+          "stroke_gap": 25,
+          "penalties": {
+            "primary": 13.167,
+            "continuous": 0.167,
+            "breathing": 0.577,
+            "ink": 1.115
+          },
+          "cost": 15.026,
+          "pixel_sha256": "c1db5ef67952a13978dee1bdbdbfa2f61692cacb5cae793471048719388b4c6a"
+        },
+        {
+          "route": "prior-handle",
+          "size_pt": 47.41,
+          "issues": [],
+          "main": {
+            "left": 202,
+            "right": 996,
+            "top": 255,
+            "bottom": 360,
+            "height": 105,
+            "ink_fraction": 0.4116,
+            "optical_dx": 1.55
+          },
+          "secondary": null,
+          "contrast": 21.0,
+          "upper_gap": 141.48,
+          "stroke_gap": 23,
+          "penalties": {
+            "primary": 14.5,
+            "continuous": 1.833,
+            "breathing": 1.731,
+            "ink": 0.775
+          },
+          "cost": 18.839,
+          "pixel_sha256": "5abc97906a93fffee7693c2d87ea690870325cba364893f72a7e3ba964e494bf"
+        }
+      ],
+      "selected": "wide-airy",
+      "adjusted": {
+        "route": "wide-airy",
+        "size_pt": 54.5,
+        "issues": [],
+        "main": {
+          "left": 142,
+          "right": 1052,
+          "top": 248,
+          "bottom": 368,
+          "height": 120,
+          "ink_fraction": 0.4161,
+          "optical_dx": 0.16
+        },
+        "secondary": null,
+        "contrast": 21.0,
+        "upper_gap": 134.48,
+        "stroke_gap": 21,
+        "penalties": {
+          "primary": 12.0,
+          "continuous": 0,
+          "breathing": 2.885,
+          "ink": 0.08
+        },
+        "cost": 14.965,
+        "pixel_sha256": "3e3e2a136f1f2ca9be1eeb521352837907b74fc1eec9abdc25e4cbe4a30f6954"
+      },
+      "correction_accepted": true,
+      "layout": {
+        "identity": {
+          "raw": "大海边的风铃草",
+          "primary": "大海边的风铃草",
+          "join": "",
+          "secondary": "",
+          "role": "handle"
+        },
+        "route": "wide-airy",
+        "main": "大海边的风铃草",
+        "sub": "",
+        "size": 128.18,
+        "tracking": 4.26,
+        "second_size": 0,
+        "center": 305,
+        "second_center": 0,
+        "accent": 402,
+        "shift": -2.2,
+        "second_shift": 0
+      },
+      "final": {
+        "route": "wide-airy",
+        "size_pt": 54.5,
+        "issues": [],
+        "main": {
+          "left": 142,
+          "right": 1052,
+          "top": 248,
+          "bottom": 368,
+          "height": 120,
+          "ink_fraction": 0.4161,
+          "optical_dx": 0.16
+        },
+        "secondary": null,
+        "contrast": 21.0,
+        "upper_gap": 134.48,
+        "stroke_gap": 21,
+        "penalties": {
+          "primary": 12.0,
+          "continuous": 0,
+          "breathing": 2.885,
+          "ink": 0.08
+        },
+        "cost": 14.965,
+        "pixel_sha256": "3e3e2a136f1f2ca9be1eeb521352837907b74fc1eec9abdc25e4cbe4a30f6954"
+      }
+    }
+  ],
+  "design": {
+    "pdf": "design-A4.pdf",
+    "pages": 4,
+    "paper_mm": [
+      210,
+      297
+    ],
+    "face_mm": [
+      180,
+      90
+    ],
+    "trim_mm": [
+      180,
+      270
+    ],
+    "folds_from_top_mm": [
+      58.5,
+      148.5,
+      238.5
+    ],
+    "bleed_mm": 2,
+    "glue_from_bottom_mm": 12,
+    "source_sha256": "8aadeac611573267f046eaf2b822138cd498cacd2ec2bd86e82261edcd82875f",
+    "output_sha256": "235a6b4d94a3287adcbabc2dbf770456ecada72d32acd921310229ef46ccacfa",
+    "sides": [
+      {
+        "page": 1,
+        "front_back_mae": [
+          0.805,
+          1.016
+        ]
+      },
+      {
+        "page": 2,
+        "front_back_mae": [
+          1.115,
+          1.422
+        ]
+      },
+      {
+        "page": 3,
+        "front_back_mae": [
+          0.949,
+          1.165
+        ]
+      },
+      {
+        "page": 4,
+        "front_back_mae": [
+          1.118,
+          1.329
+        ]
+      }
+    ]
+  },
+  "editable_print": {
+    "pptx": "design-A4.pptx",
+    "pages": 4,
+    "paper_mm": [
+      210,
+      297
+    ],
+    "face_mm": [
+      180,
+      90
+    ],
+    "folds_from_top_mm": [
+      58.5,
+      148.5,
+      238.5
+    ],
+    "groups_per_page": 2,
+    "source_sha256": "97a7be8466fb479014732f1f125f2f01ca1be9dfe206cfbf024e5fe2982b679b",
+    "output_sha256": "6325afa24f666896cb450b6bbe269f0e6619a906450e1a52679061bd8569bb71",
+    "sides": [
+      {
+        "page": 1,
+        "front_back_mae": [
+          0.808,
+          1.273
+        ]
+      },
+      {
+        "page": 2,
+        "front_back_mae": [
+          1.118,
+          1.665
+        ]
+      },
+      {
+        "page": 3,
+        "front_back_mae": [
+          0.952,
+          1.417
+        ]
+      },
+      {
+        "page": 4,
+        "front_back_mae": [
+          1.118,
+          1.792
+        ]
+      }
+    ]
+  },
+  "files": {
+    "design.pdf": "8aadeac611573267f046eaf2b822138cd498cacd2ec2bd86e82261edcd82875f",
+    "brief.json": "cb59e67e2f281612978af83c4bed88f0730bcadacf265183afdc8efab5f14042",
+    "design-A4.pdf": "235a6b4d94a3287adcbabc2dbf770456ecada72d32acd921310229ef46ccacfa",
+    "style.json": "f981d731df71e8dff5fbfa5a876585d72e2b1ff6c92ab47b2e5d96f077f11d36",
+    "design-A4.pptx": "6325afa24f666896cb450b6bbe269f0e6619a906450e1a52679061bd8569bb71",
+    "design.pptx": "97a7be8466fb479014732f1f125f2f01ca1be9dfe206cfbf024e5fe2982b679b"
+  }
+}

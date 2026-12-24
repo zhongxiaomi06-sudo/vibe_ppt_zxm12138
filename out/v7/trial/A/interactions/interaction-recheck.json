@@ -1,0 +1,107 @@
+{
+  "arm": "A",
+  "source": "dd65de6272a98cc19d3310c4080fe2d88235c3439a7395b57d9575c064b47626",
+  "errors": [
+    "SyntaxError: Unexpected end of input",
+    "ReferenceError: groupAt is not defined\n    at index.html:193:12",
+    "ReferenceError: $ is not defined\n    at index.html:282:1"
+  ],
+  "logs": [
+    "Scripts \"build/three.js\" and \"build/three.min.js\" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.ht",
+    "[.WebGL-0x1240054f200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x1240054f200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x1240054f200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x1240054f200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "blocks": [],
+  "steps": [
+    {
+      "name": "after-entry",
+      "selected": "",
+      "title": "潮信庭院｜《霍乱时期的爱情》空间视觉参考",
+      "three": "160",
+      "canvases": [
+        [
+          "webgl",
+          1098,
+          824
+        ]
+      ],
+      "intro": "closed",
+      "introHidden": "true",
+      "active": "overview",
+      "textures": 9,
+      "texture": "",
+      "img": 0,
+      "sha256": "09a2e738124ba1b6b760e23a9b08978737a68e8d20256eb8a05226248926f299"
+    },
+    {
+      "name": "rocker",
+      "selected": "重编摇椅与方边桌",
+      "title": "潮信庭院｜《霍乱时期的爱情》空间视觉参考",
+      "three": "160",
+      "canvases": [
+        [
+          "webgl",
+          1098,
+          824
+        ]
+      ],
+      "intro": "closed",
+      "introHidden": "true",
+      "textures": 9,
+      "texture": "",
+      "img": 0,
+      "sha256": "afe6f99b091618434c9d9c4c326d356f71a7dec2d7d7f78a9adc63a78aaa8bd8"
+    },
+    {
+      "name": "texture",
+      "selected": "重编摇椅与方边桌",
+      "title": "潮信庭院｜《霍乱时期的爱情》空间视觉参考",
+      "three": "160",
+      "canvases": [
+        [
+          "webgl",
+          1098,
+          824
+        ]
+      ],
+      "intro": "closed",
+      "introHidden": "true",
+      "textures": 9,
+      "texture": "patio_woven_cane.png",
+      "img": 512,
+      "sha256": "64ef312c91bb7609720939364c9f7f3ddb7663fb1f294a3aca6d3f40f9e7b48f"
+    },
+    {
+      "name": "saved",
+      "file": "patio_woven_cane.png",
+      "sha256": "5e13d955eca69be3199172f5000f5689b9a91bb8183ff10a1532053f954c7217",
+      "bytes": 84301,
+      "png": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "reset",
+      "selected": "重编摇椅与方边桌",
+      "title": "潮信庭院｜《霍乱时期的爱情》空间视觉参考",
+      "three": "160",
+      "canvases": [
+        [
+          "webgl",
+          1098,
+          824
+        ]
+      ],
+      "intro": "closed",
+      "introHidden": "true",
+      "active": "overview",
+      "textures": 9,
+      "texture": "",
+      "img": 512,
+      "sha256": "994e575ed065c4b927ffa8c0aa524dcb66efddebaec07851498a2fd07c1186a7"
+    }
+  ],
+  "unchanged": true
+}
