@@ -1,0 +1,180 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "out/v2lab/master-check/smoke5/business.pptx",
+    "bytes": 33199
+  },
+  "source": {
+    "svg_slide_count": 4,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "13bd14a37f12dc84070c53fa666227930863bd81f97563a4491d9ce74971c049",
+      "file_count": 4,
+      "files": [
+        {
+          "file": "01_page.svg",
+          "sha256": "ff42a27d1bbc11a26b1068a1856be03c6d1a9acd29d30041ee574ce01c67fa5a"
+        },
+        {
+          "file": "02_page.svg",
+          "sha256": "b0e5dbad049b7a3e092b0c5e2ce24bdaaa57cf2fdd8b5450e32df8f3b58fa72b"
+        },
+        {
+          "file": "03_page.svg",
+          "sha256": "bf79c909e32229628fb8d7499754c102b274381306dcd75f4dcbbbe0e8d503d8"
+        },
+        {
+          "file": "04_page.svg",
+          "sha256": "a1f37a4721a47391369d18009024a44581093af9fdc4136a7514b71b1a27b8eb"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 4,
+    "notes": 4,
+    "masters": 1,
+    "layouts": 1,
+    "charts": 1,
+    "tables": 0,
+    "workbooks": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "out/v2lab/master-check/smoke5/business-template/templates_20261219/validation/svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "canonical_authoring": true,
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "13bd14a37f12dc84070c53fa666227930863bd81f97563a4491d9ce74971c049",
+      "file_count": 4,
+      "files": [
+        {
+          "file": "01_page.svg",
+          "sha256": "ff42a27d1bbc11a26b1068a1856be03c6d1a9acd29d30041ee574ce01c67fa5a"
+        },
+        {
+          "file": "02_page.svg",
+          "sha256": "b0e5dbad049b7a3e092b0c5e2ce24bdaaa57cf2fdd8b5450e32df8f3b58fa72b"
+        },
+        {
+          "file": "03_page.svg",
+          "sha256": "bf79c909e32229628fb8d7499754c102b274381306dcd75f4dcbbbe0e8d503d8"
+        },
+        {
+          "file": "04_page.svg",
+          "sha256": "a1f37a4721a47391369d18009024a44581093af9fdc4136a7514b71b1a27b8eb"
+        }
+      ]
+    },
+    "summary": {
+      "total": 4,
+      "passed": 3,
+      "warnings": 1,
+      "errors": 0,
+      "file_errors": 0,
+      "file_warnings": 1,
+      "project_errors": 0,
+      "project_warnings": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 1,
+        "issues": [
+          {
+            "file": "02_page.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (11 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): frame-1:stroke None -> '#E2E8F0'; frame-1:stroke-width None -> '1'; master-header-rule:stroke '#E2E8F0' -> None (advisory). Rerun this checker with --fix-mechanical to compact safe inherited styles."
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Arial, PingFang SC"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 0,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "kiosk": false,
+    "transition": {
+      "effect": null,
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.2,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": null,
+  "conversion_trace_path": null
+}

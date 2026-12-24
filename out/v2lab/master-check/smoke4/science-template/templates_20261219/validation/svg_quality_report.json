@@ -1,0 +1,732 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "canonical_authoring": true,
+  "target": "out/v2lab/master-check/smoke4/science-template/templates_20261219",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "563048e6ce031e54d190787ec6b11025b9d96cd06211233327137884a1086612",
+    "file_count": 6,
+    "files": [
+      {
+        "file": "01_page.svg",
+        "sha256": "d648e490794111b16d023c4153005530a8c234687f2adf6fa2f5c2339c113f0b"
+      },
+      {
+        "file": "02_page.svg",
+        "sha256": "1f73cc4a7cf55788d9808bd5375f60b25a1fc09155c6ae88d55bd9d01336de68"
+      },
+      {
+        "file": "03_page.svg",
+        "sha256": "4963c071ac7f4e16cb5e7a2bd26dbaf3755f0297b8ee2d61bb0b2d5f5910e183"
+      },
+      {
+        "file": "04_page.svg",
+        "sha256": "ca63a7a6486899d8a8becd9d7dfc14970d3451e8cfbc7772492283b6a62f4c7f"
+      },
+      {
+        "file": "05_page.svg",
+        "sha256": "4a88162a7b25f70270c78d880a415fc47e35bc16a4e5c7fc6e320411dffa1d6c"
+      },
+      {
+        "file": "06_page.svg",
+        "sha256": "adedc87d7d05241eb6e6ea00b7e8185d64d351b0a7429ba32278d36c2c3e9381"
+      }
+    ]
+  },
+  "summary": {
+    "total": 6,
+    "passed": 0,
+    "warnings": 6,
+    "errors": 0,
+    "file_errors": 0,
+    "file_warnings": 6,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 11,
+      "issues": [
+        {
+          "file": "01_page.svg",
+          "message": "page SVG is missing root data-pptx-page-role"
+        },
+        {
+          "file": "02_page.svg",
+          "message": "3 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"comparison-left-panel\">, <rect id=\"comparison-right-panel\">, <rect id=\"comparison-divider\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "02_page.svg",
+          "message": "page SVG is missing root data-pptx-page-role"
+        },
+        {
+          "file": "03_page.svg",
+          "message": "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"split-bleed-reverse-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "03_page.svg",
+          "message": "page SVG is missing root data-pptx-page-role"
+        },
+        {
+          "file": "04_page.svg",
+          "message": "3 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"three-card-panel-one\">, <rect id=\"three-card-panel-two\">, <rect id=\"three-card-panel-three\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "04_page.svg",
+          "message": "page SVG is missing root data-pptx-page-role"
+        },
+        {
+          "file": "05_page.svg",
+          "message": "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"split-bleed-reverse-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "05_page.svg",
+          "message": "page SVG is missing root data-pptx-page-role"
+        },
+        {
+          "file": "06_page.svg",
+          "message": "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"full-statement-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "06_page.svg",
+          "message": "page SVG is missing root data-pptx-page-role"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 6,
+    "totals": {
+      "text_elements": 18,
+      "image_placements": 3,
+      "shaped_clips": 0,
+      "nested_crops": 0,
+      "icons": 0,
+      "svg_geometry_elements": 16,
+      "preset_shapes": 0,
+      "expressive_preset_shapes": 0,
+      "page_frame_elements": 1,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 1,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 3,
+      "shaped_clips": 0,
+      "icons": 0,
+      "presets": 0,
+      "expressive_presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 1,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "relationship_none_pages": null,
+    "relationship_unparsed_pages": null,
+    "geometry_elements": {
+      "circle": 0,
+      "ellipse": 0,
+      "line": 0,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 16
+    },
+    "preset_names": {},
+    "expressive_preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_fit_modes": {
+      "meet": 0,
+      "slice": 3,
+      "none": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.5,
+      1.0
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "diagnostics": [
+    {
+      "page": "01_page.svg",
+      "severity": "warning",
+      "message": "page SVG is missing root data-pptx-page-role",
+      "rule": "page_role",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Set data-pptx-page-role on <svg> to cover, toc, section, content or ending.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "02_page.svg",
+      "severity": "warning",
+      "message": "3 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"comparison-left-panel\">, <rect id=\"comparison-right-panel\">, <rect id=\"comparison-divider\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": "comparison-left-panel",
+      "group_id": null
+    },
+    {
+      "page": "02_page.svg",
+      "severity": "warning",
+      "message": "page SVG is missing root data-pptx-page-role",
+      "rule": "page_role",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Set data-pptx-page-role on <svg> to cover, toc, section, content or ending.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "03_page.svg",
+      "severity": "warning",
+      "message": "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"split-bleed-reverse-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": "split-bleed-reverse-accent",
+      "group_id": null
+    },
+    {
+      "page": "03_page.svg",
+      "severity": "warning",
+      "message": "page SVG is missing root data-pptx-page-role",
+      "rule": "page_role",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Set data-pptx-page-role on <svg> to cover, toc, section, content or ending.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "04_page.svg",
+      "severity": "warning",
+      "message": "3 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"three-card-panel-one\">, <rect id=\"three-card-panel-two\">, <rect id=\"three-card-panel-three\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": "three-card-panel-one",
+      "group_id": null
+    },
+    {
+      "page": "04_page.svg",
+      "severity": "warning",
+      "message": "page SVG is missing root data-pptx-page-role",
+      "rule": "page_role",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Set data-pptx-page-role on <svg> to cover, toc, section, content or ending.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "05_page.svg",
+      "severity": "warning",
+      "message": "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"split-bleed-reverse-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": "split-bleed-reverse-accent",
+      "group_id": null
+    },
+    {
+      "page": "05_page.svg",
+      "severity": "warning",
+      "message": "page SVG is missing root data-pptx-page-role",
+      "rule": "page_role",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Set data-pptx-page-role on <svg> to cover, toc, section, content or ending.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "06_page.svg",
+      "severity": "warning",
+      "message": "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"full-statement-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": "full-statement-accent",
+      "group_id": null
+    },
+    {
+      "page": "06_page.svg",
+      "severity": "warning",
+      "message": "page SVG is missing root data-pptx-page-role",
+      "rule": "page_role",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Set data-pptx-page-role on <svg> to cover, toc, section, content or ending.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    }
+  ],
+  "files": [
+    {
+      "file": "01_page.svg",
+      "path": "out/v2lab/master-check/smoke4/science-template/templates_20261219/svg_output/01_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "page SVG is missing root data-pptx-page-role"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 1,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 1,
+              "none": 0
+            },
+            "files": [
+              "(embedded)"
+            ],
+            "max_frame_share": 1.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 1,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 1,
+        "overlapping_root_bounds": [
+          "<g id=\"hero-full-picture-slot\"> data-pptx-bounds overlaps <g id=\"hero-full-title-slot\"> data-pptx-bounds by 1120.0px x 96.0px",
+          "<g id=\"hero-full-picture-slot\"> data-pptx-bounds overlaps <g id=\"hero-full-subtitle-slot\"> data-pptx-bounds by 880.0px x 56.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "d648e490794111b16d023c4153005530a8c234687f2adf6fa2f5c2339c113f0b"
+    },
+    {
+      "file": "02_page.svg",
+      "path": "out/v2lab/master-check/smoke4/science-template/templates_20261219/svg_output/02_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "3 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"comparison-left-panel\">, <rect id=\"comparison-right-panel\">, <rect id=\"comparison-divider\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+        "page SVG is missing root data-pptx-page-role"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 6,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 6,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "1f73cc4a7cf55788d9808bd5375f60b25a1fc09155c6ae88d55bd9d01336de68"
+    },
+    {
+      "file": "03_page.svg",
+      "path": "out/v2lab/master-check/smoke4/science-template/templates_20261219/svg_output/03_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"split-bleed-reverse-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+        "page SVG is missing root data-pptx-page-role"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 1,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 1,
+              "none": 0
+            },
+            "files": [
+              "(embedded)"
+            ],
+            "max_frame_share": 0.5
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "4963c071ac7f4e16cb5e7a2bd26dbaf3755f0297b8ee2d61bb0b2d5f5910e183"
+    },
+    {
+      "file": "04_page.svg",
+      "path": "out/v2lab/master-check/smoke4/science-template/templates_20261219/svg_output/04_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "3 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"three-card-panel-one\">, <rect id=\"three-card-panel-two\">, <rect id=\"three-card-panel-three\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+        "page SVG is missing root data-pptx-page-role"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 6
+      },
+      "passed": true,
+      "source_sha256": "ca63a7a6486899d8a8becd9d7dfc14970d3451e8cfbc7772492283b6a62f4c7f"
+    },
+    {
+      "file": "05_page.svg",
+      "path": "out/v2lab/master-check/smoke4/science-template/templates_20261219/svg_output/05_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"split-bleed-reverse-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+        "page SVG is missing root data-pptx-page-role"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 1,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 1,
+              "none": 0
+            },
+            "files": [
+              "(embedded)"
+            ],
+            "max_frame_share": 0.5
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "4a88162a7b25f70270c78d880a415fc47e35bc16a4e5c7fc6e320411dffa1d6c"
+    },
+    {
+      "file": "06_page.svg",
+      "path": "out/v2lab/master-check/smoke4/science-template/templates_20261219/svg_output/06_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "1 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"full-statement-accent\">); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\"",
+        "page SVG is missing root data-pptx-page-role"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "adedc87d7d05241eb6e6ea00b7e8185d64d351b0a7429ba32278d36c2c3e9381"
+    }
+  ]
+}

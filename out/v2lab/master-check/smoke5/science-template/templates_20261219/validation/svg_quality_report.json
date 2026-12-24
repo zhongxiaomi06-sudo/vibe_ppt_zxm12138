@@ -1,0 +1,598 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "canonical_authoring": true,
+  "target": "out/v2lab/master-check/smoke5/science-template/templates_20261219",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "6d2a0236ca88a1429c773f4769e0b95b79506f878f8f702d3031ab60550f89cd",
+    "file_count": 6,
+    "files": [
+      {
+        "file": "01_page.svg",
+        "sha256": "609f76e29c8c660b6f4b2a1ea31c0207b098d8d0d59f8f47a6f57cadb449a1b8"
+      },
+      {
+        "file": "02_page.svg",
+        "sha256": "9528a1a10240e790178dce60549a60767e57930623098bfa37bd43b327fae3f6"
+      },
+      {
+        "file": "03_page.svg",
+        "sha256": "82eecd3377abd4b23434d22e53ed0aaf42181ef681064faa8b6e9b684fcb1cc6"
+      },
+      {
+        "file": "04_page.svg",
+        "sha256": "97b49cc2947171baef2af9bcf9254d1d6abfc54521522e865ad91f3719909e37"
+      },
+      {
+        "file": "05_page.svg",
+        "sha256": "97ef9e6816f1a94c27acd0d29700053adf3cd4cfb9a6befaa625e2c4a1045505"
+      },
+      {
+        "file": "06_page.svg",
+        "sha256": "0e79b77fe4b0060f222090e44a701eec5f68c329ff538676660b9fbbe6be78a6"
+      }
+    ]
+  },
+  "summary": {
+    "total": 6,
+    "passed": 5,
+    "warnings": 1,
+    "errors": 0,
+    "file_errors": 0,
+    "file_warnings": 1,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 1,
+      "issues": [
+        {
+          "file": "04_page.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): frame-1:fill None -> '#F4F6F8'; frame-1:stroke None -> '#D6DCE3'; frame-1:stroke-width None -> '1' (advisory). Rerun this checker with --fix-mechanical to compact safe inherited styles."
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 6,
+    "totals": {
+      "text_elements": 18,
+      "image_placements": 3,
+      "shaped_clips": 0,
+      "nested_crops": 0,
+      "icons": 0,
+      "svg_geometry_elements": 16,
+      "preset_shapes": 0,
+      "expressive_preset_shapes": 0,
+      "page_frame_elements": 1,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 1,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 3,
+      "shaped_clips": 0,
+      "icons": 0,
+      "presets": 0,
+      "expressive_presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 1,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "relationship_none_pages": null,
+    "relationship_unparsed_pages": null,
+    "geometry_elements": {
+      "circle": 0,
+      "ellipse": 0,
+      "line": 0,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 16
+    },
+    "preset_names": {},
+    "expressive_preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_fit_modes": {
+      "meet": 0,
+      "slice": 3,
+      "none": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.5,
+      1.0
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "diagnostics": [
+    {
+      "page": "04_page.svg",
+      "severity": "warning",
+      "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): frame-1:fill None -> '#F4F6F8'; frame-1:stroke None -> '#D6DCE3'; frame-1:stroke-width None -> '1' (advisory). Rerun this checker with --fix-mechanical to compact safe inherited styles.",
+      "rule": "redundant_inherited_styles",
+      "repair_kind": "mechanical_auto",
+      "fix_hint": "Rerun this checker with --fix-mechanical to compact safe inherited styles.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    }
+  ],
+  "files": [
+    {
+      "file": "01_page.svg",
+      "path": "out/v2lab/master-check/smoke5/science-template/templates_20261219/svg_output/01_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 1,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 1,
+              "none": 0
+            },
+            "files": [
+              "(embedded)"
+            ],
+            "max_frame_share": 1.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 1,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 1,
+        "overlapping_root_bounds": [
+          "<g id=\"hero-full-picture-slot\"> data-pptx-bounds overlaps <g id=\"frame-3\"> data-pptx-bounds by 1280.0px x 720.0px",
+          "<g id=\"hero-full-picture-slot\"> data-pptx-bounds overlaps <g id=\"hero-full-title-slot\"> data-pptx-bounds by 1120.0px x 96.0px",
+          "<g id=\"hero-full-picture-slot\"> data-pptx-bounds overlaps <g id=\"hero-full-subtitle-slot\"> data-pptx-bounds by 880.0px x 56.0px",
+          "<g id=\"frame-3\"> data-pptx-bounds overlaps <g id=\"hero-full-title-slot\"> data-pptx-bounds by 1120.0px x 96.0px",
+          "<g id=\"frame-3\"> data-pptx-bounds overlaps <g id=\"hero-full-subtitle-slot\"> data-pptx-bounds by 880.0px x 56.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "609f76e29c8c660b6f4b2a1ea31c0207b098d8d0d59f8f47a6f57cadb449a1b8"
+    },
+    {
+      "file": "02_page.svg",
+      "path": "out/v2lab/master-check/smoke5/science-template/templates_20261219/svg_output/02_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 6,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 6,
+        "tspan_elements": 0,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-title-slot\"> data-pptx-bounds by 1152.0px x 72.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-left-title-slot\"> data-pptx-bounds by 504.0px x 56.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-left-content-slot\"> data-pptx-bounds by 504.0px x 376.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-right-title-slot\"> data-pptx-bounds by 504.0px x 56.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-right-content-slot\"> data-pptx-bounds by 504.0px x 376.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"caption\"> data-pptx-bounds by 1152.0px x 36.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "9528a1a10240e790178dce60549a60767e57930623098bfa37bd43b327fae3f6"
+    },
+    {
+      "file": "03_page.svg",
+      "path": "out/v2lab/master-check/smoke5/science-template/templates_20261219/svg_output/03_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 1,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 1,
+              "none": 0
+            },
+            "files": [
+              "(embedded)"
+            ],
+            "max_frame_share": 0.5
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 1,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"split-bleed-reverse-picture-slot\"> data-pptx-bounds by 640.0px x 720.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"split-bleed-reverse-title-slot\"> data-pptx-bounds by 480.0px x 88.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"split-bleed-reverse-body-slot\"> data-pptx-bounds by 480.0px x 240.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "82eecd3377abd4b23434d22e53ed0aaf42181ef681064faa8b6e9b684fcb1cc6"
+    },
+    {
+      "file": "04_page.svg",
+      "path": "out/v2lab/master-check/smoke5/science-template/templates_20261219/svg_output/04_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): frame-1:fill None -> '#F4F6F8'; frame-1:stroke None -> '#D6DCE3'; frame-1:stroke-width None -> '1' (advisory). Rerun this checker with --fix-mechanical to compact safe inherited styles."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 6,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"three-card-title-slot\"> data-pptx-bounds by 1152.0px x 80.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"three-card-one-slot\"> data-pptx-bounds by 320.0px x 424.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"three-card-two-slot\"> data-pptx-bounds by 320.0px x 424.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"three-card-three-slot\"> data-pptx-bounds by 320.0px x 424.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "97b49cc2947171baef2af9bcf9254d1d6abfc54521522e865ad91f3719909e37"
+    },
+    {
+      "file": "05_page.svg",
+      "path": "out/v2lab/master-check/smoke5/science-template/templates_20261219/svg_output/05_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 1,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 1,
+              "none": 0
+            },
+            "files": [
+              "(embedded)"
+            ],
+            "max_frame_share": 0.5
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 2,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"split-bleed-reverse-picture-slot\"> data-pptx-bounds by 640.0px x 720.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"split-bleed-reverse-title-slot\"> data-pptx-bounds by 480.0px x 88.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"split-bleed-reverse-body-slot\"> data-pptx-bounds by 480.0px x 240.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "97ef9e6816f1a94c27acd0d29700053adf3cd4cfb9a6befaa625e2c4a1045505"
+    },
+    {
+      "file": "06_page.svg",
+      "path": "out/v2lab/master-check/smoke5/science-template/templates_20261219/svg_output/06_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 2,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"full-statement-message-slot\"> data-pptx-bounds by 1120.0px x 200.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"full-statement-support-slot\"> data-pptx-bounds by 880.0px x 56.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "0e79b77fe4b0060f222090e44a701eec5f68c329ff538676660b9fbbe6be78a6"
+    }
+  ]
+}

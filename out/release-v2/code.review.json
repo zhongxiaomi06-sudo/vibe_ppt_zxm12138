@@ -1,0 +1,638 @@
+{
+  "ok": true,
+  "pages": [
+    {
+      "text_chars": 32,
+      "median_pt": 38.0,
+      "largest_pt": 78.0,
+      "hierarchy": 2.05,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 1,
+      "occupancy": "0000000070000000000000007ff000007ff000007ff000000000000001c0000000fffe8000ffffc001ffffc001ffffc0000000007ffffffe7effc0007fffc0007efb800000000000",
+      "pixel_sha256": "9e690f6828c78f866f6a8e3337b4aed41539ce13082821048ffdbebc0a6e50ec",
+      "quiet_ratio": 0.6736,
+      "editable_text_boxes": 5,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 56,
+      "median_pt": 42.0,
+      "largest_pt": 43.0,
+      "hierarchy": 1.02,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 2,
+      "occupancy": "000000007f00000e7ffbfff07ffffff87ffffff80000000000000000000000007001c0007801c000000000007f01ffc07f01ffc00000000000000000000000000000000000000000",
+      "pixel_sha256": "2ada55a0af73856700d6ea1bf048353606dae362d9b2b5fee243d1b7057cfc32",
+      "quiet_ratio": 0.7552,
+      "editable_text_boxes": 7,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 73,
+      "median_pt": 31.0,
+      "largest_pt": 42.0,
+      "hierarchy": 1.35,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 3,
+      "occupancy": "000000007f00000e39f800007ff800007ff8000000000000000000007ffffffe000000007fffff807f7fef807ffffffe000000007ff8000000000000000000000000000000000000",
+      "pixel_sha256": "9e0988b480f015d97515872eb3c09dfab6e897330a2f79e50d0f3c15b6ce106c",
+      "quiet_ratio": 0.7205,
+      "editable_text_boxes": 5,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 65,
+      "median_pt": 19.0,
+      "largest_pt": 42.0,
+      "hierarchy": 2.21,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 4,
+      "occupancy": "000000007f00000e7ffbc0007fffe0007ffbe0000000000000000000000000007ffffc00401004007c1f07c07c1f07c0000000007c1f87e000000000000000000000000000000000",
+      "pixel_sha256": "f66bd5d04034e8ac82f29b5517281106a60523bfc991d73886b368455412d14c",
+      "quiet_ratio": 0.7708,
+      "editable_text_boxes": 9,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    },
+    {
+      "text_chars": 53,
+      "median_pt": 23.0,
+      "largest_pt": 55.0,
+      "hierarchy": 2.39,
+      "outside_glyphs": 0,
+      "flat_glyphs": 0,
+      "collision_pairs": 0,
+      "issue_boxes_pt": {},
+      "page": 5,
+      "occupancy": "000000007f00000e0000000000000000000000000000a0007ffffe007ffffa0000000000000000000000000077efe0007fffe0000000000000000000000000000000000000000000",
+      "pixel_sha256": "4906f23a3855994fff4d233df16be1286a71f353264eb917e691d21da7192250",
+      "quiet_ratio": 0.8455,
+      "editable_text_boxes": 4,
+      "charts": 0,
+      "pictures": 0,
+      "missing_chars": 0
+    }
+  ],
+  "repeated": [],
+  "errors": [],
+  "warnings": [],
+  "native": {
+    "ok": true,
+    "pptx": "out/release-v2/code.pptx",
+    "pdf": "out/release-v2/code.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "text_boxes": 5,
+        "verified_text_boxes": 5,
+        "pictures": 0,
+        "charts": 0,
+        "chart_points": 0
+      },
+      {
+        "page": 2,
+        "text_boxes": 7,
+        "verified_text_boxes": 7,
+        "pictures": 0,
+        "charts": 0,
+        "chart_points": 0
+      },
+      {
+        "page": 3,
+        "text_boxes": 5,
+        "verified_text_boxes": 5,
+        "pictures": 0,
+        "charts": 0,
+        "chart_points": 0
+      },
+      {
+        "page": 4,
+        "text_boxes": 9,
+        "verified_text_boxes": 9,
+        "pictures": 0,
+        "charts": 0,
+        "chart_points": 0
+      },
+      {
+        "page": 5,
+        "text_boxes": 4,
+        "verified_text_boxes": 4,
+        "pictures": 0,
+        "charts": 0,
+        "chart_points": 0
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "slides": 5,
+    "pdf_pages": 5
+  },
+  "seconds_export": 0.157,
+  "plans": [
+    {
+      "pinned": "",
+      "chosen": "proof",
+      "id": "s1",
+      "candidates": [
+        {
+          "name": "proof",
+          "why": "用材料中真实的两处表述形成悬念",
+          "risk": "标签过长或语义并非对照时改用标题",
+          "score": 21.0,
+          "objects": [
+            {
+              "key": "role0",
+              "pt": 15,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "value0",
+              "pt": 78,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "role1",
+              "pt": 15,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "value1",
+              "pt": 78,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 38,
+              "lines": 1,
+              "font": "PingFang SC"
+            }
+          ]
+        },
+        {
+          "name": "title",
+          "why": "长题目按语义断行，降低元素密度",
+          "risk": "不要挤出单字行",
+          "score": 7.0,
+          "objects": [
+            {
+              "key": "title",
+              "pt": 78,
+              "lines": 2,
+              "font": "PingFang SC"
+            }
+          ]
+        }
+      ],
+      "rejected": {}
+    },
+    {
+      "pinned": "",
+      "chosen": "versus",
+      "id": "s2",
+      "candidates": [
+        {
+          "name": "versus",
+          "why": "并排保留两个对象的同级基线",
+          "risk": "多行文本优先改为逐行对照",
+          "score": 18.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 42,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "label0",
+              "pt": 19,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "statement0",
+              "pt": 43,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "label1",
+              "pt": 19,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "statement1",
+              "pt": 43,
+              "lines": 1,
+              "font": "PingFang SC"
+            }
+          ]
+        },
+        {
+          "name": "rows",
+          "why": "逐行对齐关键词与解释，便于扫读",
+          "risk": "少量短指标应让数字更突出",
+          "score": 13.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 41,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "row0",
+              "pt": 27,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "definition0",
+              "pt": 22,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "row1",
+              "pt": 27,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "definition1",
+              "pt": 22,
+              "lines": 1,
+              "font": "PingFang SC"
+            }
+          ]
+        }
+      ],
+      "rejected": {}
+    },
+    {
+      "pinned": "",
+      "chosen": "extract",
+      "id": "s3",
+      "candidates": [
+        {
+          "name": "extract",
+          "why": "源代码行作为证据，其余信息只负责指明看点",
+          "risk": "长代码移至备注，避免压成小字",
+          "score": 32.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 42,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "code",
+              "pt": 31,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "body",
+              "pt": 22,
+              "lines": 1,
+              "font": "PingFang SC"
+            }
+          ]
+        },
+        {
+          "name": "margin",
+          "why": "让较长的说明与主张并置，错开两者的尺度",
+          "risk": "过短说明会失去平衡",
+          "score": 15.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 52,
+              "lines": 2,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "body",
+              "pt": 23,
+              "lines": 2,
+              "font": "PingFang SC"
+            }
+          ]
+        },
+        {
+          "name": "opener",
+          "why": "让问题或判断主导视线，解释让给口播",
+          "risk": "字数过多时改为分栏",
+          "score": 14.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 55,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "body",
+              "pt": 23,
+              "lines": 1,
+              "font": "PingFang SC"
+            }
+          ]
+        }
+      ],
+      "rejected": {}
+    },
+    {
+      "pinned": "",
+      "chosen": "path",
+      "id": "s4",
+      "candidates": [
+        {
+          "name": "path",
+          "why": "按节点实宽沿阅读方向推进",
+          "risk": "只有标明先后的流程才使用连线",
+          "score": 22.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 42,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "step0",
+              "pt": 30,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "detail0",
+              "pt": 19,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "step1",
+              "pt": 30,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "detail1",
+              "pt": 19,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "step2",
+              "pt": 30,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "detail2",
+              "pt": 19,
+              "lines": 1,
+              "font": "PingFang SC"
+            }
+          ]
+        },
+        {
+          "name": "rows",
+          "why": "逐行对齐关键词与解释，便于扫读",
+          "risk": "少量短指标应让数字更突出",
+          "score": 13.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 41,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "row0",
+              "pt": 27,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "definition0",
+              "pt": 22,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "row1",
+              "pt": 27,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "definition1",
+              "pt": 22,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "row2",
+              "pt": 27,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "definition2",
+              "pt": 22,
+              "lines": 1,
+              "font": "PingFang SC"
+            }
+          ]
+        }
+      ],
+      "rejected": {}
+    },
+    {
+      "pinned": "",
+      "chosen": "opener",
+      "id": "s5",
+      "candidates": [
+        {
+          "name": "opener",
+          "why": "让问题或判断主导视线，解释让给口播",
+          "risk": "字数过多时改为分栏",
+          "score": 17.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 55,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "body",
+              "pt": 23,
+              "lines": 1,
+              "font": "PingFang SC"
+            }
+          ]
+        },
+        {
+          "name": "margin",
+          "why": "让较长的说明与主张并置，错开两者的尺度",
+          "risk": "过短说明会失去平衡",
+          "score": 11.0,
+          "objects": [
+            {
+              "key": "section",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "folio",
+              "pt": 13,
+              "lines": 1,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "title",
+              "pt": 52,
+              "lines": 2,
+              "font": "PingFang SC"
+            },
+            {
+              "key": "body",
+              "pt": 23,
+              "lines": 2,
+              "font": "PingFang SC"
+            }
+          ]
+        }
+      ],
+      "rejected": {}
+    }
+  ],
+  "hashes": {
+    "code.pptx": "53e1ace489860abfec777d5227622eea104732d29bf0a071f059fc2d3ec40bd2",
+    "code.pdf": "b8d3ffa608c7fd8250f7483aa9b50e60eeab875404fd966776dd1ab1d089eda4"
+  }
+}

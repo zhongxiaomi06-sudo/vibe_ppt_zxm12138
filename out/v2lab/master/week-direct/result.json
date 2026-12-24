@@ -1,0 +1,83 @@
+{
+  "model": "qwen2.5:0.5b",
+  "style": "swiss-minimal",
+  "attempts": [
+    {
+      "seconds": 7.49,
+      "tokens": 213,
+      "reason": "stop",
+      "exported": false,
+      "checker": {
+        "stage": "final",
+        "status": "passed",
+        "ok": true,
+        "report_path": "out/v2lab/master/week-direct/probe1_20261219/validation/svg_quality_report.json",
+        "files_checked": 1,
+        "blocking_count": 0,
+        "warning_count": 4,
+        "blocking": [],
+        "mechanical_auto_count": 1,
+        "mechanical_fix_cmd": "'out/v2lab/master-env/bin/python' 'out/v2lab/ppt-master/skills/ppt-master/scripts/svg_quality_checker.py' 'out/v2lab/master/week-direct/probe1_20261219' --quick-generate --canonical-authoring --stage final --receipt json --fix-mechanical",
+        "carriers": {
+          "scope": "informational-not-a-quota",
+          "pages": 1,
+          "totals": {
+            "text_elements": 1,
+            "svg_geometry_elements": 3
+          },
+          "pages_with": {},
+          "geometry_elements": {
+            "line": 1,
+            "rect": 2
+          },
+          "preset_names": {},
+          "expressive_preset_names": {},
+          "native_objects": {},
+          "image_fit_modes": {},
+          "image_page_max_frame_share_range": []
+        }
+      },
+      "problem": "文字与原稿内容或顺序不一致，禁止自行加字"
+    },
+    {
+      "seconds": 7.7,
+      "tokens": 213,
+      "reason": "stop",
+      "exported": false,
+      "checker": {
+        "stage": "final",
+        "status": "passed",
+        "ok": true,
+        "report_path": "out/v2lab/master/week-direct/probe2_20261219/validation/svg_quality_report.json",
+        "files_checked": 1,
+        "blocking_count": 0,
+        "warning_count": 4,
+        "blocking": [],
+        "mechanical_auto_count": 1,
+        "mechanical_fix_cmd": "'out/v2lab/master-env/bin/python' 'out/v2lab/ppt-master/skills/ppt-master/scripts/svg_quality_checker.py' 'out/v2lab/master/week-direct/probe2_20261219' --quick-generate --canonical-authoring --stage final --receipt json --fix-mechanical",
+        "carriers": {
+          "scope": "informational-not-a-quota",
+          "pages": 1,
+          "totals": {
+            "text_elements": 1,
+            "svg_geometry_elements": 3
+          },
+          "pages_with": {},
+          "geometry_elements": {
+            "line": 1,
+            "rect": 2
+          },
+          "preset_names": {},
+          "expressive_preset_names": {},
+          "native_objects": {},
+          "image_fit_modes": {},
+          "image_page_max_frame_share_range": []
+        }
+      },
+      "problem": "文字与原稿内容或顺序不一致，禁止自行加字"
+    }
+  ],
+  "mode": "direct",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "bc1c527c827916f1426b22bdb1b261fa165389627a5cdaa83ca4c14f982ad9e5"
+}

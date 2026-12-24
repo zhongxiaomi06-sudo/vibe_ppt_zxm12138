@@ -1,5 +1,7 @@
 # 秘语设计引擎 · Miyu Design
 
+> 当前为公开测试素材分支。查看 [全部素材索引](out/README.md)、[六组对照图](out/v12/review-book/png/)及[视觉评论写作任务](out/v12/WRITING.md)。下文的操作说明来自主分支，归档结果无需重新运行。
+
 把一份讲稿变成可编辑的 PowerPoint，把一组标题、正文和图片排成海报，或检查已有设计里的文字有没有被裁掉。**秘语是可以在本机运行的排版与检查工具**，可以在终端、Python 项目里使用，也可以交给 Codex、Kimi Code 等助手调用。
 
 **第一次用，建议先跑下面的四页 PPT 示例。** 有现成讲稿就能用，不需要模型、API Key 或网页账号。
@@ -66,5 +68,5 @@ uv run --frozen miyu make surface examples/quality.json -o out/poster --optimize
 
 当前版本为 **0.12.0rc1**。判断两个创意是否真的不同，仍需要看成图。比如同一张活动海报做成横版和竖版，可以满足两个尺寸的要求，但只算一个创意。秘语能核对每稿必备内容、记录评阅意见，最终选稿由人决定。
 
-- [六组设计需求的对照记录](specs/013-delivery-scope/verification.md)列出了成功和失败案例。现有结果尚不能证明不同模型能达到相同审美水平。记录中指向 `out/` 的原始图册保留在本机，未随仓库分发。
+- [六组设计需求的对照记录](specs/013-delivery-scope/verification.md)列出了成功和失败案例。现有结果尚不能证明不同模型能达到相同审美水平。本分支含[公开对照册](out/v12/output/pdf/Miyu-six-briefs.pdf)，不含私人资料和完整运行环境。
 - [字体扩展](specs/014-everyday-design/)与[交互式前端检查](specs/015-codex-proof/)仍在开发。现在可以检查固定画幅的静态稿，弹窗、滚动、跨屏宽回放尚未整合成可用的 `miyu proof` 命令。[实验草稿](experiments/pending/)与正式入口分开存放。

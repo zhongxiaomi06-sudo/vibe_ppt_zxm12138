@@ -1,0 +1,97 @@
+{
+  "model": "qwen2.5:0.5b",
+  "style": "blueprint",
+  "attempts": [
+    {
+      "seconds": 5.02,
+      "tokens": 136,
+      "reason": "stop",
+      "exported": false,
+      "checker": {
+        "stage": "final",
+        "status": "failed",
+        "ok": false,
+        "report_path": "out/v2lab/master/code-direct/probe1_20261219/validation/svg_quality_report.json",
+        "files_checked": 1,
+        "blocking_count": 1,
+        "warning_count": 4,
+        "blocking": [
+          {
+            "file": "01_cover.svg",
+            "rule": "svg_contract",
+            "message": "<text> attribute x='50%': uses unsupported unit '%'; project geometry accepts only unitless values or the compatible px suffix",
+            "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+            "count": 1
+          }
+        ],
+        "mechanical_auto_count": 1,
+        "mechanical_fix_cmd": "'out/v2lab/master-env/bin/python' 'out/v2lab/ppt-master/skills/ppt-master/scripts/svg_quality_checker.py' 'out/v2lab/master/code-direct/probe1_20261219' --quick-generate --canonical-authoring --stage final --receipt json --fix-mechanical",
+        "carriers": {
+          "scope": "informational-not-a-quota",
+          "pages": 1,
+          "totals": {
+            "text_elements": 1,
+            "svg_geometry_elements": 1
+          },
+          "pages_with": {},
+          "geometry_elements": {
+            "rect": 1
+          },
+          "preset_names": {},
+          "expressive_preset_names": {},
+          "native_objects": {},
+          "image_fit_modes": {},
+          "image_page_max_frame_share_range": []
+        }
+      },
+      "problem": "[{'file': '01_cover.svg', 'rule': 'svg_contract', 'message': \"<text> attribute x='50%': uses unsupported unit '%'; project geometry accepts only unitless values or the compatible px suffix\", 'fix_hint': 'Correct the reported SVG declaration in the named file and rerun the same gate.', 'count': 1}]"
+    },
+    {
+      "seconds": 6.6,
+      "tokens": 136,
+      "reason": "stop",
+      "exported": false,
+      "checker": {
+        "stage": "final",
+        "status": "failed",
+        "ok": false,
+        "report_path": "out/v2lab/master/code-direct/probe2_20261219/validation/svg_quality_report.json",
+        "files_checked": 1,
+        "blocking_count": 1,
+        "warning_count": 4,
+        "blocking": [
+          {
+            "file": "01_cover.svg",
+            "rule": "svg_contract",
+            "message": "<text> attribute x='50%': uses unsupported unit '%'; project geometry accepts only unitless values or the compatible px suffix",
+            "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+            "count": 1
+          }
+        ],
+        "mechanical_auto_count": 1,
+        "mechanical_fix_cmd": "'out/v2lab/master-env/bin/python' 'out/v2lab/ppt-master/skills/ppt-master/scripts/svg_quality_checker.py' 'out/v2lab/master/code-direct/probe2_20261219' --quick-generate --canonical-authoring --stage final --receipt json --fix-mechanical",
+        "carriers": {
+          "scope": "informational-not-a-quota",
+          "pages": 1,
+          "totals": {
+            "text_elements": 1,
+            "svg_geometry_elements": 1
+          },
+          "pages_with": {},
+          "geometry_elements": {
+            "rect": 1
+          },
+          "preset_names": {},
+          "expressive_preset_names": {},
+          "native_objects": {},
+          "image_fit_modes": {},
+          "image_page_max_frame_share_range": []
+        }
+      },
+      "problem": "[{'file': '01_cover.svg', 'rule': 'svg_contract', 'message': \"<text> attribute x='50%': uses unsupported unit '%'; project geometry accepts only unitless values or the compatible px suffix\", 'fix_hint': 'Correct the reported SVG declaration in the named file and rerun the same gate.', 'count': 1}]"
+    }
+  ],
+  "mode": "direct",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "682ea3baa950979c210812fe87d6c9cad1020e899133370d540a431cd0bd4e01"
+}

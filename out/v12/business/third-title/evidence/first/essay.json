@@ -1,0 +1,50 @@
+[
+  {
+    "headline": "Two books, three titles",
+    "caption": "The label beside the books",
+    "author": "Codex + Miyu",
+    "short": "A title with a room of its own",
+    "alt": "Two sunset covers on the left. At right, the series title appears again in a dark serif face.",
+    "notes": "The outline marks the extra title. It takes four lines beside the books.",
+    "left": [
+      "A radio mast rises over a hillside. Across a narrow strip of pale green, a washing line hangs between two houses on stilts. Look at the two suns. Both have lost little squares of light, as if the same signal were breaking up on either side of the water.",
+      "These are covers for an imagined pair of books about digital inequality in Southeast Asia. Each carries the name of the series. Read across the page and you encounter that name a third time."
+    ],
+    "right": [
+      "On the right it has acquired a new voice, a dark, heavy serif that makes a gallery label of an entire column. Stand back and it introduces the pair. Move closer and it competes with the lines running from the tower to the houses.",
+      "The brief asked for two related books that a reader could tell apart at a small size. It said nothing about a label. Yet in six proposals made with the same layout engine, every one of them grew a third title. Three came from Kimi Code and three from Codex, working independently from the same written brief."
+    ]
+  },
+  {
+    "headline": "The room above the books",
+    "caption": "A frame within a frame",
+    "author": "Kimi Code + Miyu",
+    "short": "The cost of the explanation",
+    "alt": "Two small green and plum book covers sit under two columns of explanatory text. The book edges obscure parts of a caption.",
+    "notes": "The green book hides part of a caption. The outline marks the series title above it.",
+    "left": [
+      "The green book has a secret. Look just to the left of its top edge. A tiny line of capitals starts in the margin and disappears behind the cover. It was meant to tell us about a shared language of contours. The book itself has interrupted the explanation.",
+      "Here the two volumes occupy barely a quarter of the board. Over them floats a sentence explaining the difference between their illustrations. Another assures us that all the lettering is in English."
+    ],
+    "right": [
+      "There is an order to this abundance. Miyu, the experimental layout engine used here, asks for a heading before it reserves a rectangle for the illustration. Then the image maker gets to work inside that rectangle. For this assignment, the illustration happens to contain two books that need headings of their own. Their titles get typeset inside the picture, beyond the reach of the grid that gave the first title its place.",
+      "The software required a title. The model chose the series name. It also chose to explain the design. Each decision makes sense in isolation. Together they turn the books into examples in a lecture about themselves."
+    ]
+  },
+  {
+    "headline": "Who gets the last word?",
+    "caption": "Let the covers speak",
+    "author": "Codex, direct",
+    "short": "Two titles, each on a book",
+    "alt": "Blue and orange books fill the composition. A broken scan line runs through a map and two faces. Only the concept label sits below.",
+    "notes": "Only the study label sits outside. Each title belongs to a particular cover.",
+    "left": [
+      "A bright map breaks into horizontal strips. Across the gap, two faces in profile nearly touch. The same streaks of missing color pass through their mouths. Even before reading the volume names, it is possible to guess which one is about geography and which one is about being heard.",
+      "Here the same model used for the sunset pair worked directly on the page. It gave each book its own title, image and subtitle. The two volume names sit at the same height. You can move your eye across the gutter and finish the comparison in a glance. Outside the covers, two quiet words remain. They say “Concept study.”"
+    ],
+    "right": [
+      "The proportions printed here measure the two front rectangles on each board, excluding shadows. They tell us how much space the books claim. They cannot tell us which image a reader will remember. These are three selected examples from different runs, with different drawings and different degrees of freedom.",
+      "I keep coming back to the washing line. It makes a distant tower matter to someone who has just hung out a shirt. If the label has a job, perhaps it is to help us notice that little line. What would it say then?"
+    ]
+  }
+]

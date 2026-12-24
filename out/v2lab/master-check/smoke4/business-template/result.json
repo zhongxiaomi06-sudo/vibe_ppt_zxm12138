@@ -1,0 +1,46 @@
+{
+  "layouts": [
+    "report_core/01_cover.svg",
+    "report_core/08_chart_insight.svg",
+    "presentation_core/05_comparison.svg",
+    "report_core/13_closing.svg"
+  ],
+  "seconds": 4.38,
+  "checker": {
+    "stage": "final",
+    "status": "passed",
+    "ok": true,
+    "report_path": "out/v2lab/master-check/smoke4/business-template/templates_20261219/validation/svg_quality_report.json",
+    "files_checked": 4,
+    "blocking_count": 0,
+    "warning_count": 9,
+    "blocking": [],
+    "mechanical_auto_count": 0,
+    "mechanical_fix_cmd": null,
+    "carriers": {
+      "scope": "informational-not-a-quota",
+      "pages": 4,
+      "totals": {
+        "text_elements": 32,
+        "svg_geometry_elements": 24
+      },
+      "pages_with": {
+        "charts": 1
+      },
+      "geometry_elements": {
+        "line": 8,
+        "rect": 16
+      },
+      "preset_names": {},
+      "expressive_preset_names": {},
+      "native_objects": {
+        "chart": 1
+      },
+      "image_fit_modes": {},
+      "image_page_max_frame_share_range": []
+    }
+  },
+  "mode": "template",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "40a37310d73ffb73f0c892969f10a9c7c9b841b605701a2d142b4669ac718ec7"
+}

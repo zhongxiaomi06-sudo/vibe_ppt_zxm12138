@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "pptx": "out/demo-v2/validation/editable-test.pptx",
+  "pdf": "out/demo-v2/validation/editable-test.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text_boxes": 8,
+      "verified_text_boxes": 8,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 2,
+      "text_boxes": 5,
+      "verified_text_boxes": 5,
+      "pictures": 0,
+      "charts": 1,
+      "chart_points": 3
+    },
+    {
+      "page": 3,
+      "text_boxes": 7,
+      "verified_text_boxes": 7,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 4,
+      "text_boxes": 5,
+      "verified_text_boxes": 5,
+      "pictures": 0,
+      "charts": 1,
+      "chart_points": 3
+    },
+    {
+      "page": 5,
+      "text_boxes": 5,
+      "verified_text_boxes": 5,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "slides": 5,
+  "pdf_pages": 5
+}

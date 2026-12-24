@@ -1,0 +1,44 @@
+{
+  "layouts": [
+    "presentation_core/10_hero_statement.svg",
+    "presentation_core/12_three_card.svg",
+    "report_core/02_section_divider.svg",
+    "presentation_core/12_three_card.svg",
+    "report_core/13_closing.svg"
+  ],
+  "seconds": 2.74,
+  "checker": {
+    "stage": "final",
+    "status": "passed",
+    "ok": true,
+    "report_path": "out/v2lab/master/week-template/templates_20261219/validation/svg_quality_report.json",
+    "files_checked": 5,
+    "blocking_count": 0,
+    "warning_count": 0,
+    "blocking": [],
+    "mechanical_auto_count": 0,
+    "mechanical_fix_cmd": null,
+    "carriers": {
+      "scope": "informational-not-a-quota",
+      "pages": 5,
+      "totals": {
+        "text_elements": 15,
+        "svg_geometry_elements": 15,
+        "page_frame_elements": 15
+      },
+      "pages_with": {},
+      "geometry_elements": {
+        "line": 1,
+        "rect": 14
+      },
+      "preset_names": {},
+      "expressive_preset_names": {},
+      "native_objects": {},
+      "image_fit_modes": {},
+      "image_page_max_frame_share_range": []
+    }
+  },
+  "mode": "template",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "bc1c527c827916f1426b22bdb1b261fa165389627a5cdaa83ca4c14f982ad9e5"
+}

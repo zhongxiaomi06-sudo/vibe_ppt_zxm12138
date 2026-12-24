@@ -1,0 +1,81 @@
+{
+  "model": "qwen2.5:0.5b",
+  "style": "data-journalism",
+  "attempts": [
+    {
+      "seconds": 5.52,
+      "tokens": 212,
+      "reason": "stop",
+      "exported": true,
+      "checker": {
+        "stage": "final",
+        "status": "passed",
+        "ok": true,
+        "report_path": "out/v2-final/feedback/business-direct/probe1_20261219/validation/svg_quality_report.json",
+        "files_checked": 1,
+        "blocking_count": 0,
+        "warning_count": 4,
+        "blocking": [],
+        "mechanical_auto_count": 1,
+        "mechanical_fix_cmd": "'out/v2lab/master-env/bin/python' 'out/v2lab/ppt-master/skills/ppt-master/scripts/svg_quality_checker.py' out/v2-final/feedback/business-direct/probe1_20261219 --quick-generate --canonical-authoring --stage final --receipt json --fix-mechanical",
+        "carriers": {
+          "scope": "informational-not-a-quota",
+          "pages": 1,
+          "totals": {
+            "text_elements": 2,
+            "svg_geometry_elements": 2
+          },
+          "pages_with": {},
+          "geometry_elements": {
+            "rect": 2
+          },
+          "preset_names": {},
+          "expressive_preset_names": {},
+          "native_objects": {},
+          "image_fit_modes": {},
+          "image_page_max_frame_share_range": []
+        }
+      },
+      "render_ok": false,
+      "problem": "第 1 页 10 个字形区域近乎纯色，请检查遮挡或低对比度。请先画完背景，再绘制不被覆盖的文字。"
+    },
+    {
+      "seconds": 2.19,
+      "tokens": 91,
+      "reason": "stop",
+      "exported": false,
+      "checker": {
+        "stage": "final",
+        "status": "passed",
+        "ok": true,
+        "report_path": "out/v2-final/feedback/business-direct/probe2_20261219/validation/svg_quality_report.json",
+        "files_checked": 1,
+        "blocking_count": 0,
+        "warning_count": 1,
+        "blocking": [],
+        "mechanical_auto_count": 0,
+        "mechanical_fix_cmd": null,
+        "carriers": {
+          "scope": "informational-not-a-quota",
+          "pages": 1,
+          "totals": {
+            "svg_geometry_elements": 1
+          },
+          "pages_with": {},
+          "geometry_elements": {
+            "rect": 1
+          },
+          "preset_names": {},
+          "expressive_preset_names": {},
+          "native_objects": {},
+          "image_fit_modes": {},
+          "image_page_max_frame_share_range": []
+        }
+      },
+      "problem": "文字与原稿内容或顺序不一致，禁止自行加字"
+    }
+  ],
+  "mode": "direct",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "704f338df1143dbe5269f26d51feb85de766cb166a5d503282a8a084648b8651"
+}

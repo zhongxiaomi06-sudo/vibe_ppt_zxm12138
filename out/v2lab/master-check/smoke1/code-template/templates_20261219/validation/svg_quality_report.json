@@ -1,0 +1,530 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "canonical_authoring": true,
+  "target": "out/v2lab/master-check/smoke1/code-template/templates_20261219",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "4871f8e706625dd9330c128c52f9b63667cd5d512466b2826aedf31635d3d286",
+    "file_count": 4,
+    "files": [
+      {
+        "file": "01_page.svg",
+        "sha256": "b6303b875fa801f1b89ab6cc7304121ce22ae9d66c3b3f07cf5ecf1574ade7e5"
+      },
+      {
+        "file": "02_page.svg",
+        "sha256": "7930204218ef1c9d4b7f33bc54d82e857b069ce8bec8656ec24c34acc5b64910"
+      },
+      {
+        "file": "03_page.svg",
+        "sha256": "e2016b2dd9f674ad5830df5cc535cdd4d15260767dbea15aa83f63b421e7a46d"
+      },
+      {
+        "file": "04_page.svg",
+        "sha256": "e1738abc2949c5e863bd91899a668c1437254c6e12e8053ba7e5c85d814229fc"
+      }
+    ]
+  },
+  "summary": {
+    "total": 4,
+    "passed": 0,
+    "warnings": 1,
+    "errors": 3,
+    "file_errors": 3,
+    "file_warnings": 1,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "issue_types": {
+    "Other": 5
+  },
+  "categories": {
+    "blocking": {
+      "count": 5,
+      "issues": [
+        {
+          "file": "01_page.svg",
+          "message": "01_page.svg: placeholder slot title-slide-subtitle-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot"
+        },
+        {
+          "file": "03_page.svg",
+          "message": "03_page.svg: placeholder slot three-card-one-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot"
+        },
+        {
+          "file": "03_page.svg",
+          "message": "03_page.svg: placeholder slot three-card-two-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot"
+        },
+        {
+          "file": "03_page.svg",
+          "message": "03_page.svg: placeholder slot three-card-three-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot"
+        },
+        {
+          "file": "04_page.svg",
+          "message": "04_page.svg: placeholder slot section-header-body-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot"
+        }
+      ]
+    },
+    "introduced": {
+      "count": 2,
+      "issues": [
+        {
+          "file": "01_page.svg",
+          "message": "<text id=\"title-slide-subtitle-carrier\"> exceeds <g id=\"title-slide-subtitle-slot\"> data-pptx-bounds on the vertical axis: content (112.0, 355.9)-(482.2, 416.2), container (112.0, 350.0)-(992.0, 414.0), overflow horizontal 0.0%, vertical 3.4% (error above 5%); reflow the text, or map the page to a Layout whose slot is larger; slot bounds stay as the prototype declares them"
+        },
+        {
+          "file": "02_page.svg",
+          "message": "Low contrast on solid background for text \"天文观察\" (22px): fg #4A7BA7 on bg #16283C (3.34:1 < 4.5:1)"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 4,
+    "totals": {
+      "text_elements": 13,
+      "image_placements": 0,
+      "shaped_clips": 0,
+      "nested_crops": 0,
+      "icons": 0,
+      "svg_geometry_elements": 13,
+      "preset_shapes": 0,
+      "expressive_preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "shaped_clips": 0,
+      "icons": 0,
+      "presets": 0,
+      "expressive_presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "relationship_none_pages": null,
+    "relationship_unparsed_pages": null,
+    "geometry_elements": {
+      "circle": 1,
+      "ellipse": 0,
+      "line": 0,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 12
+    },
+    "preset_names": {},
+    "expressive_preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_fit_modes": {
+      "meet": 0,
+      "slice": 0,
+      "none": 0
+    },
+    "image_page_max_frame_share_range": []
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "diagnostics": [
+    {
+      "page": "01_page.svg",
+      "severity": "error",
+      "message": "01_page.svg: placeholder slot title-slide-subtitle-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot",
+      "rule": "native_object",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Check the native marker, its payload and the visible fallback together.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "01_page.svg",
+      "severity": "warning",
+      "message": "<text id=\"title-slide-subtitle-carrier\"> exceeds <g id=\"title-slide-subtitle-slot\"> data-pptx-bounds on the vertical axis: content (112.0, 355.9)-(482.2, 416.2), container (112.0, 350.0)-(992.0, 414.0), overflow horizontal 0.0%, vertical 3.4% (error above 5%); reflow the text, or map the page to a Layout whose slot is larger; slot bounds stay as the prototype declares them",
+      "rule": "text_bounds_overflow",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Reflow <tspan> lines or select a larger Layout slot. Keep the prototype bounds.",
+      "metrics": {
+        "actual_left": 112.0,
+        "actual_top": 355.90000000000003,
+        "actual_right": 482.171776,
+        "actual_bottom": 416.2,
+        "declared_left": 112.0,
+        "declared_top": 350.0,
+        "declared_right": 992.0,
+        "declared_bottom": 414.0,
+        "minimum_required_width": 371,
+        "minimum_required_height": 67
+      },
+      "element_id": "title-slide-subtitle-carrier",
+      "group_id": "title-slide-subtitle-slot"
+    },
+    {
+      "page": "02_page.svg",
+      "severity": "warning",
+      "message": "Low contrast on solid background for text \"天文观察\" (22px): fg #4A7BA7 on bg #16283C (3.34:1 < 4.5:1)",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "03_page.svg",
+      "severity": "error",
+      "message": "03_page.svg: placeholder slot three-card-one-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot",
+      "rule": "native_object",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Check the native marker, its payload and the visible fallback together.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "03_page.svg",
+      "severity": "error",
+      "message": "03_page.svg: placeholder slot three-card-two-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot",
+      "rule": "native_object",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Check the native marker, its payload and the visible fallback together.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "03_page.svg",
+      "severity": "error",
+      "message": "03_page.svg: placeholder slot three-card-three-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot",
+      "rule": "native_object",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Check the native marker, its payload and the visible fallback together.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "04_page.svg",
+      "severity": "error",
+      "message": "04_page.svg: placeholder slot section-header-body-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot",
+      "rule": "native_object",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Check the native marker, its payload and the visible fallback together.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    }
+  ],
+  "files": [
+    {
+      "file": "01_page.svg",
+      "path": "out/v2lab/master-check/smoke1/code-template/templates_20261219/svg_output/01_page.svg",
+      "exists": true,
+      "errors": [
+        "01_page.svg: placeholder slot title-slide-subtitle-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot"
+      ],
+      "warnings": [
+        "<text id=\"title-slide-subtitle-carrier\"> exceeds <g id=\"title-slide-subtitle-slot\"> data-pptx-bounds on the vertical axis: content (112.0, 355.9)-(482.2, 416.2), container (112.0, 350.0)-(992.0, 414.0), overflow horizontal 0.0%, vertical 3.4% (error above 5%); reflow the text, or map the page to a Layout whose slot is larger; slot bounds stay as the prototype declares them"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 2
+      },
+      "passed": false,
+      "source_sha256": "b6303b875fa801f1b89ab6cc7304121ce22ae9d66c3b3f07cf5ecf1574ade7e5"
+    },
+    {
+      "file": "02_page.svg",
+      "path": "out/v2lab/master-check/smoke1/code-template/templates_20261219/svg_output/02_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Low contrast on solid background for text \"天文观察\" (22px): fg #4A7BA7 on bg #16283C (3.34:1 < 4.5:1)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "7930204218ef1c9d4b7f33bc54d82e857b069ce8bec8656ec24c34acc5b64910"
+    },
+    {
+      "file": "03_page.svg",
+      "path": "out/v2lab/master-check/smoke1/code-template/templates_20261219/svg_output/03_page.svg",
+      "exists": true,
+      "errors": [
+        "03_page.svg: placeholder slot three-card-one-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot",
+        "03_page.svg: placeholder slot three-card-two-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot",
+        "03_page.svg: placeholder slot three-card-three-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot"
+      ],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 6
+      },
+      "passed": false,
+      "source_sha256": "e2016b2dd9f674ad5830df5cc535cdd4d15260767dbea15aa83f63b421e7a46d"
+    },
+    {
+      "file": "04_page.svg",
+      "path": "out/v2lab/master-check/smoke1/code-template/templates_20261219/svg_output/04_page.svg",
+      "exists": true,
+      "errors": [
+        "04_page.svg: placeholder slot section-header-body-slot becomes 2 native children after positional <tspan> flattening; a carrier-bound slot must export as one text or picture carrier. Use one single-frame dy-stacked text frame, or move independently positioned lines outside the slot"
+      ],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 2
+      },
+      "passed": false,
+      "source_sha256": "e1738abc2949c5e863bd91899a668c1437254c6e12e8053ba7e5c85d814229fc"
+    }
+  ]
+}

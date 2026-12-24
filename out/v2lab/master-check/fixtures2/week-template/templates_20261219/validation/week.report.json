@@ -1,0 +1,183 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed",
+  "output": {
+    "path": "out/v2lab/master-check/fixtures2/week.pptx",
+    "bytes": 28733
+  },
+  "source": {
+    "svg_slide_count": 5,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "60831704de200a5f38293f29559bce071a1973722e8bc3a257fc689ed8325f79",
+      "file_count": 5,
+      "files": [
+        {
+          "file": "01_page.svg",
+          "sha256": "a091b7fe9c1af9876eb770e9d4da1c2c03570fe149df6810096627fdc9d4c6a5"
+        },
+        {
+          "file": "02_page.svg",
+          "sha256": "a2909be1353fcb1ad7793a2bdc75f5305913cd9ec9df74c3e78cdbfcb6edaae0"
+        },
+        {
+          "file": "03_page.svg",
+          "sha256": "cc381071ddcce14dcb4fd3367ad1cc360564d74a7e291acf6019946d65fc2207"
+        },
+        {
+          "file": "04_page.svg",
+          "sha256": "a35957c1a4629e1043f6d05ce8f26b8fdd9c9f1325572469bed815b52dfafb89"
+        },
+        {
+          "file": "05_page.svg",
+          "sha256": "e99ab7d264767246d1c977fce62c4d0b460e8979186c6eb5513c392c57de0d2d"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 5,
+    "notes": 5,
+    "masters": 1,
+    "layouts": 1,
+    "charts": 0,
+    "tables": 0,
+    "workbooks": 0
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "passed",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "out/v2lab/master-check/fixtures2/week-template/templates_20261219/validation/svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "canonical_authoring": true,
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "60831704de200a5f38293f29559bce071a1973722e8bc3a257fc689ed8325f79",
+      "file_count": 5,
+      "files": [
+        {
+          "file": "01_page.svg",
+          "sha256": "a091b7fe9c1af9876eb770e9d4da1c2c03570fe149df6810096627fdc9d4c6a5"
+        },
+        {
+          "file": "02_page.svg",
+          "sha256": "a2909be1353fcb1ad7793a2bdc75f5305913cd9ec9df74c3e78cdbfcb6edaae0"
+        },
+        {
+          "file": "03_page.svg",
+          "sha256": "cc381071ddcce14dcb4fd3367ad1cc360564d74a7e291acf6019946d65fc2207"
+        },
+        {
+          "file": "04_page.svg",
+          "sha256": "a35957c1a4629e1043f6d05ce8f26b8fdd9c9f1325572469bed815b52dfafb89"
+        },
+        {
+          "file": "05_page.svg",
+          "sha256": "e99ab7d264767246d1c977fce62c4d0b460e8979186c6eb5513c392c57de0d2d"
+        }
+      ]
+    },
+    "summary": {
+      "total": 5,
+      "passed": 5,
+      "warnings": 0,
+      "errors": 0,
+      "file_errors": 0,
+      "file_warnings": 0,
+      "project_errors": 0,
+      "project_warnings": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 0,
+        "issues": []
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Arial, PingFang SC"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 0,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "kiosk": false,
+    "transition": {
+      "effect": null,
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.2,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": null,
+  "conversion_trace_path": null
+}

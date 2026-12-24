@@ -1,0 +1,54 @@
+{
+  "layouts": [
+    "editorial_bleed/01_hero_full.svg",
+    "presentation_core/05_comparison.svg",
+    "editorial_bleed/04_split_bleed_reverse.svg",
+    "presentation_core/12_three_card.svg",
+    "editorial_bleed/04_split_bleed_reverse.svg",
+    "editorial_bleed/09_full_statement.svg"
+  ],
+  "seconds": 2.59,
+  "checker": {
+    "stage": "final",
+    "status": "passed",
+    "ok": true,
+    "report_path": "out/v2lab/master-check/smoke5/science-template/templates_20261219/validation/svg_quality_report.json",
+    "files_checked": 6,
+    "blocking_count": 0,
+    "warning_count": 1,
+    "blocking": [],
+    "mechanical_auto_count": 1,
+    "mechanical_fix_cmd": "'out/v2lab/master-env/bin/python' 'out/v2lab/ppt-master/skills/ppt-master/scripts/svg_quality_checker.py' out/v2lab/master-check/smoke5/science-template/templates_20261219 --quick-generate --canonical-authoring --stage final --receipt json --fix-mechanical",
+    "carriers": {
+      "scope": "informational-not-a-quota",
+      "pages": 6,
+      "totals": {
+        "text_elements": 18,
+        "image_placements": 3,
+        "svg_geometry_elements": 16,
+        "page_frame_elements": 1,
+        "gradient_uses": 1
+      },
+      "pages_with": {
+        "images": 3,
+        "gradient_uses": 1
+      },
+      "geometry_elements": {
+        "rect": 16
+      },
+      "preset_names": {},
+      "expressive_preset_names": {},
+      "native_objects": {},
+      "image_fit_modes": {
+        "slice": 3
+      },
+      "image_page_max_frame_share_range": [
+        0.5,
+        1.0
+      ]
+    }
+  },
+  "mode": "template",
+  "revision": "76eee170649692a55dba5eea6c172a8cedca9483",
+  "source_sha256": "f9003d255bce3461cb2bb5a3370fdcdc469ed8a53897bd49e1ecfbb7f0486b55"
+}

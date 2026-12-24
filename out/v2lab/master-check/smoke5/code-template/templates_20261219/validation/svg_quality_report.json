@@ -1,0 +1,457 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "canonical_authoring": true,
+  "target": "out/v2lab/master-check/smoke5/code-template/templates_20261219",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "151ad50ccdacc5731bcae0da2cb182369f7749f7640d6bf2b8ea80176cae847e",
+    "file_count": 4,
+    "files": [
+      {
+        "file": "01_page.svg",
+        "sha256": "1cfe10b171f9931c0d5f3652fb7a5fd6f6192b4f8b68a05e9ca7a40403edc9ef"
+      },
+      {
+        "file": "02_page.svg",
+        "sha256": "53741a38a1a3cf28561c88b0429d8a38cc9e27e63402a04b2bdf8c1f1a76a399"
+      },
+      {
+        "file": "03_page.svg",
+        "sha256": "8f277cb5d3850bfc8668e76c76f940dab34fee98889ae3c8cc9f657d70eff567"
+      },
+      {
+        "file": "04_page.svg",
+        "sha256": "f9abac229dc87f85e19630343cf1503d9f044e0d7955fe86edccdf4520896e98"
+      }
+    ]
+  },
+  "summary": {
+    "total": 4,
+    "passed": 2,
+    "warnings": 2,
+    "errors": 0,
+    "file_errors": 0,
+    "file_warnings": 2,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 2,
+      "issues": [
+        {
+          "file": "02_page.svg",
+          "message": "Low contrast on solid background for text \"天文观察\" (22px): fg #4A7BA7 on bg #16283C (3.34:1 < 4.5:1)"
+        },
+        {
+          "file": "03_page.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): frame-1:fill None -> '#16283C'; frame-1:stroke None -> '#4A7BA7'; frame-1:stroke-width None -> '1' (advisory). Rerun this checker with --fix-mechanical to compact safe inherited styles."
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 4,
+    "totals": {
+      "text_elements": 15,
+      "image_placements": 0,
+      "shaped_clips": 0,
+      "nested_crops": 0,
+      "icons": 0,
+      "svg_geometry_elements": 13,
+      "preset_shapes": 0,
+      "expressive_preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "shaped_clips": 0,
+      "icons": 0,
+      "presets": 0,
+      "expressive_presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "relationship_none_pages": null,
+    "relationship_unparsed_pages": null,
+    "geometry_elements": {
+      "circle": 1,
+      "ellipse": 0,
+      "line": 0,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 12
+    },
+    "preset_names": {},
+    "expressive_preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_fit_modes": {
+      "meet": 0,
+      "slice": 0,
+      "none": 0
+    },
+    "image_page_max_frame_share_range": []
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "diagnostics": [
+    {
+      "page": "02_page.svg",
+      "severity": "warning",
+      "message": "Low contrast on solid background for text \"天文观察\" (22px): fg #4A7BA7 on bg #16283C (3.34:1 < 4.5:1)",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "03_page.svg",
+      "severity": "warning",
+      "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): frame-1:fill None -> '#16283C'; frame-1:stroke None -> '#4A7BA7'; frame-1:stroke-width None -> '1' (advisory). Rerun this checker with --fix-mechanical to compact safe inherited styles.",
+      "rule": "redundant_inherited_styles",
+      "repair_kind": "mechanical_auto",
+      "fix_hint": "Rerun this checker with --fix-mechanical to compact safe inherited styles.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    }
+  ],
+  "files": [
+    {
+      "file": "01_page.svg",
+      "path": "out/v2lab/master-check/smoke5/code-template/templates_20261219/svg_output/01_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 1,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"title-slide-title-slot\"> data-pptx-bounds by 1056.0px x 116.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"title-slide-subtitle-slot\"> data-pptx-bounds by 880.0px x 64.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "1cfe10b171f9931c0d5f3652fb7a5fd6f6192b4f8b68a05e9ca7a40403edc9ef"
+    },
+    {
+      "file": "02_page.svg",
+      "path": "out/v2lab/master-check/smoke5/code-template/templates_20261219/svg_output/02_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Low contrast on solid background for text \"天文观察\" (22px): fg #4A7BA7 on bg #16283C (3.34:1 < 4.5:1)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 6,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 6,
+        "tspan_elements": 0,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-title-slot\"> data-pptx-bounds by 1152.0px x 72.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-left-title-slot\"> data-pptx-bounds by 504.0px x 56.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-left-content-slot\"> data-pptx-bounds by 504.0px x 376.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-right-title-slot\"> data-pptx-bounds by 504.0px x 56.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"comparison-right-content-slot\"> data-pptx-bounds by 504.0px x 376.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"caption\"> data-pptx-bounds by 1152.0px x 36.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "53741a38a1a3cf28561c88b0429d8a38cc9e27e63402a04b2bdf8c1f1a76a399"
+    },
+    {
+      "file": "03_page.svg",
+      "path": "out/v2lab/master-check/smoke5/code-template/templates_20261219/svg_output/03_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): frame-1:fill None -> '#16283C'; frame-1:stroke None -> '#4A7BA7'; frame-1:stroke-width None -> '1' (advisory). Rerun this checker with --fix-mechanical to compact safe inherited styles."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 3,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"three-card-title-slot\"> data-pptx-bounds by 1152.0px x 80.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"three-card-one-slot\"> data-pptx-bounds by 320.0px x 424.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"three-card-two-slot\"> data-pptx-bounds by 320.0px x 424.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"three-card-three-slot\"> data-pptx-bounds by 320.0px x 424.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"caption\"> data-pptx-bounds by 1152.0px x 36.0px",
+          "<g id=\"three-card-title-slot\"> data-pptx-bounds overlaps <g id=\"caption\"> data-pptx-bounds by 1152.0px x 17.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "8f277cb5d3850bfc8668e76c76f940dab34fee98889ae3c8cc9f657d70eff567"
+    },
+    {
+      "file": "04_page.svg",
+      "path": "out/v2lab/master-check/smoke5/code-template/templates_20261219/svg_output/04_page.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 2,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, PingFang SC"
+        ],
+        "text_elements": 2,
+        "tspan_elements": 1,
+        "overlapping_root_bounds": [
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"section-header-title-slot\"> data-pptx-bounds by 896.0px x 112.0px",
+          "<g id=\"frame-1\"> data-pptx-bounds overlaps <g id=\"section-header-body-slot\"> data-pptx-bounds by 800.0px x 92.0px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "f9abac229dc87f85e19630343cf1503d9f044e0d7955fe86edccdf4520896e98"
+    }
+  ]
+}
