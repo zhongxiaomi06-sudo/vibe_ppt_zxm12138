@@ -1,0 +1,48 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "704c3dbdb4d9c0b0af5cea8bedc9b5f2d9cb29abcb0d042583d7fc559716cac3"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "8ab08f9cb158332083d3c3b684297746cca14ed8442f8ec3d50352bcd14131e2"
+  },
+  "action": "paint-1",
+  "actual_changes": {
+    "n0": {
+      "runColors": {
+        "32": "#FF8165"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

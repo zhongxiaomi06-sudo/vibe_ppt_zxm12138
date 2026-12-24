@@ -1,0 +1,70 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "7401c6dc75f25a1f1b99fb705114d3c1a616c556540b9dbe0d055fb9048f3f4e"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "4ba8a2e79df4a0687f00d10684aadbd4641e2112555e1e8ef1e79df3f6d18fb3"
+  },
+  "action": "paint-1",
+  "actual_changes": {
+    "n0": {
+      "runColors": {
+        "60": "#0C0C0C"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "balance",
+      "cause": "测量偏离建议范围，按实际明暗和色彩变化估计光学重心",
+      "method": "比较其他分区的实际渲染",
+      "principle": "按实际明暗和色彩变化估计光学重心",
+      "limits": "保留非对称构图的容差",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "crowding",
+      "cause": "测量偏离建议范围，给相邻内容保留呼吸空间",
+      "method": "移开过近的内容框",
+      "principle": "给相邻内容保留呼吸空间",
+      "limits": "已分组的连续元素可更紧凑",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078 653">
+  <rect width="1078" height="653" fill="#F7F0E3"/>
+  <rect width="16" height="326" fill="#E56B38"/>
+  <line x1="0" y1="326" x2="1078" y2="326" stroke="#172B3A" stroke-opacity="0.2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172B3A">
+    <text x="36" y="40" font-size="12" font-weight="700" letter-spacing="3">01 / STACKED WORDMARK</text>
+    <text x="32" y="158" font-size="118" font-weight="800" letter-spacing="-5">CHOCO</text>
+    <text x="32" y="272" font-size="118" font-weight="800" letter-spacing="-5">LINE</text>
+    <text x="408" y="250" font-size="13" font-weight="700" letter-spacing="3">BAKED. BOXED. LOVED.</text>
+  </g>
+  <rect x="512" y="70" width="120" height="80" fill="#E56B38"/>
+  <path d="M552 70V150M592 70V150M512 110H632" stroke="#F7F0E3" stroke-width="3"/>
+  <rect x="730" y="22" width="322" height="278" rx="10" fill="#172B3A"/>
+  <text x="754" y="52" fill="#F7F0E3" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">CL / COMPACT EMBLEM</text>
+  <text x="765" y="211" fill="#F7F0E3" font-family="Arial, Helvetica, sans-serif" font-size="126" font-weight="800" letter-spacing="-12">CL</text>
+  <path d="M900 80L866 130" stroke="#E56B38" stroke-width="12"/>
+  <rect x="950" y="82" width="66" height="66" fill="#F7F0E3"/>
+  <text x="983" y="132" text-anchor="middle" fill="#172B3A" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800">CL</text>
+  <rect x="960" y="178" width="46" height="46" fill="#E56B38"/>
+  <text x="983" y="210" text-anchor="middle" fill="#172B3A" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800">CL</text>
+  <text x="754" y="276" fill="#F7F0E3" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2">24 MM / 12 MM</text>
+
+  <text x="30" y="360" fill="#172B3A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3">02 / TAKEAWAY BOX</text>
+  <rect x="30" y="388" width="628" height="235" rx="8" fill="#172B3A"/>
+  <rect x="30" y="388" width="628" height="20" fill="#294556"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#F7F0E3">
+    <text x="64" y="500" font-size="66" font-weight="800" letter-spacing="-3">CHOCO</text>
+    <text x="64" y="563" font-size="66" font-weight="800" letter-spacing="-3">LINE</text>
+    <text x="355" y="556" font-size="11" font-weight="700" letter-spacing="3">THE DAILY BATCH</text>
+    <text x="355" y="581" font-size="9" letter-spacing="2">BAKES / COCOA / GOOD DAYS</text>
+  </g>
+  <rect x="343" y="448" width="270" height="74" fill="#E56B38"/>
+  <text x="478" y="480" text-anchor="middle" fill="#172B3A" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800">CHOCO LINE</text>
+  <text x="478" y="502" text-anchor="middle" fill="#172B3A" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="2">FRESHLY BAKED / SEALED</text>
+
+  <rect x="700" y="344" width="354" height="285" rx="10" fill="#FFF9EF"/>
+  <text x="726" y="375" fill="#172B3A" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2">03 / PEEL-OFF BOX SEAL</text>
+  <rect x="726" y="398" width="302" height="150" rx="5" fill="#E56B38"/>
+  <rect x="738" y="410" width="278" height="126" fill="none" stroke="#172B3A" stroke-dasharray="5 4"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172B3A">
+    <text x="752" y="458" font-size="35" font-weight="800">CHOCO</text>
+    <text x="752" y="494" font-size="35" font-weight="800">LINE</text>
+    <text x="752" y="519" font-size="8" font-weight="700" letter-spacing="1">OPEN FOR SOMETHING GOOD</text>
+    <text x="970" y="475" text-anchor="middle" font-size="36" font-weight="800">CL</text>
+    <text x="726" y="581" font-size="9" letter-spacing="2">70 x 38 MM / MATT PAPER / 2 INKS</text>
+    <text x="726" y="610" font-size="8" font-weight="700" letter-spacing="2">SEAL / SNAP / SHARE</text>
+  </g>
+  <circle cx="1016" cy="606" r="6" fill="#E56B38"/>
+</svg>

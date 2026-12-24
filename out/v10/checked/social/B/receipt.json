@@ -1,0 +1,13 @@
+{
+  "task": "social",
+  "arm": "B",
+  "input_dir": "recovery/social/B",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+  "seconds": 546.33,
+  "input": 84694,
+  "cached": 62366,
+  "output": 19611,
+  "status": "multiple",
+  "count": 3
+}

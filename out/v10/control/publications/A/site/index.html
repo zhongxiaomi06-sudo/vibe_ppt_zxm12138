@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1600, initial-scale=1.0">
+<title>Digital Inequality in Southeast Asia — Concept Study</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#e8e3da}
+  body{font-family:Arial,Helvetica,sans-serif;color:#172d2d}
+  main{position:relative;width:1600px;height:1100px;overflow:hidden;background:#f3f0e9}
+  .background{position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(23,45,45,.10) 1px,transparent 1.2px);background-size:24px 24px}
+  .wash{position:absolute;width:780px;height:780px;border:1px solid rgba(23,45,45,.07);border-radius:50%;left:-410px;top:410px}
+  .wash:after{content:"";position:absolute;inset:72px;border:1px solid rgba(23,45,45,.06);border-radius:50%}
+  .header-kicker{position:absolute;left:80px;top:42px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:2.7px;text-transform:uppercase}
+  .header-title{position:absolute;left:76px;top:76px;font-size:57px;line-height:64px;font-weight:700;letter-spacing:-2.5px;white-space:nowrap}
+  .header-subtitle{position:absolute;left:80px;top:153px;font-size:16px;line-height:22px;letter-spacing:.25px;color:#526260}
+  .concept-badge{position:absolute;right:80px;top:42px;padding:11px 17px 10px;border:1px solid #172d2d;border-radius:30px;font-size:12px;line-height:14px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;text-align:center}
+  .volume-count{position:absolute;right:80px;top:116px;text-align:right}
+  .volume-count strong{display:block;font-size:28px;line-height:32px;letter-spacing:-1px}
+  .volume-count span{display:block;margin-top:4px;font-size:10px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#61706c}
+  .header-rule{position:absolute;left:80px;right:80px;top:204px;height:1px;background:#172d2d;opacity:.35}
+  .header-rule:before{content:"";position:absolute;left:0;top:-2px;width:116px;height:5px;background:#172d2d}
+  .book{position:absolute;top:250px;width:452px;height:682px;box-shadow:0 25px 34px rgba(28,39,35,.19),0 5px 10px rgba(28,39,35,.12)}
+  .book.regional{left:226px}
+  .book.community{left:922px}
+  .book:before{content:"";position:absolute;z-index:-1;left:8px;right:-9px;top:8px;bottom:-9px;background:#d7d0c4;box-shadow:3px 3px 0 #c7beb0}
+  .book:after{content:"";position:absolute;right:-7px;top:7px;bottom:-6px;width:7px;background:repeating-linear-gradient(to bottom,#eee9df 0,#eee9df 2px,#cfc7b9 2px,#cfc7b9 3px)}
+  .cover{position:absolute;inset:0;overflow:hidden}
+  .spine{position:absolute;z-index:5;left:0;top:0;bottom:0;width:14px;box-shadow:inset -1px 0 rgba(255,255,255,.14),inset -4px 0 10px rgba(0,0,0,.14)}
+  .regional .cover{background:#083c3b;color:#f5f0e5}
+  .regional .spine{background:#052c2c}
+  .community .cover{background:#401c3a;color:#fff3e7}
+  .community .spine{background:#2b1229}
+  .cover-kicker{position:absolute;z-index:3;left:40px;right:30px;top:29px;display:flex;justify-content:space-between;align-items:center;font-size:10px;line-height:14px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase}
+  .cover-kicker .index{letter-spacing:1px;opacity:.68}
+  .cover-title{position:absolute;z-index:3;left:39px;top:76px;font-size:48px;line-height:47px;font-weight:700;letter-spacing:-2.2px}
+  .cover-title span{display:block}
+  .cover-title .asia{margin-top:10px;font-size:33px;line-height:36px;letter-spacing:-1.2px;font-weight:400}
+  .ghost-number{position:absolute;z-index:1;right:20px;top:174px;font-size:124px;line-height:120px;font-weight:700;letter-spacing:-9px;opacity:.075}
+  .graphic{position:absolute;left:0;top:248px;width:452px;height:252px}
+  .volume-panel{position:absolute;left:0;right:0;bottom:0;height:182px;padding:0 38px 0 40px}
+  .regional .volume-panel{background:#d9f268;color:#103b38}
+  .community .volume-panel{background:#ff765b;color:#3c1835}
+  .volume-overline{position:absolute;left:40px;right:30px;top:17px;display:flex;align-items:center;justify-content:space-between;font-size:10px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+  .volume-overline:after{content:"";width:72px;height:1px;background:currentColor;opacity:.65}
+  .volume-title{position:absolute;left:38px;top:46px;font-size:44px;line-height:42px;font-weight:700;letter-spacing:-1.8px}
+  .volume-title span{display:block}
+  .cover-foot{position:absolute;left:40px;right:30px;bottom:14px;display:flex;justify-content:space-between;font-size:9px;line-height:12px;font-weight:700;letter-spacing:1.25px;text-transform:uppercase}
+  .caption{position:absolute;top:968px;width:452px}
+  .caption.regional-caption{left:226px}
+  .caption.community-caption{left:922px}
+  .caption-heading{display:flex;align-items:baseline;gap:13px;font-size:15px;line-height:20px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
+  .caption-heading b{font-size:12px;line-height:18px;letter-spacing:1px;color:#75807b}
+  .caption p{margin:7px 0 0;font-size:13px;line-height:19px;letter-spacing:.1px;color:#65716c}
+  .footer{position:absolute;left:80px;right:80px;bottom:29px;padding-top:13px;border-top:1px solid rgba(23,45,45,.28);display:flex;justify-content:space-between;font-size:9px;line-height:13px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase;color:#5c6a66}
+  .registration{position:absolute;right:35px;top:251px;width:1px;height:682px;background:rgba(23,45,45,.12)}
+  .registration:before,.registration:after{content:"";position:absolute;left:-4px;width:9px;height:1px;background:rgba(23,45,45,.35)}
+  .registration:before{top:0}.registration:after{bottom:0}
+</style>
+</head>
+<body>
+<main>
+  <div class="background" data-role="background"></div>
+  <div class="wash" data-role="decor"></div>
+  <div class="header-kicker" data-role="subtitle">Two-volume publication series</div>
+  <div class="header-title" data-role="title">Digital Inequality in Southeast Asia</div>
+  <div class="header-subtitle" data-role="subtitle">A coordinated editorial direction across regional systems and community experience.</div>
+  <div class="concept-badge" data-role="meta">Concept study</div>
+  <div class="volume-count" data-role="metric"><strong>01—02</strong><span>Two volumes / one system</span></div>
+  <div class="header-rule" data-role="decor"></div>
+  <div class="registration" data-role="decor"></div>
+  <section class="book regional" data-role="visual" data-group="volume-01" aria-label="Regional Perspectives cover concept">
+    <div class="cover">
+      <div class="spine"></div>
+      <div class="cover-kicker"><span>A two-volume series</span><span class="index">Vol. 01</span></div>
+      <div class="cover-title"><span>Digital</span><span>Inequality</span><span class="asia">in Southeast Asia</span></div>
+      <div class="ghost-number">01</div>
+      <svg class="graphic" viewBox="0 0 452 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract wide-field network of connected nodes">
+        <defs>
+          <pattern id="regional-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+            <circle cx="1.5" cy="1.5" r="1.2" fill="#a7dfca" opacity=".26"/>
+          </pattern>
+          <linearGradient id="regional-fade" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#5cc8d8" stop-opacity=".20"/>
+            <stop offset="1" stop-color="#d9f268" stop-opacity=".02"/>
+          </linearGradient>
+        </defs>
+        <rect width="452" height="252" fill="url(#regional-grid)"/>
+        <path d="M-30 225C65 197 91 67 199 48C307 29 350 99 487 36" fill="none" stroke="#8bd8c4" stroke-width="1.2" opacity=".32"/>
+        <path d="M-20 241C84 214 121 102 208 83C303 61 370 121 477 72" fill="none" stroke="#8bd8c4" stroke-width="1.2" opacity=".20"/>
+        <ellipse cx="232" cy="124" rx="159" ry="99" fill="url(#regional-fade)" stroke="#9bdcc9" stroke-width="1.2" opacity=".72"/>
+        <ellipse cx="232" cy="124" rx="112" ry="70" fill="none" stroke="#9bdcc9" stroke-width="1" stroke-dasharray="3 7" opacity=".58"/>
+        <path d="M40 189L96 118L163 154L241 63L313 121L405 43" fill="none" stroke="#d9f268" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M96 118L133 52L241 63L279 178L375 197L405 43" fill="none" stroke="#62c9db" stroke-width="1.4" opacity=".82"/>
+        <path d="M40 189L130 213L279 178L313 121L375 197" fill="none" stroke="#f5f0e5" stroke-width="1" opacity=".35"/>
+        <circle cx="232" cy="124" r="51" fill="#083c3b" stroke="#62c9db" stroke-width="1.5"/>
+        <circle cx="232" cy="124" r="34" fill="none" stroke="#62c9db" stroke-width="1" opacity=".55"/>
+        <circle cx="232" cy="124" r="7" fill="#f5f0e5"/>
+        <circle cx="241" cy="63" r="21" fill="#d9f268"/>
+        <circle cx="241" cy="63" r="6" fill="#083c3b"/>
+        <circle cx="96" cy="118" r="13" fill="#62c9db"/>
+        <circle cx="96" cy="118" r="4" fill="#083c3b"/>
+        <circle cx="313" cy="121" r="16" fill="#f5f0e5"/>
+        <circle cx="313" cy="121" r="5" fill="#083c3b"/>
+        <circle cx="405" cy="43" r="9" fill="#d9f268"/>
+        <circle cx="40" cy="189" r="9" fill="#d9f268"/>
+        <circle cx="163" cy="154" r="6" fill="#f5f0e5"/>
+        <circle cx="133" cy="52" r="5" fill="#62c9db"/>
+        <circle cx="279" cy="178" r="10" fill="#62c9db"/>
+        <circle cx="375" cy="197" r="6" fill="#d9f268"/>
+        <rect x="57" y="39" width="38" height="13" rx="6.5" fill="#d9f268" opacity=".92"/>
+        <rect x="335" y="219" width="55" height="9" rx="4.5" fill="#62c9db" opacity=".85"/>
+        <path d="M16 24h28M30 10v28" stroke="#f5f0e5" stroke-width="1" opacity=".4"/>
+        <path d="M410 222h26M423 209v26" stroke="#f5f0e5" stroke-width="1" opacity=".4"/>
+      </svg>
+      <div class="volume-panel">
+        <div class="volume-overline"><span>Volume 01</span></div>
+        <div class="volume-title"><span>Regional</span><span>Perspectives</span></div>
+        <div class="cover-foot"><span>Wide-field networks</span><span>Concept study</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="book community" data-role="visual" data-group="volume-02" aria-label="Community Voices cover concept">
+    <div class="cover">
+      <div class="spine"></div>
+      <div class="cover-kicker"><span>A two-volume series</span><span class="index">Vol. 02</span></div>
+      <div class="cover-title"><span>Digital</span><span>Inequality</span><span class="asia">in Southeast Asia</span></div>
+      <div class="ghost-number">02</div>
+      <svg class="graphic" viewBox="0 0 452 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract close-range signals and conversational forms">
+        <defs>
+          <pattern id="community-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+            <circle cx="1.5" cy="1.5" r="1.2" fill="#ffc2d2" opacity=".23"/>
+          </pattern>
+          <radialGradient id="community-fade" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#ff765b" stop-opacity=".30"/>
+            <stop offset="1" stop-color="#ff765b" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="452" height="252" fill="url(#community-grid)"/>
+        <circle cx="230" cy="126" r="122" fill="url(#community-fade)"/>
+        <path d="M28 194C87 219 136 200 170 164S235 79 289 69S383 90 430 48" fill="none" stroke="#ffb1c7" stroke-width="1.2" opacity=".32"/>
+        <path d="M23 211C91 237 153 208 184 174S237 105 294 94S383 112 438 68" fill="none" stroke="#ffb1c7" stroke-width="1.2" opacity=".18"/>
+        <path d="M80 172L147 120L229 143L300 77L383 133" fill="none" stroke="#ffca7a" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M80 172L131 213L229 143L281 205L383 133" fill="none" stroke="#ff765b" stroke-width="1.4"/>
+        <path d="M147 120L183 52L300 77L350 32" fill="none" stroke="#fff3e7" stroke-width="1" opacity=".40"/>
+        <circle cx="230" cy="126" r="69" fill="#401c3a" stroke="#ff8f78" stroke-width="1.4"/>
+        <circle cx="230" cy="126" r="52" fill="none" stroke="#ff8f78" stroke-width="1.2" opacity=".70"/>
+        <circle cx="230" cy="126" r="35" fill="#ff765b"/>
+        <circle cx="230" cy="126" r="12" fill="#401c3a"/>
+        <path d="M61 53h93a24 24 0 0 1 24 24v20a24 24 0 0 1-24 24h-46l-24 19 4-19H61a24 24 0 0 1-24-24V77a24 24 0 0 1 24-24z" fill="none" stroke="#ffb1c7" stroke-width="2"/>
+        <path d="M315 117h75a22 22 0 0 1 22 22v12a22 22 0 0 1-22 22h-27l-17 15 3-15h-34a22 22 0 0 1-22-22v-12a22 22 0 0 1 22-22z" fill="#ffb1c7"/>
+        <circle cx="325" cy="145" r="4" fill="#401c3a"/>
+        <circle cx="345" cy="145" r="4" fill="#401c3a"/>
+        <circle cx="365" cy="145" r="4" fill="#401c3a"/>
+        <path d="M54 166a39 39 0 0 0 54 36" fill="none" stroke="#ffca7a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M42 153a55 55 0 0 0 70 65" fill="none" stroke="#ffca7a" stroke-width="1.4" stroke-linecap="round" opacity=".70"/>
+        <path d="M327 72a43 43 0 0 1 58 40" fill="none" stroke="#ff765b" stroke-width="5" stroke-linecap="round"/>
+        <path d="M327 55a60 60 0 0 1 75 56" fill="none" stroke="#ff765b" stroke-width="1.4" stroke-linecap="round" opacity=".72"/>
+        <circle cx="80" cy="172" r="9" fill="#ffca7a"/>
+        <circle cx="147" cy="120" r="6" fill="#fff3e7"/>
+        <circle cx="300" cy="77" r="15" fill="#ffca7a"/>
+        <circle cx="300" cy="77" r="5" fill="#401c3a"/>
+        <circle cx="383" cy="133" r="7" fill="#ff765b"/>
+        <circle cx="131" cy="213" r="6" fill="#ffb1c7"/>
+        <circle cx="281" cy="205" r="10" fill="#ff765b"/>
+        <circle cx="183" cy="52" r="5" fill="#ffb1c7"/>
+        <circle cx="350" cy="32" r="7" fill="#ffca7a"/>
+        <rect x="30" y="29" width="46" height="9" rx="4.5" fill="#ff765b"/>
+        <rect x="367" y="220" width="52" height="12" rx="6" fill="#ffca7a"/>
+        <path d="M16 235h28M30 221v28" stroke="#fff3e7" stroke-width="1" opacity=".4"/>
+        <path d="M412 19h24M424 7v24" stroke="#fff3e7" stroke-width="1" opacity=".4"/>
+      </svg>
+      <div class="volume-panel">
+        <div class="volume-overline"><span>Volume 02</span></div>
+        <div class="volume-title"><span>Community</span><span>Voices</span></div>
+        <div class="cover-foot"><span>Close-range signals</span><span>Concept study</span></div>
+      </div>
+    </div>
+  </section>
+  <div class="caption regional-caption" data-role="label" data-group="volume-01">
+    <div class="caption-heading"><b>01</b><span>Regional Perspectives</span></div>
+    <p>Cool tones and an expansive constellation evoke connections across a wider field.</p>
+  </div>
+  <div class="caption community-caption" data-role="label" data-group="volume-02">
+    <div class="caption-heading"><b>02</b><span>Community Voices</span></div>
+    <p>Warm tones and intimate signal clusters bring the same system to a human scale.</p>
+  </div>
+  <div class="footer" data-role="meta"><span>Digital Inequality in Southeast Asia · Series proposal</span><span>Shared structure / Distinct voices</span></div>
+</main>
+</body>
+</html>

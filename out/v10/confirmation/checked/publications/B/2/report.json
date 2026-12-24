@@ -1,0 +1,143 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "verified",
+  "selected": "paint-1",
+  "reason": "hard",
+  "width": 1600,
+  "height": 1100,
+  "alternatives": [
+    {
+      "name": "paint-1",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "82e88c869766da743d3bfb45606072bd3be06f6bbe8796370ccdd82f873a1b31",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "ULLUDDDDRU",
+      "sha256": "d31f8c639862a2de7f576a85ac322d0f8c3948b1c8a85e7467a92b08ffe405c5",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 2
+      },
+      "score": 90.625,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 5.4,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.482,
+          0.5002
+        ],
+        "text_fill": 0.1574,
+        "detail": 0.3687,
+        "contrast_checked": 25,
+        "contrast_unknown": 0,
+        "min_contrast": 2.346
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.1218,
+          "ratio": 3.378,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 81
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.6541,
+          "ratio": 2.346,
+          "target": 3.0,
+          "suggested_color": "#000000",
+          "owner": 82
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.946,
+          "target": 20.9
+        }
+      ]
+    },
+    {
+      "name": "paint-1",
+      "reasons": [
+        "contrast"
+      ],
+      "moves": {
+        "n0": {
+          "runColors": {
+            "81": "#000000",
+            "82": "#000000"
+          }
+        }
+      },
+      "structure": "ULLUDDDDRU",
+      "sha256": "2d9fe6cd860800d0020af804a779d6c5e30d7b5db4f4eec33433a4c4ea28bd58",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 90.625,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 5.4,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4825,
+          0.5001
+        ],
+        "text_fill": 0.1574,
+        "detail": 0.3704,
+        "contrast_checked": 25,
+        "contrast_unknown": 0,
+        "min_contrast": 3.297
+      },
+      "issues": [
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.946,
+          "target": 20.9
+        }
+      ]
+    }
+  ]
+}

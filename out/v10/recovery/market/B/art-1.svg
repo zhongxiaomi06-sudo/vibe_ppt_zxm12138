@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 898 1081">
+  <defs>
+    <linearGradient id="sea" x1="120" y1="360" x2="790" y2="940" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E7D83"/>
+      <stop offset="0.52" stop-color="#17596A"/>
+      <stop offset="1" stop-color="#123F50"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="570" y1="90" x2="735" y2="355" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F58A65"/>
+      <stop offset="1" stop-color="#EF6A4C"/>
+    </linearGradient>
+    <clipPath id="tideClip">
+      <path d="M55 695C32 565 132 473 267 461C397 449 414 325 545 292C684 257 824 352 838 489C851 614 746 663 726 770C702 904 553 1003 391 963C261 931 91 869 55 695Z"/>
+    </clipPath>
+    <clipPath id="potClip">
+      <path d="M165 575H294C291 606 279 620 285 650C296 704 320 744 293 776C268 805 188 805 163 776C136 744 161 704 172 650C178 620 168 606 165 575Z"/>
+    </clipPath>
+    <clipPath id="clothClip">
+      <path d="M381 640C423 620 491 623 535 646L521 832C477 851 412 845 369 818Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- rising terracotta sun -->
+  <circle cx="656" cy="223" r="150" fill="none" stroke="#123F50" stroke-width="1.5" opacity=".22"/>
+  <circle cx="656" cy="223" r="127" fill="url(#sun)"/>
+  <path d="M558 201C601 175 646 189 681 169C714 151 743 147 772 155" fill="none" stroke="#F4F0E6" stroke-width="3" opacity=".55"/>
+  <path d="M545 231C593 206 632 223 675 201C717 180 749 182 781 188" fill="none" stroke="#F4F0E6" stroke-width="3" opacity=".55"/>
+  <circle cx="488" cy="160" r="7" fill="#123F50"/>
+  <path d="M477 137L464 113M501 135L510 108" stroke="#123F50" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- airy tidal notation -->
+  <path d="M69 355C177 293 283 342 368 289C431 250 454 196 500 185" fill="none" stroke="#2E7D83" stroke-width="2"/>
+  <path d="M70 374C183 315 279 362 379 306" fill="none" stroke="#2E7D83" stroke-width="2" opacity=".5"/>
+  <path d="M91 330C115 317 137 309 159 304" fill="none" stroke="#EF6A4C" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="90" cy="399" r="4" fill="#123F50"/>
+  <circle cx="109" cy="399" r="4" fill="#123F50" opacity=".45"/>
+  <circle cx="128" cy="399" r="4" fill="#123F50" opacity=".2"/>
+
+  <!-- tidal body -->
+  <path d="M55 695C32 565 132 473 267 461C397 449 414 325 545 292C684 257 824 352 838 489C851 614 746 663 726 770C702 904 553 1003 391 963C261 931 91 869 55 695Z" fill="url(#sea)"/>
+  <g clip-path="url(#tideClip)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-25 570C94 475 190 530 298 477C411 422 399 350 526 326C653 302 733 367 907 312" stroke="#A8D2C7" stroke-width="20"/>
+    <path d="M-28 608C105 514 204 573 319 515C427 460 434 392 546 370C666 346 754 409 913 356" stroke="#F4F0E6" stroke-width="5" opacity=".9"/>
+    <path d="M-35 656C83 561 215 621 337 560C446 505 463 444 568 420C691 392 777 454 923 406" stroke="#78B4AF" stroke-width="25"/>
+    <path d="M-41 700C89 614 223 666 359 610C482 559 482 499 596 473C711 447 794 505 934 465" stroke="#F4F0E6" stroke-width="6" opacity=".95"/>
+    <path d="M-28 748C108 665 241 718 382 658C502 607 522 550 624 529C737 505 823 559 940 522" stroke="#3E8B8C" stroke-width="31"/>
+    <path d="M-19 791C117 720 262 767 403 709C536 654 545 605 653 584C764 562 840 615 948 582" stroke="#F4F0E6" stroke-width="5" opacity=".9"/>
+    <path d="M-5 838C139 775 277 818 428 759C562 707 585 662 686 643C793 622 859 669 957 646" stroke="#75AAA6" stroke-width="28"/>
+    <path d="M20 882C163 831 304 866 452 814C588 765 611 723 716 704C817 686 878 728 966 711" stroke="#F4F0E6" stroke-width="5" opacity=".9"/>
+    <path d="M55 925C196 887 330 915 478 866C614 820 648 784 746 767C841 751 891 786 973 776" stroke="#347983" stroke-width="34"/>
+    <path d="M87 963C229 940 356 961 508 916C638 877 678 844 777 832C865 821 915 850 984 846" stroke="#F4F0E6" stroke-width="5" opacity=".8"/>
+    <path d="M-15 527C95 448 184 488 269 449" stroke="#F4F0E6" stroke-width="3" stroke-dasharray="2 13" opacity=".8"/>
+    <path d="M545 336C642 302 752 352 820 426" stroke="#F4F0E6" stroke-width="2" stroke-dasharray="2 12" opacity=".65"/>
+  </g>
+
+  <!-- clay: a vessel emerging from the tide -->
+  <path d="M151 563H307L295 590H164Z" fill="#F4F0E6"/>
+  <path d="M165 575H294C291 606 279 620 285 650C296 704 320 744 293 776C268 805 188 805 163 776C136 744 161 704 172 650C178 620 168 606 165 575Z" fill="#F4F0E6"/>
+  <g clip-path="url(#potClip)" fill="none" stroke="#EF6A4C" stroke-width="5">
+    <path d="M135 616C183 594 250 635 319 605"/>
+    <path d="M132 641C190 615 254 659 323 630"/>
+    <path d="M129 670C186 644 261 685 326 657"/>
+    <path d="M127 699C192 675 265 715 329 687"/>
+    <path d="M130 729C193 705 263 745 324 718"/>
+    <path d="M137 758C195 738 259 771 315 748"/>
+  </g>
+  <ellipse cx="229" cy="575" rx="65" ry="14" fill="#123F50"/>
+  <ellipse cx="229" cy="575" rx="46" ry="7" fill="#EF6A4C"/>
+  <path d="M176 789C206 801 256 801 282 789" fill="none" stroke="#123F50" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- fibre: a woven patch lifted by wind -->
+  <path d="M381 640C423 620 491 623 535 646L521 832C477 851 412 845 369 818Z" fill="#F4F0E6"/>
+  <g clip-path="url(#clothClip)">
+    <path d="M382 625L365 850M408 623L391 850M435 621L418 852M462 622L445 853M489 624L472 853M516 629L499 850M542 636L526 843" stroke="#E6B955" stroke-width="11"/>
+    <path d="M356 664C413 644 480 649 548 672M354 696C414 677 480 681 545 704M352 729C412 710 478 714 542 737M350 762C411 743 476 747 539 770M348 795C409 776 474 780 536 803M347 827C406 811 470 813 533 835" fill="none" stroke="#123F50" stroke-width="7"/>
+    <path d="M357 679C416 660 480 664 547 687M353 745C413 726 477 730 541 753M349 811C409 793 473 797 535 819" fill="none" stroke="#EF6A4C" stroke-width="4"/>
+  </g>
+  <path d="M381 640C423 620 491 623 535 646" fill="none" stroke="#123F50" stroke-width="3"/>
+  <g stroke="#F4F0E6" stroke-width="3" stroke-linecap="round">
+    <path d="M381 817L377 850M397 824L394 858M414 829L412 861M432 833L431 865M451 835L451 866M470 835L472 865M489 833L493 862M507 829L513 857"/>
+  </g>
+
+  <!-- wood: growth rings as a returning wave -->
+  <path d="M584 687C624 648 704 654 739 702C776 753 744 830 681 851C619 872 555 832 553 773C552 739 563 708 584 687Z" fill="#E6B955"/>
+  <path d="M594 704C629 672 692 674 722 713C753 754 728 812 679 830C631 848 578 818 575 773C573 745 580 720 594 704Z" fill="none" stroke="#123F50" stroke-width="4"/>
+  <path d="M610 721C637 696 681 697 704 726C728 756 709 796 675 809C640 822 600 801 597 770C595 750 600 732 610 721Z" fill="none" stroke="#123F50" stroke-width="4"/>
+  <path d="M626 738C644 721 673 722 687 741C702 761 691 785 670 792C647 800 622 787 620 767C618 755 621 744 626 738Z" fill="none" stroke="#123F50" stroke-width="4"/>
+  <path d="M645 750C655 742 671 748 673 760C675 772 661 780 651 773C642 768 639 758 645 750Z" fill="#123F50"/>
+  <path d="M711 675C722 657 737 646 755 641M730 689C747 674 764 668 782 668" fill="none" stroke="#F4F0E6" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- foam and hand-made registration marks -->
+  <g fill="#F4F0E6">
+    <circle cx="94" cy="734" r="7"/><circle cx="113" cy="752" r="4"/><circle cx="105" cy="710" r="3"/>
+    <circle cx="782" cy="575" r="6"/><circle cx="799" cy="592" r="3"/><circle cx="768" cy="598" r="4"/>
+  </g>
+  <path d="M72 910V968M72 968H130" fill="none" stroke="#123F50" stroke-width="2"/>
+  <path d="M826 119V66M826 66H768" fill="none" stroke="#123F50" stroke-width="2"/>
+  <path d="M749 948C779 930 806 930 831 945" fill="none" stroke="#EF6A4C" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="805" cy="901" r="13" fill="#EF6A4C"/>
+</svg>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 752 564" role="img" aria-label="A unified member profile connected to data, insight, engagement and growth modules">
+  <defs>
+    <linearGradient id="s2-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#EDF4FA"/>
+    </linearGradient>
+    <linearGradient id="s2-avatar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42A5EA"/>
+      <stop offset="1" stop-color="#0078D4"/>
+    </linearGradient>
+    <linearGradient id="s2-band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0067B8"/>
+      <stop offset="1" stop-color="#008CD6"/>
+    </linearGradient>
+    <pattern id="s2-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#A9C3D8" stroke-width=".7" opacity=".18"/>
+    </pattern>
+    <filter id="s2-shadow" x="-25%" y="-25%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#173B5E" flood-opacity=".10"/>
+    </filter>
+    <filter id="s2-soft" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#173B5E" flood-opacity=".07"/>
+    </filter>
+  </defs>
+
+  <rect width="752" height="564" rx="18" fill="url(#s2-bg)"/>
+  <rect width="752" height="564" rx="18" fill="url(#s2-grid)"/>
+  <path d="M0 0H198L96 220H0Z" fill="#FFFFFF" opacity=".72"/>
+  <path d="M752 564H574L680 355H752Z" fill="#DCECF8" opacity=".62"/>
+  <rect x="36" y="35" width="5" height="19" rx="2.5" fill="#0078D4"/>
+  <text x="53" y="50" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.9" fill="#44627A">ONE CONNECTED MEMBER VIEW</text>
+  <text x="716" y="50" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.2" fill="#7990A3">DATA → RELEVANCE</text>
+
+  <!-- connection system behind the cards -->
+  <g fill="none" stroke="#A7C7DE" stroke-width="1.7">
+    <path d="M200 151H239Q253 151 265 165L287 191"/>
+    <path d="M200 409H239Q253 409 265 395L287 369"/>
+    <path d="M552 146H516Q501 146 489 161L467 190"/>
+    <path d="M552 408H516Q501 408 489 393L467 365"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#66A9D6" stroke-width="2">
+    <circle cx="238" cy="151" r="4.5"/>
+    <circle cx="238" cy="409" r="4.5"/>
+    <circle cx="515" cy="146" r="4.5"/>
+    <circle cx="515" cy="408" r="4.5"/>
+  </g>
+  <path d="M201 151H226M201 409H226M526 146H551M526 408H551" stroke="#0078D4" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- source module -->
+  <g filter="url(#s2-soft)">
+    <rect x="35" y="85" width="166" height="132" rx="13" fill="#FFFFFF"/>
+  </g>
+  <rect x="35" y="85" width="4" height="132" rx="2" fill="#00BCF2"/>
+  <g fill="none" stroke="#0078D4" stroke-width="2">
+    <ellipse cx="71" cy="119" rx="17" ry="7"/>
+    <path d="M54 119v27c0 3.9 7.6 7 17 7s17-3.1 17-7v-27M54 132c0 3.9 7.6 7 17 7s17-3.1 17-7"/>
+  </g>
+  <text x="105" y="120" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#1B1B1B">DATA</text>
+  <text x="105" y="139" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#657786">Unified &amp; useful</text>
+  <path d="M57 178H179" stroke="#E3EBF1"/>
+  <g fill="#7A91A4" font-family="Segoe UI,Arial,sans-serif" font-size="10">
+    <text x="57" y="196">Signals, brought together</text>
+  </g>
+  <circle cx="180" cy="192" r="4" fill="#107C10"/>
+
+  <!-- engagement module -->
+  <g filter="url(#s2-soft)">
+    <rect x="35" y="343" width="166" height="132" rx="13" fill="#FFFFFF"/>
+  </g>
+  <rect x="35" y="343" width="4" height="132" rx="2" fill="#0078D4"/>
+  <path d="M54 374h34a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H72l-12 9v-9h-6a6 6 0 0 1-6-6v-20a6 6 0 0 1 6-6Z" fill="none" stroke="#0078D4" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M60 385h22M60 393h15" stroke="#0078D4" stroke-width="2" stroke-linecap="round"/>
+  <text x="105" y="378" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" fill="#1B1B1B">ENGAGEMENT</text>
+  <text x="105" y="397" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#657786">Timely &amp; relevant</text>
+  <path d="M57 436H179" stroke="#E3EBF1"/>
+  <text x="57" y="454" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#7A91A4">Every interaction in context</text>
+
+  <!-- insight module -->
+  <g filter="url(#s2-soft)">
+    <rect x="551" y="80" width="166" height="132" rx="13" fill="#FFFFFF"/>
+  </g>
+  <rect x="713" y="80" width="4" height="132" rx="2" fill="#0078D4"/>
+  <path d="M570 154V111M570 154H611" fill="none" stroke="#C3D5E3" stroke-width="1.5"/>
+  <path d="M575 143l10-14 9 7 13-22" fill="none" stroke="#0078D4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="607" cy="114" r="4" fill="#00BCF2"/>
+  <text x="623" y="115" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#1B1B1B">INSIGHT</text>
+  <text x="623" y="134" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#657786">Ready to act on</text>
+  <path d="M573 173H695" stroke="#E3EBF1"/>
+  <text x="573" y="191" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#7A91A4">Patterns become possibilities</text>
+
+  <!-- growth module -->
+  <g filter="url(#s2-soft)">
+    <rect x="551" y="343" width="166" height="132" rx="13" fill="#FFFFFF"/>
+  </g>
+  <rect x="713" y="343" width="4" height="132" rx="2" fill="#107C10"/>
+  <path d="M570 407v-17M583 407v-29M596 407v-43" stroke="#107C10" stroke-width="7" stroke-linecap="round"/>
+  <path d="M570 375l14-10 10 4 15-17M601 352h8v8" fill="none" stroke="#107C10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="623" y="378" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#1B1B1B">GROWTH</text>
+  <text x="623" y="397" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#657786">Built to endure</text>
+  <path d="M573 436H695" stroke="#E3EBF1"/>
+  <text x="573" y="454" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#7A91A4">Value for member and business</text>
+
+  <!-- central member profile -->
+  <g filter="url(#s2-shadow)">
+    <rect x="222" y="101" width="308" height="363" rx="17" fill="#FFFFFF"/>
+  </g>
+  <rect x="222" y="101" width="308" height="6" rx="3" fill="#0078D4"/>
+  <text x="248" y="135" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.7" fill="#597286">MEMBER PROFILE</text>
+  <circle cx="499" cy="130" r="4" fill="#107C10"/>
+  <circle cx="376" cy="199" r="49" fill="#E5F2FB"/>
+  <circle cx="376" cy="199" r="39" fill="url(#s2-avatar)"/>
+  <circle cx="376" cy="188" r="11" fill="#FFFFFF"/>
+  <path d="M355 218c2-15 10-23 21-23s19 8 21 23" fill="#FFFFFF"/>
+  <text x="376" y="268" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="650" fill="#1B1B1B">The whole relationship</text>
+  <text x="376" y="289" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="11.5" fill="#657786">One view across needs and interactions</text>
+
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="247" y="312" width="258" height="34" rx="7" fill="#F5F8FB"/>
+    <circle cx="266" cy="329" r="7" fill="#D9EEF9"/>
+    <path d="M262 329l3 3 5-6" fill="none" stroke="#0078D4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="282" y="333" font-size="11.5" fill="#3C556A">Preferences, clearly understood</text>
+
+    <rect x="247" y="354" width="258" height="34" rx="7" fill="#F5F8FB"/>
+    <circle cx="266" cy="371" r="7" fill="#D9EEF9"/>
+    <path d="M262 371l3 3 5-6" fill="none" stroke="#0078D4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="282" y="375" font-size="11.5" fill="#3C556A">Interactions, connected over time</text>
+
+    <rect x="247" y="396" width="258" height="34" rx="7" fill="#F5F8FB"/>
+    <circle cx="266" cy="413" r="7" fill="#E0F1E2"/>
+    <path d="M262 413l3 3 5-6" fill="none" stroke="#107C10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="282" y="417" font-size="11.5" fill="#3C556A">Opportunities, ready for action</text>
+  </g>
+
+  <path d="M239 450H513" stroke="#E2EAF0"/>
+  <rect x="248" y="493" width="256" height="35" rx="17.5" fill="#E2F1FB"/>
+  <circle cx="270" cy="510.5" r="5" fill="#0078D4"/>
+  <text x="285" y="515" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#15557F">Relevance at every touchpoint</text>
+
+  <!-- tiny modular accents -->
+  <rect x="211" y="63" width="34" height="5" rx="2.5" fill="#00BCF2" opacity=".75"/>
+  <rect x="251" y="63" width="17" height="5" rx="2.5" fill="#0078D4" opacity=".5"/>
+  <path d="M697 510h20v20" fill="none" stroke="#8CB9D7" stroke-width="2"/>
+</svg>

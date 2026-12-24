@@ -1,0 +1,47 @@
+[
+  {
+    "id": "social",
+    "width": 1080,
+    "height": 1350,
+    "source": "https://www.freelancer.com/contest/fun-content-for-social-media-2808195",
+    "brief": "为 Instagram 和 Facebook 做一张面向高个女性的英文社媒图文。讲一个高个女性生活中的小烦恼或小胜利，让人觉得有趣、受鼓舞，并能得到实用信息。题材和文案自主决定，不要虚构产品、品牌或数据。"
+  },
+  {
+    "id": "webinar",
+    "width": 1200,
+    "height": 628,
+    "source": "https://www.upwork.com/freelance-jobs/apply/Graphic-Designer-for-Corporate-Webinar-Branding-Landing-Page_~022133935996814734621/",
+    "brief": "为银行业高级决策者做一张 LinkedIn 英文线上研讨会宣传图，主题是如何利用 Microsoft Dynamics 365 和数据增进会员互动、推动业务增长。客户希望专业、简洁，贴近 Microsoft 的设计语言。活动没有公开日期、主办方、商标和品牌手册，不编造细节或背书。"
+  },
+  {
+    "id": "identity",
+    "width": 1200,
+    "height": 1200,
+    "source": "https://www.freelancer.com/contest/chocoline-cafeacute-logo-and-sticker-design-2809596",
+    "brief": "为新开咖啡馆做一张英文品牌提案，呈现可用于包装的原创店标和配套封盒贴，探索多种店名写法。店名可用 Chocoline 或 Choco Line 及其大小写、连字符变化。店里出售土耳其酥饼、迷你披萨、纸杯蛋糕、饼干和热巧克力。店标需易记、大小都清楚。"
+  },
+  {
+    "id": "air",
+    "width": 1600,
+    "height": 900,
+    "source": "https://www.avionedge.com/careers",
+    "scope": "公开团队征集，航空业提案封面为测试子题，内容假设不代表实际客户文案。",
+    "brief": "为航空营销团队演示英文航空企业提案首页的设计能力。概念提案题目为 The next regional route，面向航空公司航线规划团队，要让人理解这份提案讨论城市之间的航空连接。不要虚构城市、公司、客流量或航班。标注 Concept study。"
+  },
+  {
+    "id": "market",
+    "width": 1000,
+    "height": 1500,
+    "source": "https://www.sina.cn/news/detail/5371644629485282.html",
+    "scope": "公开项目制合作，市集类别来自原文，题目与必需文字为测试设定。",
+    "brief": "为文创团队展示地域文化活动主视觉的能力，做一张面向年轻游客的中文市集海报。概念主题为「潮生」，活动类别为「海岸手作市集」，有陶器、织物和木作。标注「概念稿」。没有确定时间和地点，不要自行补写。"
+  },
+  {
+    "id": "publications",
+    "width": 1600,
+    "height": 1100,
+    "source": "https://carrierid.org/offre?id=rw-4243458",
+    "scope": "由公开的东南亚数字不平等双出版物委托改编，仅做内部验证。未获客户素材、商标、正式标题或品牌手册，英文概念标题是测验条件。",
+    "brief": "为讨论东南亚数字不平等的两本英文出版物，做一张同时展示两款封面的系列提案。一本收录区域观点，一本呈现社区声音。系列总题用 Digital Inequality in Southeast Asia，分册分别用 Regional Perspectives 和 Community Voices。两册必须看得出是一个系列，又各有鲜明区别，缩小后仍能辨认分册。标注 Concept study。没有主办方标志、照片、访谈或研究数据，不要虚构。"
+  }
+]

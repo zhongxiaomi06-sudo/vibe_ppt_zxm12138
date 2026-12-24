@@ -1,0 +1,98 @@
+[
+  {
+    "time": 1797736849537,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 236,
+    "output": 1474,
+    "inputCacheRead": 768,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797736956243,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 2657,
+    "output": 4583,
+    "inputCacheRead": 1004,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797736997685,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 4638,
+    "output": 2678,
+    "inputCacheRead": 3661,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737074129,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 2750,
+    "output": 3504,
+    "inputCacheRead": 8299,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737114073,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 3559,
+    "output": 2641,
+    "inputCacheRead": 11049,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737180020,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 2696,
+    "output": 3454,
+    "inputCacheRead": 14608,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737245835,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 3509,
+    "output": 3021,
+    "inputCacheRead": 17304,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737303042,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 3076,
+    "output": 2482,
+    "inputCacheRead": 20813,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737351413,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 2537,
+    "output": 2172,
+    "inputCacheRead": 23889,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737461156,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 2244,
+    "output": 4354,
+    "inputCacheRead": 26426,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737469678,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 4424,
+    "output": 94,
+    "inputCacheRead": 28672,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797737482483,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 166,
+    "output": 338,
+    "inputCacheRead": 33096,
+    "inputCacheCreation": 0
+  }
+]

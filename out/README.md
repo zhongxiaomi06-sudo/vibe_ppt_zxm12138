@@ -7,3 +7,8 @@
 - [历史评阅](v12/ballots/) · [分组结果](v12/results/groups.json) · [历史说明](../specs/013-delivery-scope/verification.md)
 
 六组需求包括高个女性社媒、银行研讨会、咖啡馆、区域航线、海岸市集和双册出版物。评阅为历史实验记录，不代表真实客户评价。为保护隐私，联系信息、原始邮件、署名校样、账号凭据、操作日志与外部客户文件均不随附。部分历史摘要、文件路径或校验值指向原始环境，无法仅凭归档复现实验全过程。
+
+## 其他历史材料
+
+- [构图与字体对照](v10/delivery/) · [多尺寸重排](v11/reflow/) · [设计规则分析](research-constraint-audit/)
+- [PosterReward-Lite 文件清单](v13/reward/manifest.json)只记录文件名和大小，未附模型权重。

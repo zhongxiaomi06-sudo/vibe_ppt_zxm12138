@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 675" width="1600" height="675">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FAF7F0"/><stop offset="1" stop-color="#EDE6DA"/></linearGradient>
+<radialGradient id="sh"><stop offset="0" stop-color="#17243E" stop-opacity=".24"/><stop offset="1" stop-color="#17243E" stop-opacity="0"/></radialGradient>
+<linearGradient id="ca" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D2D50"/><stop offset="1" stop-color="#111D35"/></linearGradient>
+<linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8C85A"/><stop offset="1" stop-color="#EFAE35"/></linearGradient>
+<clipPath id="a"><rect x="380" y="26" width="430" height="600"/></clipPath>
+<clipPath id="b"><rect x="955" y="26" width="430" height="600"/></clipPath>
+</defs>
+<rect width="1600" height="675" fill="url(#bg)"/>
+<g stroke="#17243E" stroke-opacity=".055"><path d="M0 112H1600M0 562H1600M322 0V675M892 0V675M1462 0V675"/></g>
+<path d="M64 51H268" stroke="#F05A47" stroke-width="5"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#17243E">
+<text x="64" y="87" font-size="12" font-weight="700" letter-spacing="2.4">CONCEPT STUDY</text>
+<text x="64" y="112" font-size="11" letter-spacing="1.6" opacity=".62">ENGLISH EDITIONS / 01-02</text>
+<text x="64" y="195" font-size="29" font-weight="800">ONE SYSTEM.</text>
+<text x="64" y="230" font-size="29" font-weight="800">TWO FIELDS.</text>
+<path d="M64 260H267" stroke="#17243E" stroke-opacity=".25"/>
+<text x="64" y="292" font-size="13" opacity=".72">A shared editorial grid</text>
+<text x="64" y="313" font-size="13" opacity=".72">with distinct visual rhythms.</text>
+<rect x="64" y="375" width="18" height="18" rx="9"/>
+<text x="96" y="389" font-size="12" font-weight="700">01  REGIONAL</text>
+<rect x="64" y="411" width="18" height="18" rx="9" fill="#F1B43E"/>
+<text x="96" y="425" font-size="12" font-weight="700">02  COMMUNITY</text>
+</g>
+<g transform="translate(64 564)"><rect width="42" height="8" fill="#17243E"/><rect x="42" width="42" height="8" fill="#F05A47"/><rect x="84" width="42" height="8" fill="#F1B43E"/><text x="0" y="35" font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#17243E" opacity=".6" letter-spacing="1.5">SERIES PALETTE</text></g>
+<ellipse cx="597" cy="638" rx="256" ry="22" fill="url(#sh)"/><ellipse cx="1172" cy="638" rx="256" ry="22" fill="url(#sh)"/>
+<g clip-path="url(#a)">
+<rect x="380" y="26" width="430" height="600" fill="url(#ca)"/><rect x="380" y="26" width="22" height="600" fill="#0D172B"/><rect x="398" y="26" width="5" height="600" fill="#F05A47"/><path d="M409 26V626" stroke="#FFFFFF" stroke-opacity=".08"/>
+<g fill="none" stroke="#F3EEE4"><circle cx="600" cy="343" r="145" stroke-width="2.2" stroke-dasharray="282 54 112 82" transform="rotate(-24 600 343)" opacity=".86"/><circle cx="600" cy="343" r="113" stroke-width="1.4" stroke-dasharray="170 42 230 64" transform="rotate(32 600 343)" opacity=".52"/><circle cx="600" cy="343" r="78" stroke-width="7" stroke-dasharray="208 54 96 132" transform="rotate(-68 600 343)" opacity=".95"/></g>
+<path d="M456 398C502 305 613 251 742 262" fill="none" stroke="#F05A47" stroke-width="12" stroke-linecap="round"/><path d="M471 416C536 458 654 451 720 385" fill="none" stroke="#F05A47" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round"/>
+<circle cx="600" cy="343" r="25" fill="#F05A47"/><circle cx="600" cy="343" r="8" fill="#F3EEE4"/>
+<g fill="#F3EEE4"><circle cx="489" cy="248" r="6"/><circle cx="724" cy="300" r="6"/><circle cx="680" cy="434" r="6"/></g><g fill="#F05A47"><circle cx="526" cy="442" r="5"/><circle cx="691" cy="234" r="5"/></g><path d="M424 470H768" stroke="#F3EEE4" stroke-opacity=".24"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#F8F4EB"><text x="424" y="82" font-size="27" font-weight="800">DIGITAL</text><text x="424" y="114" font-size="27" font-weight="800">INEQUALITY</text><text x="424" y="142" font-size="15" font-weight="700" letter-spacing="1.25">IN SOUTHEAST ASIA</text><text x="767" y="82" text-anchor="end" font-size="25" font-weight="800" fill="#F05A47">01</text><path d="M424 163H768" stroke="#F3EEE4" stroke-opacity=".34"/><text x="424" y="526" font-size="41" font-weight="800">Regional</text><text x="424" y="570" font-size="41" font-weight="800">Perspectives</text><text x="424" y="603" font-size="10" font-weight="700" letter-spacing="1.7" opacity=".75">VOLUME 01 / ENGLISH EDITION</text></g>
+<rect x="383" y="626" width="424" height="6" fill="#D8D0C3"/><path d="M389 628H801M389 630H801" stroke="#A79E90" stroke-width=".6" opacity=".65"/>
+<g clip-path="url(#b)">
+<rect x="955" y="26" width="430" height="600" fill="url(#cb)"/><rect x="955" y="26" width="22" height="600" fill="#D79424"/><rect x="973" y="26" width="5" height="600" fill="#17243E"/><path d="M984 26V626" stroke="#FFFFFF" stroke-opacity=".18"/>
+<g fill="none" stroke="#17243E"><circle cx="1175" cy="343" r="145" stroke-width="2.2" stroke-dasharray="116 36 294 70" transform="rotate(17 1175 343)" opacity=".85"/><circle cx="1175" cy="343" r="112" stroke-width="1.5" stroke-dasharray="225 42 128 55" transform="rotate(-43 1175 343)" opacity=".55"/><circle cx="1175" cy="343" r="78" stroke-width="7" stroke-dasharray="92 35 244 70" transform="rotate(58 1175 343)" opacity=".94"/></g>
+<path d="M1042 300C1117 235 1249 240 1310 332" fill="none" stroke="#F05A47" stroke-width="12" stroke-linecap="round"/><path d="M1067 405C1137 455 1250 439 1291 369" fill="none" stroke="#F3EEE4" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round"/>
+<circle cx="1175" cy="343" r="36" fill="#F05A47"/><circle cx="1175" cy="343" r="13" fill="#F3EEE4"/>
+<g fill="#17243E"><circle cx="1060" cy="266" r="7"/><circle cx="1291" cy="276" r="7"/><circle cx="1280" cy="424" r="7"/><circle cx="1083" cy="428" r="7"/></g><g fill="#F3EEE4"><circle cx="1175" cy="231" r="5"/><circle cx="1242" cy="388" r="5"/><circle cx="1104" cy="376" r="5"/></g><path d="M999 470H1343" stroke="#17243E" stroke-opacity=".25"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#17243E"><text x="999" y="82" font-size="27" font-weight="800">DIGITAL</text><text x="999" y="114" font-size="27" font-weight="800">INEQUALITY</text><text x="999" y="142" font-size="15" font-weight="700" letter-spacing="1.25">IN SOUTHEAST ASIA</text><text x="1342" y="82" text-anchor="end" font-size="25" font-weight="800" fill="#B73C31">02</text><path d="M999 163H1343" stroke="#17243E" stroke-opacity=".32"/><text x="999" y="526" font-size="41" font-weight="800">Community</text><text x="999" y="570" font-size="41" font-weight="800">Voices</text><text x="999" y="603" font-size="10" font-weight="700" letter-spacing="1.7" opacity=".75">VOLUME 02 / ENGLISH EDITION</text></g>
+<rect x="958" y="626" width="424" height="6" fill="#D8D0C3"/><path d="M964 628H1376M964 630H1376" stroke="#A79E90" stroke-width=".6" opacity=".65"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#17243E"><text x="380" y="658">01 / REGIONAL PERSPECTIVES</text><text x="955" y="658">02 / COMMUNITY VOICES</text><text x="1536" y="658" text-anchor="end" opacity=".55">PAIRED COVER PROPOSAL</text></g>
+</svg>

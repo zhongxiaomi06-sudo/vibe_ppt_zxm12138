@@ -1,0 +1,38 @@
+﻿task,arm,channel,program,model,status,sealed,seconds,input,cached,output,draws,rejections,reasons
+air,A,control,Kimi Code,kimi-code/k3.1-pro,True,True,204.34,24722,15933,8352,0,0,{}
+air,C,control,Codex CLI,gpt-6.3-astra,False,False,122.42,,,,0,0,{}
+identity,A,control,Kimi Code,kimi-code/k3.1-pro,True,True,278.82,38480,27189,10520,0,0,{}
+identity,C,control,Codex CLI,gpt-6.3-astra,False,False,121.15,,,,0,0,{}
+market,A,control,Kimi Code,kimi-code/k3.1-pro,False,False,404.94,15661,6732,11448,0,0,{}
+market,C,control,Codex CLI,gpt-6.3-astra,False,False,121.47,,,,0,0,{}
+publications,A,control,Kimi Code,kimi-code/k3.1-pro,True,True,254.5,35026,25174,9285,0,0,{}
+publications,C,control,Codex CLI,gpt-6.3-astra,False,False,119.41,,,,0,0,{}
+social,A,control,Kimi Code,kimi-code/k3.1-pro,True,True,310.01,21860,11040,10179,0,0,{}
+social,C,control,Codex CLI,gpt-6.3-astra,False,False,121.31,,,,0,0,{}
+webinar,A,control,Kimi Code,kimi-code/k3.1-pro,True,True,214.92,18831,9563,8627,0,0,{}
+webinar,C,control,Codex CLI,gpt-6.3-astra,False,False,122.36,,,,0,0,{}
+air,B,engine,Kimi Code,kimi-code/k3.1-pro,False,False,4.25,,,,0,0,{}
+identity,B,engine,Kimi Code,kimi-code/k3.1-pro,False,False,199.8,1004,0,1250,0,0,{}
+market,B,engine,Kimi Code,kimi-code/k3.1-pro,False,False,4.26,,,,0,0,{}
+publications,B,engine,Kimi Code,kimi-code/k3.1-pro,False,False,4.57,,,,0,0,{}
+social,B,engine,Kimi Code,kimi-code/k3.1-pro,False,False,205.63,7523,3857,3271,0,2,"{""incomplete_copy"": 2}"
+webinar,B,engine,Kimi Code,kimi-code/k3.1-pro,False,False,203.04,990,0,1772,0,0,{}
+air,B,recovery,Kimi Code,kimi-code/k3.1-pro,True,True,310.46,50048,36474,12009,3,0,{}
+identity,B,recovery,Kimi Code,kimi-code/k3.1-pro,True,True,693.69,222081,189589,30795,3,6,"{""invalid_svg"": 1, ""overlapping_labels"": 5}"
+market,A,recovery,Kimi Code,kimi-code/k3.1-pro,True,True,313.24,42358,30197,11916,0,0,{}
+market,B,recovery,Kimi Code,kimi-code/k3.1-pro,True,True,364.24,53329,38676,12984,3,0,{}
+publications,B,recovery,Kimi Code,kimi-code/k3.1-pro,True,True,457.68,94451,75023,17563,3,2,"{""overlapping_labels"": 2}"
+social,B,recovery,Kimi Code,kimi-code/k3.1-pro,True,True,546.33,84694,62366,19611,3,0,{}
+webinar,B,recovery,Kimi Code,kimi-code/k3.1-pro,True,True,326.59,52053,37264,13343,3,0,{}
+air,C,host-control,Codex host / isolated agent,gpt-6.3-astra,True,True,850.57,,,,0,0,{}
+identity,C,host-control,Codex host / isolated agent,gpt-6.3-astra,True,True,939.89,,,,0,0,{}
+market,C,host-control,Codex host / isolated agent,gpt-6.3-astra,True,True,259.8,,,,0,0,{}
+publications,C,host-control,Codex host / isolated agent,gpt-6.3-astra,True,True,260.13,,,,0,0,{}
+social,C,host-control,Codex host / isolated agent,gpt-6.3-astra,True,True,253.2,,,,0,0,{}
+webinar,C,host-control,Codex host / isolated agent,gpt-6.3-astra,True,True,169.27,,,,0,0,{}
+air,D,host-engine,Codex host / isolated agent,gpt-6.3-astra,True,True,398.29,,,,3,0,{}
+identity,D,host-engine,Codex host / isolated agent,gpt-6.3-astra,True,True,359.47,,,,3,0,{}
+market,D,host-engine,Codex host / isolated agent,gpt-6.3-astra,True,True,402.99,,,,3,0,{}
+publications,D,host-engine,Codex host / isolated agent,gpt-6.3-astra,True,True,260.64,,,,3,0,{}
+social,D,host-engine,Codex host / isolated agent,gpt-6.3-astra,True,True,341.55,,,,3,0,{}
+webinar,D,host-engine,Codex host / isolated agent,gpt-6.3-astra,True,True,256.7,,,,3,0,{}

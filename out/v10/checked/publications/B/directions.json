@@ -1,0 +1,325 @@
+{
+  "schema": "miyu.directions/1",
+  "directions": [
+    {
+      "slot": 1,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "lower-right",
+      "preflight": {
+        "boxes": {
+          "art": [
+            452,
+            305,
+            1092,
+            739
+          ],
+          "eyebrow": [
+            56,
+            83,
+            1488,
+            32
+          ],
+          "lead": [
+            56,
+            476,
+            345,
+            256
+          ],
+          "note": [
+            56,
+            763,
+            345,
+            110
+          ],
+          "title": [
+            56,
+            128,
+            1488,
+            111
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 1,
+        "loadedFaces": [
+          "dm-sans",
+          "ibm-plex-mono",
+          "space-grotesk"
+        ]
+      },
+      "file": "1/index.png"
+    },
+    {
+      "slot": 2,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "paint-1",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            56,
+            407,
+            1488,
+            637
+          ],
+          "eyebrow": [
+            56,
+            60,
+            833,
+            33
+          ],
+          "lead": [
+            940,
+            108,
+            604,
+            103
+          ],
+          "note": [
+            940,
+            231,
+            604,
+            73
+          ],
+          "title": [
+            56,
+            113,
+            833,
+            240
+          ]
+        },
+        "problems": [],
+        "warnings": [
+          [
+            "fine_label",
+            0
+          ],
+          [
+            "fine_label",
+            1
+          ],
+          [
+            "fine_label",
+            2
+          ],
+          [
+            "fine_label",
+            3
+          ],
+          [
+            "fine_label",
+            4
+          ],
+          [
+            "fine_label",
+            5
+          ],
+          [
+            "fine_label",
+            6
+          ],
+          [
+            "fine_label",
+            11
+          ],
+          [
+            "fine_label",
+            12
+          ],
+          [
+            "fine_label",
+            17
+          ],
+          [
+            "fine_label",
+            18
+          ],
+          [
+            "fine_label",
+            19
+          ]
+        ],
+        "labels": 20,
+        "loadedFaces": [
+          "dm-sans",
+          "playfair-display",
+          "space-grotesk"
+        ]
+      },
+      "file": "2/index.png"
+    },
+    {
+      "slot": 3,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            56,
+            56,
+            1488,
+            637
+          ],
+          "eyebrow": [
+            56,
+            753,
+            963,
+            33
+          ],
+          "lead": [
+            1070,
+            771,
+            474,
+            154
+          ],
+          "note": [
+            1070,
+            945,
+            474,
+            73
+          ],
+          "title": [
+            56,
+            806,
+            963,
+            230
+          ]
+        },
+        "problems": [],
+        "warnings": [
+          [
+            "fine_label",
+            1
+          ],
+          [
+            "fine_label",
+            2
+          ],
+          [
+            "fine_label",
+            8
+          ],
+          [
+            "fine_label",
+            14
+          ],
+          [
+            "fine_label",
+            15
+          ],
+          [
+            "fine_label",
+            16
+          ],
+          [
+            "fine_label",
+            17
+          ],
+          [
+            "fine_label",
+            18
+          ]
+        ],
+        "labels": 19,
+        "loadedFaces": [
+          "archivo-black",
+          "dm-sans",
+          "space-grotesk"
+        ]
+      },
+      "file": "3/index.png"
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.68191,
+      "position": 0.48761,
+      "scale": 0.4942,
+      "visual": 0.68466,
+      "edge": 0.68181,
+      "regions": 0.58985,
+      "local": 0.83416,
+      "focus": 0.6002,
+      "distance": 0.68329,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.95474,
+      "position": 0.93516,
+      "scale": 0.43384,
+      "visual": 0.74729,
+      "edge": 0.71905,
+      "regions": 0.60781,
+      "local": 0.84725,
+      "focus": 0.87906,
+      "distance": 0.83837,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.97652,
+      "position": 0.97652,
+      "scale": 0.10119,
+      "visual": 0.40497,
+      "edge": 0.4464,
+      "regions": 0.36314,
+      "local": 0.46087,
+      "focus": 0.28487,
+      "distance": 0.57252,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    }
+  ],
+  "usable_count": 3,
+  "technical_pass": true
+}

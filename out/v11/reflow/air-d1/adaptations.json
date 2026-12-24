@@ -1,0 +1,244 @@
+{
+  "schema": "miyu.adaptations/1",
+  "slot": 1,
+  "source_sha256": "21eb778bdefb840da462fae868406f09daa609f7b24842957161163ddfc3d131",
+  "artwork_sha256": "003f171275485ab21b4d0a8d1d8dc3f7b09cf6dcd5d62f514f0f256dad44a3af",
+  "viewBox": "0 0 907 900",
+  "source": {
+    "passed": true,
+    "quality": "verified",
+    "hard": {
+      "missing": 0,
+      "outside": 0,
+      "overflow": 0,
+      "collision": 0,
+      "occlusion": 0,
+      "contrast": 0
+    },
+    "selected": "authored",
+    "layout": "west",
+    "preflight": {
+      "boxes": {
+        "art": [
+          0,
+          0,
+          907,
+          900
+        ],
+        "eyebrow": [
+          949,
+          154,
+          605,
+          33
+        ],
+        "lead": [
+          949,
+          654,
+          605,
+          92
+        ],
+        "title": [
+          949,
+          215,
+          605,
+          411
+        ]
+      },
+      "problems": [],
+      "warnings": [],
+      "labels": 0,
+      "loadedFaces": [
+        "archivo-black",
+        "dm-sans",
+        "fraunces-italic",
+        "space-grotesk"
+      ]
+    },
+    "size": [
+      1600,
+      900
+    ],
+    "file": "source/index.png",
+    "html": "source/index.html",
+    "sha256": "309f64e06943750de69f51e6392771b1c80f8eeb0af1bcd9461ae9c98bb4a5cd"
+  },
+  "sizes": [
+    {
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            166,
+            0,
+            747,
+            741
+          ],
+          "eyebrow": [
+            55,
+            792,
+            616,
+            28
+          ],
+          "lead": [
+            721,
+            845,
+            304,
+            126
+          ],
+          "title": [
+            55,
+            835,
+            616,
+            190
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "archivo-black",
+          "dm-sans",
+          "fraunces-italic",
+          "space-grotesk"
+        ]
+      },
+      "size": [
+        1080,
+        1080
+      ],
+      "file": "1080x1080/index.png",
+      "html": "1080x1080/index.html",
+      "sha256": "4bdb969436c4c8c0bc0aa54da954953b7db6edf7763d56be0e85d4c2fc3fd57e"
+    },
+    {
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            38,
+            0,
+            1004,
+            996
+          ],
+          "eyebrow": [
+            55,
+            1051,
+            616,
+            29
+          ],
+          "lead": [
+            721,
+            1102,
+            304,
+            138
+          ],
+          "title": [
+            55,
+            1096,
+            616,
+            194
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "archivo-black",
+          "dm-sans",
+          "fraunces-italic",
+          "space-grotesk"
+        ]
+      },
+      "size": [
+        1080,
+        1350
+      ],
+      "file": "1080x1350/index.png",
+      "html": "1080x1350/index.html",
+      "sha256": "6b9621cffff277735efd035ba7299e48dbb08b0414df1e97e923bfc3ce5312b6"
+    },
+    {
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            0,
+            0,
+            1080,
+            1072
+          ],
+          "eyebrow": [
+            55,
+            1147,
+            970,
+            39
+          ],
+          "lead": [
+            55,
+            1793,
+            970,
+            56
+          ],
+          "title": [
+            55,
+            1219,
+            970,
+            541
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "archivo-black",
+          "dm-sans",
+          "fraunces-italic",
+          "space-grotesk"
+        ]
+      },
+      "size": [
+        1080,
+        1920
+      ],
+      "file": "1080x1920/index.png",
+      "html": "1080x1920/index.html",
+      "sha256": "28e2024bc4e7b460bdf07a104e981d3e665fa3f6a521ebe60068d46b8d3b3aed"
+    }
+  ],
+  "usable_count": 3,
+  "technical_pass": true,
+  "creative_count": 1
+}

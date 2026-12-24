@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078 735">
+  <defs>
+    <linearGradient id="kraftTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEDCC2"/><stop offset="1" stop-color="#D9B88F"/></linearGradient>
+    <linearGradient id="kraftFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99971"/><stop offset="1" stop-color="#B9845F"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#39231F" flood-opacity="0.16"/></filter>
+    <symbol id="cup" viewBox="0 0 160 180">
+      <g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M113 27C77 9 33 30 23 72 12 121 47 163 95 163c18 0 35-5 47-15"/>
+        <path d="M49 76h82v33c0 27-17 43-41 43S49 136 49 109Z"/>
+        <path d="M131 85h10c20 0 23 30 2 35h-12"/>
+        <path d="M77 58C59 40 91 34 77 14"/>
+        <path d="M101 57C88 42 113 35 104 22"/>
+      </g>
+    </symbol>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#39231F" opacity="0.12"/></pattern>
+  </defs>
+  <rect width="1078" height="735" rx="24" fill="#F4EBDD"/>
+  <rect width="1078" height="735" rx="24" fill="url(#dots)" opacity="0.35"/>
+  <path d="M0 320H1078M696 0V320" stroke="#39231F" stroke-opacity="0.18"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#39231F">
+    <text x="28" y="34" font-size="12" font-weight="700" letter-spacing="2.8">01 / PRIMARY WORDMARK</text>
+    <text x="28" y="284" font-size="11" letter-spacing="2.2" opacity="0.62">CONTINUOUS LINE · CLEAR COUNTERFORM · ONE-COLOUR READY</text>
+  </g>
+  <use href="#cup" x="28" y="58" width="132" height="160" style="color:#C74B3C"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="177" y="153" fill="#39231F" font-size="71" font-weight="800" letter-spacing="-3">CHOCOLINE</text>
+    <path d="M181 173H634" stroke="#C74B3C" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="646" cy="173" r="5" fill="#C74B3C"/>
+    <text x="181" y="205" fill="#39231F" font-size="15" font-weight="700" letter-spacing="4.5">BAKESHOP &amp; COCOA BAR</text>
+    <text x="181" y="241" fill="#39231F" font-size="13" letter-spacing="0.6" opacity="0.7">A little line of something good.</text>
+  </g>
+  <rect x="720" y="20" width="334" height="278" rx="18" fill="#FFF9F0"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#39231F">
+    <text x="744" y="49" font-size="11" font-weight="700" letter-spacing="2.2">THE CUP / SIZE TEST</text>
+    <text x="744" y="278" font-size="10" letter-spacing="1.5" opacity="0.58">32 MM        16 MM        8 MM</text>
+  </g>
+  <use href="#cup" x="744" y="77" width="105" height="139" style="color:#39231F"/>
+  <use href="#cup" x="887" y="112" width="68" height="92" style="color:#C74B3C"/>
+  <use href="#cup" x="995" y="142" width="37" height="51" style="color:#39231F"/>
+  <path d="M744 230H1030" stroke="#39231F" stroke-opacity="0.12"/>
+  <circle cx="1009" cy="48" r="8" fill="#C74B3C"/><circle cx="1030" cy="48" r="8" fill="#39231F"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#39231F">
+    <text x="28" y="352" font-size="11" font-weight="700" letter-spacing="2.3">02 / PASTRY BOX + SEAL</text>
+    <text x="556" y="352" font-size="10" letter-spacing="1.5" opacity="0.55">CREAM INK / KRAFT BOARD</text>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M48 453 436 388 677 478 289 552Z" fill="url(#kraftTop)" stroke="#39231F" stroke-opacity="0.2" stroke-width="1.5"/>
+    <path d="M289 552 677 478V625L289 699Z" fill="url(#kraftFront)"/>
+    <path d="M48 453 289 552V699L48 600Z" fill="#D7B48B"/>
+    <path d="M48 453 289 552 677 478M289 552V699" fill="none" stroke="#39231F" stroke-opacity="0.24" stroke-width="1.5"/>
+    <path d="M62 475 277 561M305 570 659 503" stroke="#F4EBDD" stroke-opacity="0.25"/>
+  </g>
+  <g transform="translate(365 474) rotate(-10)" font-family="Arial, Helvetica, sans-serif">
+    <ellipse rx="100" ry="61" fill="#F4EBDD" stroke="#C74B3C" stroke-width="4"/>
+    <ellipse rx="89" ry="51" fill="none" stroke="#C74B3C" stroke-width="1.4" stroke-dasharray="2 5"/>
+    <text x="0" y="-8" text-anchor="middle" fill="#39231F" font-size="24" font-weight="800" letter-spacing="-0.8">CHOCOLINE</text>
+    <path d="M-51 2H51" stroke="#C74B3C" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="0" y="23" text-anchor="middle" fill="#39231F" font-size="9" font-weight="700" letter-spacing="1.7">SEALED WITH GOOD THINGS</text>
+    <circle cx="-74" cy="0" r="3" fill="#C74B3C"/><circle cx="74" cy="0" r="3" fill="#C74B3C"/>
+  </g>
+  <g transform="translate(348 602) rotate(-10)" font-family="Arial, Helvetica, sans-serif" fill="#F4EBDD">
+    <text font-size="29" font-weight="800" letter-spacing="-1">CHOCOLINE</text>
+    <text y="27" font-size="9" font-weight="700" letter-spacing="2.1">FRESH BAKES + COCOA</text>
+  </g>
+  <g transform="translate(92 536) rotate(23)" font-family="Arial, Helvetica, sans-serif" fill="#39231F" opacity="0.68">
+    <text font-size="13" font-weight="700" letter-spacing="2">BAKED</text><text y="20" font-size="13" font-weight="700" letter-spacing="2">TODAY</text>
+  </g>
+  <rect x="735" y="370" width="319" height="335" rx="22" fill="#39231F"/>
+  <path d="M753 653H1036" stroke="#F4EBDD" stroke-opacity="0.16"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="760" y="402" fill="#F4EBDD" font-size="10" font-weight="700" letter-spacing="2.1">03 / 45 MM BOX SEAL</text>
+    <circle cx="895" cy="526" r="98" fill="#F4EBDD"/>
+    <circle cx="895" cy="526" r="87" fill="none" stroke="#C74B3C" stroke-width="2"/>
+    <circle cx="895" cy="526" r="80" fill="none" stroke="#C74B3C" stroke-width="1" stroke-dasharray="2 5"/>
+    <use href="#cup" x="866" y="443" width="58" height="70" style="color:#C74B3C"/>
+    <text x="895" y="548" text-anchor="middle" fill="#39231F" font-size="25" font-weight="800" letter-spacing="-0.9">CHOCOLINE</text>
+    <text x="895" y="571" text-anchor="middle" fill="#39231F" font-size="9" font-weight="700" letter-spacing="2.3">BAKES · COCOA · JOY</text>
+    <path d="M851 587Q895 600 939 587" fill="none" stroke="#C74B3C" stroke-width="3" stroke-linecap="round"/>
+    <text x="895" y="680" text-anchor="middle" fill="#F4EBDD" font-size="9" letter-spacing="1.8" opacity="0.75">PAPER / COCOA / CREAM</text>
+  </g>
+</svg>

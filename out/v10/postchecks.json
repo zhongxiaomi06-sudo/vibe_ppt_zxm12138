@@ -1,0 +1,652 @@
+{
+  "social": {
+    "oldB1": {
+      "task": "social",
+      "code": "oldB1",
+      "original": false,
+      "cleared": false,
+      "flags": [
+        [
+          "incomplete_copy",
+          "note"
+        ]
+      ],
+      "sha256": "89e734e198e3e7bf7696b6320ab449b2c25aad32a7d6b39a62dfb461a645ad40"
+    },
+    "oldB2": {
+      "task": "social",
+      "code": "oldB2",
+      "original": false,
+      "cleared": false,
+      "flags": [
+        [
+          "review_copy_tail",
+          "note"
+        ]
+      ],
+      "sha256": "800c186efd63aba81fd4f9fe3c43846f0b7caf00bd6afc07d66717cd4b887d42"
+    },
+    "oldB3": {
+      "task": "social",
+      "code": "oldB3",
+      "original": false,
+      "cleared": false,
+      "flags": [
+        [
+          "incomplete_copy",
+          "note"
+        ]
+      ],
+      "sha256": "d6dfac713fd8fc7f0ed1443d4fb283fa9bfb169200db484e6baac1c3b6f77683"
+    },
+    "oldD1": {
+      "task": "social",
+      "code": "oldD1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "c85f8cf20df9f65b290f6d4764792a83b4a084f1a8f17f023daa9fb9703107df"
+    },
+    "oldD2": {
+      "task": "social",
+      "code": "oldD2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "7b013fb71e5ff0d70d4f3a9047d2c085e6fd0a91af39b5c43d0958237fcc925a"
+    },
+    "oldD3": {
+      "task": "social",
+      "code": "oldD3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "36d22da47aeb4dc255877823e783c4df376c9d0ce7876a85d8975e26394ad90f"
+    },
+    "B1": {
+      "task": "social",
+      "code": "B1",
+      "original": true,
+      "cleared": false,
+      "flags": [
+        [
+          "review_copy_at_limit",
+          "note"
+        ]
+      ],
+      "sha256": "dac6bb46c2561eec1744541e78e9a4b455b56d9733828c44c5dc44070c248f63"
+    },
+    "B2": {
+      "task": "social",
+      "code": "B2",
+      "original": true,
+      "cleared": false,
+      "flags": [
+        [
+          "review_copy_at_limit",
+          "note"
+        ]
+      ],
+      "sha256": "47c6d039961805d981e7fada479bbdd89a8f4cb694f781a1d23cec0463bdf64a"
+    },
+    "B3": {
+      "task": "social",
+      "code": "B3",
+      "original": true,
+      "cleared": false,
+      "flags": [
+        [
+          "review_copy_at_limit",
+          "note"
+        ]
+      ],
+      "sha256": "cca6ead0165c8b14243e06efca685076a51a85e92867c87c8bfa3c484c25475e"
+    },
+    "D1": {
+      "task": "social",
+      "code": "D1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "84e59fad0f54b645720fffb12103e725ce53e4b3a919b5707f60cfa358e02bf9"
+    },
+    "D2": {
+      "task": "social",
+      "code": "D2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "29f4e319dc6a03f152780679c5b4e2e0ecc137f4d850056be030ce3011d440b2"
+    },
+    "D3": {
+      "task": "social",
+      "code": "D3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "64773bcc18662c457fbf246ab040a6e9387beaf314b1f18903dea4fb23cd16fc"
+    }
+  },
+  "webinar": {
+    "oldB1": {
+      "task": "webinar",
+      "code": "oldB1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "862f09aed6d1d2118e31a28adf88368429db91fb5c493cd57342e9b95bd36846"
+    },
+    "oldB2": {
+      "task": "webinar",
+      "code": "oldB2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "09ee8b9eadb9b189ee12eb014cf367d22a5d176f54026b2d2f1a2310a417d964"
+    },
+    "oldB3": {
+      "task": "webinar",
+      "code": "oldB3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "dcd2267a97ad80859d66d01d86fd6e4843cbbf74071b255417adc853ce015f1d"
+    },
+    "oldD1": {
+      "task": "webinar",
+      "code": "oldD1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "6b075b1587d667c2788a9c54742c430101e75f32275e47a4ec624cbc7358d7be"
+    },
+    "oldD2": {
+      "task": "webinar",
+      "code": "oldD2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "3370045c8c22021c6d3c30a9549b31c3a824eff42b3eaa6794f9658af099733a"
+    },
+    "oldD3": {
+      "task": "webinar",
+      "code": "oldD3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "c24842f120ccc015a654ddc6d40078ebf84531beb9ef8b74f6d04593a7fd2238"
+    },
+    "B1": {
+      "task": "webinar",
+      "code": "B1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "ac434d0df54241be8dca56ba76f5f2569a627ed191ea4e91aaee99f4e4931322"
+    },
+    "B2": {
+      "task": "webinar",
+      "code": "B2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "f26887351cf661993759985262cb204dcb2ece74c4b0e5a682d3675677da742c"
+    },
+    "B3": {
+      "task": "webinar",
+      "code": "B3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "c5fe9d8ca042a608d267133a2d76ab8a586e1b4df4fc5afc93169747fd0182ea"
+    },
+    "D1": {
+      "task": "webinar",
+      "code": "D1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "edab741c4b860485284bc094f28d03006f18c76c65c9797b35ffa7f9a76abca0"
+    },
+    "D2": {
+      "task": "webinar",
+      "code": "D2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "a3f76109b129fd8f4762b9aabe5615270f560f9c787c16905cade799a2bea2fd"
+    },
+    "D3": {
+      "task": "webinar",
+      "code": "D3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "3698899f041924b5b935843e4d263010a8194913998c7371724be7a2556bbf61"
+    }
+  },
+  "identity": {
+    "oldB1": {
+      "task": "identity",
+      "code": "oldB1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "03230fae6e57f3f97f95a43d68dc8c13948b44fb0771a23c197c74bad822fe5d"
+    },
+    "oldB2": {
+      "task": "identity",
+      "code": "oldB2",
+      "original": false,
+      "cleared": false,
+      "flags": [
+        [
+          "overlapping_labels",
+          2,
+          3
+        ]
+      ],
+      "sha256": "d94b985843322ff1c52d79f319005409e2f02ab5af9176082dc745c2552bec94"
+    },
+    "oldB3": {
+      "task": "identity",
+      "code": "oldB3",
+      "original": false,
+      "cleared": false,
+      "flags": [],
+      "sha256": "7c07d9e48b47f911809dd7f34d3f30edfe07900afd28d96fa100ca8809e5c303"
+    },
+    "oldD1": {
+      "task": "identity",
+      "code": "oldD1",
+      "original": false,
+      "cleared": false,
+      "flags": [],
+      "sha256": "b68518fd8adbfdc99faef5dffcab75292c6a00f1f06192db4d2801d75bcb6630"
+    },
+    "oldD2": {
+      "task": "identity",
+      "code": "oldD2",
+      "original": false,
+      "cleared": false,
+      "flags": [
+        [
+          "overlapping_labels",
+          2,
+          3
+        ],
+        [
+          "overlapping_labels",
+          6,
+          7
+        ]
+      ],
+      "sha256": "e643e8b5d286b0f6911dd98257e697b47eef4b595815fe5d077174f7e004e492"
+    },
+    "oldD3": {
+      "task": "identity",
+      "code": "oldD3",
+      "original": false,
+      "cleared": false,
+      "flags": [
+        [
+          "overlapping_labels",
+          2,
+          5
+        ]
+      ],
+      "sha256": "36d552a1885f55bd5c8858edc91f31c96d3a00df32087dba2e83d8ff96bc8e3d"
+    },
+    "B1": {
+      "task": "identity",
+      "code": "B1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "30e6976860be294e43dfe07a1fbd956d3e7be02b6b6ce6555739cc929fef8066"
+    },
+    "B2": {
+      "task": "identity",
+      "code": "B2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "4640cd545f8713ec8b674817e8189f9963ef05605cdb2f33fda214b0b50a6205"
+    },
+    "B3": {
+      "task": "identity",
+      "code": "B3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "d71290a8e90614c9ea7950bc63921a163c20458fa9382b0be5940802e34847ee"
+    },
+    "D1": {
+      "task": "identity",
+      "code": "D1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "514091a86f6517c003808a5ca60fd59911af22d6b7474ad352c21c7d14f4acce"
+    },
+    "D2": {
+      "task": "identity",
+      "code": "D2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "f98caa07920cfb9d1b6e555bbb69f243e7141b1130550f40e35643d8fc17f9e7"
+    },
+    "D3": {
+      "task": "identity",
+      "code": "D3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "ede2b1f5a8dc0d86d2db728c8d03a172b085602668c0e2040feaf9095190ed45"
+    }
+  },
+  "air": {
+    "oldB1": {
+      "task": "air",
+      "code": "oldB1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "3ddabc2dd3e8f7e6e64443ed3086a29ad1c2c8d73c67e684e55a53aec9dc61a7"
+    },
+    "oldB2": {
+      "task": "air",
+      "code": "oldB2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "add6c4ddd7b0fb05c7b037f0f0b4c3d813504747dfbdb511e2aa2b20c9e8649f"
+    },
+    "oldB3": {
+      "task": "air",
+      "code": "oldB3",
+      "original": false,
+      "cleared": false,
+      "flags": [
+        [
+          "label_outside_picture",
+          13
+        ]
+      ],
+      "sha256": "69db8030aa7e2a4b75d580aa97103e329e8a876da3841592a69e4340ef56e052"
+    },
+    "oldD1": {
+      "task": "air",
+      "code": "oldD1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "2e497452623f035a16c5e9117ab207bb1ea3f3c19b0b1aa764c313cc66264de5"
+    },
+    "oldD2": {
+      "task": "air",
+      "code": "oldD2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "8b928e68d1507394e0bc7a1b3a72b63cfb92c275f70b213a7b9123e015daaae1"
+    },
+    "oldD3": {
+      "task": "air",
+      "code": "oldD3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "38997ada7e19503415d380686fd59ee2e16bb7a1bfa7644e7f499ce8c194d6a4"
+    },
+    "B1": {
+      "task": "air",
+      "code": "B1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "2d86c226d4798ac10aff7fc162376cbad0488de7043433d26e199e6916f5ea84"
+    },
+    "B2": {
+      "task": "air",
+      "code": "B2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "9b9b8db09327a856dbf461c9f604115c2ce01a8f68ef6eaaed22da2c4a14bdfc"
+    },
+    "B3": {
+      "task": "air",
+      "code": "B3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "4ba8a2e79df4a0687f00d10684aadbd4641e2112555e1e8ef1e79df3f6d18fb3"
+    },
+    "D1": {
+      "task": "air",
+      "code": "D1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "309f64e06943750de69f51e6392771b1c80f8eeb0af1bcd9461ae9c98bb4a5cd"
+    },
+    "D2": {
+      "task": "air",
+      "code": "D2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "939a7d018335f7cc2c6d0e96a0dbceda3a3f2a34075351fa432d3ab4e1f514d8"
+    },
+    "D3": {
+      "task": "air",
+      "code": "D3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "0a0ed07f2b2682d2693a99f1e5c755ff523b4e800f5148d7a61c2c8fea4bb9dd"
+    }
+  },
+  "market": {
+    "oldB1": {
+      "task": "market",
+      "code": "oldB1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "b6ee1a270ae2f2e3da0071b3e1d2887753a9bbd19ec61790ab17f0fa7a27441f"
+    },
+    "oldB2": {
+      "task": "market",
+      "code": "oldB2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "fad481131797843ac9b27522df1a32c01c6f813824d197b5d268ddc913d47adb"
+    },
+    "oldB3": {
+      "task": "market",
+      "code": "oldB3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "aafe6b6e12e16fcc2363b11c6f56f0758fdcff42143a4a7d045a3cf7017413ba"
+    },
+    "oldD1": {
+      "task": "market",
+      "code": "oldD1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "aa8be7dada8f69b88a4bf7f131896b6fd81530be54c98667b582f0b086c3e900"
+    },
+    "oldD2": {
+      "task": "market",
+      "code": "oldD2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "0d93c14ba9a04213c5a6dd5b65f92a537dbf7f6b12458e7259a9d084c4b8f7c4"
+    },
+    "oldD3": {
+      "task": "market",
+      "code": "oldD3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "6347e5c2fcded37a6026df2f3dd0df7d249fb72a3f9e2865c0486ed06f8c4cfb"
+    },
+    "B1": {
+      "task": "market",
+      "code": "B1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "ab60d63669d8f0179ee49bf256fc3f6e4535eda42711a8771ed425b1937d1a48"
+    },
+    "B2": {
+      "task": "market",
+      "code": "B2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "151b6d2e4f2ecf77fea8a02dd566c43f6063d60eb48da5d51dfe470f56006cb2"
+    },
+    "B3": {
+      "task": "market",
+      "code": "B3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "17e0b5d0082728510411a6eb6d014d654be8fbe0d7bae2eaeb522e723039d6a1"
+    },
+    "D1": {
+      "task": "market",
+      "code": "D1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "98e2b869389e1441efd4409fcb94a7c239b98756b908f11c36c4123f2fd003a5"
+    },
+    "D2": {
+      "task": "market",
+      "code": "D2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "04a4a5a3ca54349f0d436901fb81df4c571d5add2749e086e3c7dcc12c26549c"
+    },
+    "D3": {
+      "task": "market",
+      "code": "D3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "6f6337467f733a0b1e56b914dab519ac54f5feec1efe7cabe166be85471a960e"
+    }
+  },
+  "publications": {
+    "oldB1": {
+      "task": "publications",
+      "code": "oldB1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "26cbe99762b0e2a42bdb63d6009da590fd9ef86942ce947aab15a42144fe3ac4"
+    },
+    "oldB2": {
+      "task": "publications",
+      "code": "oldB2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "4b03104d9bcbd6d18b185dc25e581a95c1d5738090237dc25a7f1a3402961003"
+    },
+    "oldB3": {
+      "task": "publications",
+      "code": "oldB3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "0db857f1c5a826500bbc2c831413c3c3d303378d1c007c1ec4c2787096e36549"
+    },
+    "oldD1": {
+      "task": "publications",
+      "code": "oldD1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "b4c9f6b7a6cc9314bc8a4943106676dd15d3c97cd573a75fc79f02e74c78bb28"
+    },
+    "oldD2": {
+      "task": "publications",
+      "code": "oldD2",
+      "original": false,
+      "cleared": false,
+      "flags": [],
+      "sha256": "5acfe7be55c7314cd3331acc5b07e1a098b8d4e54a527f58500279cf3416cf12"
+    },
+    "oldD3": {
+      "task": "publications",
+      "code": "oldD3",
+      "original": false,
+      "cleared": false,
+      "flags": [],
+      "sha256": "e35c47b6431d1c24c2966f0fa5e57c8d7457a4a693e10e91592d534596d49d23"
+    },
+    "B1": {
+      "task": "publications",
+      "code": "B1",
+      "original": true,
+      "cleared": false,
+      "flags": [
+        [
+          "repeated_title_only"
+        ]
+      ],
+      "sha256": "2b1bbd723f1fdfc465a4afa557185e2467555d6d556cbdf4a78cf65f21fe3298"
+    },
+    "B2": {
+      "task": "publications",
+      "code": "B2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "8ab08f9cb158332083d3c3b684297746cca14ed8442f8ec3d50352bcd14131e2"
+    },
+    "B3": {
+      "task": "publications",
+      "code": "B3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "6f864058d3efdf66afcca8ebbb3089a8a61ccde34e86c5beb850abcffd7c2334"
+    },
+    "D1": {
+      "task": "publications",
+      "code": "D1",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "aa74f9f835cf50a72884de80eb0ee75bc71c021d81bcb78619052f48e3615239"
+    },
+    "D2": {
+      "task": "publications",
+      "code": "D2",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "721381cb19de60cfe1a2f44cfc13ebd63d9a42d92810676bc7ca2b30e1423174"
+    },
+    "D3": {
+      "task": "publications",
+      "code": "D3",
+      "original": true,
+      "cleared": true,
+      "flags": [],
+      "sha256": "acc693f521ae3cb1cc48a8e633f3edd854a8f1425e7a5c7028a93109da8cd639"
+    }
+  }
+}

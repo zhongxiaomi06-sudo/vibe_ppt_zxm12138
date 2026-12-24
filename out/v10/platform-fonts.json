@@ -1,0 +1,2180 @@
+{
+  "social": {
+    "B1": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 57,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 116,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 42,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 96,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B2": {
+      "title": [
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 51,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 106,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 42,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 96,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B3": {
+      "title": [
+        {
+          "familyName": "Barlow Condensed ExtraBold",
+          "glyphCount": 42,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Lora Medium",
+          "glyphCount": 97,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 45,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 96,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "D1": {
+      "title": [
+        {
+          "familyName": "Archivo Black",
+          "glyphCount": 19,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 4,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 130,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 14,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 57,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "D2": {
+      "title": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 16,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 6,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 138,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 23,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "D3": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 22,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 120,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 20,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 59,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "oldB1": {
+      "title": [
+        {
+          "familyName": "Arial Black",
+          "glyphCount": 34,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 88,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 28,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 96,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB2": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 58,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 36,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 94,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB3": {
+      "title": [
+        {
+          "familyName": "Georgia",
+          "glyphCount": 30,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 60,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 33,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 93,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD1": {
+      "title": [
+        {
+          "familyName": "Arial Black",
+          "glyphCount": 24,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 35,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 20,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 84,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD2": {
+      "title": [
+        {
+          "familyName": "Trebuchet MS",
+          "glyphCount": 26,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 45,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 26,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 89,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD3": {
+      "title": [
+        {
+          "familyName": "Georgia",
+          "glyphCount": 25,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 40,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 20,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 94,
+          "isCustomFont": false
+        }
+      ]
+    }
+  },
+  "webinar": {
+    "B1": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 39,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 135,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 38,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 50,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B2": {
+      "title": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 46,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 130,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 36,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 54,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B3": {
+      "title": [
+        {
+          "familyName": "Barlow Condensed ExtraBold",
+          "glyphCount": 58,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Lora Medium",
+          "glyphCount": 147,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 35,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 53,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "D1": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 42,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 103,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 27,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "D2": {
+      "title": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 21,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 4,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 97,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 17,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "D3": {
+      "title": [
+        {
+          "familyName": "Fraunces ExtraBold",
+          "glyphCount": 17,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 6,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 103,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 15,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "oldB1": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 37,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 147,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 35,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 73,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB2": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 32,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 134,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 35,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 57,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB3": {
+      "title": [
+        {
+          "familyName": "Trebuchet MS",
+          "glyphCount": 35,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 144,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 31,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 52,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD1": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 40,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 99,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 27,
+          "isCustomFont": false
+        }
+      ],
+      "source": []
+    },
+    "oldD2": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 32,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 106,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 27,
+          "isCustomFont": false
+        }
+      ],
+      "source": []
+    },
+    "oldD3": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 45,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 87,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 27,
+          "isCustomFont": false
+        }
+      ],
+      "source": []
+    }
+  },
+  "identity": {
+    "B1": {
+      "title": [
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 28,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 174,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 49,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 76,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B2": {
+      "title": [
+        {
+          "familyName": "Barlow Condensed ExtraBold",
+          "glyphCount": 28,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Lora Medium",
+          "glyphCount": 175,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 48,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 89,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B3": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 31,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 181,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 46,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 68,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "D1": {
+      "title": [
+        {
+          "familyName": "Fraunces ExtraBold",
+          "glyphCount": 14,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 6,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 110,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 31,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 40,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "D2": {
+      "title": [
+        {
+          "familyName": "Archivo Black",
+          "glyphCount": 9,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 6,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 102,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 30,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 41,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "D3": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 18,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 113,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 32,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 57,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "oldB1": {
+      "title": [
+        {
+          "familyName": "Trebuchet MS",
+          "glyphCount": 32,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 171,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 37,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 59,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB2": {
+      "title": [
+        {
+          "familyName": "Arial Black",
+          "glyphCount": 33,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 162,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 37,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 58,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB3": {
+      "title": [
+        {
+          "familyName": "Georgia",
+          "glyphCount": 30,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 150,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 37,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 69,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD1": {
+      "title": [
+        {
+          "familyName": "Georgia",
+          "glyphCount": 9,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 31,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 33,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 67,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD2": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 19,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 41,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 29,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 64,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD3": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 42,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 32,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 69,
+          "isCustomFont": false
+        }
+      ]
+    }
+  },
+  "air": {
+    "B1": {
+      "title": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 18,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 5,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 92,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 43,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 53,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B2": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 23,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 104,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 38,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 49,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B3": {
+      "title": [
+        {
+          "familyName": "Barlow Condensed ExtraBold",
+          "glyphCount": 23,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Lora Medium",
+          "glyphCount": 117,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 37,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 32,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "D1": {
+      "title": [
+        {
+          "familyName": "Archivo Black",
+          "glyphCount": 18,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 5,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 42,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 13,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "D2": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 23,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 52,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 13,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "D3": {
+      "title": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 18,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "Fraunces",
+          "glyphCount": 5,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 40,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 13,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "oldB1": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 127,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 37,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 58,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB2": {
+      "title": [
+        {
+          "familyName": "Georgia",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 128,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 34,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 37,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB3": {
+      "title": [
+        {
+          "familyName": "Trebuchet MS",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 119,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 39,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 32,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD1": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 48,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 24,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 13,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD2": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 48,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 24,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 13,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD3": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 48,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 24,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 13,
+          "isCustomFont": false
+        }
+      ]
+    }
+  },
+  "market": {
+    "B1": {
+      "title": [
+        {
+          "familyName": "MiyuSubset812a6fc1",
+          "glyphCount": 2,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 30,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 3,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 9,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 6,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "B2": {
+      "title": [
+        {
+          "familyName": "MiyuSubset54f0c0df",
+          "glyphCount": 2,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 9,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 3,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 6,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B3": {
+      "title": [
+        {
+          "familyName": "MiyuSubseta42b6201",
+          "glyphCount": 2,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 23,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 3,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 6,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "D1": {
+      "title": [
+        {
+          "familyName": "MiyuSubset812a6fc1",
+          "glyphCount": 2,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 8,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 14,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "D2": {
+      "title": [
+        {
+          "familyName": "MiyuSubseta42b6201",
+          "glyphCount": 2,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 8,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 6,
+          "isCustomFont": true
+        },
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 11,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "D3": {
+      "title": [
+        {
+          "familyName": "MiyuSubset54f0c0df",
+          "glyphCount": 2,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 12,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 17,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB1": {
+      "title": [
+        {
+          "familyName": "Songti SC",
+          "glyphCount": 2,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 16,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 9,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 3,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 21,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB2": {
+      "title": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 2,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 12,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 4,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 20,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 15,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB3": {
+      "title": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 2,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 22,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 3,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 10,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD1": {
+      "title": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 2,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 3,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD2": {
+      "title": [
+        {
+          "familyName": "Songti SC",
+          "glyphCount": 2,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 3,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD3": {
+      "title": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 2,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        },
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 6,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "PingFang SC",
+          "glyphCount": 3,
+          "isCustomFont": false
+        }
+      ]
+    }
+  },
+  "publications": {
+    "B1": {
+      "title": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 36,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 57,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 31,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 55,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B2": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 36,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 40,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 34,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 57,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "B3": {
+      "title": [
+        {
+          "familyName": "Archivo Black",
+          "glyphCount": 36,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "DM Sans 9pt Medium",
+          "glyphCount": 62,
+          "isCustomFont": true
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 28,
+          "isCustomFont": true
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 47,
+          "isCustomFont": true
+        }
+      ]
+    },
+    "D1": {
+      "title": [
+        {
+          "familyName": "Barlow Condensed ExtraBold",
+          "glyphCount": 36,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 13,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "D2": {
+      "title": [
+        {
+          "familyName": "Playfair Display",
+          "glyphCount": 36,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [],
+      "meta": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 13,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "D3": {
+      "title": [
+        {
+          "familyName": "Space Grotesk Light",
+          "glyphCount": 36,
+          "isCustomFont": true
+        }
+      ],
+      "subtitle": [],
+      "meta": [
+        {
+          "familyName": "IBM Plex Mono Medium",
+          "glyphCount": 13,
+          "isCustomFont": true
+        }
+      ],
+      "source": []
+    },
+    "oldB1": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 36,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 135,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 33,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 55,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB2": {
+      "title": [
+        {
+          "familyName": "Menlo",
+          "glyphCount": 36,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 140,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 31,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 57,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldB3": {
+      "title": [
+        {
+          "familyName": "Georgia",
+          "glyphCount": 36,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 132,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 39,
+          "isCustomFont": false
+        }
+      ],
+      "source": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 63,
+          "isCustomFont": false
+        }
+      ]
+    },
+    "oldD1": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 36,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 40,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 13,
+          "isCustomFont": false
+        }
+      ],
+      "source": []
+    },
+    "oldD2": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 21,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 36,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 13,
+          "isCustomFont": false
+        }
+      ],
+      "source": []
+    },
+    "oldD3": {
+      "title": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 16,
+          "isCustomFont": false
+        }
+      ],
+      "subtitle": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 36,
+          "isCustomFont": false
+        }
+      ],
+      "meta": [
+        {
+          "familyName": "Helvetica Neue",
+          "glyphCount": 13,
+          "isCustomFont": false
+        }
+      ],
+      "source": []
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "verified",
+  "selected": "paint-1",
+  "reason": "hard",
+  "width": 1200,
+  "height": 628,
+  "alternatives": [
+    {
+      "name": "paint-1",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "a0ed14170b6e3cd9af42cb89d55c418841dfddbaf0481479756d79378dd3265d",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRRRDDDDUU",
+      "sha256": "108e24d4682d61cd03ce1582ca2f0d8c8270a66f5e9d0bc4bd5b35f2a1d8a0b8",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 5
+      },
+      "score": 97.222,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 71.97,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.5832,
+          0.4703
+        ],
+        "text_fill": 0.1296,
+        "detail": 0.231,
+        "contrast_checked": 32,
+        "contrast_unknown": 0,
+        "min_contrast": 3.076
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.4243,
+          "ratio": 3.076,
+          "target": 4.5,
+          "suggested_color": "#617382",
+          "owner": 24
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.2258,
+          "ratio": 3.274,
+          "target": 4.5,
+          "suggested_color": "#627483",
+          "owner": 46
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.2258,
+          "ratio": 3.274,
+          "target": 4.5,
+          "suggested_color": "#627483",
+          "owner": 56
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.2258,
+          "ratio": 3.274,
+          "target": 4.5,
+          "suggested_color": "#627483",
+          "owner": 66
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.2258,
+          "ratio": 3.274,
+          "target": 4.5,
+          "suggested_color": "#627483",
+          "owner": 75
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.2803,
+          "target": 11.93
+        }
+      ]
+    },
+    {
+      "name": "paint-1",
+      "reasons": [
+        "contrast"
+      ],
+      "moves": {
+        "n0": {
+          "runColors": {
+            "24": "#617382",
+            "46": "#627483",
+            "56": "#627483",
+            "66": "#627483",
+            "75": "#627483"
+          }
+        }
+      },
+      "structure": "RRRRDDDDUU",
+      "sha256": "6bf62286be4489af9e848148e293afd4cdae00bdef0f7579d4e5cc869ccf56b1",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 97.222,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 71.97,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.5828,
+          0.4703
+        ],
+        "text_fill": 0.1296,
+        "detail": 0.2333,
+        "contrast_checked": 32,
+        "contrast_unknown": 0,
+        "min_contrast": 4.529
+      },
+      "issues": [
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.2803,
+          "target": 11.93
+        }
+      ]
+    }
+  ]
+}

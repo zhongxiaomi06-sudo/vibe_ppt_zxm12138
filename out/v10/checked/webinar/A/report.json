@@ -1,0 +1,89 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1200,
+  "height": 628,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "7d9371ff36e5818703a02fc26014b455775a87a3057b24ba8129fc49003cfa4d",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RDDRDDDRDDRDRDL",
+      "sha256": "74849d88fb1e4245b7e522a6a8818e6852ddca47e43417a1e4137bc050e7de9f",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 2
+      },
+      "score": 95.7,
+      "metrics": {
+        "balance": 87.84,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 76.26,
+        "alignment": 94.98,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.3902,
+          0.4225
+        ],
+        "text_fill": 0.1621,
+        "detail": 0.2327,
+        "contrast_checked": 27,
+        "contrast_unknown": 0,
+        "min_contrast": 2.935
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n8"
+          ],
+          "amount": 1.5655,
+          "ratio": 2.935,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 73
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n8"
+          ],
+          "amount": 0.162,
+          "ratio": 4.338,
+          "target": 4.5,
+          "suggested_color": "#5C7286",
+          "owner": 90
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n8",
+            "n10",
+            "n7"
+          ],
+          "amount": 0.2374,
+          "target": 11.93
+        }
+      ]
+    }
+  ]
+}

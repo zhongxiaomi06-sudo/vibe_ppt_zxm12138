@@ -1,0 +1,19 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "aa74f9f835cf50a72884de80eb0ee75bc71c021d81bcb78619052f48e3615239"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "aa74f9f835cf50a72884de80eb0ee75bc71c021d81bcb78619052f48e3615239"
+  },
+  "action": "authored",
+  "actual_changes": {},
+  "observations": [],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

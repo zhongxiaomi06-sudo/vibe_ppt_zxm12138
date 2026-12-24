@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 977 680" width="977" height="680">
+<defs>
+<radialGradient id="s2"><stop offset="0" stop-color="#000000" stop-opacity=".42"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
+<linearGradient id="jade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1B756A"/><stop offset="1" stop-color="#10544F"/></linearGradient>
+<linearGradient id="verm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D76049"/><stop offset="1" stop-color="#B94035"/></linearGradient>
+<pattern id="weave" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 1H8M1 0V8" stroke="#FFFFFF" stroke-opacity=".035" stroke-width=".7"/></pattern>
+<clipPath id="c2a"><rect x="70" y="64" width="390" height="550"/></clipPath>
+<clipPath id="c2b"><rect x="517" y="64" width="390" height="550"/></clipPath>
+</defs>
+<rect width="977" height="680" fill="#102C2D"/>
+<rect width="977" height="680" fill="url(#weave)"/>
+<path d="M70 34H907" stroke="#E8DDC7" stroke-opacity=".18"/>
+<path d="M265 34H712" stroke="#FFB000" stroke-width="2" stroke-dasharray="92 12 28 12"/>
+<circle cx="265" cy="34" r="4" fill="#FFB000"/><circle cx="712" cy="34" r="4" fill="#FFB000"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.8" fill="#E8DDC7"><text x="70" y="22">CONCEPT STUDY / A SHARED CURRENT</text><text x="907" y="22" text-anchor="end">TWO VOLUMES / 01 + 02</text></g>
+<ellipse cx="265" cy="630" rx="225" ry="24" fill="url(#s2)"/><ellipse cx="712" cy="630" rx="225" ry="24" fill="url(#s2)"/>
+
+<g clip-path="url(#c2a)">
+<rect x="70" y="64" width="390" height="550" fill="url(#jade)"/><rect x="70" y="64" width="390" height="550" fill="url(#weave)"/>
+<rect x="70" y="64" width="20" height="550" fill="#0A3D3B"/><rect x="88" y="64" width="4" height="550" fill="#FFB000"/>
+<path d="M108 192H422" stroke="#E8DDC7" stroke-opacity=".28"/>
+<g fill="none" stroke="#F4EBD8" stroke-width="7" stroke-linecap="square">
+<path d="M119 311V240H183V311M218 311V240H282V311M317 311V240H381V311"/>
+<path d="M119 423V352H183V423M218 423V352H282V423M317 423V352H381V423"/>
+</g>
+<g fill="none" stroke="#FFB000" stroke-width="2" opacity=".9"><path d="M104 326H396M104 438H396" stroke-dasharray="2 9"/><path d="M199 220V448M298 220V448" stroke-dasharray="2 9"/></g>
+<path d="M265 193V227M265 227V290M265 303V365M265 379V447M265 447V470" stroke="#FFB000" stroke-width="9"/>
+<circle cx="265" cy="297" r="7" fill="#FFB000"/><circle cx="265" cy="372" r="7" fill="#FFB000"/>
+<rect x="119" y="240" width="64" height="71" fill="#102C2D" opacity=".13"/><rect x="317" y="352" width="64" height="71" fill="#102C2D" opacity=".13"/>
+<path d="M108 474H422" stroke="#E8DDC7" stroke-opacity=".28"/>
+</g>
+<g fill="#F6EEDF">
+<text x="110" y="112" font-family="Georgia,serif" font-size="26" font-weight="700">DIGITAL</text><text x="110" y="143" font-family="Georgia,serif" font-size="26" font-weight="700">INEQUALITY</text><text x="110" y="170" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">IN SOUTHEAST ASIA</text>
+<text x="422" y="116" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="#FFB000">01</text>
+<text x="110" y="522" font-family="Georgia,serif" font-size="39" font-weight="700">Regional</text><text x="110" y="563" font-family="Georgia,serif" font-size="39" font-weight="700">Perspectives</text>
+<text x="110" y="592" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing="1.6" opacity=".78">VOLUME 01 / ENGLISH EDITION</text>
+</g>
+<rect x="73" y="614" width="384" height="6" fill="#D8CDB7"/><path d="M79 616H451M79 618H451" stroke="#8D8678" stroke-width=".6"/>
+
+<g clip-path="url(#c2b)">
+<rect x="517" y="64" width="390" height="550" fill="url(#verm)"/><rect x="517" y="64" width="390" height="550" fill="url(#weave)"/>
+<rect x="517" y="64" width="20" height="550" fill="#8F302C"/><rect x="535" y="64" width="4" height="550" fill="#FFB000"/>
+<path d="M555 192H869" stroke="#F4EBD8" stroke-opacity=".3"/>
+<g fill="none" stroke="#F4EBD8">
+<ellipse cx="712" cy="335" rx="139" ry="116" stroke-width="2" stroke-dasharray="176 23 260 42" transform="rotate(-11 712 335)"/>
+<ellipse cx="712" cy="335" rx="108" ry="89" stroke-width="5" stroke-dasharray="218 35 140 30" transform="rotate(17 712 335)"/>
+<ellipse cx="712" cy="335" rx="75" ry="60" stroke-width="2" stroke-dasharray="95 20 130 24" transform="rotate(-24 712 335)"/>
+<ellipse cx="712" cy="335" rx="43" ry="34" stroke-width="5" stroke-dasharray="120 25 60 22"/>
+</g>
+<path d="M712 193V218M712 218V281M712 295V365M712 379V445M712 445V470" stroke="#FFB000" stroke-width="9"/>
+<circle cx="712" cy="335" r="17" fill="#FFB000"/><circle cx="712" cy="335" r="6" fill="#102C2D"/>
+<g fill="#FFB000"><circle cx="585" cy="291" r="6"/><circle cx="827" cy="268" r="6"/><circle cx="836" cy="401" r="6"/><circle cx="612" cy="420" r="6"/></g>
+<path d="M578 335C615 308 631 273 641 230M846 340C814 372 797 409 789 448" fill="none" stroke="#FFB000" stroke-width="2" stroke-dasharray="3 8"/>
+<path d="M555 474H869" stroke="#F4EBD8" stroke-opacity=".3"/>
+</g>
+<g fill="#F6EEDF">
+<text x="557" y="112" font-family="Georgia,serif" font-size="26" font-weight="700">DIGITAL</text><text x="557" y="143" font-family="Georgia,serif" font-size="26" font-weight="700">INEQUALITY</text><text x="557" y="170" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">IN SOUTHEAST ASIA</text>
+<text x="869" y="116" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="#FFB000">02</text>
+<text x="557" y="522" font-family="Georgia,serif" font-size="38" font-weight="700">Community</text><text x="557" y="563" font-family="Georgia,serif" font-size="39" font-weight="700">Voices</text>
+<text x="557" y="592" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing="1.6" opacity=".82">VOLUME 02 / ENGLISH EDITION</text>
+</g>
+<rect x="520" y="614" width="384" height="6" fill="#D8CDB7"/><path d="M526 616H898M526 618H898" stroke="#8D8678" stroke-width=".6"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#E8DDC7"><text x="70" y="653">01 / OPEN GATES</text><text x="517" y="653">02 / SHARED RIPPLES</text><text x="907" y="653" text-anchor="end" opacity=".6">PURE GEOMETRY / NO PHOTOGRAPHY</text></g>
+</svg>

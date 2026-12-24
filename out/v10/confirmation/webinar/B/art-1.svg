@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1136 363" role="img" aria-label="Connected data flows into a member relationship and branches into sustainable growth">
+  <defs>
+    <linearGradient id="s1-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FBFE"/>
+      <stop offset="1" stop-color="#EAF3FB"/>
+    </linearGradient>
+    <linearGradient id="s1-core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B9BE8"/>
+      <stop offset="1" stop-color="#0067B8"/>
+    </linearGradient>
+    <linearGradient id="s1-flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8AC4EA"/>
+      <stop offset="0.55" stop-color="#0078D4"/>
+      <stop offset="1" stop-color="#107C10"/>
+    </linearGradient>
+    <radialGradient id="s1-halo">
+      <stop offset="0" stop-color="#50A8E8" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#50A8E8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="s1-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.25" fill="#8CB7D8" opacity=".23"/>
+    </pattern>
+    <filter id="s1-shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#173B5E" flood-opacity=".11"/>
+    </filter>
+  </defs>
+
+  <rect width="1136" height="363" rx="18" fill="url(#s1-bg)"/>
+  <path d="M0 0H360L226 363H0Z" fill="#FFFFFF" opacity=".48"/>
+  <rect x="22" y="20" width="1092" height="323" rx="14" fill="url(#s1-dots)"/>
+  <path d="M376 42V321M750 42V321" stroke="#BCD4E7" stroke-width="1" stroke-dasharray="3 9" opacity=".55"/>
+
+  <!-- quiet source cards: data, interactions, needs -->
+  <g filter="url(#s1-shadow)">
+    <rect x="52" y="62" width="194" height="67" rx="10" fill="#FFFFFF"/>
+    <rect x="52" y="157" width="194" height="67" rx="10" fill="#FFFFFF"/>
+    <rect x="52" y="252" width="194" height="67" rx="10" fill="#FFFFFF"/>
+  </g>
+  <g fill="none" stroke="#0078D4" stroke-width="2">
+    <ellipse cx="86" cy="83" rx="14" ry="6"/>
+    <path d="M72 83v20c0 3.3 6.3 6 14 6s14-2.7 14-6V83M72 93c0 3.3 6.3 6 14 6s14-2.7 14-6"/>
+    <path d="M73 177h27a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H88l-10 8v-8h-5a5 5 0 0 1-5-5v-14a5 5 0 0 1 5-5Z"/>
+    <path d="M80 185h16M80 192h11" stroke-linecap="round"/>
+    <path d="M73 296v-12M85 296v-22M97 296v-31" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#172B4D">
+    <text x="119" y="89" font-size="11" font-weight="600" letter-spacing="1.3">CONNECTED DATA</text>
+    <text x="119" y="108" font-size="12" fill="#5D6F82">One trusted foundation</text>
+    <text x="119" y="184" font-size="11" font-weight="600" letter-spacing="1.3">INTERACTIONS</text>
+    <text x="119" y="203" font-size="12" fill="#5D6F82">Every signal in context</text>
+    <text x="119" y="279" font-size="11" font-weight="600" letter-spacing="1.3">OPPORTUNITY</text>
+    <text x="119" y="298" font-size="12" fill="#5D6F82">Insight ready to act on</text>
+  </g>
+
+  <!-- data paths converge on the member -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M246 95C345 95 362 147 474 170" stroke="#A7CDE9" stroke-width="2"/>
+    <path d="M246 190H474" stroke="#79B6E2" stroke-width="2.5"/>
+    <path d="M246 285C345 285 365 229 474 208" stroke="#A7CDE9" stroke-width="2"/>
+    <path d="M258 95C348 95 377 151 474 170" stroke="url(#s1-flow)" stroke-width="3" stroke-dasharray="1 13"/>
+    <path d="M260 190H474" stroke="#0078D4" stroke-width="3" stroke-dasharray="1 15"/>
+    <path d="M258 285C350 285 375 226 474 208" stroke="url(#s1-flow)" stroke-width="3" stroke-dasharray="1 13"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#65A9D9" stroke-width="2">
+    <circle cx="320" cy="106" r="5"/>
+    <circle cx="363" cy="190" r="5"/>
+    <circle cx="320" cy="273" r="5"/>
+  </g>
+
+  <!-- central member relationship -->
+  <circle cx="568" cy="189" r="143" fill="url(#s1-halo)"/>
+  <circle cx="568" cy="189" r="113" fill="none" stroke="#A5CCE8" stroke-width="1.2" stroke-dasharray="2 8"/>
+  <path d="M493 112A111 111 0 0 1 651 113" fill="none" stroke="#0078D4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M651 265A111 111 0 0 1 493 265" fill="none" stroke="#107C10" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="568" cy="189" r="83" fill="#FFFFFF" filter="url(#s1-shadow)"/>
+  <circle cx="568" cy="189" r="66" fill="url(#s1-core)"/>
+  <circle cx="568" cy="171" r="18" fill="#FFFFFF" opacity=".96"/>
+  <path d="M532 225c3-24 17-36 36-36s33 12 36 36" fill="#FFFFFF" opacity=".96"/>
+  <circle cx="487" cy="119" r="7" fill="#00BCF2" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="652" cy="259" r="7" fill="#107C10" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="568" y="291" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.8" fill="#172B4D">MEMBER AT THE CENTER</text>
+
+  <!-- relevant engagement branches into growth -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M655 151C735 109 764 92 829 92" stroke="#86BADD" stroke-width="2"/>
+    <path d="M661 189H829" stroke="#86BADD" stroke-width="2"/>
+    <path d="M655 227C735 269 764 286 829 286" stroke="#86BADD" stroke-width="2"/>
+    <path d="M662 189H832" stroke="url(#s1-flow)" stroke-width="3" stroke-dasharray="1 14"/>
+  </g>
+  <g filter="url(#s1-shadow)">
+    <rect x="829" y="60" width="126" height="64" rx="10" fill="#FFFFFF"/>
+    <rect x="829" y="157" width="126" height="64" rx="10" fill="#FFFFFF"/>
+    <rect x="829" y="254" width="126" height="64" rx="10" fill="#FFFFFF"/>
+  </g>
+  <g fill="none" stroke="#0078D4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M851 80h19a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4h-8l-7 6v-6h-4a4 4 0 0 1-4-4V84a4 4 0 0 1 4-4Z"/>
+    <path d="M847 201l6-6 5 5 10-11M864 189h4v4"/>
+    <path d="M847 298v-10M857 298v-18M867 298v-28" stroke="#107C10" stroke-width="4"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#334E68">
+    <text x="886" y="88">Relevant</text>
+    <text x="886" y="103">outreach</text>
+    <text x="882" y="186">Stronger</text>
+    <text x="882" y="201">relationships</text>
+    <text x="882" y="283">Sustainable</text>
+    <text x="882" y="298">growth</text>
+  </g>
+
+  <!-- open upward trajectory, deliberately without numeric claims -->
+  <path d="M982 286V84" stroke="#B6CFE2" stroke-width="1"/>
+  <path d="M982 286H1090" stroke="#B6CFE2" stroke-width="1"/>
+  <path d="M993 260C1017 250 1013 218 1034 205C1055 192 1044 146 1080 116" fill="none" stroke="#107C10" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1064 116h16v16" fill="none" stroke="#107C10" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#FFFFFF" stroke="#107C10" stroke-width="3">
+    <circle cx="993" cy="260" r="5"/>
+    <circle cx="1034" cy="205" r="5"/>
+    <circle cx="1080" cy="116" r="5"/>
+  </g>
+  <rect x="994" y="68" width="91" height="27" rx="13.5" fill="#DFF3E2"/>
+  <text x="1039.5" y="86" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#107C10">GROWTH</text>
+</svg>

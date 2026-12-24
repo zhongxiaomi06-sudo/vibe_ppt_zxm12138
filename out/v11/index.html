@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-Hans"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>秘语设计引擎 · 创意与适配复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f1;color:#192421;font:17px/1.67 "PingFang SC",system-ui,sans-serif}main{width:min(1240px,92%);margin:auto;padding:54px 0 78px}
+header,section{padding:20px 0 36px;border-bottom:1px solid #b1bbb4}header{border-top:4px solid #1d3e32}small,b{color:#17634d;font:650 14px/1.5 system-ui;letter-spacing:.06em}h1,h2,h3{line-height:1.25;letter-spacing:-.035em;margin:18px 0 12px}h1{font-size:clamp(32px,4vw,58px)}h2{font-size:clamp(26px,3vw,39px)}h3{font-size:21px;margin-top:26px}p{max-width:56em;margin:8px 0 18px}a{color:#105843;text-underline-offset:4px}nav{display:flex;gap:20px;flex-wrap:wrap}table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin:24px 0;width:100%;font-size:16px}th,td{text-align:right;border-bottom:1px solid #d0d6cf;padding:10px}th:first-child,td:first-child{text-align:left;padding-left:0}th{font-size:14px;color:#425a4d}figure{margin:0}figcaption{font-size:14px;margin:10px 0}.group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0 28px}.group img{display:block;width:100%;height:auto}.adapt{grid-template-columns:1fr .8fr .5625fr}.warning{color:#953b1b}.dim{color:#53625d;font-size:15px}
+@media(max-width:720px){main{padding-top:20px;font-size:16px}.group{display:block}figure{margin:20px 0}td,th{font-size:13px;padding:7px 3px}nav{gap:10px}}
+</style><main><header><small>MIYU DESIGN　／　2026.12.20　　静态平面验证</small>
+<h1>三种创意，还是同一稿的三个尺寸？</h1>
+<p>六题主测中，Kimi 加秘语有 14 张技术合格，整组都合格且能给客户三个不同方向的只有咖啡馆一题。Codex 加秘语六题均满足这两项。两者的平均视觉分仍低于 Codex 直接生成。</p>
+<nav><a href="#ideas">航空三稿</a><a href="#proof">构图复算</a><a href="#formats">九张适配实图</a><a href="../v10/delivery/Miyu-type.pdf">六题主测 PDF</a><a href="../v10/delivery/Miyu-followup.html">定向补测</a></nav></header>
+<section><small>01　／　模型主测　0.10</small><h2>技术过关后，还要看创意是否重复</h2>
+<table><thead><tr><th>方法</th><th>视觉均分</th><th>技术通过</th><th>三方向都合格</th></tr></thead><tbody>
+<tr><td>Kimi 直出</td><td>71.2</td><td>0 / 6</td><td>每题仅一稿</td></tr>
+<tr><td>Kimi + 0.9</td><td>76.0</td><td>12 / 18</td><td>0 / 6</td></tr>
+<tr><td>Kimi + 0.10</td><td>73.1</td><td>14 / 18</td><td>1 / 6</td></tr>
+<tr><td>Codex 直出</td><td>94.5</td><td>4 / 6</td><td>每题仅一稿</td></tr>
+<tr><td>Codex + 0.9</td><td>81.6</td><td>13 / 18</td><td>2 / 6</td></tr>
+<tr><td>Codex + 0.10</td><td>91.2</td><td>18 / 18</td><td>6 / 6</td></tr>
+</tbody></table>
+<p class="dim">每题一次运行。直出只做通用页面检查。三方向需要三张都通过技术检查，且成图两两均被两次独立评阅认为有实质差异。评分来自模型盲评，缺少客户反馈。跨版 Codex 同时更换了模型与客户端。0.10.1 另选四组定向补测，技术通过 8/12 → 11/12，未混入主表。</p>
+<div id="ideas"></div>
+<h3>航空提案　／　Kimi + 0.10</h3><p>构思阶段三对都被判不同。第一、二张落地时都用航线将网络连接起来。锁定第一张后的复核只建议重画第二张。原图保留，未执行改稿。</p>
+<div class="group" data-src="../v10/checked/air/B/" data-caption="网络突出新线|网络连接两地|比较不同航迹"></div>
+<h3>航空提案　／　Codex + 0.10</h3><p>第一、二张的文字构思曾被判相似，成图分别强调地图与日落。仅在构思阶段拒绝这组，可能丢掉一个可用方向。</p>
+<div class="group" data-src="../v10/checked/air/D/" data-caption="两地航图|日落飞行|双舷窗"></div>
+</section>
+<section id="proof"><small>02　／　候选引擎　布局修订 4</small><h2>把明确意图排在默认风格之前</h2>
+<p>对 36 份主测和 12 份补测构思原样复算，7 处标题对齐或画框贴边偏差降至 0。两份等宽标题改选 IBM Plex Mono。所有任务都有纯色选项，移除末词自动斜体。这里只重测了构图，没有重新生成插画。</p>
+<p>将原有盲评证据绑定到 72 张原稿，重放出 9 组满足三稿标准、14 组需要返工、1 组意见未决。单靠自动轮廓检查只提示了 15 对重复中的 1 对。没有评阅证据的设计保持待核查。</p>
+<nav><a href="measure/measured.json">逐稿复算</a><a href="replay/replay.json">逐组核查</a><a href="proof-bound.json">锁定第一张后的建议</a></nav></section>
+<section id="formats"><small>03　／　同稿适配　实际渲染</small><h2>允许复用同一插画，逐个尺寸验收</h2>
+<p>选用三个不同场景的历史第一稿。每行依次为 1080 × 1080、1080 × 1350 和 1080 × 1920。点击图片可查看原始像素。三种尺寸最多计一个创意。</p>
+<h3>社媒图文　／　Codex 原稿</h3><div class="group adapt" data-src="reflow/social-d1/"></div>
+<h3>航空提案　／　Codex 原稿</h3><div class="group adapt" data-src="reflow/air-d1/"></div>
+<h3 class="warning">咖啡馆视觉　／　Kimi 原稿 · 三张未通过</h3>
+<p>主稿技术通过。缩放后一个图内标签对比度低于要求，仍保留原色及失败记录。三张仅供检查。</p>
+<div class="group adapt" data-src="reflow/identity-b1/"></div>
+<nav><a href="reflow/social-d1/adaptations.json">社媒检查</a><a href="reflow/air-d1/adaptations.json">航空检查</a><a href="reflow/identity-b1/adaptations.json">咖啡馆检查</a></nav></section>
+<p class="dim">本地验证报告 · 公开题与改编题 · 尚无付费客户验收。所有样稿均为独立研究，未代表任何机构发布。</p></main>
+<script>
+for(const g of document.querySelectorAll('.group')){
+const sizes=g.classList.contains('adapt'), labels=sizes?['方形 1∶1','竖版 4∶5','全屏 9∶16']:g.dataset.caption.split('|');
+for(const [i,text] of labels.entries()){
+const url=g.dataset.src+(sizes?['1080x1080','1080x1350','1080x1920'][i]:i+1)+'/index.png';
+const fig=document.createElement('figure'),a=document.createElement('a'),img=document.createElement('img'),cap=document.createElement('figcaption');
+a.href=url;img.alt=cap.textContent=(i+1)+'　'+text;img.src=url;a.append(img);fig.append(a,cap);g.append(fig);
+}}
+</script></html>

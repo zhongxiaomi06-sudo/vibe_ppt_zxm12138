@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 614 1500">
+  <defs>
+    <clipPath id="jarClip">
+      <path d="M179 204H388L376 263C370 289 389 309 415 337C460 386 468 473 427 528C385 584 193 584 151 528C110 473 118 386 163 337C189 309 208 289 202 263Z"/>
+    </clipPath>
+    <clipPath id="weaveClip">
+      <path d="M-30 676C89 607 189 633 277 690C363 746 466 735 634 627L650 920C504 1018 380 1004 278 944C174 883 86 884-24 949Z"/>
+    </clipPath>
+    <clipPath id="woodClip">
+      <path d="M105 1118C105 1047 162 990 233 990H380C451 990 508 1047 508 1118V1408H105Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="614" height="1500" fill="#F7E8C6"/>
+
+  <!-- loose coastal geometry -->
+  <path d="M0 0H250C210 56 139 91 0 87Z" fill="#2B7776"/>
+  <path d="M0 96C105 115 176 90 232 48" fill="none" stroke="#173B36" stroke-width="4"/>
+  <circle cx="505" cy="109" r="57" fill="#E95B3C"/>
+  <circle cx="489" cy="93" r="57" fill="none" stroke="#173B36" stroke-width="3"/>
+  <path d="M440 171C481 143 529 146 574 175M427 192C480 161 539 168 594 203" fill="none" stroke="#2B7776" stroke-width="7" stroke-linecap="round"/>
+  <path d="M46 211C73 184 101 184 128 211C155 238 183 238 210 211" fill="none" stroke="#E95B3C" stroke-width="11" stroke-linecap="round"/>
+  <g fill="#173B36">
+    <circle cx="57" cy="280" r="5"/><circle cx="79" cy="280" r="5"/><circle cx="101" cy="280" r="5"/>
+  </g>
+
+  <!-- ceramic shadow and vessel -->
+  <path d="M194 218H403L391 277C385 303 404 323 430 351C475 400 483 487 442 542C400 598 208 598 166 542C125 487 133 400 178 351C204 323 223 303 217 277Z" fill="#2B7776"/>
+  <path d="M179 204H388L376 263C370 289 389 309 415 337C460 386 468 473 427 528C385 584 193 584 151 528C110 473 118 386 163 337C189 309 208 289 202 263Z" fill="#E95B3C" stroke="#173B36" stroke-width="5" stroke-linejoin="round"/>
+  <g clip-path="url(#jarClip)" fill="none" stroke="#F7E8C6" stroke-linecap="round">
+    <path d="M103 362C168 312 214 391 278 345C340 300 388 362 469 314" stroke-width="17"/>
+    <path d="M103 409C168 359 219 434 282 391C347 347 395 409 475 361" stroke-width="6"/>
+    <path d="M99 450C166 402 220 478 288 432C354 388 405 454 480 405" stroke-width="17"/>
+    <path d="M104 499C169 449 229 525 296 479C361 435 412 500 478 454" stroke-width="6"/>
+    <path d="M125 541C184 500 237 559 303 523C361 491 402 529 448 504" stroke-width="17"/>
+  </g>
+  <ellipse cx="284" cy="204" rx="105" ry="28" fill="#173B36"/>
+  <ellipse cx="284" cy="202" rx="79" ry="15" fill="#F7E8C6"/>
+  <ellipse cx="284" cy="202" rx="54" ry="8" fill="#2B7776"/>
+  <path d="M180 551C236 573 343 574 399 551" fill="none" stroke="#173B36" stroke-width="5" stroke-linecap="round"/>
+  <path d="M128 307C104 325 89 347 82 373M445 282C472 300 491 325 501 352" fill="none" stroke="#173B36" stroke-width="3" stroke-linecap="round"/>
+  <path d="M90 465L52 478L82 504" fill="none" stroke="#F0B94C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- stitching turns into a path -->
+  <path d="M545 399C572 492 534 564 461 608C405 641 355 627 316 650" fill="none" stroke="#173B36" stroke-width="3" stroke-dasharray="3 14" stroke-linecap="round"/>
+  <circle cx="548" cy="380" r="10" fill="#F0B94C" stroke="#173B36" stroke-width="3"/>
+
+  <!-- woven cloth, blown sideways -->
+  <path d="M-13 699C105 632 202 656 292 714C380 771 483 758 649 653L665 945C519 1043 395 1029 293 969C189 908 101 909-9 974Z" fill="#E95B3C"/>
+  <path d="M-30 676C89 607 189 633 277 690C363 746 466 735 634 627L650 920C504 1018 380 1004 278 944C174 883 86 884-24 949Z" fill="#2B7776" stroke="#173B36" stroke-width="5"/>
+  <g clip-path="url(#weaveClip)" fill="none">
+    <path d="M-10 621L33 1002M37 605L80 1000M84 603L127 1001M131 610L174 1003M178 621L221 1007M225 641L268 1010M272 662L315 1013M319 680L362 1010M366 691L409 1003M413 689L456 990M460 677L503 972M507 655L550 950M554 626L597 928M601 596L644 906" stroke="#F7E8C6" stroke-width="10"/>
+    <path d="M-58 691C70 624 172 653 266 714C363 776 471 754 668 635M-55 737C72 670 174 699 268 760C365 822 473 800 670 681M-52 783C74 716 176 745 270 806C367 868 475 846 672 727M-49 829C76 762 178 791 272 852C369 914 477 892 674 773M-46 875C78 808 180 837 274 898C371 960 479 938 676 819M-43 921C80 854 182 883 276 944C373 1006 481 984 678 865M-40 967C82 900 184 929 278 990C375 1052 483 1030 680 911" stroke="#173B36" stroke-width="8"/>
+    <path d="M-56 714C71 647 173 676 267 737C364 799 472 777 669 658M-50 806C75 739 177 768 271 829C368 891 476 869 673 750M-44 898C79 831 181 860 275 921C372 983 480 961 677 842" stroke="#F0B94C" stroke-width="8"/>
+  </g>
+  <path d="M-30 676C89 607 189 633 277 690C363 746 466 735 634 627" fill="none" stroke="#173B36" stroke-width="5"/>
+  <g stroke="#173B36" stroke-width="4" stroke-linecap="round">
+    <path d="M24 943L18 982M49 930L45 973M75 919L72 962M102 913L101 955M129 912L131 954M156 916L161 959M184 924L191 967M211 935L220 978M239 949L249 991"/>
+  </g>
+  <path d="M510 611C536 574 570 570 594 596C616 620 605 655 577 666" fill="none" stroke="#E95B3C" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- small shell-like spark -->
+  <path d="M64 1031C75 994 116 981 145 1005C168 1025 163 1061 139 1078C112 1097 72 1074 64 1031Z" fill="#F0B94C" stroke="#173B36" stroke-width="4"/>
+  <path d="M84 1049C89 1026 111 1018 127 1031C140 1042 134 1061 119 1066" fill="none" stroke="#173B36" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- wooden arch / cutting-board totem -->
+  <path d="M126 1139C126 1068 183 1011 254 1011H401C472 1011 529 1068 529 1139V1429H126Z" fill="#2B7776"/>
+  <path d="M105 1118C105 1047 162 990 233 990H380C451 990 508 1047 508 1118V1408H105Z" fill="#F0B94C" stroke="#173B36" stroke-width="5"/>
+  <g clip-path="url(#woodClip)" fill="none" stroke="#173B36" stroke-linecap="round">
+    <path d="M146 1442V1130C146 1074 180 1035 233 1035H379C432 1035 467 1074 467 1130V1442" stroke-width="5"/>
+    <path d="M181 1442V1137C181 1093 207 1068 246 1068H367C406 1068 432 1093 432 1137V1442" stroke-width="4"/>
+    <path d="M218 1442V1144C218 1114 234 1100 260 1100H352C379 1100 395 1114 395 1144V1442" stroke-width="5"/>
+    <path d="M255 1442V1160C255 1139 268 1132 283 1132H329C345 1132 358 1139 358 1160V1442" stroke-width="4"/>
+    <path d="M292 1442V1194C292 1170 321 1170 321 1194V1442" stroke-width="5"/>
+    <path d="M112 1270C169 1243 211 1291 264 1265C320 1237 355 1281 407 1258C449 1239 480 1248 514 1267" stroke-width="4"/>
+    <path d="M107 1321C164 1294 211 1341 266 1314C320 1288 362 1332 414 1308C453 1290 483 1300 513 1317" stroke-width="4"/>
+  </g>
+  <ellipse cx="306" cy="1214" rx="22" ry="38" fill="#173B36"/>
+  <ellipse cx="306" cy="1214" rx="9" ry="22" fill="#F7E8C6"/>
+  <path d="M105 1408H508" stroke="#173B36" stroke-width="5"/>
+  <path d="M61 1447H553" stroke="#173B36" stroke-width="5" stroke-linecap="round"/>
+  <path d="M22 1387C43 1367 64 1367 85 1387C106 1407 127 1407 148 1387" fill="none" stroke="#E95B3C" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#E95B3C">
+    <circle cx="561" cy="1102" r="9"/><circle cx="561" cy="1133" r="5"/><circle cx="561" cy="1157" r="3"/>
+  </g>
+  <path d="M558 1323L578 1363L618 1343M578 1363L570 1408M578 1363L538 1381" fill="none" stroke="#173B36" stroke-width="5" stroke-linecap="round"/>
+</svg>

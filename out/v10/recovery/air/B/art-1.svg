@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1028 900" role="img" aria-label="Abstract regional network atlas with two city nodes joined by a highlighted potential route">
+  <defs>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" fill="none" stroke="#102C3C" stroke-width="1" opacity="0.07"/>
+    </pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173B4C"/>
+      <stop offset="1" stop-color="#0B2432"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#E96843" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#E96843" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="mapclip"><rect x="56" y="118" width="916" height="628" rx="5"/></clipPath>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <rect width="1028" height="900" fill="#F3F0E8"/>
+  <rect width="1028" height="900" fill="url(#grid)"/>
+  <rect x="56" y="48" width="9" height="9" fill="#E96843"/>
+  <text x="78" y="57" fill="#102C3C" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2.3">REGIONAL CONNECTION ATLAS</text>
+  <text x="972" y="57" text-anchor="end" fill="#102C3C" opacity="0.58" font-family="Courier New, monospace" font-size="11" letter-spacing="1.2">ABSTRACT / NOT TO SCALE</text>
+  <path d="M56 84H972" stroke="#102C3C" stroke-width="1" opacity="0.24"/>
+  <rect x="56" y="118" width="916" height="628" rx="5" fill="url(#panel)"/>
+  <g clip-path="url(#mapclip)">
+    <g fill="none" stroke="#F3F0E8" stroke-width="1" opacity="0.065">
+      <path d="M-45 622C88 487 86 303 272 241C457 179 539 36 751 63C900 82 995 172 1090 156"/>
+      <path d="M-31 662C112 524 125 348 292 281C477 207 558 82 749 101C913 117 974 211 1081 196"/>
+      <path d="M-3 705C140 574 166 398 326 327C487 256 594 126 761 143C903 158 975 246 1061 239"/>
+      <path d="M97 789C181 659 245 566 380 477C535 374 624 267 803 263C930 260 1000 300 1077 302"/>
+      <path d="M202 793C262 672 318 601 438 518C567 429 688 337 833 340C940 342 1004 378 1070 390"/>
+      <path d="M365 810C405 685 474 621 577 550C683 477 780 420 911 432C973 438 1021 458 1069 483"/>
+    </g>
+    <g fill="none" stroke="#B9CBD1" stroke-width="1.2" opacity="0.24">
+      <path d="M133 281L251 219L389 268L492 181L633 222L785 289L884 214"/>
+      <path d="M133 281L188 421L318 451L389 268L536 366L633 222"/>
+      <path d="M188 421L146 558L250 598L318 451L454 563L536 366L694 454L785 289"/>
+      <path d="M250 598L361 680L454 563L587 639L694 454L844 538L927 431"/>
+      <path d="M536 366L694 454L844 538L884 405L927 431"/>
+      <path d="M492 181L536 366M633 222L694 454M884 214L884 405"/>
+      <path d="M146 558L101 673L361 680M587 639L702 714L844 538"/>
+    </g>
+    <g fill="#DCE6E7" opacity="0.56">
+      <circle cx="133" cy="281" r="4"/><circle cx="251" cy="219" r="3"/><circle cx="389" cy="268" r="4"/>
+      <circle cx="492" cy="181" r="3"/><circle cx="633" cy="222" r="4"/><circle cx="884" cy="214" r="3"/>
+      <circle cx="188" cy="421" r="4"/><circle cx="318" cy="451" r="3"/><circle cx="536" cy="366" r="5"/>
+      <circle cx="146" cy="558" r="3"/><circle cx="318" cy="451" r="3"/><circle cx="454" cy="563" r="4"/>
+      <circle cx="694" cy="454" r="4"/><circle cx="884" cy="405" r="3"/><circle cx="927" cy="431" r="4"/>
+      <circle cx="361" cy="680" r="4"/><circle cx="587" cy="639" r="3"/><circle cx="844" cy="538" r="4"/>
+      <circle cx="101" cy="673" r="3"/><circle cx="702" cy="714" r="3"/>
+    </g>
+    <g fill="none" stroke="#F3F0E8" opacity="0.13">
+      <circle cx="250" cy="598" r="48"/><circle cx="250" cy="598" r="79"/><circle cx="250" cy="598" r="112" stroke-dasharray="2 9"/>
+      <circle cx="785" cy="289" r="48"/><circle cx="785" cy="289" r="79"/><circle cx="785" cy="289" r="112" stroke-dasharray="2 9"/>
+    </g>
+    <circle cx="532" cy="379" r="134" fill="url(#halo)"/>
+    <path d="M250 598C362 448 518 212 785 289" fill="none" stroke="#E96843" stroke-width="20" stroke-linecap="round" opacity="0.13" filter="url(#soft)"/>
+    <path d="M250 598C362 448 518 212 785 289" fill="none" stroke="#E96843" stroke-width="5" stroke-linecap="round"/>
+    <path d="M250 598C362 448 518 212 785 289" fill="none" stroke="#F8C3AF" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2 11" opacity="0.9"/>
+    <g transform="translate(527 344) rotate(-24)">
+      <path d="M-20 2L-4-3L5-20L10-19L6-2L23 3L23 7L5 6L-2 18L-6 17L-5 5L-20 6Z" fill="#F3F0E8"/>
+    </g>
+    <g>
+      <circle cx="250" cy="598" r="18" fill="#102C3C" stroke="#E96843" stroke-width="2"/>
+      <circle cx="250" cy="598" r="7" fill="#E96843"/>
+      <circle cx="785" cy="289" r="18" fill="#102C3C" stroke="#E96843" stroke-width="2"/>
+      <circle cx="785" cy="289" r="7" fill="#E96843"/>
+    </g>
+    <g font-family="Courier New, monospace" font-size="11" letter-spacing="1.5">
+      <text x="214" y="653" fill="#F3F0E8">CITY A</text>
+      <text x="811" y="264" fill="#F3F0E8">CITY B</text>
+      <text x="88" y="157" fill="#DCE6E7" opacity="0.72">CITY–PAIR VIEW</text>
+      <text x="938" y="157" text-anchor="end" fill="#DCE6E7" opacity="0.5">NETWORK LOGIC</text>
+    </g>
+    <g transform="translate(650 164)">
+      <path d="M0 24V0M0 0L-5 9M0 0L5 9" stroke="#F3F0E8" opacity="0.45"/>
+      <text x="0" y="-9" text-anchor="middle" fill="#F3F0E8" opacity="0.45" font-family="Courier New, monospace" font-size="10">N</text>
+    </g>
+    <path d="M88 696H940" stroke="#F3F0E8" opacity="0.14"/>
+    <path d="M88 718H119" stroke="#E96843" stroke-width="3"/>
+    <text x="132" y="722" fill="#F3F0E8" font-family="Courier New, monospace" font-size="10" letter-spacing="1.1">POTENTIAL CONNECTION</text>
+    <path d="M366 718H397" stroke="#B9CBD1" stroke-width="1" opacity="0.55"/>
+    <text x="410" y="722" fill="#DCE6E7" opacity="0.62" font-family="Courier New, monospace" font-size="10" letter-spacing="1.1">NETWORK CONTEXT</text>
+  </g>
+  <text x="56" y="802" fill="#102C3C" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="0.5">ONE LINK. A WIDER NETWORK.</text>
+  <text x="56" y="836" fill="#102C3C" opacity="0.62" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="0.3">Illustrative city connections — no geographic or operating data.</text>
+  <g transform="translate(916 792)">
+    <rect width="56" height="56" fill="#E96843"/>
+    <path d="M17 28H38M30 20L38 28L30 36" fill="none" stroke="#F3F0E8" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 534 793" role="img" aria-label="A tall woman stands upright while washing her hair with a handheld shower mounted high on a tiled wall.">
+  <defs>
+    <linearGradient id="skin2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B97859"/>
+      <stop offset="1" stop-color="#97573F"/>
+    </linearGradient>
+    <linearGradient id="water2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#65C9C5" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="stall2"><rect x="25" y="23" width="484" height="704" rx="34"/></clipPath>
+  </defs>
+
+  <rect width="534" height="793" fill="#DDF2EE"/>
+  <rect x="32" y="32" width="484" height="704" rx="34" fill="#173B46" opacity="0.10"/>
+  <rect x="25" y="23" width="484" height="704" rx="34" fill="#F3FBF7" stroke="#173B46" stroke-width="3"/>
+
+  <!-- small tiled shower -->
+  <g clip-path="url(#stall2)" stroke="#173B46" stroke-width="2" opacity="0.09">
+    <path d="M25 126H509M25 229H509M25 332H509M25 435H509M25 538H509M25 641H509"/>
+    <path d="M127 23V727M230 23V727M333 23V727M436 23V727"/>
+  </g>
+  <path d="M25 665C150 642 372 649 509 675V727H25Z" fill="#C5E6DF"/>
+  <path d="M49 700C158 678 393 680 493 707" fill="none" stroke="#173B46" stroke-width="4" opacity="0.12"/>
+
+  <!-- original fixed shower: comically low -->
+  <path d="M79 65V298C79 321 92 334 114 334H134" fill="none" stroke="#173B46" stroke-width="12" stroke-linecap="round"/>
+  <path d="M79 65V298C79 321 92 334 114 334H134" fill="none" stroke="#7CA7A6" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="79" cy="69" r="18" fill="#DDF2EE" stroke="#173B46" stroke-width="4"/>
+  <path d="M127 316L177 331L164 365L114 349Z" fill="#173B46"/>
+  <path d="M128 326l35 10" stroke="#DDF2EE" stroke-width="4" stroke-linecap="round"/>
+  <path d="M124 374l-8 20M143 379l-5 20M161 380l-1 17" stroke="#65C9C5" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/>
+  <path d="M49 311L111 373M108 309L51 374" stroke="#F06449" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="79" cy="342" r="51" fill="none" stroke="#F06449" stroke-width="6"/>
+
+  <!-- high no-drill style mount and handheld shower -->
+  <circle cx="420" cy="91" r="29" fill="#DDF2EE" stroke="#173B46" stroke-width="4"/>
+  <circle cx="420" cy="91" r="16" fill="#B5DCD7"/>
+  <path d="M420 91H388L374 111" fill="none" stroke="#173B46" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M388 74L354 99L376 131L410 105Z" fill="#173B46"/>
+  <path d="M380 88l-14 11 14 20 15-12Z" fill="#DDF2EE"/>
+  <path d="M397 122C454 199 467 307 427 389C409 426 393 447 401 478" fill="none" stroke="#173B46" stroke-width="9" stroke-linecap="round"/>
+  <path d="M397 122C454 199 467 307 427 389C409 426 393 447 401 478" fill="none" stroke="#7CA7A6" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- water, deliberately generous -->
+  <path d="M356 117C305 167 283 235 290 317M374 128C344 180 334 245 341 307M388 125C382 183 390 238 411 286" fill="none" stroke="url(#water2)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M329 147l-13 28M319 199l-11 28M399 161l8 26M406 215l10 25M291 263l-4 28" stroke="#65C9C5" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- hair behind the face -->
+  <path d="M228 187C217 140 245 114 287 118C335 122 350 160 337 214L322 273L230 253Z" fill="#173B46"/>
+  <circle cx="249" cy="128" r="28" fill="#173B46"/>
+  <circle cx="284" cy="112" r="29" fill="#173B46"/>
+  <circle cx="319" cy="128" r="27" fill="#173B46"/>
+
+  <!-- raised arms: both hands happily in hair -->
+  <path d="M235 300C200 286 170 249 168 212C167 185 185 157 211 142L224 163C203 182 195 201 198 219C204 244 227 256 249 263Z" fill="url(#skin2)"/>
+  <path d="M322 278C352 251 364 224 355 195C349 176 329 155 310 144L296 165C315 184 324 200 322 218C318 237 305 250 291 260Z" fill="url(#skin2)"/>
+  <path d="M207 146C204 129 212 119 222 124L238 148L229 170Z" fill="#A9664B"/>
+  <path d="M312 146C315 127 307 119 297 126L284 151L296 169Z" fill="#A9664B"/>
+  <path d="M213 137l12 18M304 137l-10 20" stroke="#7F4536" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- face and neck -->
+  <path d="M256 232L253 270C260 286 290 288 301 269L298 226Z" fill="url(#skin2)"/>
+  <path d="M240 156C249 135 311 136 324 161L319 208C314 239 287 252 262 237C240 224 231 185 240 156Z" fill="url(#skin2)"/>
+  <path d="M236 168C246 140 294 132 323 158C301 165 272 157 258 149C254 159 247 166 236 173Z" fill="#173B46"/>
+  <path d="M252 187l9-2M292 184l9 2" stroke="#173B46" stroke-width="4" stroke-linecap="round"/>
+  <path d="M274 188l-3 13 7 2" fill="none" stroke="#7F4536" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M262 214C274 225 291 222 300 209C285 214 276 214 262 214Z" fill="#F3FBF7"/>
+  <circle cx="237" cy="197" r="7" fill="#F06449"/>
+
+  <!-- modest coral one-piece -->
+  <path d="M238 263C249 257 255 259 260 272C270 283 288 284 300 270C305 258 316 260 326 267C345 302 347 357 332 413L321 468L226 468L215 404C204 348 214 298 238 263Z" fill="#F06449"/>
+  <path d="M254 263C260 292 294 296 305 264" fill="none" stroke="#173B46" stroke-width="4" stroke-linecap="round"/>
+  <path d="M218 370C253 385 302 385 340 368" fill="none" stroke="#D94D3A" stroke-width="4"/>
+  <path d="M237 280C222 316 221 347 226 365M318 280C332 313 335 340 329 362" fill="none" stroke="#FF9A7E" stroke-width="4" opacity="0.75"/>
+
+  <!-- wonderfully long legs, one joyful heel kicked back -->
+  <path d="M228 455L273 455C270 528 264 613 258 687L210 687C214 606 219 527 228 455Z" fill="url(#skin2)"/>
+  <path d="M281 455L324 453C337 508 348 546 371 573C393 598 421 600 444 578L465 607C428 648 375 640 340 606C303 570 290 515 281 455Z" fill="url(#skin2)"/>
+  <path d="M209 678L259 678L261 704C245 720 199 723 169 713C164 698 184 684 209 678Z" fill="#A9664B"/>
+  <path d="M438 573C449 564 459 562 466 571L485 600C482 615 472 625 459 626L438 603Z" fill="#A9664B"/>
+  <path d="M170 713C195 721 238 719 261 704" fill="none" stroke="#173B46" stroke-width="5" stroke-linecap="round"/>
+  <path d="M459 625C471 621 480 612 485 600" fill="none" stroke="#173B46" stroke-width="5" stroke-linecap="round"/>
+  <path d="M220 663h38" stroke="#F3FBF7" stroke-width="4" opacity="0.6"/>
+
+  <!-- coral bath mat -->
+  <path d="M91 718C165 697 374 696 453 719L432 760H111Z" fill="#F06449"/>
+  <path d="M125 728H420M139 742H405" stroke="#F3FBF7" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  <path d="M111 760l-7 13M137 760l-5 13M405 760l4 13M431 760l7 13" stroke="#173B46" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- tiny celebration -->
+  <path d="M460 231l6 14 15 6-15 6-6 15-6-15-14-6 14-6Z" fill="#F06449"/>
+  <path d="M126 481v32M110 497h32" stroke="#173B46" stroke-width="6" stroke-linecap="round"/>
+  <g transform="rotate(7 433 36)">
+    <rect x="370" y="20" width="126" height="43" rx="21.5" fill="#173B46"/>
+    <text x="433" y="48" text-anchor="middle" fill="#F3FBF7" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="1.5">UP HERE!</text>
+  </g>
+</svg>

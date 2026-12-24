@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 836" role="img" aria-label="A tall woman celebrates jeans that reach her ankles, with a measuring tape showing inseam from crotch seam to hem.">
+  <defs>
+    <linearGradient id="denim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#37324D"/>
+      <stop offset="1" stop-color="#252033"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9855D"/>
+      <stop offset="1" stop-color="#AE6848"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="54" y="65" width="296" height="220" rx="8"/></clipPath>
+  </defs>
+
+  <rect width="970" height="836" fill="#F4EDDE"/>
+
+  <!-- quiet editorial backdrop -->
+  <circle cx="694" cy="280" r="224" fill="#E85D45" opacity="0.13"/>
+  <path d="M415 710C487 672 759 670 886 728C800 785 500 791 366 745Z" fill="#252033" opacity="0.08"/>
+  <path d="M839 109v42M818 130h42" stroke="#E85D45" stroke-width="8" stroke-linecap="round"/>
+  <path d="M382 145v26M369 158h26" stroke="#252033" stroke-width="5" stroke-linecap="round"/>
+  <path d="M877 371l8 17 18 7-18 8-8 17-8-17-18-8 18-7Z" fill="#E85D45"/>
+
+  <!-- practical fit-note card -->
+  <g transform="rotate(-3 202 175)">
+    <rect x="62" y="75" width="296" height="220" rx="8" fill="#252033" opacity="0.12"/>
+    <rect x="54" y="65" width="296" height="220" rx="8" fill="#FFF9EE" stroke="#252033" stroke-width="3"/>
+    <g clip-path="url(#cardClip)">
+      <rect x="54" y="65" width="296" height="48" fill="#E85D45"/>
+      <circle cx="78" cy="89" r="5" fill="#F4EDDE"/>
+      <circle cx="96" cy="89" r="5" fill="#F4EDDE" opacity="0.65"/>
+    </g>
+    <text x="121" y="96" fill="#FFF9EE" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="2">THE FIT CHECK</text>
+    <text x="78" y="149" fill="#252033" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.1">YOUR INSEAM =</text>
+    <text x="78" y="182" fill="#252033" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800">CROTCH SEAM → HEM</text>
+    <path d="M78 199H322" stroke="#252033" stroke-width="2" stroke-dasharray="3 6"/>
+    <text x="78" y="229" fill="#252033" font-family="Arial, Helvetica, sans-serif" font-size="17">Save that number.</text>
+    <text x="78" y="254" fill="#252033" font-family="Arial, Helvetica, sans-serif" font-size="17">Compare it when shopping.</text>
+  </g>
+
+  <!-- tape coil on the floor -->
+  <g transform="translate(82 594) rotate(8)">
+    <path d="M40 76C-1 37 18 3 59 6C105 9 105 70 68 75C36 79 22 47 44 31C61 19 82 35 73 50" fill="none" stroke="#252033" stroke-width="22" stroke-linecap="round"/>
+    <path d="M40 70C0 34 20 8 58 12C98 16 97 64 67 67C42 70 30 48 47 36C58 28 72 37 68 47" fill="none" stroke="#F2B95E" stroke-width="15" stroke-linecap="round"/>
+    <path d="M41 69l-7 8M28 54l-8 6M23 37l-9 3M25 21l-8-2M40 12l-3-8M59 13l2-8M77 20l6-6M88 34l8-2M88 52l8 3M73 65l3 8" stroke="#252033" stroke-width="2"/>
+  </g>
+
+  <!-- hair behind head -->
+  <path d="M518 69C519 18 580 5 608 38C631 64 614 119 623 150C593 166 520 152 501 128C511 111 511 88 518 69Z" fill="#252033"/>
+  <circle cx="595" cy="33" r="35" fill="#252033"/>
+  <circle cx="620" cy="48" r="19" fill="#252033"/>
+
+  <!-- long neck and face -->
+  <path d="M546 126L544 165C548 185 586 184 591 163L584 121Z" fill="url(#skin)"/>
+  <path d="M526 61C529 37 589 30 603 59L599 104C594 135 571 148 547 132C527 119 518 89 526 61Z" fill="url(#skin)"/>
+  <path d="M521 68C530 34 582 28 603 57C583 63 558 58 545 48C541 61 532 70 521 76Z" fill="#252033"/>
+  <path d="M598 76C616 69 615 96 599 99" fill="#B87652"/>
+  <path d="M549 84l7-1M581 82l7 1" stroke="#252033" stroke-width="4" stroke-linecap="round"/>
+  <path d="M566 89l-3 12 7 1" fill="none" stroke="#8E4D39" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M554 112C565 121 578 119 585 109C572 111 565 110 554 112Z" fill="#FFF9EE"/>
+  <circle cx="525" cy="96" r="7" fill="#E85D45"/>
+
+  <!-- shirt silhouette -->
+  <path d="M500 161C526 151 539 153 548 158C558 177 579 179 591 158C611 151 635 160 650 174L624 265L610 332L475 332L487 263L464 187Z" fill="#E85D45"/>
+  <path d="M501 162C480 164 462 175 451 195L421 259L462 278L495 220Z" fill="#D94E3C"/>
+  <path d="M646 173C667 183 678 207 684 234L700 301L659 313L632 239Z" fill="#E85D45"/>
+  <path d="M547 158C552 184 582 186 592 158" fill="none" stroke="#252033" stroke-width="4" stroke-linecap="round"/>
+  <path d="M484 312C526 323 567 321 611 310" fill="none" stroke="#C84335" stroke-width="4"/>
+
+  <!-- left bent arm, hand confidently on hip -->
+  <path d="M430 249C409 276 398 304 410 326C424 349 464 337 491 315L476 288C454 305 438 311 437 301C437 291 451 277 461 267Z" fill="url(#skin)"/>
+  <path d="M475 285C492 286 503 297 500 311C494 327 476 333 461 325L466 315L456 308Z" fill="#B87652"/>
+  <path d="M414 324C423 336 435 340 450 337" fill="none" stroke="#8E4D39" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- right arm and hand -->
+  <path d="M661 294C665 329 654 354 635 369C618 382 594 374 591 358C589 346 603 339 614 342C626 330 631 313 628 298Z" fill="url(#skin)"/>
+  <path d="M592 350C581 349 572 354 574 363C578 376 597 379 608 370" fill="#B87652"/>
+
+  <!-- high-waisted, truly full-length jeans -->
+  <path d="M475 319C511 327 571 326 611 316L625 367C630 450 640 550 657 735L557 735C551 631 546 531 543 414C531 524 517 630 500 741L397 741C424 577 445 437 461 355Z" fill="url(#denim)"/>
+  <path d="M475 319C513 329 569 327 611 316L614 347C564 359 512 357 468 347Z" fill="#403A57"/>
+  <path d="M542 349L543 414" stroke="#77708B" stroke-width="3"/>
+  <path d="M544 414C529 530 516 636 500 741M545 414C548 527 551 631 557 735" fill="none" stroke="#77708B" stroke-width="3" opacity="0.7"/>
+  <path d="M480 358C486 385 507 396 531 391M604 352C601 377 584 390 557 392" fill="none" stroke="#77708B" stroke-width="3"/>
+  <path d="M493 328v24M584 326v25" stroke="#F2B95E" stroke-width="4"/>
+  <circle cx="543" cy="342" r="5" fill="#F2B95E"/>
+  <path d="M398 720C430 728 467 729 504 719L500 741L397 741ZM556 716C590 726 622 724 653 714L657 735L557 735Z" fill="#1B1726"/>
+
+  <!-- coral ankle socks: the ankle-revealing detail is intentional, hems reach them -->
+  <path d="M402 738L496 738L491 774L399 774Z" fill="#E85D45"/>
+  <path d="M560 733L653 732L664 768L567 773Z" fill="#E85D45"/>
+  <path d="M411 747h75M570 744l76-2" stroke="#F4EDDE" stroke-width="4" opacity="0.7"/>
+
+  <!-- shoes, one stepping forward -->
+  <path d="M399 768C424 760 469 760 490 771L499 788C471 806 397 804 360 793C355 780 374 771 399 768Z" fill="#FFF9EE" stroke="#252033" stroke-width="4"/>
+  <path d="M566 766C591 756 634 756 661 764C680 770 711 778 724 791C704 811 602 813 562 797Z" fill="#FFF9EE" stroke="#252033" stroke-width="4"/>
+  <path d="M360 791C400 800 463 801 498 786M563 795C611 807 687 803 721 790" fill="none" stroke="#252033" stroke-width="5"/>
+  <path d="M410 773l50 8M424 767l44 8M593 770l51 10M609 764l43 9" stroke="#252033" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- measuring tape: crotch seam to hem -->
+  <path d="M545 390C518 465 496 573 474 720" fill="none" stroke="#252033" stroke-width="19" stroke-linecap="round"/>
+  <path d="M545 390C518 465 496 573 474 720" fill="none" stroke="#F2B95E" stroke-width="13" stroke-linecap="round"/>
+  <path d="M539 410l11 3M532 432l11 3M526 455l10 3M520 478l11 3M515 501l10 3M509 525l11 3M504 549l10 3M499 573l10 3M494 598l10 3M489 623l10 3M484 648l10 3M479 674l10 3M475 700l10 3" stroke="#252033" stroke-width="2.5"/>
+  <circle cx="545" cy="390" r="13" fill="#F2B95E" stroke="#252033" stroke-width="4"/>
+  <path d="M473 719l-8 25" stroke="#252033" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- hem annotation -->
+  <path d="M670 703C729 693 759 663 772 624" fill="none" stroke="#252033" stroke-width="3"/>
+  <path d="M662 695l8 8-10 7" fill="none" stroke="#252033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="720" y="556" width="197" height="70" rx="35" fill="#E85D45"/>
+  <text x="818" y="584" text-anchor="middle" fill="#FFF9EE" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2">THE HEM</text>
+  <text x="818" y="609" text-anchor="middle" fill="#FFF9EE" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800">MADE IT.</text>
+
+  <!-- small victory sparks -->
+  <g fill="#E85D45">
+    <path d="M376 454l6 13 14 6-14 6-6 14-6-14-14-6 14-6Z"/>
+    <path d="M712 454l5 11 11 5-11 5-5 11-5-11-11-5 11-5Z"/>
+  </g>
+  <path d="M319 453C341 439 355 438 370 441" fill="none" stroke="#252033" stroke-width="3" stroke-linecap="round"/>
+  <text x="72" y="491" fill="#252033" font-family="Georgia, serif" font-size="31" font-style="italic">Ankles,</text>
+  <text x="72" y="529" fill="#252033" font-family="Georgia, serif" font-size="31" font-style="italic">we made it.</text>
+</svg>

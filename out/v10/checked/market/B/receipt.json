@@ -1,0 +1,13 @@
+{
+  "task": "market",
+  "arm": "B",
+  "input_dir": "recovery/market/B",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+  "seconds": 364.24,
+  "input": 53329,
+  "cached": 38676,
+  "output": 12984,
+  "status": "multiple",
+  "count": 3
+}

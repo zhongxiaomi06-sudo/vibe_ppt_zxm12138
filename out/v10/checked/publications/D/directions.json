@@ -1,0 +1,204 @@
+{
+  "schema": "miyu.directions/1",
+  "directions": [
+    {
+      "slot": 1,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "west",
+      "preflight": {
+        "boxes": {
+          "art": [
+            56,
+            56,
+            977,
+            988
+          ],
+          "eyebrow": [
+            1084,
+            304,
+            460,
+            33
+          ],
+          "title": [
+            1084,
+            368,
+            460,
+            428
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 6,
+        "loadedFaces": [
+          "barlow-condensed",
+          "ibm-plex-mono"
+        ]
+      },
+      "file": "1/index.png"
+    },
+    {
+      "slot": 2,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "paint-1",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            56,
+            295,
+            1488,
+            749
+          ],
+          "eyebrow": [
+            56,
+            74,
+            1488,
+            33
+          ],
+          "title": [
+            56,
+            119,
+            1488,
+            116
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 4,
+        "loadedFaces": [
+          "playfair-display",
+          "space-grotesk"
+        ]
+      },
+      "file": "2/index.png"
+    },
+    {
+      "slot": 3,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            0,
+            0,
+            1600,
+            794
+          ],
+          "eyebrow": [
+            56,
+            860,
+            1488,
+            32
+          ],
+          "title": [
+            56,
+            905,
+            1488,
+            111
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 6,
+        "loadedFaces": [
+          "ibm-plex-mono",
+          "space-grotesk"
+        ]
+      },
+      "file": "3/index.png"
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.80812,
+      "position": 0.65577,
+      "scale": 0.59341,
+      "visual": 0.37325,
+      "edge": 0.37319,
+      "regions": 0.29085,
+      "local": 0.50697,
+      "focus": 0.28787,
+      "distance": 0.51065,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.85684,
+      "position": 0.6979,
+      "scale": 0.64886,
+      "visual": 0.36479,
+      "edge": 0.40972,
+      "regions": 0.33964,
+      "local": 0.36029,
+      "focus": 0.3094,
+      "distance": 0.51172,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.78801,
+      "position": 0.78801,
+      "scale": 0.0,
+      "visual": 0.29293,
+      "edge": 0.32348,
+      "regions": 0.263,
+      "local": 0.31415,
+      "focus": 0.23616,
+      "distance": 0.4271,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    }
+  ],
+  "usable_count": 3,
+  "technical_pass": true
+}

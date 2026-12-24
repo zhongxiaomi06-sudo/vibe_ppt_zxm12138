@@ -1,0 +1,13 @@
+﻿task,arm,distinct,initial_usable,usable,technical,unique_displays,unique_previous
+social,B,3,3,0,False,3,3
+social,D,3,3,3,True,3,3
+webinar,B,3,3,3,True,3,1
+webinar,D,3,3,3,True,3,2
+identity,B,3,3,3,True,3,3
+identity,D,3,3,3,True,3,2
+air,B,3,3,3,True,3,3
+air,D,3,3,3,True,3,3
+market,B,3,3,3,True,3,3
+market,D,3,3,3,True,3,3
+publications,B,3,3,2,True,3,3
+publications,D,3,3,3,True,3,3

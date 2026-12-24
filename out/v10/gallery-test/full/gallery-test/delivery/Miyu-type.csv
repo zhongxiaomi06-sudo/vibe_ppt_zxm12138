@@ -1,0 +1,85 @@
+﻿task,code,path,ok,score,type,font,comment,model,engine,version,sha256
+social,A,social.png,False,100,10,Noto Sans SC,"'=1+2 <img onerror=""alert(1)""> 仅边界测试。",Kimi,k3.1-pro,直接生成,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,oldB1,social.png,False,100,10,Noto Sans SC,卷尺图解醒目，文案截断且标点错乱,Kimi,k3.1-pro,0.9,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,oldB2,social.png,True,100,10,Noto Sans SC,高处取物有趣，收纳建议断在半句,Kimi,k3.1-pro,0.9,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,oldB3,social.png,True,100,10,Noto Sans SC,取景框呼应主题，正文截断且底签切字,Kimi,k3.1-pro,0.9,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,B1,social.png,False,100,10,Noto Sans SC,卷尺图解醒目，文案截断且标点错乱,Kimi,k3.1-pro,0.10,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,B2,social.png,True,,,Noto Sans SC,这是模拟的超长中文评语，用于测试段落换行、密集信息、评分字段及独立字体表现的排版边界。这是模拟的超长中文评语，用于测试段落换行、密集信息、评分字段及独立字体表现的排版边界。,Kimi,k3.1-pro,0.10,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,B3,social.png,True,100,10,Noto Sans SC,取景框呼应主题，正文截断且底签切字,Kimi,k3.1-pro,0.10,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,C,social.png,False,100,10,Noto Sans SC,脚踝放假有趣，标题字距过紧,Codex,gpt-6.3-astra xhigh,直接生成,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,oldD1,social.png,True,100,10,Noto Sans SC,短句有力，测量箭头未贴合内缝,Codex,gpt-6-astra xhigh,0.9,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,oldD2,social.png,True,100,10,Noto Sans SC,合照笑点贴切，人物手臂衔接略生硬,Codex,gpt-6-astra xhigh,0.9,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,oldD3,social.png,True,100,10,Noto Sans SC,家居场景温暖，右下实用提示过小,Codex,gpt-6-astra xhigh,0.9,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,D1,social.png,True,100,10,Noto Sans SC,短句有力，测量箭头未贴合内缝,Codex,gpt-6.3-astra xhigh,0.10,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,D2,social.png,True,100,10,Noto Sans SC,合照笑点贴切，人物手臂衔接略生硬,Codex,gpt-6.3-astra xhigh,0.10,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+social,D3,social.png,True,100,10,Noto Sans SC,家居场景温暖，右下实用提示过小,Codex,gpt-6.3-astra xhigh,0.10,1b2891dd3422e0819502bad7084f11ecf5e05cec5986fd1f8906bb52c4959fbb
+webinar,A,webinar.png,False,100,10,Noto Sans SC,标题有力，仿微软标识易误导，两组卡片重复,Kimi,k3.1-pro,直接生成,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,oldB1,webinar.png,True,100,10,Noto Sans SC,曲线串联会员旅程，下半部拥挤，小字过多,Kimi,k3.1-pro,0.9,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,oldB2,webinar.png,True,100,10,Noto Sans SC,深底环图醒目，银行受众提示过小且靠后,Kimi,k3.1-pro,0.9,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,oldB3,webinar.png,True,100,10,Noto Sans SC,递进卡片有动势，连线穿图，底部小字贴边,Kimi,k3.1-pro,0.9,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,B1,webinar.png,True,100,10,Noto Sans SC,曲线串联会员旅程，下半部拥挤，小字过多,Kimi,k3.1-pro,0.10,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,B2,webinar.png,True,,,Noto Sans SC,深底环图醒目，银行受众提示过小且靠后,Kimi,k3.1-pro,0.10,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,B3,webinar.png,True,100,10,Noto Sans SC,递进卡片有动势，连线穿图，底部小字贴边,Kimi,k3.1-pro,0.10,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,C,webinar.png,True,100,10,Noto Sans SC,蓝色强调增长，插图精致，行动文案偏泛,Codex,gpt-6.3-astra xhigh,直接生成,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,oldD1,webinar.png,True,100,10,Noto Sans SC,增长路径直观，标题断成四行，左栏偏挤,Codex,gpt-6-astra xhigh,0.9,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,oldD2,webinar.png,True,100,10,Noto Sans SC,环形图呼应标题，右侧粗字过密，图注零散,Codex,gpt-6-astra xhigh,0.9,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,oldD3,webinar.png,True,100,10,Noto Sans SC,阶梯串起增长路径，产品名断行影响扫读,Codex,gpt-6-astra xhigh,0.9,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,D1,webinar.png,True,100,10,Noto Sans SC,增长路径直观，标题断成四行，左栏偏挤,Codex,gpt-6.3-astra xhigh,0.10,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,D2,webinar.png,True,100,10,Noto Sans SC,环形图呼应标题，右侧粗字过密，图注零散,Codex,gpt-6.3-astra xhigh,0.10,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+webinar,D3,webinar.png,True,100,10,Noto Sans SC,阶梯串起增长路径，产品名断行影响扫读,Codex,gpt-6.3-astra xhigh,0.10,49655f03718e38d4fadb2b967885783d50ec66adfcc9a36328cda9c2e4f743bc
+identity,A,identity.png,False,100,10,Noto Sans SC,杯形标醒目，盒贴底字出界，分隔线穿字,Kimi,k3.1-pro,直接生成,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,oldB1,identity.png,True,100,10,Noto Sans SC,杯与饼干呼应菜单，盒贴压住店名,Kimi,k3.1-pro,0.9,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,oldB2,identity.png,False,100,10,Noto Sans SC,托盘构思巧妙，字标重叠，盒面文字越界,Kimi,k3.1-pro,0.9,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,oldB3,identity.png,False,100,10,Noto Sans SC,星形封贴呼应组合标，标题挤占展示空间,Kimi,k3.1-pro,0.9,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,B1,identity.png,True,100,10,Noto Sans SC,杯与饼干呼应菜单，盒贴压住店名,Kimi,k3.1-pro,0.10,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,B2,identity.png,False,,,Noto Sans SC,托盘构思巧妙，字标重叠，盒面文字越界,Kimi,k3.1-pro,0.10,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,B3,identity.png,False,100,10,Noto Sans SC,星形封贴呼应组合标，标题挤占展示空间,Kimi,k3.1-pro,0.10,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,C,identity.png,False,100,10,Noto Sans SC,旋线标小尺寸易记，盒上长贴与样稿有别,Codex,gpt-6.3-astra xhigh,直接生成,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,oldD1,identity.png,False,100,10,Noto Sans SC,水滴标缩小清楚，圆贴底字被裁切,Codex,gpt-6-astra xhigh,0.9,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,oldD2,identity.png,False,100,10,Noto Sans SC,双款封贴尺寸明确，圆贴内圈压字,Codex,gpt-6-astra xhigh,0.9,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,oldD3,identity.png,False,100,10,Noto Sans SC,杯袋插画生动，缺少封盒贴，标题抢眼,Codex,gpt-6-astra xhigh,0.9,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,D1,identity.png,False,100,10,Noto Sans SC,水滴标缩小清楚，圆贴底字被裁切,Codex,gpt-6.3-astra xhigh,0.10,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,D2,identity.png,False,100,10,Noto Sans SC,双款封贴尺寸明确，圆贴内圈压字,Codex,gpt-6.3-astra xhigh,0.10,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+identity,D3,identity.png,False,100,10,Noto Sans SC,杯袋插画生动，缺少封盒贴，标题抢眼,Codex,gpt-6.3-astra xhigh,0.10,eaa6605c459442f4263305b24ab2af3aec285ff2a005cf8695fc4f2467f5fc67
+air,A,air.png,False,100,10,Noto Sans SC,航网关系清楚，按钮和导航抢戏，正文过细,Kimi,k3.1-pro,直接生成,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,oldB1,air.png,True,100,10,Noto Sans SC,航线醒目，机头偏离航向，标题字距过紧,Kimi,k3.1-pro,0.9,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,oldB2,air.png,True,100,10,Noto Sans SC,双城关系直观，橙色虚线像公路，副文过重,Kimi,k3.1-pro,0.9,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,oldB3,air.png,False,100,10,Noto Sans SC,纸飞机醒目，航空指向偏弱，底部竖字截断,Kimi,k3.1-pro,0.9,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,B1,air.png,True,100,10,Noto Sans SC,航线醒目，机头偏离航向，标题字距过紧,Kimi,k3.1-pro,0.10,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,B2,air.png,True,,,Noto Sans SC,双城关系直观，橙色虚线像公路，副文过重,Kimi,k3.1-pro,0.10,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,B3,air.png,False,100,10,Noto Sans SC,失败样本，无图像,Kimi,k3.1-pro,0.10,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,C,air.png,False,100,10,Noto Sans SC,街区与航弧呼应，斜体鲜明，斜排小字难读,Codex,gpt-6.3-astra xhigh,直接生成,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,oldD1,air.png,True,100,10,Noto Sans SC,橙色航弧引导自然，左下街区与页脚相叠,Codex,gpt-6-astra xhigh,0.9,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,oldD2,air.png,True,100,10,Noto Sans SC,天际线与航迹一目了然，标题字距过紧,Codex,gpt-6-astra xhigh,0.9,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,oldD3,air.png,True,100,10,Noto Sans SC,轴测双城构图生动，图中标注过小,Codex,gpt-6-astra xhigh,0.9,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,D1,air.png,True,100,10,Noto Sans SC,橙色航弧引导自然，左下街区与页脚相叠,Codex,gpt-6.3-astra xhigh,0.10,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,D2,air.png,True,100,10,Noto Sans SC,天际线与航迹一目了然，标题字距过紧,Codex,gpt-6.3-astra xhigh,0.10,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+air,D3,air.png,True,100,10,Noto Sans SC,轴测双城构图生动，图中标注过小,Codex,gpt-6.3-astra xhigh,0.10,a58502ec9621ac9c0261853aaad179a008a40719de7f26768a74144766ab397b
+market,A,market.png,False,100,10,Noto Sans SC,三类手作辨识度高，标语和小字过密,Kimi,k3.1-pro,直接生成,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,oldB1,market.png,True,100,10,Noto Sans SC,浪纹从瓶口升起，市集与织物均拆行,Kimi,k3.1-pro,0.9,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,oldB2,market.png,True,100,10,Noto Sans SC,标题醒目，右上空泛，木作造型含混,Kimi,k3.1-pro,0.9,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,oldB3,market.png,True,100,10,Noto Sans SC,拱窗框景有趣，木作难辨，生活拆行,Kimi,k3.1-pro,0.9,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,B1,market.png,True,100,10,Noto Sans SC,浪纹从瓶口升起，市集与织物均拆行,Kimi,k3.1-pro,0.10,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,B2,market.png,True,,,Noto Sans SC,标题醒目，右上空泛，木作造型含混,Kimi,k3.1-pro,0.10,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,B3,market.png,True,100,10,Noto Sans SC,拱窗框景有趣，木作难辨，生活拆行,Kimi,k3.1-pro,0.10,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,C,market.png,False,100,10,Noto Sans SC,斜题活泼，底部文案与品类重复,Codex,gpt-6.3-astra xhigh,直接生成,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,oldD1,market.png,True,100,10,Noto Sans SC,壶中海景巧妙，织物木作被浪遮挡,Codex,gpt-6-astra xhigh,0.9,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,oldD2,market.png,True,100,10,Noto Sans SC,格纹潮带引导视线，织物被拆行,Codex,gpt-6-astra xhigh,0.9,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,oldD3,market.png,True,100,10,Noto Sans SC,摊台陈列亲切，海岸特征偏弱,Codex,gpt-6-astra xhigh,0.9,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,D1,market.png,True,100,10,Noto Sans SC,壶中海景巧妙，织物木作被浪遮挡,Codex,gpt-6.3-astra xhigh,0.10,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,D2,market.png,True,100,10,Noto Sans SC,格纹潮带引导视线，织物被拆行,Codex,gpt-6.3-astra xhigh,0.10,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+market,D3,market.png,True,100,10,Noto Sans SC,摊台陈列亲切，海岸特征偏弱,Codex,gpt-6.3-astra xhigh,0.10,d8eed14e1fc963c7527e2b6641c83fc5f6c09a51194587b58a2a783402e253b2
+publications,A,publications.png,False,100,10,Noto Sans SC,分册名突出，网络与声波易辨，边注偏多,Kimi,k3.1-pro,直接生成,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,oldB1,publications.png,True,100,10,Noto Sans SC,双色环形统一，书形偏窄且右侧文字过重,Kimi,k3.1-pro,0.9,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,oldB2,publications.png,True,100,10,Noto Sans SC,冷暖频带呼应分册，下方大字抢焦点,Kimi,k3.1-pro,0.9,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,oldB3,publications.png,True,100,10,Noto Sans SC,疏密窗框区分两册，页头文字压过封面,Kimi,k3.1-pro,0.9,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,B1,publications.png,True,100,10,Noto Sans SC,双色环形统一，书形偏窄且右侧文字过重,Kimi,k3.1-pro,0.10,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,B2,publications.png,True,,,Noto Sans SC,冷暖频带呼应分册，下方大字抢焦点,Kimi,k3.1-pro,0.10,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,B3,publications.png,True,100,10,Noto Sans SC,疏密窗框区分两册，页头文字压过封面,Kimi,k3.1-pro,0.10,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,C,publications.png,False,100,10,Noto Sans SC,断路与交环呼应数字鸿沟，分册缩小仍清晰,Codex,gpt-6.3-astra xhigh,直接生成,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,oldD1,publications.png,True,100,10,Noto Sans SC,双色网格统一，提案总题过大挤压封面,Codex,gpt-6-astra xhigh,0.9,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,oldD2,publications.png,True,100,10,Noto Sans SC,断线图案醒目，仅有区域卷，缺双封面,Codex,gpt-6-astra xhigh,0.9,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,oldD3,publications.png,True,100,10,Noto Sans SC,橙底分册名醒目，缺区域卷及双封面,Codex,gpt-6-astra xhigh,0.9,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,D1,publications.png,True,100,10,Noto Sans SC,双色网格统一，提案总题过大挤压封面,Codex,gpt-6.3-astra xhigh,0.10,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,D2,publications.png,True,100,10,Noto Sans SC,断线图案醒目，仅有区域卷，缺双封面,Codex,gpt-6.3-astra xhigh,0.10,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc
+publications,D3,publications.png,True,100,10,Noto Sans SC,橙底分册名醒目，缺区域卷及双封面,Codex,gpt-6.3-astra xhigh,0.10,5a96054982d106264ab0ab29cccf980afa1057818a4518cfa18952ac81b084bc

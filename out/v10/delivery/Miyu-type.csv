@@ -1,0 +1,85 @@
+﻿task,code,path,ok,score,type,font,comment,model,engine,version,sha256
+social,A,checked/social/A/index.png,False,78,7,模型自选,选裤三步很实用，贴纸和提示框抢眼，手机上小字过密,Kimi,k3.1-pro,直接生成,61d4686175a6c43b70b993e8d7a9fd157f048247cc55d50720a84ab12765d349
+social,oldB1,../v9/checked/social/B/1/index.png,False,74,7,Arial Black / Helvetica Neue,红尺贴着裤内缝示范清楚，右上量法语序混乱且收尾残缺,Kimi,k3.1-pro,0.9,89e734e198e3e7bf7696b6320ab449b2c25aad32a7d6b39a62dfb461a645ad40
+social,oldB2,../v9/checked/social/B/2/index.png,False,65,5,Helvetica Neue / Helvetica Neue,橱柜分层标注直观，蓝底黑字对比偏弱，收纳建议断在半句,Kimi,k3.1-pro,0.9,800c186efd63aba81fd4f9fe3c43846f0b7caf00bd6afc07d66717cd4b887d42
+social,oldB3,../v9/checked/social/B/3/index.png,False,58,6,Georgia / Helvetica Neue,身高差直观，窄栏迫使标题频繁换行，底标挤字且正文断尾,Kimi,k3.1-pro,0.9,d6dfac713fd8fc7f0ed1443d4fb283fa9bfb169200db484e6baac1c3b6f77683
+social,B1,checked/social/B/1/index.png,False,72,7,Playfair Display / DM Sans,裤内缝量尺很直观，小卡与页脚重复讲量法，末词被截断,Kimi,k3.1-pro,0.10,dac6bb46c2561eec1744541e78e9a4b455b56d9733828c44c5dc44070c248f63
+social,B2,checked/social/B/2/index.png,False,66,6,Fraunces / DM Sans,洗头免深蹲的笑点生动，花洒软管悬空，末词被截断,Kimi,k3.1-pro,0.10,47c6d039961805d981e7fada479bbdd89a8f4cb694f781a1d23cec0463bdf64a
+social,B3,checked/social/B/3/index.png,False,55,5,Barlow Condensed / Lora,相机朝向与合影站位矛盾，手臂遮挡提示，末句也被截断,Kimi,k3.1-pro,0.10,cca6ead0165c8b14243e06efca685076a51a85e92867c87c8bfa3c484c25475e
+social,C,checked/social/C/index.png,True,96,9,模型自选,花袜露出笑点，尺带巧作教程分隔，标题上下两行略碰字,Codex,gpt-6.3-astra xhigh,直接生成,046db57152e99adbfe3b1ce2e14b4ec370b10292645c5dae1c5ff8dd14d6a54f
+social,oldD1,../v9/checked/social/D/1/index.png,True,90,8,Arial Black / Helvetica Neue,露踝和量尺点明困扰，标题很提气，四行断句稍显零碎,Codex,gpt-6-astra xhigh,0.9,c85f8cf20df9f65b290f6d4764792a83b4a084f1a8f17f023daa9fb9703107df
+social,oldD2,../v9/checked/social/D/2/index.png,True,89,9,Trebuchet MS / Helvetica Neue,取景框完整收进三人双脚，呼应站直的建议，居中排版略平,Codex,gpt-6-astra xhigh,0.9,7b013fb71e5ff0d70d4f3a9047d2c085e6fd0a91af39b5c43d0958237fcc925a
+social,oldD3,../v9/checked/social/D/3/index.png,True,80,8,Georgia / Helvetica Neue,暖色柜架衬出居家氛围，取物建议实用，右栏小字难扫读,Codex,gpt-6-astra xhigh,0.9,36d22da47aeb4dc255877823e783c4df376c9d0ce7876a85d8975e26394ad90f
+social,D1,checked/social/D/1/index.png,True,94,10,Archivo Black + Fraunces / DM Sans,脚踝下班的笑点自然，软尺呼应量法，裤腿上缘裁切略硬,Codex,gpt-6.3-astra xhigh,0.10,84e59fad0f54b645720fffb12103e725ce53e4b3a919b5707f60cfa358e02bf9
+social,D2,checked/social/D/2/index.png,True,98,10,Space Grotesk + Fraunces / DM Sans,自拍视角把身高变成优势，俯拍诀窍和膝盖道谢都很自然,Codex,gpt-6.3-astra xhigh,0.10,29f4e319dc6a03f152780679c5b4e2e0ecc137f4d850056be030ce3011d440b2
+social,D3,checked/social/D/3/index.png,True,91,9,Playfair Display / DM Sans,花洒升职的双关贴切，购买提示实用但手机上偏小,Codex,gpt-6.3-astra xhigh,0.10,64773bcc18662c457fbf246ab040a6e9387beaf314b1f18903dea4fb23cd16fc
+webinar,A,checked/webinar/A/index.png,False,77,8,模型自选,双色标题突出增长，右侧环形套版标签过密，缩小后难读,Kimi,k3.1-pro,直接生成,74849d88fb1e4245b7e522a6a8818e6852ddca47e43417a1e4137bc050e7de9f
+webinar,oldB1,../v9/checked/webinar/B/1/index.png,True,81,8,Helvetica Neue / Helvetica Neue,曲线串起四个业务环节，会员卡内标签文字溢出底色,Kimi,k3.1-pro,0.9,862f09aed6d1d2118e31a28adf88368429db91fb5c493cd57342e9b95bd36846
+webinar,oldB2,../v9/checked/webinar/B/2/index.png,True,83,8,Helvetica Neue / Helvetica Neue,深蓝底白字醒目，循环图较模板化，右栏标题和正文都偏重,Kimi,k3.1-pro,0.9,09ee8b9eadb9b189ee12eb014cf367d22a5d176f54026b2d2f1a2310a417d964
+webinar,oldB3,../v9/checked/webinar/B/3/index.png,True,79,7,Trebuchet MS / Helvetica Neue,三级卡片交代个性化流程，斜线穿过图标，底部小字贴边,Kimi,k3.1-pro,0.9,dcd2267a97ad80859d66d01d86fd6e4843cbbf74071b255417adc853ce015f1d
+webinar,B1,checked/webinar/B/1/index.png,True,78,6,Playfair Display / DM Sans,会员网络接入增长柱图直观，衬线通栏大标题偏报刊风格,Kimi,k3.1-pro,0.10,ac434d0df54241be8dca56ba76f5f2569a627ed191ea4e91aaee99f4e4931322
+webinar,B2,checked/webinar/B/2/index.png,True,80,7,Space Grotesk / DM Sans,发光曲线串起会员触点，文案未点明业务增长，受众标注偏小,Kimi,k3.1-pro,0.10,f26887351cf661993759985262cb204dcb2ece74c4b0e5a682d3675677da742c
+webinar,B3,checked/webinar/B/3/index.png,True,72,4,Barlow Condensed / Lora,仪表盘细节精致，右栏三种字体争抢注意力，会员主题偏弱,Kimi,k3.1-pro,0.10,c5fe9d8ca042a608d267133a2d76ab8a586e1b4df4fc5afc93169747fd0182ea
+webinar,C,checked/webinar/C/index.png,True,94,9,模型自选,立体会员卡与增长图贴合微软风格，报名按钮需配套链接,Codex,gpt-6.3-astra xhigh,直接生成,43fd083451d7e97a35e28e2cc769acc9df17101d03e9d5e58a2483d6b2391bf4
+webinar,oldD1,../v9/checked/webinar/D/1/index.png,True,88,8,Helvetica Neue / Helvetica Neue,数据经会员转向增长的路径清楚，四行标题字距偏紧,Codex,gpt-6-astra xhigh,0.9,6b075b1587d667c2788a9c54742c430101e75f32275e47a4ec624cbc7358d7be
+webinar,oldD2,../v9/checked/webinar/D/2/index.png,True,92,9,Helvetica Neue / Helvetica Neue,环形构图呼应以会员为中心的标题，图下小字略显多余,Codex,gpt-6-astra xhigh,0.9,3370045c8c22021c6d3c30a9549b31c3a824eff42b3eaa6794f9658af099733a
+webinar,oldD3,../v9/checked/webinar/D/3/index.png,True,85,8,Helvetica Neue / Helvetica Neue,阶梯图呼应增长主题，互动环节的方格图标含义不明,Codex,gpt-6-astra xhigh,0.9,c24842f120ccc015a654ddc6d40078ebf84531beb9ef8b74f6d04593a7fd2238
+webinar,D1,checked/webinar/D/1/index.png,True,87,7,Playfair Display / DM Sans,对话气泡嵌入增长柱，寓意直观，通栏衬线标题略显拥挤,Codex,gpt-6.3-astra xhigh,0.10,edab741c4b860485284bc094f28d03006f18c76c65c9797b35ffa7f9a76abca0
+webinar,D2,checked/webinar/D/2/index.png,True,84,6,Space Grotesk + Fraunces / DM Sans,问句和上扬曲线呼应，手写斜体削弱银行高管所需的稳重感,Codex,gpt-6.3-astra xhigh,0.10,a3f76109b129fd8f4762b9aabe5615270f560f9c787c16905cade799a2bea2fd
+webinar,D3,checked/webinar/D/3/index.png,True,89,7,Fraunces / DM Sans,叠色侧脸将会员画像具象化，复古斜体偏离微软视觉风格,Codex,gpt-6.3-astra xhigh,0.10,3698899f041924b5b935843e4d263010a8194913998c7371724be7a2556bbf61
+identity,A,checked/identity/A/index.png,False,30,2,模型自选,纸盒遮住主标，浅色字样叠在浅底上，半页空置,Kimi,k3.1-pro,直接生成,78b22371101743c1ac235c9409e0652ae8529d3ab06bcb80cf336fc0810d6038
+identity,oldB1,../v9/checked/identity/B/1/index.png,True,73,6,Trebuchet MS / Helvetica Neue,杯子与饼干组合点题，盒角贴文字越界并遮挡店名,Kimi,k3.1-pro,0.9,03230fae6e57f3f97f95a43d68dc8c13948b44fb0771a23c197c74bad822fe5d
+identity,oldB2,../v9/checked/identity/B/2/index.png,False,77,6,Arial Black / Helvetica Neue,托盘藏进字母很巧，缩小样标和杯图分别压住文字,Kimi,k3.1-pro,0.9,d94b985843322ff1c52d79f319005409e2f02ab5af9176082dc745c2552bec94
+identity,oldB3,../v9/checked/identity/B/3/index.png,False,79,7,Georgia / Helvetica Neue,星芒字母印记呼应礼盒封贴，右侧大标题挤占版面,Kimi,k3.1-pro,0.9,7c07d9e48b47f911809dd7f34d3f30edfe07900afd28d96fa100ca8809e5c303
+identity,B1,checked/identity/B/1/index.png,True,75,8,Fraunces / DM Sans,杯形标有缩小对照，盒顶贴与右侧样稿不同且未跨缝,Kimi,k3.1-pro,0.10,30e6976860be294e43dfe07a1fbd956d3e7be02b6b6ce6555739cc929fef8066
+identity,B2,checked/identity/B/2/index.png,True,74,8,Barlow Condensed / Lora,双色印刷方案清楚，缩小后只剩普通字母，写法单一,Kimi,k3.1-pro,0.10,4640cd545f8713ec8b674817e8189f9963ef05605cdb2f33fda214b0b50a6205
+identity,B3,checked/identity/B/3/index.png,True,64,6,Playfair Display / DM Sans,椭圆徽章元素松散，花边贴字样压线，店名写法单一,Kimi,k3.1-pro,0.10,d71290a8e90614c9ea7950bc63921a163c20458fa9382b0be5940802e34847ee
+identity,C,checked/identity/C/index.png,False,98,10,模型自选,笑脸杯配手写店名，四种写法清楚，封条自然跨过盒缝,Codex,gpt-6.3-astra xhigh,直接生成,9f1a5d48a3a52caac32f2170967fe88219769cc551d9059f392b1b98d6de8c82
+identity,oldD1,../v9/checked/identity/D/1/index.png,False,75,7,Georgia / Helvetica Neue,水滴标缩小后仍能辨认，圆贴底部文案两端被裁切,Codex,gpt-6-astra xhigh,0.9,b68518fd8adbfdc99faef5dffcab75292c6a00f1f06192db4d2801d75bcb6630
+identity,oldD2,../v9/checked/identity/D/2/index.png,False,80,7,Helvetica Neue / Helvetica Neue,跨盖长贴标明了尺寸，圆贴内圈却压到店名两端,Codex,gpt-6-astra xhigh,0.9,e643e8b5d286b0f6911dd98257e697b47eef4b595815fe5d077174f7e004e492
+identity,oldD3,../v9/checked/identity/D/3/index.png,False,71,8,Helvetica Neue / Helvetica Neue,蒸汽水滴标在杯身上很醒目，缺少配套封盒贴展示,Codex,gpt-6-astra xhigh,0.9,36d552a1885f55bd5c8858edc91f31c96d3a00df32087dba2e83d8ff96bc8e3d
+identity,D1,checked/identity/D/1/index.png,True,84,9,Fraunces / DM Sans,连笔字尾呼应圆贴，盒侧条纹错位，店名变体偏少,Codex,gpt-6.3-astra xhigh,0.10,514091a86f6517c003808a5ca60fd59911af22d6b7474ad352c21c7d14f4acce
+identity,D2,checked/identity/D/2/index.png,True,92,9,Archivo Black + Fraunces / DM Sans,饼干泡热巧克力的形象鲜活，异形贴巧妙延续笑脸,Codex,gpt-6.3-astra xhigh,0.10,f98caa07920cfb9d1b6e555bbb69f243e7141b1130550f40e35643d8fc17f9e7
+identity,D3,checked/identity/D/3/index.png,True,83,9,Playfair Display / DM Sans,酥饼花纹延展至整盒很出彩，缺少其他店名写法,Codex,gpt-6.3-astra xhigh,0.10,ede2b1f5a8dc0d86d2db728c8d03a172b085602668c0e2040feaf9095190ed45
+air,A,checked/air/A/index.png,False,72,6,模型自选,航线评估框架明确，底部两组卡片重复，细字难投影,Kimi,k3.1-pro,直接生成,b5516e616f0fd4fe347c0e3066ab8d45819b985b7fd5b9ec3a038e8b20742278
+air,oldB1,../v9/checked/air/B/1/index.png,True,81,7,Helvetica Neue / Helvetica Neue,横向弧线呼应宽屏，机头偏离航向，右上文案过密,Kimi,k3.1-pro,0.9,3ddabc2dd3e8f7e6e64443ed3086a29ad1c2c8d73c67e684e55a53aec9dc61a7
+air,oldB2,../v9/checked/air/B/2/index.png,True,81,8,Georgia / Helvetica Neue,上下分区清楚，橙色虚线像公路，机头与航向不符,Kimi,k3.1-pro,0.9,add6c4ddd7b0fb05c7b037f0f0b4c3d813504747dfbdb511e2aa2b20c9e8649f
+air,oldB3,../v9/checked/air/B/3/index.png,False,71,7,Trebuchet MS / Helvetica Neue,纸飞机搭配柱图易联想到数据传输，底部竖排字被裁,Kimi,k3.1-pro,0.9,69db8030aa7e2a4b75d580aa97103e329e8a876da3841592a69e4340ef56e052
+air,B1,checked/air/B/1/index.png,True,84,8,Space Grotesk + Fraunces / DM Sans,橙弧突出候选航线，图例太小，右下关键词断行生硬,Kimi,k3.1-pro,0.10,2d86c226d4798ac10aff7fc162376cbad0488de7043433d26e199e6916f5ea84
+air,B2,checked/air/B/2/index.png,True,82,8,Playfair Display / DM Sans,衬线标题醒目，双城轨道略像星系，五行引语偏长,Kimi,k3.1-pro,0.10,9b9b8db09327a856dbf461c9f604115c2ce01a8f68ef6eaaed22da2c4a14bdfc
+air,B3,checked/air/B/3/index.png,True,75,7,Barlow Condensed / Lora,多条路径有比较意味，易误读为航迹选择，灰字过淡,Kimi,k3.1-pro,0.10,4ba8a2e79df4a0687f00d10684aadbd4641e2112555e1e8ef1e79df3f6d18fb3
+air,C,checked/air/C/index.png,True,87,8,模型自选,机身顺势引向终点，蓝色地球较常见，区域尺度感弱,Codex,gpt-6.3-astra xhigh,直接生成,bc54b86ddff4de0f0a0123cd765b501742f51125e2128ba9263d67c6f084ecee
+air,oldD1,../v9/checked/air/D/1/index.png,True,88,8,Helvetica Neue / Helvetica Neue,两片街区与航线切题，街区纹理重复，暗部标注偏小,Codex,gpt-6-astra xhigh,0.9,2e497452623f035a16c5e9117ab207bb1ea3f3c19b0b1aa764c313cc66264de5
+air,oldD2,../v9/checked/air/D/2/index.png,True,88,8,Helvetica Neue / Helvetica Neue,航弧衔接两端天际线，楼群重复，主副标题间距偏紧,Codex,gpt-6-astra xhigh,0.9,8b928e68d1507394e0bc7a1b3a72b63cfb92c275f70b213a7b9123e015daaae1
+air,oldD3,../v9/checked/air/D/3/index.png,True,92,8,Helvetica Neue / Helvetica Neue,轴测街区让两地关系具体，橙弧突出，图注远看偏小,Codex,gpt-6-astra xhigh,0.9,38997ada7e19503415d380686fd59ee2e16bb7a1bfa7644e7f499ce8c194d6a4
+air,D1,checked/air/D/1/index.png,True,98,10,Archivo Black + Fraunces / DM Sans,两岸跑道与橙色客机串成一线，设问直指选城决策,Codex,gpt-6.3-astra xhigh,0.10,309f64e06943750de69f51e6392771b1c80f8eeb0af1bcd9461ae9c98bb4a5cd
+air,D2,checked/air/D/2/index.png,True,94,9,Playfair Display / DM Sans,落日与剪影层次鲜明，两城直飞的含义主要靠副标题,Codex,gpt-6.3-astra xhigh,0.10,939a7d018335f7cc2c6d0e96a0dbceda3a3f2a34075351fa432d3ab4e1f514d8
+air,D3,checked/air/D/3/index.png,True,96,9,Space Grotesk + Fraunces / DM Sans,双舷窗巧妙并置两地，直飞意图鲜明，画风偏旅游宣传,Codex,gpt-6.3-astra xhigh,0.10,0a0ed07f2b2682d2693a99f1e5c755ff523b4e800f5148d7a61c2c8fea4bb9dd
+market,A,checked/market/A/index.png,False,81,8,模型自选,木凳与流苏织物细节扎实，重复英标和底栏像产品图册,Kimi,k3.1-pro,直接生成,1b65d299da11372e812b38b6926e6844f1e84e169fa1b97f4494fd095ce29bfb
+market,oldB1,../v9/checked/market/B/1/index.png,True,71,6,Songti SC / PingFang SC + Helvetica Neue,潮线从瓶口升起有巧思，窄栏拆散市集和织物两词,Kimi,k3.1-pro,0.9,b6ee1a270ae2f2e3da0071b3e1d2887753a9bbd19ec61790ab17f0fa7a27441f
+market,oldB2,../v9/checked/market/B/2/index.png,True,80,7,PingFang SC / PingFang SC + Helvetica Neue,杯身与织物共享浪纹，上文下图分离，像通用封面,Kimi,k3.1-pro,0.9,fad481131797843ac9b27522df1a32c01c6f813824d197b5d268ddc913d47adb
+market,oldB3,../v9/checked/market/B/3/index.png,True,81,7,PingFang SC / PingFang SC + Helvetica Neue,拱窗框住落日和海浪，木片像贝壳，生活二字跨行,Kimi,k3.1-pro,0.9,aafe6b6e12e16fcc2363b11c6f56f0758fdcff42143a4a7d045a3cf7017413ba
+market,B1,checked/market/B/1/index.png,True,87,8,ZCOOL KuaiLe / PingFang SC,浪纹贯穿陶瓶和流苏织物，右下品类重复占用版面,Kimi,k3.1-pro,0.10,ab60d63669d8f0179ee49bf256fc3f6e4535eda42711a8771ed425b1937d1a48
+market,B2,checked/market/B/2/index.png,True,81,6,ZCOOL QingKe HuangYou / PingFang SC,格布化作海浪很贴题，潮字笔画粘连，布边截断生硬,Kimi,k3.1-pro,0.10,151b6d2e4f2ecf77fea8a02dd566c43f6063d60eb48da5d51dfe470f56006cb2
+market,B3,checked/market/B/3/index.png,True,82,7,ZCOOL XiaoWei / PingFang SC,潮涡串起三枚徽章，木作像靶心，底部口号抢过市集名,Kimi,k3.1-pro,0.10,17e0b5d0082728510411a6eb6d014d654be8fbe0d7bae2eaeb522e723039d6a1
+market,C,checked/market/C/index.png,False,98,10,模型自选,蓝色大字远看醒目，鱼纹陶罐与双鱼夹题呼应渔港气息,Codex,gpt-6.3-astra xhigh,直接生成,268da5c3dcb87b417bd1297c6745c6e077e02a0418d6920b096ed523a18830e5
+market,oldD1,../v9/checked/market/D/1/index.png,True,89,8,PingFang SC / PingFang SC + Helvetica Neue,壶身小海景呼应前景浪线，右下留白使重心偏左,Codex,gpt-6-astra xhigh,0.9,aa8be7dada8f69b88a4bf7f131896b6fd81530be54c98667b582f0b086c3e900
+market,oldD2,../v9/checked/market/D/2/index.png,True,85,8,Songti SC / PingFang SC + Helvetica Neue,金色格布蜿蜒串起陶碗与木鱼，窄栏将织物拆行,Codex,gpt-6-astra xhigh,0.9,0d93c14ba9a04213c5a6dd5b65f92a537dbf7f6b12458e7259a9d084c4b8f7c4
+market,oldD3,../v9/checked/market/D/3/index.png,True,83,7,PingFang SC / PingFang SC + Helvetica Neue,木桌格布还原摊位，居中标题与下方静物相隔过远,Codex,gpt-6-astra xhigh,0.9,6347e5c2fcded37a6026df2f3dd0df7d249fb72a3f9e2865c0486ed06f8c4cfb
+market,D1,checked/market/D/1/index.png,True,91,9,ZCOOL KuaiLe / PingFang SC,鱼形陶壶跃出浪尖，记忆点鲜明，木作仅靠文字交代,Codex,gpt-6.3-astra xhigh,0.10,98e2b869389e1441efd4409fcb94a7c239b98756b908f11c36c4123f2fd003a5
+market,D2,checked/market/D/2/index.png,True,94,8,ZCOOL XiaoWei / PingFang SC,海鸟与珊瑚陶罐营造摊位情境，陶罐纹样局部破碎,Codex,gpt-6.3-astra xhigh,0.10,04a4a5a3ca54349f0d436901fb81df4c571d5add2749e086e3c7dcc12c26549c
+market,D3,checked/market/D/3/index.png,True,87,6,ZCOOL QingKe HuangYou / PingFang SC,织帆木船载陶器，月相呼应针脚，品类斜杠落在行首,Codex,gpt-6.3-astra xhigh,0.10,6f6337467f733a0b1e56b914dab519ac54f5feec1efe7cabe166be85471a960e
+publications,A,checked/publications/A/index.png,False,89,8,模型自选,网络与对话框分题直观，亮色书名带抢眼，卷号偏多,Kimi,k3.1-pro,直接生成,5f48eecf167289ee8012ffbbe05da64ee646ea0cec77cef60b705475f2bd6088
+publications,oldB1,../v9/checked/publications/B/1/index.png,True,75,6,Helvetica Neue / Helvetica Neue,断环构图近似套版，右侧总题和冗长说明压过封面,Kimi,k3.1-pro,0.9,26cbe99762b0e2a42bdb63d6009da590fd9ef86942ce947aab15a42144fe3ac4
+publications,oldB2,../v9/checked/publications/B/2/index.png,True,78,7,Menlo / Helvetica Neue,冷暖色条疏密有别，侧注过暗，底部大段文字喧宾夺主,Kimi,k3.1-pro,0.9,4b03104d9bcbd6d18b185dc25e581a95c1d5738090237dc25a7f1a3402961003
+publications,oldB3,../v9/checked/publications/B/3/index.png,True,81,7,Georgia / Helvetica Neue,框形疏密区分视角，页首长文抢眼，两侧卷号重复,Kimi,k3.1-pro,0.9,0db857f1c5a826500bbc2c831413c3c3d303378d1c007c1ec4c2787096e36549
+publications,B1,checked/publications/B/1/index.png,False,24,5,Space Grotesk / DM Sans,总题重复，分册名挤在左侧窄栏，两款封面均缺失,Kimi,k3.1-pro,0.10,2b1bbd723f1fdfc465a4afa557185e2467555d6d556cbdf4a78cf65f21fe3298
+publications,B2,checked/publications/B/2/index.png,True,85,8,Playfair Display / DM Sans,拱门与对话框轮廓易辨，侧注过小，封面可再放大,Kimi,k3.1-pro,0.10,8ab08f9cb158332083d3c3b684297746cca14ed8442f8ec3d50352bcd14131e2
+publications,B3,checked/publications/B/3/index.png,True,79,7,Archivo Black / DM Sans,阶梯和声波轮廓分明，右侧缩略示意删改了实际封面,Kimi,k3.1-pro,0.10,6f864058d3efdf66afcca8ebbb3089a8a61ccde34e86c5beb850abcffd7c2334
+publications,C,checked/publications/C/index.png,True,94,8,模型自选,地球与对话框同步错位，切题鲜明，斜体分册名稍细,Codex,gpt-6.3-astra xhigh,直接生成,3ce266ff00dbcbba9fbca7d5b562805679c62485358f0b79604e15de88128bbb
+publications,oldD1,../v9/checked/publications/D/1/index.png,True,82,7,Helvetica Neue / Helvetica Neue,规整与错落的网格形成对照，页首大字挤压双封面,Codex,gpt-6-astra xhigh,0.9,b4c9f6b7a6cc9314bc8a4943106676dd15d3c97cd573a75fc79f02e74c78bb28
+publications,oldD2,../v9/checked/publications/D/2/index.png,False,57,8,Helvetica Neue / Helvetica Neue,断线网格呼应数字鸿沟，仅见区域分册，缺社区卷封面,Codex,gpt-6-astra xhigh,0.9,5acfe7be55c7314cd3331acc5b07e1a098b8d4e54a527f58500279cf3416cf12
+publications,oldD3,../v9/checked/publications/D/3/index.png,False,55,7,Helvetica Neue / Helvetica Neue,橙底黑字醒目，社区卷标题字距过紧，区域卷未呈现,Codex,gpt-6-astra xhigh,0.9,e35c47b6431d1c24c2966f0fa5e57c8d7457a4a693e10e91592d534596d49d23
+publications,D1,checked/publications/D/1/index.png,True,92,7,Barlow Condensed,像素缺口串联地球与对话框，右册分题两行字宽失衡,Codex,gpt-6.3-astra xhigh,0.10,aa74f9f835cf50a72884de80eb0ee75bc71c021d81bcb78619052f48e3615239
+publications,D2,checked/publications/D/2/index.png,True,94,9,Playfair Display,昼夜连景串起两册，远山与灯火分题，左册白字略淡,Codex,gpt-6.3-astra xhigh,0.10,721381cb19de60cfe1a2f44cfc13ebd63d9a42d92810676bc7ca2b30e1423174
+publications,D3,checked/publications/D/3/index.png,True,94,9,Space Grotesk,疏密波纹配合黑粉反色，分册名醒目，细线缩印易糊,Codex,gpt-6.3-astra xhigh,0.10,acc693f521ae3cb1cc48a8e633f3edd854a8f1425e7a5c7028a93109da8cd639

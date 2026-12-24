@@ -1,0 +1,48 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "f6616a4d36187a5315a50f56e1f4218f987d337a9186fe047269b5d40f95a890"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "cca6ead0165c8b14243e06efca685076a51a85e92867c87c8bfa3c484c25475e"
+  },
+  "action": "paint-1",
+  "actual_changes": {
+    "n0": {
+      "labelHalo": {
+        "99": "#30243B"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "occlusion",
+      "cause": "图层局部遮字",
+      "method": "移动非锁定遮挡物或文字",
+      "principle": "按可见像素判断遮挡",
+      "limits": "透明形状、轮廓和装饰线需复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

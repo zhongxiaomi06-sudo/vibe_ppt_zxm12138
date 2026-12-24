@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 753 422" role="img" aria-label="Connected member data flowing into ascending growth pillars">
+  <defs>
+    <linearGradient id="panel" x1="48" y1="28" x2="694" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EAF3FC"/>
+    </linearGradient>
+    <linearGradient id="core" x1="190" y1="152" x2="284" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65C7FF"/>
+      <stop offset=".52" stop-color="#168DE2"/>
+      <stop offset="1" stop-color="#1066C2"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="453" y1="239" x2="489" y2="337" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#82D4FF"/>
+      <stop offset="1" stop-color="#2C9BDF"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="535" y1="176" x2="579" y2="337" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32AAFA"/>
+      <stop offset="1" stop-color="#0879CE"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="621" y1="101" x2="674" y2="337" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#148FE8"/>
+      <stop offset="1" stop-color="#1559B7"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="345" y1="248" x2="690" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43B7F2" stop-opacity=".1"/>
+      <stop offset=".58" stop-color="#2A9AE2"/>
+      <stop offset="1" stop-color="#78C850"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#58BFFF" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#58BFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#7CA6C8" opacity=".2"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#174C7C" flood-opacity=".12"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="556" cy="370" rx="158" ry="24" fill="#8BB9DA" opacity=".16" filter="url(#soft)"/>
+  <rect x="22" y="18" width="709" height="382" rx="30" fill="url(#panel)" stroke="#DCE8F4"/>
+  <path d="M52 18h247c-52 45-66 112-45 173 24 70 5 147-58 209H52a30 30 0 0 1-30-30V48a30 30 0 0 1 30-30Z" fill="#F8FBFE"/>
+  <rect x="400" y="38" width="307" height="158" fill="url(#dots)"/>
+  <circle cx="235" cy="211" r="145" fill="url(#halo)"/>
+
+  <!-- connected member touchpoints -->
+  <g fill="none" stroke="#9CC9E8" stroke-width="2">
+    <path d="M103 100C151 100 158 151 190 169"/>
+    <path d="M244 69c-5 43-4 55-7 74"/>
+    <path d="M101 292c50-3 62-39 91-52"/>
+    <path d="M326 334c-25-38-48-54-62-65"/>
+    <path d="M367 112c-49 10-64 36-84 58"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#C4DCEC" stroke-width="2" filter="url(#shadow)">
+    <circle cx="91" cy="91" r="27"/>
+    <circle cx="246" cy="54" r="24"/>
+    <circle cx="86" cy="303" r="29"/>
+    <circle cx="337" cy="349" r="25"/>
+    <circle cx="383" cy="103" r="25"/>
+  </g>
+  <g fill="#258CD2">
+    <circle cx="91" cy="84" r="7"/>
+    <path d="M77 103c2-9 8-13 14-13s12 4 14 13" opacity=".85"/>
+    <circle cx="246" cy="48" r="6"/>
+    <path d="M234 65c2-8 7-11 12-11s10 3 12 11" opacity=".85"/>
+    <circle cx="86" cy="295" r="7"/>
+    <path d="M71 315c2-10 8-14 15-14s13 4 15 14" opacity=".85"/>
+    <circle cx="337" cy="343" r="6"/>
+    <path d="M325 360c2-8 7-11 12-11s10 3 12 11" opacity=".85"/>
+    <circle cx="383" cy="97" r="6"/>
+    <path d="M371 114c2-8 7-11 12-11s10 3 12 11" opacity=".85"/>
+  </g>
+  <g fill="#78C850">
+    <circle cx="112" cy="111" r="5"/>
+    <circle cx="359" cy="124" r="4"/>
+  </g>
+
+  <!-- unified member core -->
+  <circle cx="235" cy="211" r="81" fill="#FFFFFF" stroke="#C9E2F3" stroke-width="2" filter="url(#shadow)"/>
+  <circle cx="235" cy="211" r="66" fill="none" stroke="#D9EDF9" stroke-width="8" stroke-dasharray="79 18 43 24" transform="rotate(-34 235 211)"/>
+  <circle cx="235" cy="211" r="48" fill="url(#core)"/>
+  <circle cx="235" cy="195" r="13" fill="#FFFFFF"/>
+  <path d="M208 235c3-19 14-28 27-28s24 9 27 28" fill="#FFFFFF"/>
+  <circle cx="285" cy="163" r="9" fill="#B8EE81" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M298 211h24" stroke="#77BDE7" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="330" cy="211" r="5" fill="#168DE2"/>
+
+  <!-- insight stream -->
+  <path d="M330 211C386 211 380 281 438 281S506 223 549 223s58-48 90-80" fill="none" stroke="#B4D9EE" stroke-width="12" stroke-linecap="round" opacity=".35"/>
+  <path d="M330 211C386 211 380 281 438 281S506 223 549 223s58-48 90-80" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#FFFFFF" stroke="#309FDB" stroke-width="2">
+    <circle cx="380" cy="235" r="6"/>
+    <circle cx="473" cy="259" r="6"/>
+    <circle cx="573" cy="204" r="6"/>
+  </g>
+
+  <!-- growth pillars -->
+  <ellipse cx="565" cy="344" rx="142" ry="16" fill="#5E91BA" opacity=".12"/>
+  <g filter="url(#shadow)">
+    <rect x="443" y="250" width="54" height="88" rx="11" fill="url(#bar1)"/>
+    <rect x="531" y="181" width="54" height="157" rx="11" fill="url(#bar2)"/>
+    <rect x="619" y="103" width="54" height="235" rx="11" fill="url(#bar3)"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-linecap="round" opacity=".68">
+    <path d="M456 271h28M456 283h19" stroke-width="3"/>
+    <path d="M544 203h28M544 215h19" stroke-width="3"/>
+    <path d="M632 126h28M632 138h19" stroke-width="3"/>
+  </g>
+  <path d="M443 354h230" stroke="#BCD2E4" stroke-width="2" stroke-linecap="round"/>
+  <path d="M451 226c62-15 102-57 137-88 25-22 49-37 79-46" fill="none" stroke="#78C850" stroke-width="4" stroke-linecap="round"/>
+  <path d="m653 87 19 3-6 18" fill="none" stroke="#78C850" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="451" cy="226" r="6" fill="#B8EE81" stroke="#FFFFFF" stroke-width="3"/>
+
+  <!-- quiet data details -->
+  <g fill="#A9C9DF">
+    <rect x="61" y="356" width="62" height="5" rx="2.5"/>
+    <rect x="61" y="369" width="39" height="5" rx="2.5" opacity=".65"/>
+  </g>
+  <g fill="#168DE2">
+    <circle cx="686" cy="50" r="4"/>
+    <circle cx="702" cy="50" r="4" opacity=".45"/>
+    <circle cx="686" cy="66" r="4" opacity=".45"/>
+  </g>
+</svg>

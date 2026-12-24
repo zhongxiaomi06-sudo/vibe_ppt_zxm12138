@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 977 988">
+<defs>
+<linearGradient id="board" x2="0.8" y2="1"><stop stop-color="#E2DFD6"/><stop offset="1" stop-color="#C6C4BB"/></linearGradient>
+<linearGradient id="fold"><stop stop-color="#000" stop-opacity=".32"/><stop offset=".009" stop-color="#FFF" stop-opacity=".14"/><stop offset=".026" stop-color="#000" stop-opacity=".1"/><stop offset=".034" stop-color="#000" stop-opacity=".28"/><stop offset=".04" stop-color="#FFF" stop-opacity=".17"/><stop offset=".053" stop-color="#FFF" stop-opacity="0"/><stop offset=".992" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".09"/></linearGradient>
+<linearGradient id="edge" x2="0" y2="1"><stop stop-color="#DAD9C9"/><stop offset=".26" stop-color="#F5F1DF"/><stop offset=".42" stop-color="#A8A99A"/><stop offset=".57" stop-color="#E6E2D7"/><stop offset="1" stop-color="#A7A692"/></linearGradient>
+</defs>
+<path fill="url(#board)" d="M0 0H977V988H0Z"/>
+<g transform="translate(30 72)">
+<path d="M2 672L30 706 459 706 459 36 430 0Z" fill="#28272F" opacity=".11"/>
+<path d="M4 681L24 700H450V24L430 0Z" fill="#28272F" opacity=".16"/>
+<path d="M4 679L14 694H444V18L430 0Z" fill="#28272F" opacity=".3"/>
+<path fill="#1023A9" d="M0 0H431L439 10V690H9L0 680Z"/>
+<path fill="url(#edge)" d="M3 677H429L437 687H12Z"/>
+<path fill="#BEC1AC" d="M429 0L437 11V687L429 677Z"/>
+<path fill="#203DFA" d="M0 0H430V680H0Z"/>
+<g fill="#F6F4EB" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-.85">
+<text x="36" y="52">Digital Inequality<tspan x="36" y="82">in Southeast Asia</tspan></text>
+<text x="401" y="79" text-anchor="end" font-weight="400" font-size="56" letter-spacing="-4">01</text>
+</g>
+<path stroke="#FAF8EF" stroke-width="2" d="M36 105H401M36 505H401"/>
+<g transform="translate(220 305)">
+<circle r="169" fill="#E1FB3D"/>
+<g fill="none" stroke="#203DFA" stroke-width="6" transform="rotate(-22)">
+<ellipse rx="130" ry="171"/><ellipse rx="69" ry="171"/>
+<path d="M0 -171V171M-175 0H175M-161 -67Q0 -33 161 -67M-161 67Q0 33 161 67M-122 -121Q0 -92 122 -121M-122 121Q0 92 122 121"/>
+</g>
+<path fill="#203DFA" d="M-186 -78H-104V-52H-78V-26H-130V0H-52V26H-26V52H-78V78H-52V104H0V130H-26V156H26V182H-186Z M-52 -52H-26V-26H-52Z M0 52H26V78H0Z M52 130H78V156H52Z"/>
+<path fill="#E1FB3D" d="M-156 -78H-130V-52H-156Z M-182 -26H-156V0H-182Z M-130 26H-104V52H-130Z M-104 52H-78V78H-104Z M-156 78H-130V104H-156Z M-104 104H-78V130H-104Z M-26 78H0V104H-26Z M-52 130H-26V156H-52Z"/>
+<path fill="#FCFAF1" d="M-182 26H-162V46H-182Z M-130 138H-118V150H-130Z M-78 -26H-52V0H-78Z M-78 78H-52V104H-78Z M-2 130H24V156H-2Z M-156 -112H-140V-96H-156Z"/>
+</g>
+<text font-family="Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-2.5" fill="#FCFAF1" x="34" y="578">Regional <tspan x="34" y="637" textLength="367" lengthAdjust="spacingAndGlyphs">Perspectives</tspan></text>
+<path d="M0 0H430V680H0Z" fill="url(#fold)"/>
+</g>
+<g transform="translate(497 211)">
+<path d="M2 672L30 706 459 706 459 36 430 0Z" fill="#28272F" opacity=".11"/>
+<path d="M4 681L24 700H450V24L430 0Z" fill="#28272F" opacity=".16"/>
+<path d="M4 679L14 694H444V18L430 0Z" fill="#28272F" opacity=".3"/>
+<path fill="#879A16" d="M0 0H431L439 10V690H9L0 680Z"/>
+<path fill="url(#edge)" d="M3 677H429L437 687H12Z"/>
+<path fill="#BEC1AC" d="M429 0L437 11V687L429 677Z"/>
+<path fill="#E1FB3D" d="M0 0H430V680H0Z"/>
+<g fill="#101635" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-.85">
+<text x="36" y="52">Digital Inequality<tspan x="36" y="82">in Southeast Asia</tspan></text>
+<text x="401" y="79" text-anchor="end" font-weight="400" font-size="56" letter-spacing="-4">02</text>
+</g>
+<path stroke="#101635" stroke-width="2" d="M36 105H401M36 505H401"/>
+<g transform="translate(38 135)">
+<path fill="#101635" d="M229 108C300 108 355 151 355 209Q355 259 309 290L331 341 244 311Q108 310 108 209Q108 108 229 108Z"/>
+<path fill="#203DFA" d="M141 5Q283 5 283 113Q283 224 129 224L28 264 53 201Q5 178 5 114Q5 5 141 5Z"/>
+<path fill="#E1FB3D" d="M108 209Q108 108 229 108Q258 108 283 117Q281 224 129 224L110 232Z"/>
+<g fill="#E1FB3D">
+<path d="M9 87H61V113H35V139H-5V113H9Z M61 35H87V61H61Z M9 165H35V191H9Z M269 35H295V61H269Z M217 9H243V35H217Z M269 243H295V269H269Z M321 191H373V217H347V243H321Z M295 139H321V165H295Z M295 269H347V295H295Z M217 295H243V321H217Z"/>
+</g>
+<path fill="#203DFA" d="M9 35H35V61H9Z M113 139H139V165H113Z M165 139H191V165H165Z M217 139H243V165H217Z M295 61H321V87H295Z M321 243H347V269H321Z M347 295H363V311H347Z M243 321H269V347H243Z"/>
+<path fill="#101635" d="M35 9H51V25H35Z M321 113H347V139H321Z M347 165H365V183H347Z M35 113H61V139H35Z M295 269H321V295H295Z"/>
+</g>
+<text font-family="Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-2.5" fill="#101635" x="34" y="578" textLength="359" lengthAdjust="spacingAndGlyphs">Community <tspan x="34" y="637" textLength="174" lengthAdjust="spacingAndGlyphs">Voices</tspan></text>
+<path d="M0 0H430V680H0Z" fill="url(#fold)"/>
+</g>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 617" role="img" aria-label="Swiss-style abstract comparison of three possible routes between two cities">
+  <defs>
+    <pattern id="swissgrid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#191C1F" stroke-width="0.8" opacity="0.055"/>
+    </pattern>
+    <clipPath id="field"><rect x="46" y="90" width="1508" height="424"/></clipPath>
+  </defs>
+  <rect width="1600" height="617" fill="#F5F4EF"/>
+  <rect width="1600" height="617" fill="url(#swissgrid)"/>
+  <rect x="46" y="35" width="12" height="12" fill="#E34B32"/>
+  <text x="72" y="46" fill="#191C1F" font-family="Courier New, monospace" font-size="12" font-weight="700" letter-spacing="1.8">ROUTE OPTION STUDY / EVALUATION FIELD</text>
+  <text x="1554" y="46" text-anchor="end" fill="#191C1F" opacity="0.55" font-family="Courier New, monospace" font-size="11" letter-spacing="1.2">ABSTRACT CITY PAIR — NOT TO SCALE</text>
+  <path d="M46 68H1554" stroke="#191C1F" stroke-width="1.5"/>
+  <g clip-path="url(#field)">
+    <g fill="none" stroke="#191C1F" stroke-width="1" opacity="0.075">
+      <path d="M-60 398C124 195 314 118 528 145C740 172 799 72 1018 91C1263 112 1429 275 1662 175"/>
+      <path d="M-49 438C135 237 321 158 532 182C746 207 819 111 1025 128C1255 147 1438 308 1652 217"/>
+      <path d="M-35 480C152 280 339 198 548 220C752 241 838 151 1036 165C1255 182 1440 345 1642 260"/>
+      <path d="M-12 522C174 330 359 243 563 258C771 273 860 190 1053 204C1263 219 1444 380 1625 307"/>
+      <path d="M80 555C237 389 396 300 592 298C792 296 897 232 1081 246C1271 261 1435 412 1588 362"/>
+      <path d="M229 572C355 438 481 359 649 346C822 332 947 285 1115 298C1280 311 1411 434 1534 420"/>
+    </g>
+    <g stroke="#191C1F" opacity="0.12" stroke-width="1">
+      <path d="M320 90V514M640 90V514M960 90V514M1280 90V514" stroke-dasharray="2 8"/>
+      <path d="M46 302H1554" stroke-dasharray="2 8"/>
+    </g>
+    <g font-family="Courier New, monospace" font-size="10" letter-spacing="1.2" fill="#191C1F" opacity="0.45">
+      <text x="312" y="111">01 / ACCESS</text>
+      <text x="632" y="111">02 / NETWORK</text>
+      <text x="952" y="111">03 / FEASIBILITY</text>
+      <text x="1272" y="111">04 / SEQUENCE</text>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M162 310C434 76 1043 91 1424 310" stroke="#191C1F" stroke-width="2" opacity="0.28"/>
+      <path d="M162 310C481 522 1046 86 1424 310" stroke="#E34B32" stroke-width="5"/>
+      <path d="M162 310C477 548 1095 534 1424 310" stroke="#191C1F" stroke-width="2" opacity="0.25" stroke-dasharray="3 9"/>
+    </g>
+    <g fill="#F5F4EF" stroke="#191C1F" stroke-width="1.5" opacity="0.65">
+      <circle cx="415" cy="164" r="7"/><circle cx="760" cy="130" r="7"/><circle cx="1100" cy="164" r="7"/>
+      <circle cx="432" cy="456" r="7"/><circle cx="800" cy="492" r="7"/><circle cx="1168" cy="449" r="7"/>
+    </g>
+    <g fill="#F5F4EF" stroke="#E34B32" stroke-width="2">
+      <circle cx="432" cy="394" r="9"/><circle cx="785" cy="322" r="9"/><circle cx="1110" cy="215" r="9"/>
+    </g>
+    <g fill="#E34B32">
+      <circle cx="432" cy="394" r="3"/><circle cx="785" cy="322" r="3"/><circle cx="1110" cy="215" r="3"/>
+    </g>
+    <g transform="translate(789 290)">
+      <circle r="27" fill="#E34B32"/>
+      <path d="M-15 1L-4-2L3-13L7-12L4-1L16 2L16 5L3 4L-2 13L-5 12L-4 4L-15 5Z" fill="#F5F4EF"/>
+    </g>
+    <g font-family="Courier New, monospace" font-size="10" letter-spacing="1.3">
+      <g transform="translate(256 129)">
+        <rect width="92" height="25" fill="#F5F4EF" stroke="#191C1F" stroke-opacity="0.28"/>
+        <text x="12" y="17" fill="#191C1F">PATH 01</text>
+      </g>
+      <g transform="translate(258 428)">
+        <rect width="92" height="25" fill="#F5F4EF" stroke="#191C1F" stroke-opacity="0.28"/>
+        <text x="12" y="17" fill="#191C1F">PATH 03</text>
+      </g>
+      <g transform="translate(874 251)">
+        <rect width="116" height="28" fill="#E34B32"/>
+        <text x="13" y="19" fill="#F5F4EF" font-weight="700">PATH 02 / →</text>
+      </g>
+    </g>
+    <g transform="translate(162 310)">
+      <circle r="66" fill="#F5F4EF" fill-opacity="0.72" stroke="#191C1F" stroke-opacity="0.18"/>
+      <circle r="43" fill="none" stroke="#191C1F" stroke-opacity="0.28" stroke-dasharray="2 6"/>
+      <circle r="17" fill="#191C1F"/>
+      <circle r="5" fill="#F5F4EF"/>
+      <path d="M-81 0H-52M52 0H81M0-81V-52M0 52V81" stroke="#191C1F" opacity="0.4"/>
+    </g>
+    <g transform="translate(1424 310)">
+      <circle r="66" fill="#F5F4EF" fill-opacity="0.72" stroke="#191C1F" stroke-opacity="0.18"/>
+      <circle r="43" fill="none" stroke="#E34B32" stroke-opacity="0.6" stroke-dasharray="2 6"/>
+      <circle r="17" fill="#E34B32"/>
+      <circle r="5" fill="#F5F4EF"/>
+      <path d="M-81 0H-52M52 0H81M0-81V-52M0 52V81" stroke="#191C1F" opacity="0.4"/>
+    </g>
+    <g font-family="Courier New, monospace">
+      <text x="112" y="407" fill="#191C1F" font-size="12" font-weight="700" letter-spacing="1.4">CITY A</text>
+      <text x="112" y="425" fill="#191C1F" opacity="0.5" font-size="9" letter-spacing="1">ORIGIN</text>
+      <text x="1374" y="407" fill="#191C1F" font-size="12" font-weight="700" letter-spacing="1.4">CITY B</text>
+      <text x="1374" y="425" fill="#191C1F" opacity="0.5" font-size="9" letter-spacing="1">DESTINATION</text>
+    </g>
+  </g>
+  <path d="M46 535H1554" stroke="#191C1F" stroke-width="1.5"/>
+  <g transform="translate(46 558)">
+    <path d="M0 7H34" stroke="#E34B32" stroke-width="4"/>
+    <text x="48" y="11" fill="#191C1F" font-family="Courier New, monospace" font-size="10" letter-spacing="1.1">PROPOSED DIRECTION</text>
+    <path d="M272 7H306" stroke="#191C1F" stroke-width="1.5" opacity="0.4"/>
+    <text x="320" y="11" fill="#191C1F" opacity="0.55" font-family="Courier New, monospace" font-size="10" letter-spacing="1.1">ALTERNATIVE PATH</text>
+  </g>
+  <text x="1554" y="569" text-anchor="end" fill="#191C1F" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">COMPARE THE PATH. SEE THE NETWORK.</text>
+  <rect x="1540" y="582" width="14" height="14" fill="#191C1F"/>
+  <rect x="1518" y="582" width="14" height="14" fill="#E34B32"/>
+</svg>

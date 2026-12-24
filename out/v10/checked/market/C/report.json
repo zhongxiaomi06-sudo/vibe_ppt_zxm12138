@@ -1,0 +1,131 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1000,
+  "height": 1500,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "2f9acc9fae45afac0feef32cc4422fae428dfd005618662723b87a53a4e4a265",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RDDDDDDDDD",
+      "sha256": "268da5c3dcb87b417bd1297c6745c6e077e02a0418d6920b096ed523a18830e5",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 3
+      },
+      "score": 67.742,
+      "metrics": {
+        "balance": 100.0,
+        "density": 82.65,
+        "edge": 100.0,
+        "small": 43.15,
+        "fineprint": 100.0,
+        "alignment": 98.74,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 0.0,
+        "proximity": 40.0,
+        "center": [
+          0.5011,
+          0.5163
+        ],
+        "text_fill": 0.0311,
+        "detail": 0.7355,
+        "contrast_checked": 7,
+        "contrast_unknown": 0,
+        "min_contrast": 1.061
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n0"
+          ],
+          "amount": 11.0,
+          "target": 43.0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 1.9391,
+          "ratio": 1.061,
+          "target": 3.0,
+          "suggested_color": "#000000",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.2241,
+          "ratio": 2.776,
+          "target": 3.0,
+          "suggested_color": "#10389F",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n1"
+          ],
+          "amount": 0.3343,
+          "ratio": 2.666,
+          "target": 3.0,
+          "suggested_color": "#D74120",
+          "owner": 0
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n0",
+            "n3"
+          ],
+          "amount": 210.0003
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n1",
+            "n3"
+          ],
+          "amount": 199.9129
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n3",
+            "n1"
+          ],
+          "amount": 399.9129
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n0",
+            "n3"
+          ],
+          "amount": 1.0,
+          "ratio": 0.696
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2738 @@
+[
+  {
+    "task": "publications",
+    "arm": "oldB",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "8bc3e313098a464fad98c5acd14dc27b7f86e8de319413371b1ca66911b7986c",
+      "render": "07830f785176366e1d62cf4aaf739441bf394da90e42d633d401015a3489b2f2"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "462387dea1bd385116f5020b1028b98a72711b42a66109a0f2c4c5d043ad05df",
+    "plan": [
+      "D",
+      "D",
+      "?"
+    ],
+    "render": [
+      "?",
+      "?",
+      "R"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      3
+    ],
+    "png_sha256": [
+      "26cbe99762b0e2a42bdb63d6009da590fd9ef86942ce947aab15a42144fe3ac4",
+      "4b03104d9bcbd6d18b185dc25e581a95c1d5738090237dc25a7f1a3402961003",
+      "0db857f1c5a826500bbc2c831413c3c3d303378d1c007c1ec4c2787096e36549"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.125
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.13333
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.20833
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.24674
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.23291
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": true,
+          "reason": "similar_art_edges",
+          "similarity": 0.933
+        }
+      ]
+    }
+  },
+  {
+    "task": "identity",
+    "arm": "D",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "c574f1f4b25567433717cc6f5aec7d52cb2bc6326f8a50d4cb730e9673cfd3ef",
+      "render": "daa325fda787ddf8ac4f7575f734c3dfc96cd9565cc7fa757b28cc67aace040c"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "70216d9c9eafa73e46a64c3808c65ed0594dc1c3656b6743a117eb77e60d97f6",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "514091a86f6517c003808a5ca60fd59911af22d6b7474ad352c21c7d14f4acce",
+      "f98caa07920cfb9d1b6e555bbb69f243e7141b1130550f40e35643d8fc17f9e7",
+      "ede2b1f5a8dc0d86d2db728c8d03a172b085602668c0e2040feaf9095190ed45"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.03774
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.04918
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.59546
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "task": "identity",
+    "arm": "oldD",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "f198e1f44b0b1be1784d7582bb9fd97ad4b57f6b90b0b569d48615ffc562f957",
+      "render": "310fe8afd06d4d53f95f220cdc7bccbca42c89940bceaed00e5c66e15942f9de"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "6f043d2d2ce0020567ce820118719ae94c8c8961134817de6ab4637da1eed1b8",
+    "plan": [
+      "R",
+      "R",
+      "R"
+    ],
+    "render": [
+      "?",
+      "?",
+      "?"
+    ],
+    "plan_alerts": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      1,
+      2,
+      3
+    ],
+    "png_sha256": [
+      "b68518fd8adbfdc99faef5dffcab75292c6a00f1f06192db4d2801d75bcb6630",
+      "e643e8b5d286b0f6911dd98257e697b47eef4b595815fe5d077174f7e004e492",
+      "36d552a1885f55bd5c8858edc91f31c96d3a00df32087dba2e83d8ff96bc8e3d"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.18841
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.21127
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.25352
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.21636
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.13559
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "task": "social",
+    "arm": "D",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "55c7bcc2b47c19d2d7838cf5a3e0648ebed3cd1757b5efaba67e04ca9921544f",
+      "render": "fa471bb6d7b9062b030c22c25d8433994cac44e4db60c6e095b57fbc7fcdfdda"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "e9491d5a55e53cd91b8ed9315562c081ca2abcc8f28cf2adaf035256568d7198",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "84e59fad0f54b645720fffb12103e725ce53e4b3a919b5707f60cfa358e02bf9",
+      "29f4e319dc6a03f152780679c5b4e2e0ecc137f4d850056be030ce3011d440b2",
+      "64773bcc18662c457fbf246ab040a6e9387beaf314b1f18903dea4fb23cd16fc"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.02083
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.01786
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.38219
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.10361
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.11103
+        }
+      ]
+    }
+  },
+  {
+    "task": "publications",
+    "arm": "B",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "34fd0bafcf6a7dfbc920df5187348d85401bd681a62551cceaac8d8418ecec57",
+      "render": "3c8197da346f331f667ae76dd5e22baa294bbf0d73cee1a529e45e8638d329e5"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "27a56d8dbc7472aa37828e80790dd1d96a2890a3db95028082efa9a30f862d1f",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "U",
+      "U",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      1
+    ],
+    "png_sha256": [
+      "2b1bbd723f1fdfc465a4afa557185e2467555d6d556cbdf4a78cf65f21fe3298",
+      "8ab08f9cb158332083d3c3b684297746cca14ed8442f8ec3d50352bcd14131e2",
+      "6f864058d3efdf66afcca8ebbb3089a8a61ccde34e86c5beb850abcffd7c2334"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.18286
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.27933
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.18232
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.22822
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.22872
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.67153
+        }
+      ]
+    }
+  },
+  {
+    "task": "webinar",
+    "arm": "oldB",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "65c6002a4b767d70c599fe06e7287d630355d647c56d10f861cc4274cfa46e16",
+      "render": "b83d663c1184d89afefd8b048d14889957e2859f574b355fa61235d2bae2f4e9"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "29330489d21c00f01004858721fca0b2f9419ddf5e3677b4cfa15a7d77e31eaa",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "R",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [
+      [
+        1,
+        3
+      ]
+    ],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      3
+    ],
+    "png_sha256": [
+      "862f09aed6d1d2118e31a28adf88368429db91fb5c493cd57342e9b95bd36846",
+      "09ee8b9eadb9b189ee12eb014cf367d22a5d176f54026b2d2f1a2310a417d964",
+      "dcd2267a97ad80859d66d01d86fd6e4843cbbf74071b255417adc853ce015f1d"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.04225
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.0597
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.03175
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.20742
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.53195
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.19025
+        }
+      ]
+    }
+  },
+  {
+    "task": "identity",
+    "arm": "B",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "8dc467411e118e3f1a3b6d07ac02ecee523d73243fac03d13e575d15328ba229",
+      "render": "ff205d0e517fcfa7eeb0d5c0d6892ff79ae0dd14fe200db9174dd59c7a26cabc"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "743ace5826e94bd1d71773fb9c3014e47000e89bbe96c754e567ec9799240e5b",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "30e6976860be294e43dfe07a1fbd956d3e7be02b6b6ce6555739cc929fef8066",
+      "4640cd545f8713ec8b674817e8189f9963ef05605cdb2f33fda214b0b50a6205",
+      "d71290a8e90614c9ea7950bc63921a163c20458fa9382b0be5940802e34847ee"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.07042
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.06944
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.08571
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.55821
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.50616
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.61684
+        }
+      ]
+    }
+  },
+  {
+    "task": "market",
+    "arm": "B",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "b8d39b19273a94da6d3128b09eb3bfdf4ac11c47137c198b9a9b97dd10474ba8",
+      "render": "bc5c3928e167e5592823502b7060205f7def7ebe50711d943fe90df24616569a"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "21e863a71e20c6f6c780c2bc06e51d457375922ee685c5e574cdc6746e377905",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "?",
+      "R",
+      "?"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [
+      [
+        1,
+        3
+      ]
+    ],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      3
+    ],
+    "png_sha256": [
+      "ab60d63669d8f0179ee49bf256fc3f6e4535eda42711a8771ed425b1937d1a48",
+      "151b6d2e4f2ecf77fea8a02dd566c43f6063d60eb48da5d51dfe470f56006cb2",
+      "17e0b5d0082728510411a6eb6d014d654be8fbe0d7bae2eaeb522e723039d6a1"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.15789
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.16667
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.12676
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.36139
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.36892
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.10627
+        }
+      ]
+    }
+  },
+  {
+    "task": "air",
+    "arm": "D",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "63e3e7ea623004dbe1d894b2c9f723af9289bdeee7b6f4e61b0633065432aba8",
+      "render": "44e20856aea93b9de6cfef2ace22333b8042526ac3c110f7fdf5fafb0260f688"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "6b699846e2e26ca41dbcfd9f7a201c82969b50b8cb2520e2eacbf3b3cbb5903c",
+    "plan": [
+      "R",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [
+      [
+        1,
+        2
+      ]
+    ],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "309f64e06943750de69f51e6392771b1c80f8eeb0af1bcd9461ae9c98bb4a5cd",
+      "939a7d018335f7cc2c6d0e96a0dbceda3a3f2a34075351fa432d3ab4e1f514d8",
+      "0a0ed07f2b2682d2693a99f1e5c755ff523b4e800f5148d7a61c2c8fea4bb9dd"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.02083
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.02273
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.0
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.00879
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.43489
+        }
+      ]
+    }
+  },
+  {
+    "task": "air",
+    "arm": "B",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "6e891f2c8b109663ab6b7ac535bec55e7d9f83dbea1e017e636c56dab2feca0a",
+      "render": "1068316c6ccaba916f0c564ffeae99eaa8d82a394bbad992a1a1af3b77f6c7f9"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "109cec9b50562522931900e08c3dc7d877358fb0bf1a6db0cac148a3bfdd87a1",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "R",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [
+      [
+        1,
+        2
+      ]
+    ],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      2
+    ],
+    "png_sha256": [
+      "2d86c226d4798ac10aff7fc162376cbad0488de7043433d26e199e6916f5ea84",
+      "9b9b8db09327a856dbf461c9f604115c2ce01a8f68ef6eaaed22da2c4a14bdfc",
+      "4ba8a2e79df4a0687f00d10684aadbd4641e2112555e1e8ef1e79df3f6d18fb3"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.09677
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.03333
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.01587
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.09258
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.16968
+        }
+      ]
+    }
+  },
+  {
+    "task": "market",
+    "arm": "D",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "95e1e3b231fb64e866c83fe63c179ad3c22247acc1ffd1bac7b16d3e9da18bce",
+      "render": "c4ce24b929bc53a3b95cf628fd55b8da7b850f859d6943cc47e8abd9af093679"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "b2138bd5e9ab5e579b0fc40a4ea5e7b3568462c446331e89bd95629097b387c2",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "98e2b869389e1441efd4409fcb94a7c239b98756b908f11c36c4123f2fd003a5",
+      "04a4a5a3ca54349f0d436901fb81df4c571d5add2749e086e3c7dcc12c26549c",
+      "6f6337467f733a0b1e56b914dab519ac54f5feec1efe7cabe166be85471a960e"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.13559
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.08108
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.10317
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.42226
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.4645
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.46266
+        }
+      ]
+    }
+  },
+  {
+    "task": "air",
+    "arm": "oldB",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "97ce6371d90e74d34faaed04aaf036c9109a8149049d7769bf70535dab6e2a99",
+      "render": "68b9148dce0a896046313a0478e88a0c5202feb094a84ecb35039e4a1437ffe5"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "e6e659dfa8652a21eb4e604438a542520a0029a88e184155216a63350b020ff8",
+    "plan": [
+      "R",
+      "R",
+      "R"
+    ],
+    "render": [
+      "R",
+      "R",
+      "R"
+    ],
+    "plan_alerts": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      2,
+      3
+    ],
+    "png_sha256": [
+      "3ddabc2dd3e8f7e6e64443ed3086a29ad1c2c8d73c67e684e55a53aec9dc61a7",
+      "add6c4ddd7b0fb05c7b037f0f0b4c3d813504747dfbdb511e2aa2b20c9e8649f",
+      "69db8030aa7e2a4b75d580aa97103e329e8a876da3841592a69e4340ef56e052"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.08065
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.08475
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.05172
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.73837
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "task": "social",
+    "arm": "oldB",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "f374b110bbd21ab17f58769a5d04234d07463e188d41cd187d758c232fccd58d",
+      "render": "c79d92aa5a785a1e71a9396677a7f31e7ce56d975b370ac9620c820fd22d9d41"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "f3ce27ca91a47f1db2e72cbd5491e84273d63204d443f46227d6ce4300d49933",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      1,
+      2,
+      3
+    ],
+    "png_sha256": [
+      "89e734e198e3e7bf7696b6320ab449b2c25aad32a7d6b39a62dfb461a645ad40",
+      "800c186efd63aba81fd4f9fe3c43846f0b7caf00bd6afc07d66717cd4b887d42",
+      "d6dfac713fd8fc7f0ed1443d4fb283fa9bfb169200db484e6baac1c3b6f77683"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.01515
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.01515
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.04615
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.09982
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "task": "market",
+    "arm": "oldB",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "60fbd7043c8c5ca399472d7f3a740f100999b38a7d405fe05b47407653255c9e",
+      "render": "76625be9f4e4d8a9ac77fa3291c92e57669a3181385cd5f2607b9131e66fa84d"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "39e70700c21d86e90ceb8e0335221930a75ada2a2aa3f23e98ce4981f1991ede",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "?",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "unresolved",
+    "verified_three": false,
+    "redraw": [],
+    "png_sha256": [
+      "b6ee1a270ae2f2e3da0071b3e1d2887753a9bbd19ec61790ab17f0fa7a27441f",
+      "fad481131797843ac9b27522df1a32c01c6f813824d197b5d268ddc913d47adb",
+      "aafe6b6e12e16fcc2363b11c6f56f0758fdcff42143a4a7d045a3cf7017413ba"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.12658
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.14744
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.13548
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.21379
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.04496
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.21563
+        }
+      ]
+    }
+  },
+  {
+    "task": "publications",
+    "arm": "oldD",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "4ba15443e2abda4c9a863c7b6b8efc8c1fed6ff720a348bb3555422df1b98177",
+      "render": "af8892e51c5d195008c4e862218f2873f5752524552b8d1b603bb50ce7f5d292"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "08e697654fd6eed6423a372ebb8a7b9d2216dbdf8bb4f85f158b9b2926c1687f",
+    "plan": [
+      "R",
+      "R",
+      "R"
+    ],
+    "render": [
+      "R",
+      "R",
+      "R"
+    ],
+    "plan_alerts": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      2,
+      3
+    ],
+    "png_sha256": [
+      "b4c9f6b7a6cc9314bc8a4943106676dd15d3c97cd573a75fc79f02e74c78bb28",
+      "5acfe7be55c7314cd3331acc5b07e1a098b8d4e54a527f58500279cf3416cf12",
+      "e35c47b6431d1c24c2966f0fa5e57c8d7457a4a693e10e91592d534596d49d23"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.16923
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.19118
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.23333
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.05062
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.27507
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "task": "social",
+    "arm": "B",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "8965d4876ea07f3f12f4d7b72dc146df8696f7cadb4dc0613d01735e3ebf4988",
+      "render": "6df64b3beb227c0a677052cb78a3a44f20d44ae810402e5daf31b7b5fa709264"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "6a73430039adead391e65e525b783f87ac60029820d892206b67ada049d103e4",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      1,
+      2,
+      3
+    ],
+    "png_sha256": [
+      "dac6bb46c2561eec1744541e78e9a4b455b56d9733828c44c5dc44070c248f63",
+      "47c6d039961805d981e7fada479bbdd89a8f4cb694f781a1d23cec0463bdf64a",
+      "cca6ead0165c8b14243e06efca685076a51a85e92867c87c8bfa3c484c25475e"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.07143
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.05556
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.08219
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.03251
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.01398
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.05261
+        }
+      ]
+    }
+  },
+  {
+    "task": "webinar",
+    "arm": "D",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "8169fdcdeb0e87690f019fae983c0faccc8e11b55910dad0c908c148c61960cd",
+      "render": "f1cad2cab632c5f0682600028b2a67e59a0344218ee0582be614c141ff287374"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "dce69369d257db17ddcf4e4a6def25b53531367d6b71aa0d0d5750fcb7404a89",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "edab741c4b860485284bc094f28d03006f18c76c65c9797b35ffa7f9a76abca0",
+      "a3f76109b129fd8f4762b9aabe5615270f560f9c787c16905cade799a2bea2fd",
+      "3698899f041924b5b935843e4d263010a8194913998c7371724be7a2556bbf61"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.07143
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.02273
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.12408
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.19755
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.13392
+        }
+      ]
+    }
+  },
+  {
+    "task": "identity",
+    "arm": "oldB",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "e5ace0814ac715fc379d1156e7e383bc7d274a200592d5bbef100c21ce973bf8",
+      "render": "47801df28b042862626e012d8af759f7d5e760e89a4e6c16d1043dc0b1a8bdca"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "6ec1cbaa0c75be4317155477658cdb2c0479d3bd979860ee76eb3371c613f13e",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      2,
+      3
+    ],
+    "png_sha256": [
+      "03230fae6e57f3f97f95a43d68dc8c13948b44fb0771a23c197c74bad822fe5d",
+      "d94b985843322ff1c52d79f319005409e2f02ab5af9176082dc745c2552bec94",
+      "7c07d9e48b47f911809dd7f34d3f30edfe07900afd28d96fa100ca8809e5c303"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.04762
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.07692
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.03896
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.44699
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.01424
+        }
+      ]
+    }
+  },
+  {
+    "task": "air",
+    "arm": "oldD",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "60e5bc92224a7ef098ce94400af0b28dec022b34ce173a2fb53eeb50ae3cc4f3",
+      "render": "c36a9bd6b6eeda82c029a1b5c26cfd34dae6a57fd380239e48d657d5c923d359"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "d44f6313bcd23e924ede50b9d9fa95e9efd0c8a1e99e484330c2b22d6c4e7e2c",
+    "plan": [
+      "R",
+      "R",
+      "R"
+    ],
+    "render": [
+      "R",
+      "R",
+      "R"
+    ],
+    "plan_alerts": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      2,
+      3
+    ],
+    "png_sha256": [
+      "2e497452623f035a16c5e9117ab207bb1ea3f3c19b0b1aa764c313cc66264de5",
+      "8b928e68d1507394e0bc7a1b3a72b63cfb92c275f70b213a7b9123e015daaae1",
+      "38997ada7e19503415d380686fd59ee2e16bb7a1bfa7644e7f499ce8c194d6a4"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.25397
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.37879
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.26667
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.08643
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.49631
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "task": "market",
+    "arm": "oldD",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "d54ec62b75f53ea01709f2f4dc161dacbf591dc651699482266841b20ac6ed45",
+      "render": "0330b818e02f91911515582249bee712d8a3ac46822deb057419e3c729203dca"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "73466d309e84a86989c94fa606706df93d3e320babc5f76cddaaf3e1400408bb",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "aa8be7dada8f69b88a4bf7f131896b6fd81530be54c98667b582f0b086c3e900",
+      "0d93c14ba9a04213c5a6dd5b65f92a537dbf7f6b12458e7259a9d084c4b8f7c4",
+      "6347e5c2fcded37a6026df2f3dd0df7d249fb72a3f9e2865c0486ed06f8c4cfb"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.26842
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.22727
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.31138
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.02813
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.36422
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.08797
+        }
+      ]
+    }
+  },
+  {
+    "task": "webinar",
+    "arm": "B",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "f149d442cb312fa4f1f662970a9c1e1ee56dd7bf559952340e352480965c4bfa",
+      "render": "123cb7fe568fadd4f5ee636f639912ffe2532456fdc376de393f47adb7192be0"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "8c923fae5c8745dc03c5d377a49a6e3b71147a8ef11c8ed5837a691983f1d10a",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "R",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [
+      [
+        1,
+        2
+      ]
+    ],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      2
+    ],
+    "png_sha256": [
+      "ac434d0df54241be8dca56ba76f5f2569a627ed191ea4e91aaee99f4e4931322",
+      "f26887351cf661993759985262cb204dcb2ece74c4b0e5a682d3675677da742c",
+      "c5fe9d8ca042a608d267133a2d76ab8a586e1b4df4fc5afc93169747fd0182ea"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.08955
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.05634
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.04918
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.41813
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.2083
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.24456
+        }
+      ]
+    }
+  },
+  {
+    "task": "webinar",
+    "arm": "oldD",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "071e256cc2b50d7dce499998f10780a435b0651423a8206c884d7705a1fe18cf",
+      "render": "15bc87bfde4a2161e17baa3df1fe2d5a87bca561f26d17c46a6117d0b0bf8040"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "5c48894ba139ae4c49dd19510d16361bdead70a49ef47d559438b490c73ef593",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "R",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [
+      [
+        1,
+        3
+      ]
+    ],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      3
+    ],
+    "png_sha256": [
+      "6b075b1587d667c2788a9c54742c430101e75f32275e47a4ec624cbc7358d7be",
+      "3370045c8c22021c6d3c30a9549b31c3a824eff42b3eaa6794f9658af099733a",
+      "c24842f120ccc015a654ddc6d40078ebf84531beb9ef8b74f6d04593a7fd2238"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.39394
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.32353
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.39683
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.09275
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.16729
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.08629
+        }
+      ]
+    }
+  },
+  {
+    "task": "social",
+    "arm": "oldD",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "0f1261a690db7b6558b6154303c426fc18186219581aad138b58aa573677555e",
+      "render": "a2caf92668bcf7e9de6cc44746491ecd72fd02186dbc1b6efa00e457e6d6f036"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "30f3186514ead7a52a8b7a89695ecb26f1f271f90ba8a5bc0d46279e1137aa3c",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "c85f8cf20df9f65b290f6d4764792a83b4a084f1a8f17f023daa9fb9703107df",
+      "7b013fb71e5ff0d70d4f3a9047d2c085e6fd0a91af39b5c43d0958237fcc925a",
+      "36d22da47aeb4dc255877823e783c4df376c9d0ce7876a85d8975e26394ad90f"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.04615
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.06154
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.0
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.21791
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.16458
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.4401
+        }
+      ]
+    }
+  },
+  {
+    "task": "publications",
+    "arm": "D",
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "4743e99df586cff90ab845642f203c1d165610697880ed28c5bca6d8bbefaa5e",
+      "render": "1c587614b89c98f21a905da6838c91a150ac6edbb8267979115b811ec4f6062e"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 2,
+      "render": 2
+    },
+    "evidence_sha256": "029ae24cd2ebc321c080607ff6ff0ee7d9e7e72cdfeaaf9eccc27eecfaddf908",
+    "plan": [
+      "D",
+      "D",
+      "D"
+    ],
+    "render": [
+      "D",
+      "D",
+      "D"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "verified",
+    "verified_three": true,
+    "redraw": [],
+    "png_sha256": [
+      "aa74f9f835cf50a72884de80eb0ee75bc71c021d81bcb78619052f48e3615239",
+      "721381cb19de60cfe1a2f44cfc13ebd63d9a42d92810676bc7ca2b30e1423174",
+      "acc693f521ae3cb1cc48a8e633f3edd854a8f1425e7a5c7028a93109da8cd639"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.03333
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.01724
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.01639
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.32465
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.25725
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.6362
+        }
+      ]
+    }
+  }
+]

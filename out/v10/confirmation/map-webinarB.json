@@ -1,0 +1,26 @@
+[
+  {
+    "code": "second3",
+    "sha256": "3c76fc0a44ebd3a18b3d1afa0c8fa14f7cdbe7227fb4519f685a4fb7a446dff4"
+  },
+  {
+    "code": "first3",
+    "sha256": "c5fe9d8ca042a608d267133a2d76ab8a586e1b4df4fc5afc93169747fd0182ea"
+  },
+  {
+    "code": "second1",
+    "sha256": "9ce02e9aec237a89ff51aa10c9bfc8e158c3fcf6ccb1d14b7b9467efaf5a1068"
+  },
+  {
+    "code": "first2",
+    "sha256": "f26887351cf661993759985262cb204dcb2ece74c4b0e5a682d3675677da742c"
+  },
+  {
+    "code": "first1",
+    "sha256": "ac434d0df54241be8dca56ba76f5f2569a627ed191ea4e91aaee99f4e4931322"
+  },
+  {
+    "code": "second2",
+    "sha256": "6bf62286be4489af9e848148e293afd4cdae00bdef0f7579d4e5cc869ccf56b1"
+  }
+]

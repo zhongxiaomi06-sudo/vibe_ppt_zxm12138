@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 982 540" role="img" aria-label="Two abstract urban orbit systems connected by a luminous potential air route">
+  <defs>
+    <pattern id="microgrid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0V54" fill="none" stroke="#B7D4D8" stroke-width="0.7" opacity="0.055"/>
+    </pattern>
+    <radialGradient id="leftGlow" cx="0.18" cy="0.75" r="0.65">
+      <stop offset="0" stop-color="#245368" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#071B2C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightGlow" cx="0.82" cy="0.2" r="0.58">
+      <stop offset="0" stop-color="#1B4C58" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#071B2C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="route" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F3F6F4"/>
+      <stop offset="0.45" stop-color="#A9E8DD"/>
+      <stop offset="1" stop-color="#78D6C6"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="coreGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="982" height="540" fill="#071B2C"/>
+  <rect width="982" height="540" fill="url(#microgrid)"/>
+  <rect width="982" height="540" fill="url(#leftGlow)"/>
+  <rect width="982" height="540" fill="url(#rightGlow)"/>
+  <path d="M0 64H982" stroke="#C6DADD" opacity="0.12"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2.1" fill="#D6E4E4">
+    <text x="4" y="36" opacity="0.72">CONNECTION STUDY</text>
+    <text x="978" y="36" text-anchor="end" opacity="0.48">ABSTRACT CITY PAIR / NOT TO SCALE</text>
+  </g>
+  <g transform="translate(184 348)">
+    <circle r="164" fill="none" stroke="#8BAEB8" stroke-width="1" opacity="0.09"/>
+    <circle r="128" fill="none" stroke="#8BAEB8" stroke-width="1" opacity="0.17"/>
+    <circle r="93" fill="none" stroke="#8BAEB8" stroke-width="1" opacity="0.23"/>
+    <circle r="56" fill="none" stroke="#8BAEB8" stroke-width="1" opacity="0.26" stroke-dasharray="2 7"/>
+    <ellipse rx="183" ry="78" transform="rotate(-24)" fill="none" stroke="#8BAEB8" opacity="0.18"/>
+    <ellipse rx="148" ry="52" transform="rotate(31)" fill="none" stroke="#8BAEB8" opacity="0.14"/>
+    <path d="M-184 0H184M0-184V184" stroke="#A6BEC4" opacity="0.11"/>
+    <g fill="#BCD1D5" opacity="0.55">
+      <circle cx="-119" cy="-48" r="3"/><circle cx="-77" cy="74" r="2.5"/><circle cx="42" cy="-88" r="3"/>
+      <circle cx="88" cy="24" r="2.5"/><circle cx="126" cy="-62" r="3"/><circle cx="-33" cy="52" r="2"/>
+      <circle cx="-145" cy="48" r="2"/><circle cx="18" cy="126" r="2.5"/>
+    </g>
+    <g fill="none" stroke="#9AB8C0" opacity="0.2">
+      <path d="M-119-48L-33 52L-77 74M42-88L88 24L126-62M-33 52L18 126"/>
+    </g>
+    <circle r="25" fill="#0D2A3B" stroke="#F3F6F4" stroke-width="1.2" opacity="0.96"/>
+    <circle r="7" fill="#F3F6F4" filter="url(#coreGlow)"/>
+    <path d="M-8-38H8M0-46V-30" stroke="#F3F6F4" opacity="0.55"/>
+  </g>
+  <g transform="translate(798 177)">
+    <circle r="153" fill="none" stroke="#8BAEB8" stroke-width="1" opacity="0.09"/>
+    <circle r="119" fill="none" stroke="#8BAEB8" stroke-width="1" opacity="0.17"/>
+    <circle r="84" fill="none" stroke="#8BAEB8" stroke-width="1" opacity="0.23"/>
+    <circle r="49" fill="none" stroke="#8BAEB8" stroke-width="1" opacity="0.28" stroke-dasharray="2 7"/>
+    <ellipse rx="174" ry="71" transform="rotate(22)" fill="none" stroke="#8BAEB8" opacity="0.18"/>
+    <ellipse rx="136" ry="47" transform="rotate(-35)" fill="none" stroke="#8BAEB8" opacity="0.14"/>
+    <path d="M-174 0H174M0-174V174" stroke="#A6BEC4" opacity="0.11"/>
+    <g fill="#BCD1D5" opacity="0.55">
+      <circle cx="-111" cy="39" r="3"/><circle cx="-65" cy="-74" r="2.5"/><circle cx="48" cy="77" r="3"/>
+      <circle cx="83" cy="-35" r="2.5"/><circle cx="117" cy="54" r="3"/><circle cx="-27" cy="-46" r="2"/>
+      <circle cx="-134" cy="-38" r="2"/><circle cx="24" cy="-119" r="2.5"/>
+    </g>
+    <g fill="none" stroke="#9AB8C0" opacity="0.2">
+      <path d="M-111 39L-27-46L-65-74M48 77L83-35L117 54M-27-46L24-119"/>
+    </g>
+    <circle r="25" fill="#0D2A3B" stroke="#78D6C6" stroke-width="1.2"/>
+    <circle r="7" fill="#78D6C6" filter="url(#coreGlow)"/>
+    <path d="M-8-38H8M0-46V-30" stroke="#78D6C6" opacity="0.65"/>
+  </g>
+  <path d="M184 348C339 120 594 74 798 177" fill="none" stroke="#78D6C6" stroke-width="15" stroke-linecap="round" opacity="0.09" filter="url(#glow)"/>
+  <path d="M184 348C339 120 594 74 798 177" fill="none" stroke="url(#route)" stroke-width="2.8" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M184 348C339 120 594 74 798 177" fill="none" stroke="#F3F6F4" stroke-width="0.8" stroke-dasharray="1 10" opacity="0.72"/>
+  <g transform="translate(507 139) rotate(5)">
+    <path d="M-22 1L-5-3L5-19L10-18L6-2L24 3L24 7L5 6L-3 18L-7 17L-6 5L-22 6Z" fill="#F3F6F4"/>
+  </g>
+  <g font-family="Courier New, monospace" font-size="10" letter-spacing="1.4">
+    <text x="148" y="408" fill="#F3F6F4">CITY A</text>
+    <text x="148" y="427" fill="#9CB7BE" font-size="9">ORIGIN SYSTEM</text>
+    <text x="764" y="237" fill="#F3F6F4">CITY B</text>
+    <text x="764" y="256" fill="#9CB7BE" font-size="9">DESTINATION SYSTEM</text>
+  </g>
+  <g transform="translate(423 78)">
+    <rect width="137" height="25" rx="12.5" fill="#0D2B3A" stroke="#78D6C6" stroke-opacity="0.42"/>
+    <circle cx="15" cy="12.5" r="3" fill="#78D6C6"/>
+    <text x="28" y="16" fill="#C9EAE4" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.4">POTENTIAL AIR LINK</text>
+  </g>
+  <g stroke="#B8CDD1" opacity="0.3">
+    <path d="M20 486H42M31 475V497M940 486H962M951 475V497"/>
+  </g>
+  <path d="M0 474H982" stroke="#C6DADD" opacity="0.12"/>
+  <text x="4" y="510" fill="#D6E4E4" opacity="0.72" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.1">TWO CITIES. ONE NEW POSSIBILITY.</text>
+  <text x="978" y="510" text-anchor="end" fill="#D6E4E4" opacity="0.45" font-family="Courier New, monospace" font-size="9" letter-spacing="1.1">ILLUSTRATIVE NETWORK MODEL</text>
+</svg>

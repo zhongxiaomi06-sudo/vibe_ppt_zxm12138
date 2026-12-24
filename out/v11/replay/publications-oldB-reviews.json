@@ -1,0 +1,62 @@
+[
+  {
+    "stage": "plan",
+    "reviewer": "archive-plan-1",
+    "key": "8bc3e313098a464fad98c5acd14dc27b7f86e8de319413371b1ca66911b7986c",
+    "decisions": [
+      "D",
+      "D",
+      "R"
+    ],
+    "observations": [
+      "pairwise.csv #1/oldB2/oldB1/plan_judge_1",
+      "pairwise.csv #1/oldB3/oldB1/plan_judge_1",
+      "pairwise.csv #1/oldB3/oldB2/plan_judge_1"
+    ]
+  },
+  {
+    "stage": "plan",
+    "reviewer": "archive-plan-2",
+    "key": "8bc3e313098a464fad98c5acd14dc27b7f86e8de319413371b1ca66911b7986c",
+    "decisions": [
+      "D",
+      "D",
+      "D"
+    ],
+    "observations": [
+      "pairwise.csv #1/oldB2/oldB1/plan_judge_2",
+      "pairwise.csv #1/oldB3/oldB1/plan_judge_2",
+      "pairwise.csv #1/oldB3/oldB2/plan_judge_2"
+    ]
+  },
+  {
+    "stage": "render",
+    "reviewer": "archive-image-1",
+    "key": "07830f785176366e1d62cf4aaf739441bf394da90e42d633d401015a3489b2f2",
+    "decisions": [
+      "D",
+      "D",
+      "R"
+    ],
+    "observations": [
+      "pairwise.csv #1/oldB2/oldB1/image_judge_1",
+      "pairwise.csv #1/oldB3/oldB1/image_judge_1",
+      "pairwise.csv #1/oldB3/oldB2/image_judge_1"
+    ]
+  },
+  {
+    "stage": "render",
+    "reviewer": "archive-image-2",
+    "key": "07830f785176366e1d62cf4aaf739441bf394da90e42d633d401015a3489b2f2",
+    "decisions": [
+      "R",
+      "R",
+      "R"
+    ],
+    "observations": [
+      "pairwise.csv #1/oldB2/oldB1/image_judge_2",
+      "pairwise.csv #1/oldB3/oldB1/image_judge_2",
+      "pairwise.csv #1/oldB3/oldB2/image_judge_2"
+    ]
+  }
+]

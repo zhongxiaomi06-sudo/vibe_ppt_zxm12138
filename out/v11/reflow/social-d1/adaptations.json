@@ -1,0 +1,268 @@
+{
+  "schema": "miyu.adaptations/1",
+  "slot": 1,
+  "source_sha256": "3577ad299b390880a67e8ed6abc9534ad76eb6ed0e887edbb15739e66d531c6d",
+  "artwork_sha256": "4f98fc02b9b0d868709836fbb8de476d342d430492b33abaa0b8f7b54f8152de",
+  "viewBox": "0 0 1080 697",
+  "source": {
+    "passed": true,
+    "quality": "verified",
+    "hard": {
+      "missing": 0,
+      "outside": 0,
+      "overflow": 0,
+      "collision": 0,
+      "occlusion": 0,
+      "contrast": 0
+    },
+    "selected": "authored",
+    "layout": "south",
+    "preflight": {
+      "boxes": {
+        "art": [
+          0,
+          653,
+          1080,
+          697
+        ],
+        "eyebrow": [
+          55,
+          55,
+          970,
+          32
+        ],
+        "lead": [
+          55,
+          402,
+          970,
+          138
+        ],
+        "note": [
+          55,
+          568,
+          970,
+          35
+        ],
+        "title": [
+          55,
+          115,
+          970,
+          259
+        ]
+      },
+      "problems": [],
+      "warnings": [],
+      "labels": 0,
+      "loadedFaces": [
+        "archivo-black",
+        "dm-sans",
+        "fraunces-italic",
+        "space-grotesk"
+      ]
+    },
+    "size": [
+      1080,
+      1350
+    ],
+    "file": "source/index.png",
+    "html": "source/index.html",
+    "sha256": "a9a65f359d0a4039020051a31f58c5f16760ad307829c30d0da40316b185a4a6"
+  },
+  "sizes": [
+    {
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            0,
+            383,
+            1080,
+            697
+          ],
+          "eyebrow": [
+            55,
+            72,
+            534,
+            28
+          ],
+          "lead": [
+            639,
+            61,
+            386,
+            189
+          ],
+          "note": [
+            639,
+            268,
+            386,
+            55
+          ],
+          "title": [
+            55,
+            118,
+            534,
+            194
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "archivo-black",
+          "dm-sans",
+          "fraunces-italic",
+          "space-grotesk"
+        ]
+      },
+      "size": [
+        1080,
+        1080
+      ],
+      "file": "1080x1080/index.png",
+      "html": "1080x1080/index.html",
+      "sha256": "e464a60663f428bbd867a17cdbf95f0fe79a0afed8c9e4bb0d63cb046eb085a1"
+    },
+    {
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            0,
+            653,
+            1080,
+            697
+          ],
+          "eyebrow": [
+            55,
+            55,
+            970,
+            32
+          ],
+          "lead": [
+            55,
+            402,
+            970,
+            138
+          ],
+          "note": [
+            55,
+            568,
+            970,
+            35
+          ],
+          "title": [
+            55,
+            115,
+            970,
+            259
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "archivo-black",
+          "dm-sans",
+          "fraunces-italic",
+          "space-grotesk"
+        ]
+      },
+      "size": [
+        1080,
+        1350
+      ],
+      "file": "1080x1350/index.png",
+      "html": "1080x1350/index.html",
+      "sha256": "a9a65f359d0a4039020051a31f58c5f16760ad307829c30d0da40316b185a4a6"
+    },
+    {
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            0,
+            1027,
+            1080,
+            697
+          ],
+          "eyebrow": [
+            55,
+            74,
+            970,
+            39
+          ],
+          "lead": [
+            55,
+            531,
+            970,
+            166
+          ],
+          "note": [
+            55,
+            730,
+            970,
+            41
+          ],
+          "title": [
+            55,
+            146,
+            970,
+            352
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "archivo-black",
+          "dm-sans",
+          "fraunces-italic",
+          "space-grotesk"
+        ]
+      },
+      "size": [
+        1080,
+        1920
+      ],
+      "file": "1080x1920/index.png",
+      "html": "1080x1920/index.html",
+      "sha256": "c8969f31b8bc99c6ecd757bd432d457e58f8cb883a159a547b20fa1f4090fd1c"
+    }
+  ],
+  "usable_count": 3,
+  "technical_pass": true,
+  "creative_count": 1
+}

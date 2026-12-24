@@ -1,0 +1,89 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "verified",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1600,
+  "height": 900,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "fc4eca8d9bf222a30261da8d2317d025cdca1b94070ce4ff4d08771803abe254",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "LRLLRDDLLD",
+      "sha256": "bc54b86ddff4de0f0a0123cd765b501742f51125e2128ba9263d67c6f084ecee",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 91.251,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 100.0,
+        "alignment": 95.71,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 34.92,
+        "center": [
+          0.4452,
+          0.4658
+        ],
+        "text_fill": 0.1014,
+        "detail": 0.2554,
+        "contrast_checked": 5,
+        "contrast_unknown": 0,
+        "min_contrast": 8.498
+      },
+      "issues": [
+        {
+          "kind": "proximity",
+          "ids": [
+            "n2",
+            "n3"
+          ],
+          "amount": 933.9219
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n3",
+            "n2"
+          ],
+          "amount": 933.9219
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n4",
+            "n5"
+          ],
+          "amount": 32.5625
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n5",
+            "n4"
+          ],
+          "amount": 32.5625
+        }
+      ]
+    }
+  ]
+}

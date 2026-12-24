@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1488 637">
+<defs>
+<linearGradient id="black" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19181F"/><stop offset="1" stop-color="#09090D"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7959C7"/><stop offset="1" stop-color="#513392"/></linearGradient>
+</defs>
+<!-- system annotation -->
+<g font-family="monospace" fill="#F3F0E8">
+<text x="64" y="168" font-size="13" letter-spacing="1.8">01 + 02</text>
+<text x="64" y="204" font-size="11" letter-spacing="1.2">SHARED GRID</text>
+<text x="64" y="226" font-size="11" letter-spacing="1.2">DISTINCT SIGNALS</text>
+</g>
+<path d="M64 250H266M64 142H266" stroke="#F3F0E8" stroke-opacity=".25"/>
+<path d="M64 142H118" stroke="#D9FF57" stroke-width="3"/>
+<path d="M286 124V512" stroke="#F3F0E8" stroke-opacity=".12"/>
+<circle cx="286" cy="318" r="4" fill="#D9FF57"/>
+<!-- regional cover -->
+<rect x="391" y="51" width="336" height="504" rx="3" fill="#000000" opacity=".28"/>
+<rect x="712" y="45" width="8" height="498" fill="#AAA5AE"/>
+<rect x="382" y="42" width="336" height="504" rx="2" fill="url(#black)"/>
+<rect x="382" y="42" width="18" height="504" fill="#050507"/>
+<rect x="400" y="42" width="6" height="504" fill="#D9FF57"/>
+<rect x="406" y="42" width="312" height="5" fill="#D9FF57"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#F3F0E8">
+<text x="426" y="82" font-size="18" font-weight="600">Digital Inequality</text>
+<text x="426" y="106" font-size="18" font-weight="600">in Southeast Asia</text>
+<text x="426" y="163" font-size="40" font-weight="800" letter-spacing="-1.4">Regional</text>
+<text x="426" y="201" font-size="34" font-weight="800" letter-spacing="-.8">Perspectives</text>
+</g>
+<text x="680" y="80" fill="#D9FF57" font-family="monospace" font-size="13" text-anchor="end">01 / 02</text>
+<path d="M426 226H680" stroke="#F3F0E8" stroke-opacity=".25"/>
+<!-- interrupted path, abstract and non-statistical -->
+<path d="M416 500H463V452M493 452H512V400H556M586 400H608V348H651M681 348H704V296" fill="none" stroke="#D9FF57" stroke-width="23" stroke-linecap="square"/>
+<path d="M686 258C627 263 610 300 625 332C642 368 622 394 583 409C538 426 522 459 535 501" fill="none" stroke="#8B68D5" stroke-width="16" stroke-linecap="round"/>
+<path d="M451 278H489V316H451Z" fill="#8B68D5"/>
+<path d="M426 518H680" stroke="#D9FF57" stroke-width="2"/>
+<text x="426" y="536" fill="#F3F0E8" font-family="monospace" font-size="9" letter-spacing="1.5">CONCEPT STUDY</text>
+<path d="M686 47H718V546H684C699 401 700 189 686 47Z" fill="#FFFFFF" opacity=".035"/>
+<!-- community cover -->
+<rect x="783" y="51" width="336" height="504" rx="3" fill="#000000" opacity=".28"/>
+<rect x="1104" y="45" width="8" height="498" fill="#AAA5AE"/>
+<rect x="774" y="42" width="336" height="504" rx="2" fill="url(#violet)"/>
+<rect x="774" y="42" width="18" height="504" fill="#392365"/>
+<rect x="792" y="42" width="6" height="504" fill="#D9FF57"/>
+<rect x="798" y="42" width="312" height="5" fill="#D9FF57"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#F3F0E8">
+<text x="818" y="82" font-size="18" font-weight="600">Digital Inequality</text>
+<text x="818" y="106" font-size="18" font-weight="600">in Southeast Asia</text>
+<text x="818" y="163" font-size="38" font-weight="800" letter-spacing="-1.5">Community</text>
+<text x="818" y="201" font-size="34" font-weight="800" letter-spacing="-.8">Voices</text>
+</g>
+<text x="1072" y="80" fill="#D9FF57" font-family="monospace" font-size="13" text-anchor="end">02 / 02</text>
+<path d="M818 226H1072" stroke="#F3F0E8" stroke-opacity=".35"/>
+<!-- gathering currents -->
+<g fill="none" stroke="#F3F0E8" stroke-linecap="round">
+<path d="M810 464C779 382 827 294 912 274C997 254 1075 309 1085 392" stroke-width="13" opacity=".35"/>
+<path d="M842 478C817 418 850 350 910 329C970 308 1032 342 1048 401" stroke-width="10" opacity=".72"/>
+<path d="M882 487C867 451 885 408 921 393C957 378 998 396 1012 431" stroke-width="7"/>
+</g>
+<g fill="#D9FF57">
+<circle cx="810" cy="464" r="12"/><circle cx="912" cy="274" r="16"/><circle cx="1085" cy="392" r="10"/>
+<circle cx="842" cy="478" r="9"/><circle cx="910" cy="329" r="12"/><circle cx="1048" cy="401" r="15"/>
+<circle cx="882" cy="487" r="8"/><circle cx="921" cy="393" r="18"/><circle cx="1012" cy="431" r="9"/>
+<circle cx="960" cy="472" r="13"/><circle cx="1000" cy="490" r="6"/><circle cx="865" cy="303" r="7"/>
+</g>
+<circle cx="946" cy="442" r="17" fill="#F3F0E8"/>
+<path d="M818 518H1072" stroke="#D9FF57" stroke-width="2"/>
+<text x="818" y="536" fill="#F3F0E8" font-family="monospace" font-size="9" letter-spacing="1.5">CONCEPT STUDY</text>
+<path d="M1078 47H1110V546H1076C1091 401 1092 189 1078 47Z" fill="#FFFFFF" opacity=".055"/>
+<!-- pair marker -->
+<circle cx="751" cy="294" r="21" fill="#24232A" stroke="#F3F0E8" stroke-opacity=".25"/>
+<path d="M741 294H761M751 284V304" stroke="#D9FF57" stroke-width="3"/>
+<!-- thumbnail legibility proof -->
+<g font-family="monospace" fill="#F3F0E8" font-size="10" letter-spacing="1.2">
+<text x="1204" y="164">THUMBNAIL</text><text x="1204" y="182">CHECK</text>
+</g>
+<rect x="1204" y="208" width="82" height="123" fill="#101014"/>
+<rect x="1298" y="208" width="82" height="123" fill="#6545AA"/>
+<path d="M1212 308H1230V288H1248V268H1272" fill="none" stroke="#D9FF57" stroke-width="7"/>
+<path d="M1308 303C1299 274 1318 246 1347 245C1365 244 1375 256 1376 270" fill="none" stroke="#F3F0E8" stroke-width="5"/>
+<g fill="#D9FF57"><circle cx="1308" cy="303" r="5"/><circle cx="1347" cy="245" r="6"/><circle cx="1376" cy="270" r="5"/><circle cx="1342" cy="290" r="8"/></g>
+<text x="1204" y="351" fill="#D9FF57" font-family="monospace" font-size="10">01</text>
+<text x="1298" y="351" fill="#D9FF57" font-family="monospace" font-size="10">02</text>
+<path d="M1204 375H1380" stroke="#F3F0E8" stroke-opacity=".25"/>
+<path d="M1204 395V506M1380 395V506" stroke="#F3F0E8" stroke-opacity=".12"/>
+<circle cx="1204" cy="506" r="3" fill="#D9FF57"/><circle cx="1380" cy="506" r="3" fill="#D9FF57"/>
+</svg>

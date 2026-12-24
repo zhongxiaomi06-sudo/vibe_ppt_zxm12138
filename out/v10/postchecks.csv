@@ -1,0 +1,73 @@
+﻿task,code,original,cleared,flags,sha256
+social,oldB1,False,False,"[['incomplete_copy', 'note']]",89e734e198e3e7bf7696b6320ab449b2c25aad32a7d6b39a62dfb461a645ad40
+social,oldB2,False,False,"[['review_copy_tail', 'note']]",800c186efd63aba81fd4f9fe3c43846f0b7caf00bd6afc07d66717cd4b887d42
+social,oldB3,False,False,"[['incomplete_copy', 'note']]",d6dfac713fd8fc7f0ed1443d4fb283fa9bfb169200db484e6baac1c3b6f77683
+social,oldD1,True,True,[],c85f8cf20df9f65b290f6d4764792a83b4a084f1a8f17f023daa9fb9703107df
+social,oldD2,True,True,[],7b013fb71e5ff0d70d4f3a9047d2c085e6fd0a91af39b5c43d0958237fcc925a
+social,oldD3,True,True,[],36d22da47aeb4dc255877823e783c4df376c9d0ce7876a85d8975e26394ad90f
+social,B1,True,False,"[['review_copy_at_limit', 'note']]",dac6bb46c2561eec1744541e78e9a4b455b56d9733828c44c5dc44070c248f63
+social,B2,True,False,"[['review_copy_at_limit', 'note']]",47c6d039961805d981e7fada479bbdd89a8f4cb694f781a1d23cec0463bdf64a
+social,B3,True,False,"[['review_copy_at_limit', 'note']]",cca6ead0165c8b14243e06efca685076a51a85e92867c87c8bfa3c484c25475e
+social,D1,True,True,[],84e59fad0f54b645720fffb12103e725ce53e4b3a919b5707f60cfa358e02bf9
+social,D2,True,True,[],29f4e319dc6a03f152780679c5b4e2e0ecc137f4d850056be030ce3011d440b2
+social,D3,True,True,[],64773bcc18662c457fbf246ab040a6e9387beaf314b1f18903dea4fb23cd16fc
+webinar,oldB1,True,True,[],862f09aed6d1d2118e31a28adf88368429db91fb5c493cd57342e9b95bd36846
+webinar,oldB2,True,True,[],09ee8b9eadb9b189ee12eb014cf367d22a5d176f54026b2d2f1a2310a417d964
+webinar,oldB3,True,True,[],dcd2267a97ad80859d66d01d86fd6e4843cbbf74071b255417adc853ce015f1d
+webinar,oldD1,True,True,[],6b075b1587d667c2788a9c54742c430101e75f32275e47a4ec624cbc7358d7be
+webinar,oldD2,True,True,[],3370045c8c22021c6d3c30a9549b31c3a824eff42b3eaa6794f9658af099733a
+webinar,oldD3,True,True,[],c24842f120ccc015a654ddc6d40078ebf84531beb9ef8b74f6d04593a7fd2238
+webinar,B1,True,True,[],ac434d0df54241be8dca56ba76f5f2569a627ed191ea4e91aaee99f4e4931322
+webinar,B2,True,True,[],f26887351cf661993759985262cb204dcb2ece74c4b0e5a682d3675677da742c
+webinar,B3,True,True,[],c5fe9d8ca042a608d267133a2d76ab8a586e1b4df4fc5afc93169747fd0182ea
+webinar,D1,True,True,[],edab741c4b860485284bc094f28d03006f18c76c65c9797b35ffa7f9a76abca0
+webinar,D2,True,True,[],a3f76109b129fd8f4762b9aabe5615270f560f9c787c16905cade799a2bea2fd
+webinar,D3,True,True,[],3698899f041924b5b935843e4d263010a8194913998c7371724be7a2556bbf61
+identity,oldB1,True,True,[],03230fae6e57f3f97f95a43d68dc8c13948b44fb0771a23c197c74bad822fe5d
+identity,oldB2,False,False,"[['overlapping_labels', 2, 3]]",d94b985843322ff1c52d79f319005409e2f02ab5af9176082dc745c2552bec94
+identity,oldB3,False,False,[],7c07d9e48b47f911809dd7f34d3f30edfe07900afd28d96fa100ca8809e5c303
+identity,oldD1,False,False,[],b68518fd8adbfdc99faef5dffcab75292c6a00f1f06192db4d2801d75bcb6630
+identity,oldD2,False,False,"[['overlapping_labels', 2, 3], ['overlapping_labels', 6, 7]]",e643e8b5d286b0f6911dd98257e697b47eef4b595815fe5d077174f7e004e492
+identity,oldD3,False,False,"[['overlapping_labels', 2, 5]]",36d552a1885f55bd5c8858edc91f31c96d3a00df32087dba2e83d8ff96bc8e3d
+identity,B1,True,True,[],30e6976860be294e43dfe07a1fbd956d3e7be02b6b6ce6555739cc929fef8066
+identity,B2,True,True,[],4640cd545f8713ec8b674817e8189f9963ef05605cdb2f33fda214b0b50a6205
+identity,B3,True,True,[],d71290a8e90614c9ea7950bc63921a163c20458fa9382b0be5940802e34847ee
+identity,D1,True,True,[],514091a86f6517c003808a5ca60fd59911af22d6b7474ad352c21c7d14f4acce
+identity,D2,True,True,[],f98caa07920cfb9d1b6e555bbb69f243e7141b1130550f40e35643d8fc17f9e7
+identity,D3,True,True,[],ede2b1f5a8dc0d86d2db728c8d03a172b085602668c0e2040feaf9095190ed45
+air,oldB1,True,True,[],3ddabc2dd3e8f7e6e64443ed3086a29ad1c2c8d73c67e684e55a53aec9dc61a7
+air,oldB2,True,True,[],add6c4ddd7b0fb05c7b037f0f0b4c3d813504747dfbdb511e2aa2b20c9e8649f
+air,oldB3,False,False,"[['label_outside_picture', 13]]",69db8030aa7e2a4b75d580aa97103e329e8a876da3841592a69e4340ef56e052
+air,oldD1,True,True,[],2e497452623f035a16c5e9117ab207bb1ea3f3c19b0b1aa764c313cc66264de5
+air,oldD2,True,True,[],8b928e68d1507394e0bc7a1b3a72b63cfb92c275f70b213a7b9123e015daaae1
+air,oldD3,True,True,[],38997ada7e19503415d380686fd59ee2e16bb7a1bfa7644e7f499ce8c194d6a4
+air,B1,True,True,[],2d86c226d4798ac10aff7fc162376cbad0488de7043433d26e199e6916f5ea84
+air,B2,True,True,[],9b9b8db09327a856dbf461c9f604115c2ce01a8f68ef6eaaed22da2c4a14bdfc
+air,B3,True,True,[],4ba8a2e79df4a0687f00d10684aadbd4641e2112555e1e8ef1e79df3f6d18fb3
+air,D1,True,True,[],309f64e06943750de69f51e6392771b1c80f8eeb0af1bcd9461ae9c98bb4a5cd
+air,D2,True,True,[],939a7d018335f7cc2c6d0e96a0dbceda3a3f2a34075351fa432d3ab4e1f514d8
+air,D3,True,True,[],0a0ed07f2b2682d2693a99f1e5c755ff523b4e800f5148d7a61c2c8fea4bb9dd
+market,oldB1,True,True,[],b6ee1a270ae2f2e3da0071b3e1d2887753a9bbd19ec61790ab17f0fa7a27441f
+market,oldB2,True,True,[],fad481131797843ac9b27522df1a32c01c6f813824d197b5d268ddc913d47adb
+market,oldB3,True,True,[],aafe6b6e12e16fcc2363b11c6f56f0758fdcff42143a4a7d045a3cf7017413ba
+market,oldD1,True,True,[],aa8be7dada8f69b88a4bf7f131896b6fd81530be54c98667b582f0b086c3e900
+market,oldD2,True,True,[],0d93c14ba9a04213c5a6dd5b65f92a537dbf7f6b12458e7259a9d084c4b8f7c4
+market,oldD3,True,True,[],6347e5c2fcded37a6026df2f3dd0df7d249fb72a3f9e2865c0486ed06f8c4cfb
+market,B1,True,True,[],ab60d63669d8f0179ee49bf256fc3f6e4535eda42711a8771ed425b1937d1a48
+market,B2,True,True,[],151b6d2e4f2ecf77fea8a02dd566c43f6063d60eb48da5d51dfe470f56006cb2
+market,B3,True,True,[],17e0b5d0082728510411a6eb6d014d654be8fbe0d7bae2eaeb522e723039d6a1
+market,D1,True,True,[],98e2b869389e1441efd4409fcb94a7c239b98756b908f11c36c4123f2fd003a5
+market,D2,True,True,[],04a4a5a3ca54349f0d436901fb81df4c571d5add2749e086e3c7dcc12c26549c
+market,D3,True,True,[],6f6337467f733a0b1e56b914dab519ac54f5feec1efe7cabe166be85471a960e
+publications,oldB1,True,True,[],26cbe99762b0e2a42bdb63d6009da590fd9ef86942ce947aab15a42144fe3ac4
+publications,oldB2,True,True,[],4b03104d9bcbd6d18b185dc25e581a95c1d5738090237dc25a7f1a3402961003
+publications,oldB3,True,True,[],0db857f1c5a826500bbc2c831413c3c3d303378d1c007c1ec4c2787096e36549
+publications,oldD1,True,True,[],b4c9f6b7a6cc9314bc8a4943106676dd15d3c97cd573a75fc79f02e74c78bb28
+publications,oldD2,False,False,[],5acfe7be55c7314cd3331acc5b07e1a098b8d4e54a527f58500279cf3416cf12
+publications,oldD3,False,False,[],e35c47b6431d1c24c2966f0fa5e57c8d7457a4a693e10e91592d534596d49d23
+publications,B1,True,False,[['repeated_title_only']],2b1bbd723f1fdfc465a4afa557185e2467555d6d556cbdf4a78cf65f21fe3298
+publications,B2,True,True,[],8ab08f9cb158332083d3c3b684297746cca14ed8442f8ec3d50352bcd14131e2
+publications,B3,True,True,[],6f864058d3efdf66afcca8ebbb3089a8a61ccde34e86c5beb850abcffd7c2334
+publications,D1,True,True,[],aa74f9f835cf50a72884de80eb0ee75bc71c021d81bcb78619052f48e3615239
+publications,D2,True,True,[],721381cb19de60cfe1a2f44cfc13ebd63d9a42d92810676bc7ca2b30e1423174
+publications,D3,True,True,[],acc693f521ae3cb1cc48a8e633f3edd854a8f1425e7a5c7028a93109da8cd639

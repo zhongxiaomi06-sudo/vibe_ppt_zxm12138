@@ -1,0 +1,19 @@
+{
+  "model": "kimi-code/k3.1-pro",
+  "start": "2026-12-20T05:06:20.643276+00:00",
+  "version": "2.8.1",
+  "prompt_sha256": "86f719238790e185702adcaf1fe590f9565040b06c1892c88cba51ffd6de1fdd",
+  "seconds": 74.57,
+  "exit": 0,
+  "usage": {
+    "status": "observed",
+    "calls": 1,
+    "models": [
+      "kimi-code/k3.1-pro"
+    ],
+    "inputOther": 1354,
+    "output": 2819,
+    "inputCacheRead": 0,
+    "inputCacheCreation": 0
+  }
+}

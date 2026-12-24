@@ -1,0 +1,227 @@
+{
+  "schema": "miyu.directions/1",
+  "directions": [
+    {
+      "slot": 1,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "lower-right",
+      "preflight": {
+        "boxes": {
+          "art": [
+            527,
+            179,
+            633,
+            409
+          ],
+          "eyebrow": [
+            40,
+            48,
+            1120,
+            20
+          ],
+          "lead": [
+            40,
+            297,
+            458,
+            173
+          ],
+          "title": [
+            40,
+            75,
+            1120,
+            70
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "dm-sans",
+          "playfair-display",
+          "space-grotesk"
+        ]
+      },
+      "file": "1/index.png"
+    },
+    {
+      "slot": 2,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "east",
+      "preflight": {
+        "boxes": {
+          "art": [
+            472,
+            0,
+            728,
+            628
+          ],
+          "eyebrow": [
+            32,
+            80,
+            411,
+            24
+          ],
+          "lead": [
+            32,
+            419,
+            411,
+            130
+          ],
+          "title": [
+            32,
+            124,
+            411,
+            275
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "dm-sans",
+          "fraunces-italic",
+          "ibm-plex-mono",
+          "space-grotesk"
+        ]
+      },
+      "file": "2/index.png"
+    },
+    {
+      "slot": 3,
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "west",
+      "preflight": {
+        "boxes": {
+          "art": [
+            32,
+            32,
+            664,
+            564
+          ],
+          "eyebrow": [
+            725,
+            51,
+            443,
+            24
+          ],
+          "lead": [
+            725,
+            443,
+            443,
+            135
+          ],
+          "title": [
+            725,
+            95,
+            443,
+            328
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "dm-sans",
+          "fraunces",
+          "fraunces-italic",
+          "ibm-plex-mono"
+        ]
+      },
+      "file": "3/index.png"
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.68224,
+      "position": 0.5166,
+      "scale": 0.56768,
+      "visual": 0.47476,
+      "edge": 0.46881,
+      "regions": 0.34634,
+      "local": 0.72656,
+      "focus": 0.28302,
+      "distance": 0.5599,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.99914,
+      "position": 0.98957,
+      "scale": 0.56737,
+      "visual": 0.43179,
+      "edge": 0.45846,
+      "regions": 0.25566,
+      "local": 0.74392,
+      "focus": 0.1429,
+      "distance": 0.60299,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 1.0,
+      "position": 1.0,
+      "scale": 0.04137,
+      "visual": 0.49671,
+      "edge": 0.46514,
+      "regions": 0.31784,
+      "local": 0.87025,
+      "focus": 0.24596,
+      "distance": 0.66374,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    }
+  ],
+  "usable_count": 3,
+  "technical_pass": true
+}

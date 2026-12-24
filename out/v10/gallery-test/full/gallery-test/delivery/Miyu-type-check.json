@@ -1,0 +1,11 @@
+{
+  "pdfPages": 13,
+  "csvRows": 84,
+  "csvGroups": 36,
+  "pdfSHA256": "fe36c58e4763cf2e4624ec9543820f0f375b87294ab33311cdbb982ed2073a4e",
+  "images": 84,
+  "issues": [],
+  "studyDigest": "64d3e8c744aa0c2b7647e80c74b9163feac992b8b2c78f57b43d7241d3e8dd74",
+  "chromium": "148.0.7778.96",
+  "offline": true
+}

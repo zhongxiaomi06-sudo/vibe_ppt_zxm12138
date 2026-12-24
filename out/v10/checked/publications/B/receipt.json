@@ -1,0 +1,13 @@
+{
+  "task": "publications",
+  "arm": "B",
+  "input_dir": "recovery/publications/B",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+  "seconds": 457.68,
+  "input": 94451,
+  "cached": 75023,
+  "output": 17563,
+  "status": "multiple",
+  "count": 3
+}

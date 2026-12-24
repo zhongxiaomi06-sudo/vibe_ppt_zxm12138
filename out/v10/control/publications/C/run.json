@@ -1,0 +1,51 @@
+{
+  "arm": "C",
+  "program": "Codex CLI",
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "version": "codex-cli 0.162.1",
+  "prompt_sha256": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+  "inputs": {
+    "transport.py": "6524a11d20f9dc3f3f4f6a9a7726d80ce328da83d87441c6fd826661ae9d84a6",
+    "tool.txt": "4b488eb1c17b8ab5823aca937cf44a415887f9ae187213d01874340faa91f868",
+    "prompt.txt": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35"
+  },
+  "started": "2026-12-20T03:01:42.266234+00:00",
+  "event_types": [
+    "error",
+    "item.completed",
+    "thread.started",
+    "turn.failed",
+    "turn.started"
+  ],
+  "items": [
+    [
+      "error",
+      null
+    ],
+    [
+      "error",
+      null
+    ],
+    [
+      "error",
+      null
+    ]
+  ],
+  "errors": [
+    "error",
+    "error",
+    "error",
+    "error",
+    "error",
+    "model is not supported",
+    "error",
+    "error",
+    "model_not_found\",\"message\":\"The \\'gpt-6.3-astra\\' model is not supported"
+  ],
+  "exit": 1,
+  "seconds": 119.41,
+  "ended": "2026-12-20T03:03:41.670747+00:00",
+  "sealed": false,
+  "ok": false
+}

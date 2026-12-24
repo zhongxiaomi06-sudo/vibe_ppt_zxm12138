@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078 637" width="1078" height="637">
+<defs>
+  <linearGradient id="velvet" x2="0.85" y2="1"><stop stop-color="#A8314C"/><stop offset=".49" stop-color="#891936"/><stop offset="1" stop-color="#511023"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#FFF3DF" stop-opacity=".38"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".04"/><stop offset="1" stop-color="#AA2B51" stop-opacity=".11"/></linearGradient>
+  <linearGradient id="fold" x2="0" y2="1"><stop stop-color="#350619" stop-opacity=".34"/><stop offset=".08" stop-color="#570921" stop-opacity=".18"/><stop offset=".82" stop-color="#59091B" stop-opacity=".23"/><stop offset="1" stop-color="#5E081F" stop-opacity=".34"/></linearGradient>
+  <linearGradient id="stamp" x2="0" y2="1"><stop stop-color="#C52D4B"/><stop offset=".53" stop-color="#B4153A"/><stop offset=".55" stop-color="#DB3D55"/><stop offset=".57" stop-color="#93072A"/><stop offset="1" stop-color="#800927"/></linearGradient>
+  <pattern id="stripe" width="49" height="20" patternUnits="userSpaceOnUse" x="99"><path fill="#FDD4D0" d="M0 0H49V20H0Z"/><path fill="#F495A4" d="M0 0H23V20H0Z"/><path stroke="#E68192" stroke-width="1" d="M28 0V20M44 0V20"/></pattern>
+  <filter id="shadow" x="-.3" y="-.5" width="1.7" height="2.1"><feGaussianBlur stdDeviation="16"/></filter>
+  <path id="cap" d="M111 81C129 64 143 24 123 24C91 24 45 97 42 136C39 176 86 177 147 114L154 121C120 166 84 189 47 186C11 184-4 158 4 119C16 63 78 5 125 6C162 6 174 34 157 70C149 88 130 103 112 98C102 95 101 89 111 81Z"/>
+  <g id="round">
+    <path fill-rule="evenodd" d="M66 78C88 81 95 98 89 122C82 151 55 178 27 177C4 177-6 161 1 135C9 104 38 75 66 78ZM66 91C55 89 35 118 30 143C26 161 35 166 44 159C56 151 69 126 73 105C75 96 71 92 66 91Z"/>
+    <path d="M72 93C77 115 99 107 112 94L116 100C103 122 70 131 61 111C58 103 63 94 72 93Z"/>
+  </g>
+</defs>
+<path fill="url(#velvet)" d="M0 0H1078V637H0Z"/>
+<g transform="rotate(-7 539 318)">
+  <rect x="140" y="135" width="879" height="445" rx="12" fill="#2D0312" opacity=".55" filter="url(#shadow)"/>
+  <path d="M131 474H969L994 553H157Z" fill="#350617" opacity=".72" transform="translate(5 10)" filter="url(#shadow)"/>
+  <path d="M960 94L990 159V545L960 474Z" fill="#A74559"/>
+  <path d="M962 123L989 179M962 158L989 214M962 193L989 249M962 228L989 284M962 263L989 319M962 298L989 354M962 333L989 389M962 368L989 424M962 403L989 459M962 438L989 494" stroke="#DA7C86" stroke-width="15"/>
+  <g transform="matrix(1 0 .40 1 117 470)">
+    <rect width="844" height="79" rx="2" fill="url(#stripe)"/>
+    <rect width="844" height="79" rx="2" fill="url(#fold)"/>
+    <path d="M1 42H843" stroke="#602131" stroke-width="3" opacity=".65"/>
+    <path d="M1 45H843" stroke="#FFD4C0" opacity=".5"/>
+    <rect y="38" width="844" height="9" fill="#391022" opacity=".13"/>
+  </g>
+  <rect x="113" y="90" width="852" height="384" rx="5" fill="url(#stripe)"/>
+  <rect x="113" y="90" width="852" height="384" rx="5" fill="url(#shine)" stroke="#FBB5BB" stroke-width="2"/>
+  <path d="M114 472H963" stroke="#FFE4D6" stroke-width="3"/>
+  <path d="M219 127H859Q863 177 923 181V376Q868 379 859 434H219Q215 379 155 376V181Q214 178 219 127Z" fill="#FFF0E4" stroke="#BB405C" stroke-width="2"/>
+  <path d="M228 136H850Q856 185 914 190V367Q863 373 850 425H228Q218 373 164 367V190Q221 185 228 136Z" fill="none" stroke="#CF6976" stroke-width="1.1"/>
+  <g fill="#72142D" transform="translate(182 152) scale(.98)">
+    <use href="#cap"/>
+    <path d="M125 173L170 51C179 28 199 7 218 7C235 7 236 24 226 43C218 59 197 83 181 94L173 117C191 95 210 76 228 78C252 81 239 109 227 134C221 148 216 158 222 158C230 158 242 145 254 124L261 129C249 151 230 178 209 177C188 177 187 161 196 139L211 104C212 99 210 98 205 102C183 117 163 156 157 173ZM185 79C198 64 216 38 216 27C216 17 208 24 203 34Z" fill-rule="evenodd"/>
+    <use href="#round" x="236"/>
+    <path d="M382 104C389 92 383 87 375 93C357 105 339 158 362 158C378 158 399 140 408 125L415 130C399 157 373 177 348 177C328 177 315 166 321 138C329 105 363 74 388 78C407 81 408 101 397 114C389 124 372 119 382 104Z"/>
+    <use href="#round" x="395"/>
+    <path d="M486 131L516 49C527 21 544 4 562 4C582 4 579 27 565 51C556 66 539 86 520 104L509 138C505 150 504 158 512 158C521 158 536 140 545 124L552 129C537 158 516 178 496 177C473 176 477 155 486 131ZM526 85C539 70 559 39 560 26C561 16 555 18 549 30Z" fill-rule="evenodd"/>
+    <path d="M552 82H585L561 145Q554 165 568 156Q578 150 593 124L601 129Q575 178 547 177Q520 177 533 138Z"/>
+    <ellipse cx="584" cy="53" rx="15" ry="18" transform="rotate(30 584 53)"/>
+    <path d="M570 173L605 82H634L621 114C640 92 655 75 671 78C690 82 686 99 677 120L666 145C661 158 664 162 674 155L700 124L705 131Q681 177 655 177C631 177 631 159 641 138L656 104Q660 91 644 107Q617 137 603 173Z"/>
+    <path transform="translate(-4 0)" d="M717 138C708 170 747 163 775 132C784 124 788 132 782 142C758 178 701 193 688 157C678 126 716 78 750 78C791 78 767 133 717 138ZM720 126C742 119 755 96 750 91Q741 84 720 126Z" fill-rule="evenodd"/>
+    <path d="M85 215C240 174 437 178 587 197C616 201 658 201 683 186C690 182 692 188 686 195C652 235 598 228 541 218C365 186 200 206 87 221C78 222 76 218 85 215Z"/>
+  </g>
+  <g fill="#FFF0E4">
+    <path d="M319 261L355 207L375 165L402 155L402 173L365 239L348 258Z" opacity="0"/>
+  </g>
+  <g fill="#B42344">
+    <text x="465" y="405" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="bold" letter-spacing="5">CAFÉ &amp; BAKERY</text>
+    <path d="M319 389Q319 397 328 398Q320 399 319 407Q318 399 310 398Q318 397 319 389M611 389Q611 397 620 398Q612 399 611 407Q610 399 602 398Q610 397 611 389"/>
+  </g>
+  <g transform="translate(800 461)">
+    <circle cx="4" cy="5" r="82" fill="#4B081A" opacity=".42"/>
+    <circle r="82" fill="url(#stamp)" stroke="#F9B6AF" stroke-width="2"/>
+    <circle r="74" fill="none" stroke="#FFD8C7" stroke-width="2.7" stroke-linecap="round" stroke-dasharray=".4 6"/>
+    <circle r="67" fill="none" stroke="#F09E9D" stroke-width="1.2"/>
+    <g fill="#FFF0DC" transform="translate(-43 -52) scale(.53)">
+      <use href="#cap"/>
+      <path d="M26 201Q62 184 126 192Q152 194 164 183Q162 214 122 207Q71 196 26 205Z"/>
+    </g>
+    <path d="M37 -16Q37 -2 50 0Q37 2 37 15Q35 2 24 0Q36 -2 37 -16" fill="#FFE1BE"/>
+    <path d="M-81 10H81" opacity=".4" stroke="#FFABAD" stroke-width="2"/>
+    <path d="M-81 13H81" opacity=".2" stroke="#5B071E" stroke-width="2"/>
+  </g>
+</g>
+</svg>

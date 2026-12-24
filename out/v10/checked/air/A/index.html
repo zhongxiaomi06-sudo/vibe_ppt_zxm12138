@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; script-src 'none'" data-miyu-policy="">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1600, initial-scale=1.0">
+<title>The next regional route — Concept study</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1600px; height: 900px; overflow: hidden; }
+  body { background: #07141f; font-family: Arial, Helvetica, sans-serif; }
+  main {
+    position: relative; width: 1600px; height: 900px; overflow: hidden;
+    color: #f2f3ec; background: #07141f;
+  }
+  .background {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 79% 34%, rgba(47, 113, 129, .15), transparent 34%),
+      radial-gradient(circle at 8% 86%, rgba(108, 139, 83, .08), transparent 30%),
+      linear-gradient(115deg, #081722 0%, #07141f 52%, #06121c 100%);
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: .26;
+    background-image:
+      linear-gradient(rgba(133, 165, 175, .055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(133, 165, 175, .055) 1px, transparent 1px);
+    background-size: 80px 80px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%, #000 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 45%, #000 100%);
+  }
+  .brand { position: absolute; left: 64px; top: 42px; display: flex; align-items: center; gap: 14px; }
+  .brand-mark { width: 38px; height: 38px; }
+  .brand-name { font-size: 13px; font-weight: 700; letter-spacing: 2.5px; line-height: 1.3; }
+  .brand-sub { margin-top: 5px; color: #7f98a5; font-size: 9px; font-weight: 500; letter-spacing: 2.2px; }
+  .topline { position: absolute; left: 64px; right: 64px; top: 112px; height: 1px; background: #223440; }
+  .concept { position: absolute; right: 64px; top: 43px; display: flex; align-items: center; gap: 22px; }
+  .concept-tag { border: 1px solid #48606a; border-radius: 100px; padding: 11px 17px 10px; color: #dce5e3; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .concept-tag:before { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 9px 1px 0; border-radius: 50%; background: #c8ef73; }
+  .page-code { color: #78909d; font-size: 11px; letter-spacing: 1.8px; }
+  .title-block { position: absolute; left: 64px; top: 166px; width: 780px; }
+  .eyebrow { display: flex; align-items: center; gap: 12px; color: #c8ef73; font-size: 12px; font-weight: 700; letter-spacing: 2.7px; }
+  .eyebrow:before { content: ""; width: 28px; height: 2px; background: #c8ef73; }
+  h1 { margin: 27px 0 0; font-size: 94px; line-height: .99; letter-spacing: -5.2px; font-weight: 500; }
+  h1 span { display: block; }
+  h1 .second { color: #f2f3ec; }
+  .subtitle { position: absolute; left: 68px; top: 422px; width: 610px; margin: 0; color: #a6b6bc; font-size: 19px; line-height: 1.55; letter-spacing: .05px; }
+  .thesis { position: absolute; left: 64px; top: 548px; display: flex; align-items: center; gap: 14px; }
+  .thesis-icon { width: 34px; height: 34px; border: 1px solid #344c58; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #c8ef73; font-size: 17px; }
+  .thesis-label { color: #d9e1df; font-size: 11px; font-weight: 700; letter-spacing: 1.9px; }
+  .thesis-note { margin-top: 5px; color: #6f8996; font-size: 11px; letter-spacing: .25px; }
+  .agenda-title { position: absolute; left: 64px; top: 647px; color: #69828f; font-size: 10px; font-weight: 700; letter-spacing: 2.3px; }
+  .step { position: absolute; top: 680px; width: 238px; padding-top: 17px; border-top: 1px solid #2a3e49; }
+  .step.s1 { left: 64px; }
+  .step.s2 { left: 318px; }
+  .step.s3 { left: 572px; }
+  .step-num { color: #c8ef73; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
+  .step-name { margin-top: 10px; color: #e1e7e4; font-size: 15px; font-weight: 600; letter-spacing: -.15px; }
+  .step-desc { margin-top: 7px; color: #78909c; font-size: 11px; line-height: 1.45; }
+  .footer-line { position: absolute; left: 64px; right: 64px; top: 812px; height: 1px; background: #223440; }
+  .footer-left { position: absolute; left: 64px; top: 839px; color: #738b97; font-size: 10px; letter-spacing: 1.4px; text-transform: uppercase; }
+  .footer-right { position: absolute; right: 64px; top: 839px; color: #738b97; font-size: 10px; letter-spacing: 1.4px; text-transform: uppercase; }
+  .footer-right b { color: #b7c6c8; font-weight: 500; }
+  .route-panel { position: absolute; left: 888px; top: 154px; width: 648px; height: 600px; border: 1px solid #29414c; border-radius: 22px; overflow: hidden; background: linear-gradient(145deg, rgba(15, 39, 52, .96), rgba(8, 27, 39, .98)); box-shadow: 0 28px 70px rgba(0,0,0,.18); }
+  .panel-head { position: absolute; left: 30px; right: 30px; top: 26px; display: flex; align-items: center; justify-content: space-between; z-index: 2; }
+  .panel-title { color: #c2d0d2; font-size: 10px; font-weight: 700; letter-spacing: 2.2px; }
+  .panel-index { color: #64818e; font-size: 10px; letter-spacing: 1.5px; }
+  .route-map { position: absolute; left: 0; top: 54px; width: 648px; height: 398px; }
+  .map-label { position: absolute; z-index: 3; }
+  .map-label .label-top { font-size: 9px; font-weight: 700; letter-spacing: 1.8px; color: #8ca4ae; }
+  .map-label .label-main { margin-top: 7px; font-size: 14px; font-weight: 600; color: #e6ece8; }
+  .origin-label { left: 60px; top: 344px; }
+  .destination-label { right: 42px; top: 118px; text-align: right; }
+  .destination-label .label-top { color: #c8ef73; }
+  .map-caption { position: absolute; right: 28px; top: 412px; color: #5f7d8b; font-size: 9px; letter-spacing: 1.1px; text-transform: uppercase; }
+  .lenses { position: absolute; left: 30px; right: 30px; bottom: 26px; border-top: 1px solid #29414c; padding-top: 23px; }
+  .lenses-heading { display: flex; justify-content: space-between; align-items: baseline; }
+  .lenses-heading strong { color: #eef1eb; font-size: 17px; font-weight: 500; letter-spacing: -.25px; }
+  .lenses-heading span { color: #698591; font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .lens-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 20px; }
+  .lens { min-height: 61px; padding: 12px 12px 10px; background: rgba(117, 151, 159, .065); border: 1px solid rgba(117, 151, 159, .15); border-radius: 8px; }
+  .lens-no { color: #c8ef73; font-size: 9px; letter-spacing: 1px; }
+  .lens-name { margin-top: 7px; color: #bac9cb; font-size: 11px; line-height: 1.25; }
+  .corner-note { position: absolute; right: 26px; top: 773px; color: #4f6d7a; font-size: 9px; letter-spacing: 1.6px; }
+</style>
+<style data-miyu-freeze="">*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}</style></head>
+<body>
+<main aria-label="The next regional route, airline network planning concept study">
+  <div class="background" data-role="background"></div>
+  <div class="grid" data-role="decor"></div>
+
+  <header class="brand" data-role="brand">
+    <svg class="brand-mark" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+      <rect x="1" y="1" width="36" height="36" rx="9" stroke="#36505c"></rect>
+      <circle cx="10" cy="26" r="3" fill="#c8ef73"></circle>
+      <circle cx="28" cy="11" r="3" fill="#f2f3ec"></circle>
+      <path d="M12.5 24.5C15 16 20 12 25 11.5" stroke="#c8ef73" stroke-width="1.6" stroke-linecap="round"></path>
+      <path d="M8 12h7M23 27h7" stroke="#58717b" stroke-width="1.2" stroke-linecap="round"></path>
+    </svg>
+    <div>
+      <div class="brand-name">NETWORK / STRATEGY</div>
+      <div class="brand-sub">AIRLINE ROUTE DEVELOPMENT</div>
+    </div>
+  </header>
+
+  <div class="concept" data-role="meta">
+    <div class="concept-tag">Concept study</div>
+    <div class="page-code">PROPOSAL&nbsp;&nbsp;01</div>
+  </div>
+  <div class="topline" data-role="decor"></div>
+
+  <section class="title-block" data-role="title">
+    <div class="eyebrow">REGIONAL ROUTE DEVELOPMENT</div>
+    <h1><span>The next</span><span class="second">regional route</span></h1>
+  </section>
+
+  <p class="subtitle" data-role="subtitle">A structured proposal for assessing a new connection between two cities—bringing market context, operational fit and network value into one decision.</p>
+
+  <div class="thesis" data-role="body" data-group="proposition">
+    <div class="thesis-icon">↗</div>
+    <div>
+      <div class="thesis-label">FROM CITY PAIR TO NETWORK DECISION</div>
+      <div class="thesis-note">A clear route logic, built for planning-team review.</div>
+    </div>
+  </div>
+
+  <section class="route-panel" data-role="visual" aria-label="Illustrative connection between an origin city and a destination city">
+    <div class="panel-head">
+      <div class="panel-title">CITY-PAIR ASSESSMENT</div>
+      <div class="panel-index">CONNECTION / 01</div>
+    </div>
+
+    <svg class="route-map" viewBox="0 0 648 398" fill="none" role="img" aria-labelledby="mapTitle mapDesc">
+      <title id="mapTitle">Abstract regional city-pair connection</title>
+      <desc id="mapDesc">A highlighted arc links two generic city nodes, with additional unlabelled network nodes in the background. No real cities or routes are shown.</desc>
+      <defs>
+        <linearGradient id="routeGradient" x1="175" y1="285" x2="492" y2="101" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#70C7D2"></stop>
+          <stop offset=".52" stop-color="#B7E781"></stop>
+          <stop offset="1" stop-color="#D2F47E"></stop>
+        </linearGradient>
+        <radialGradient id="fieldGlow" cx="0" cy="0" r="1" gradientTransform="translate(371 157) rotate(127) scale(260 296)" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#326476" stop-opacity=".22"></stop>
+          <stop offset="1" stop-color="#173444" stop-opacity="0"></stop>
+        </radialGradient>
+        <filter id="nodeGlow" x="-200%" y="-200%" width="400%" height="400%">
+          <feGaussianBlur stdDeviation="7"></feGaussianBlur>
+        </filter>
+      </defs>
+
+      <ellipse cx="326" cy="201" rx="290" ry="177" fill="url(#fieldGlow)"></ellipse>
+      <g opacity=".42" stroke="#36525F" stroke-width="1">
+        <ellipse cx="326" cy="201" rx="267" ry="157" transform="rotate(-11 326 201)"></ellipse>
+        <ellipse cx="326" cy="201" rx="267" ry="102" transform="rotate(-11 326 201)"></ellipse>
+        <ellipse cx="326" cy="201" rx="267" ry="47" transform="rotate(-11 326 201)"></ellipse>
+        <path d="M65 225C177 251 426 248 588 162"></path>
+        <path d="M99 123C231 173 431 190 575 131"></path>
+        <path d="M324 37C264 92 250 258 338 356"></path>
+        <path d="M324 37C403 113 414 270 338 356"></path>
+      </g>
+      <g opacity=".3" stroke="#4C6975" stroke-width="1" stroke-dasharray="3 7">
+        <path d="M91 174C170 83 299 64 410 85"></path>
+        <path d="M112 290C228 335 400 308 545 225"></path>
+        <path d="M410 85C486 96 544 143 545 225"></path>
+        <path d="M91 174C88 218 94 257 112 290"></path>
+      </g>
+      <g opacity=".46" stroke="#64818D" stroke-width="1">
+        <path d="M32 92h16M40 84v16"></path>
+        <path d="M592 294h16M600 286v16"></path>
+        <path d="M546 47h10M551 42v10"></path>
+      </g>
+
+      <path d="M177 285C237 100 373 43 486 113" stroke="#0A1821" stroke-width="9" stroke-linecap="round" opacity=".7"></path>
+      <path d="M177 285C237 100 373 43 486 113" stroke="url(#routeGradient)" stroke-width="3.5" stroke-linecap="round"></path>
+      <path d="M486 113C518 135 538 163 548 195" stroke="#A8D98A" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 7" opacity=".55"></path>
+
+      <g transform="translate(340 100) rotate(27)">
+        <path d="M-9 7L11 0L-7-7L-3 0L-9 7Z" fill="#D2F47E"></path>
+      </g>
+
+      <circle cx="486" cy="113" r="23" fill="#C8EF73" opacity=".12" filter="url(#nodeGlow)"></circle>
+      <circle cx="486" cy="113" r="17" stroke="#C8EF73" stroke-opacity=".25"></circle>
+      <circle cx="486" cy="113" r="8" fill="#0D2632" stroke="#D2F47E" stroke-width="2"></circle>
+      <circle cx="486" cy="113" r="3" fill="#D2F47E"></circle>
+
+      <circle cx="177" cy="285" r="19" fill="#70C7D2" opacity=".1" filter="url(#nodeGlow)"></circle>
+      <circle cx="177" cy="285" r="15" stroke="#70C7D2" stroke-opacity=".25"></circle>
+      <circle cx="177" cy="285" r="7" fill="#0D2632" stroke="#83D4DD" stroke-width="2"></circle>
+      <circle cx="177" cy="285" r="2.5" fill="#83D4DD"></circle>
+
+      <g fill="#0D2632" stroke="#587784" stroke-width="1.4">
+        <circle cx="91" cy="174" r="5"></circle>
+        <circle cx="410" cy="85" r="5"></circle>
+        <circle cx="545" cy="225" r="5"></circle>
+        <circle cx="112" cy="290" r="5"></circle>
+      </g>
+      <g fill="#64818D" opacity=".65">
+        <circle cx="252" cy="63" r="2"></circle>
+        <circle cx="572" cy="156" r="2"></circle>
+        <circle cx="290" cy="327" r="2"></circle>
+        <circle cx="73" cy="235" r="2"></circle>
+      </g>
+    </svg>
+
+    <div class="map-label origin-label">
+      <div class="label-top">ORIGIN CITY</div>
+      <div class="label-main">Starting market</div>
+    </div>
+    <div class="map-label destination-label">
+      <div class="label-top">DESTINATION CITY</div>
+      <div class="label-main">New connection</div>
+    </div>
+    <div class="map-caption">Illustrative city pair · Not to scale</div>
+
+    <div class="lenses">
+      <div class="lenses-heading">
+        <strong>One city pair. Three lenses.</strong>
+        <span>Decision framework</span>
+      </div>
+      <div class="lens-row">
+        <div class="lens"><div class="lens-no">01</div><div class="lens-name">Market<br>context</div></div>
+        <div class="lens"><div class="lens-no">02</div><div class="lens-name">Operational<br>fit</div></div>
+        <div class="lens"><div class="lens-no">03</div><div class="lens-name">Network<br>value</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="agenda-title" data-role="label">IN THIS PROPOSAL</div>
+  <section class="step s1" data-role="step">
+    <div class="step-num">01 / CONTEXT</div>
+    <div class="step-name">Understand the market</div>
+    <div class="step-desc">City-pair dynamics and<br>catchment context.</div>
+  </section>
+  <section class="step s2" data-role="step">
+    <div class="step-num">02 / FEASIBILITY</div>
+    <div class="step-name">Test the route logic</div>
+    <div class="step-desc">Operational considerations<br>and connection design.</div>
+  </section>
+  <section class="step s3" data-role="step">
+    <div class="step-num">03 / DECISION</div>
+    <div class="step-name">Frame the opportunity</div>
+    <div class="step-desc">Network contribution and<br>evaluation criteria.</div>
+  </section>
+
+  <div class="corner-note" data-role="meta">ROUTE LOGIC / CITY TO CITY</div>
+  <div class="footer-line" data-role="decor"></div>
+  <footer class="footer-left" data-role="source">Prepared for airline route planning teams</footer>
+  <div class="footer-right" data-role="meta"><b>Concept study</b>&nbsp;&nbsp;·&nbsp;&nbsp;For planning discussion</div>
+</main>
+
+
+</body></html>

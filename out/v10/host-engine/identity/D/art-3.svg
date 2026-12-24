@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="593" height="677" viewBox="0 0 593 677">
+<defs>
+  <g id="petal">
+    <path d="M-10-31C-35-49-37-71-19-96L0-121L19-96Q33-77 25-56Q17-85 0-95Q-24-69-10-31Z"/>
+    <path d="M-2-26Q-17-58 0-85Q17-68 16-47Q15-33 4-24Q11-49 0-63Q-5-50-2-26Z"/>
+    <path d="M29-38Q30-57 46-70Q49-47 29-38Z"/>
+    <circle cx="39" cy="-34" r="3.7"/>
+  </g>
+  <g id="bloom">
+    <use href="#petal"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/>
+  </g>
+  <path id="star" d="M0-25L6-14L18-18L14-6L25 0L14 6L18 18L6 14L0 25L-6 14L-18 18L-14 6L-25 0L-14-6L-18-18L-6-14Z"/>
+  <g id="tile">
+    <use href="#bloom" fill="#ADC0EC" transform="scale(.64)"/>
+    <use href="#star" fill="#FCEDC7" transform="scale(.58)"/>
+    <circle fill="#243E89" r="5.1"/>
+    <path d="M0-91L91 0L0 91L-91 0Z" stroke="#9CACDB" stroke-width="1.4" fill="none"/>
+  </g>
+  <g id="leaf">
+    <path d="M-21-37C-13-34-4-26-5-13Q-19-16-21-37ZM-37-21Q-22-21-13-5Q-32-5-37-21Z"/>
+    <path d="M-12-36L0-55L12-36Q4-38 0-22Q-4-38-12-36Z"/>
+  </g>
+  <g id="cross">
+    <g fill="#ADC0EC"><use href="#leaf"/><use href="#leaf" transform="rotate(90)"/><use href="#leaf" transform="rotate(180)"/><use href="#leaf" transform="rotate(270)"/></g>
+    <path d="M0-17Q2-2 17 0Q2 2 0 17Q-2 2-17 0Q-2-2 0-17Z" fill="#FCEDC7"/>
+  </g>
+  <pattern id="tiles" x="6" y="12" width="194" height="194" patternUnits="userSpaceOnUse">
+    <rect width="194" height="194" fill="#203B8B"/>
+    <use href="#tile" x="97" y="97"/>
+    <use href="#cross" x="0" y="0"/><use href="#cross" x="194" y="0"/><use href="#cross" x="0" y="194"/><use href="#cross" x="194" y="194"/>
+    <path d="M0 92L5 97L0 102L-5 97ZM194 92L199 97L194 102L189 97ZM92 0L97-5L102 0L97 5ZM92 194L97 189L102 194L97 199Z" fill="#F4D59D"/>
+  </pattern>
+  <linearGradient id="light" x2=".85" y2=".6"><stop stop-color="#ECDFD1" stop-opacity=".18"/><stop offset=".48" stop-color="#2247A9" stop-opacity=".02"/><stop offset="1" stop-color="#000A4C" stop-opacity=".19"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2=".84" y2=".74"><stop stop-color="#FFFCED"/><stop offset=".65" stop-color="#FBF2DC"/><stop offset="1" stop-color="#F4E7CA"/></linearGradient>
+  <linearGradient id="crease" x2="0" y2="1"><stop stop-color="#8C5B2D" stop-opacity="0"/><stop offset=".14" stop-color="#CEA77F" stop-opacity=".21"/><stop offset=".21" stop-color="#FFF9DD" stop-opacity=".5"/><stop offset=".28" stop-color="#60321E" stop-opacity=".25"/><stop offset=".48" stop-color="#9D682A" stop-opacity=".13"/><stop offset="1" stop-color="#B7965D" stop-opacity="0"/></linearGradient>
+  <path id="label" d="M141 41H452C452 66 469 80 491 80V252Q492 289 538 298V393Q491 400 491 439V600Q451 604 452 637H141Q141 604 102 600V439Q102 400 55 393V298Q101 289 102 252V80Q141 77 141 41Z"/>
+  <path id="inner" d="M152 54H441Q446 85 478 91V252Q479 296 525 309V382Q478 393 478 439V589Q445 595 441 624H152Q147 595 115 589V439Q115 393 68 382V309Q114 296 115 252V91Q146 86 152 54Z"/>
+  <path id="cee" d="M38 1H40L41 16H39C37 7 32 2 24 2C13 2 10 12 10 24C10 38 14 46 25 46C32 46 38 42 41 33L43 34Q40 49 23 49C9 49 0 39 0 25C0 11 10-1 24-1Q30-1 37 3Z"/>
+  <path id="o" fill-rule="evenodd" d="M23-1C37-1 47 9 47 24C47 38 37 49 23 49C9 49 0 38 0 24C0 9 10-1 23-1ZM23 2C13 2 10 11 10 24C10 37 13 46 23 46C34 46 37 37 37 24C37 11 34 2 23 2Z"/>
+  <g id="name">
+    <use href="#cee"/>
+    <path d="M49 0H69V2L63 3V21H85V3L79 2V0H99V2L93 3V45L99 46V48H79V46L85 45V24H63V45L69 46V48H49V46L55 45V3L49 2Z"/>
+    <use href="#o" x="105"/><use href="#cee" x="159"/><use href="#o" x="209"/>
+    <path d="M264 25H284V29H264ZM291 0H313V2L305 3V45H317Q325 45 327 34H329L327 48H291V46L297 45V3L291 2ZM335 0H356V2L349 3V45L356 46V48H335V46L341 45V3L335 2ZM362 0H376L405 35V3L398 2V0H414V2L408 3V49H405L372 9V45L379 46V48H362V46L369 45V5L362 2ZM420 0H456L457 12H455Q453 3 446 3H434V21H442Q448 21 448 14H450V31H448Q448 24 442 24H434V45H447Q455 45 457 35H459L457 48H420V46L426 45V3L420 2Z"/>
+  </g>
+</defs>
+<rect width="593" height="677" fill="url(#tiles)"/>
+<rect width="593" height="677" fill="url(#light)"/>
+<path d="M0 462H593V677H0Z" fill="#07183F" opacity=".21"/>
+<path d="M0 465H593" stroke="#020C29" stroke-width="12" opacity=".48"/>
+<path d="M0 461H593" stroke="#080E34" stroke-width="4"/>
+<path d="M0 458H593" stroke="#FCF6D9" stroke-width="2" opacity=".56"/>
+<use href="#label" transform="translate(6 8)" fill="#081646" opacity=".43"/>
+<use href="#label" transform="translate(2 3)" fill="#292851" opacity=".62"/>
+<use href="#label" fill="url(#paper)" stroke="#F8E7CC" stroke-width="2"/>
+<use href="#inner" stroke="#1D387D" stroke-width="1.9" fill="none"/>
+<use href="#inner" transform="translate(296.5 339) scale(.974 .979) translate(-296.5 -339)" stroke="#B76B45" stroke-width="1.2" fill="none"/>
+<g transform="translate(296.5 189)">
+  <use href="#bloom" fill="#1B3683" transform="scale(.88)"/>
+  <use href="#star" fill="#C35230" transform="scale(.83)"/>
+  <circle r="6.2" fill="#FFF0D6"/>
+  <circle r="3" fill="#C35230"/>
+</g>
+<g fill="#B9492E"><use href="#star" transform="translate(158 189) scale(.36)"/><use href="#star" transform="translate(435 189) scale(.36)"/></g>
+<use href="#name" transform="translate(92.25 322) scale(.89 1)" fill="#182F72"/>
+<text x="296.5" y="415" text-anchor="middle" font-family="Georgia,serif" font-size="19.5" letter-spacing="4" font-weight="bold" fill="#9E3A24">CAFÉ &amp; BAKERY</text>
+<path d="M103 449H490V492H103Z" fill="url(#crease)"/>
+<g transform="translate(296.5 523)">
+  <path d="M0 40V-1M0 39Q-2 5-47-5Q-20 1-15 20Q-11 36 0 39Q2 5 47-5Q20 1 15 20Q11 36 0 39Z" fill="#1B377D" stroke="#1B377D" stroke-width="2"/>
+  <path fill="#B8482D" d="M-26-31Q-6-20 0 8Q7-20 26-31C18-12 24 6 0 11C-24 6-18-12-26-31ZM0-44Q-14-25 0-6Q14-25 0-44Z"/>
+  <g fill="#1B377D"><path d="M-76 8H-126V7H-76ZM76 8H126V7H76Z"/><circle cx="-68" cy="7" r="3"/><circle cx="68" cy="7" r="3"/></g>
+</g>
+<text x="296.5" y="595" text-anchor="middle" font-family="Georgia,serif" font-size="16" letter-spacing="3.2" fill="#192F74" font-weight="bold">FRESHLY BAKED</text>
+</svg>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; script-src 'none'" data-miyu-policy="">
+<meta charset="utf-8">
+<title>The next regional route</title>
+<style>
+* {box-sizing:border-box}
+body,html {margin:0;padding:0;background:#06162d}
+main {position:relative;overflow:hidden;width:1600px;height:900px;background:#06162d;color:#f8fcff;font-family:"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main>* {position:absolute;margin:0}
+.scene {display:block;inset:0;width:1600px;height:900px}
+.eyebrow {left:99px;top:75px;font-size:17px;font-weight:600;letter-spacing:3.6px;line-height:32px;display:flex;align-items:center;gap:21px}
+.study {right:100px;top:78px;color:#e0f2ff;font-size:21px;line-height:27px;font-weight:400;letter-spacing:.35px}
+h1 {left:92px;top:241px;letter-spacing:-6.4px;font-size:119px;line-height:1.008;font-weight:600}
+p {left:99px;top:534px;color:#c4daef;font-size:31px;line-height:1.35;letter-spacing:-.6px;font-weight:400}
+</style>
+<style data-miyu-freeze="">*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}</style></head>
+<body>
+<main>
+<svg class="scene" data-role="background" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+  <radialGradient id="space" cx="94%" cy="33%" r="89%">
+    <stop stop-color="#155093"></stop><stop offset=".42" stop-color="#0a2d57"></stop><stop offset="1" stop-color="#05142a"></stop>
+  </radialGradient>
+  <radialGradient id="ocean" gradientUnits="userSpaceOnUse" cx="1690" cy="1975" r="1870">
+    <stop offset=".4" stop-color="#061d3d"></stop><stop offset=".72" stop-color="#083769"></stop>
+    <stop offset=".88" stop-color="#105497"></stop><stop offset=".955" stop-color="#1c72ba"></stop>
+    <stop offset=".993" stop-color="#4da4e6"></stop><stop offset="1" stop-color="#97d9ff"></stop>
+  </radialGradient>
+  <linearGradient id="falloff" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#04152c" stop-opacity=".99"></stop><stop offset=".32" stop-color="#051730" stop-opacity=".94"></stop>
+    <stop offset=".46" stop-color="#051a35" stop-opacity=".74"></stop><stop offset=".63" stop-color="#051a35" stop-opacity=".22"></stop>
+    <stop offset="1" stop-color="#04152c" stop-opacity="0"></stop>
+  </linearGradient>
+  <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#05152e" stop-opacity=".24"></stop><stop offset=".42" stop-color="#031632" stop-opacity="0"></stop>
+    <stop offset="1" stop-color="#00132f" stop-opacity=".33"></stop>
+  </linearGradient>
+  <clipPath id="surface"><circle cx="1690" cy="1975" r="1870"></circle></clipPath>
+  <filter id="mist" x="-55%" y="-55%" width="210%" height="210%">
+    <feGaussianBlur stdDeviation="34"></feGaussianBlur>
+  </filter>
+  <filter id="rim" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"></feGaussianBlur></filter>
+  <filter id="coast" color-interpolation-filters="sRGB" x="-9%" y="-10%" width="120%" height="120%">
+    <feTurbulence baseFrequency=".014 .019" numOctaves="5" seed="8" type="fractalNoise" result="height"></feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="height" scale="115" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+  </filter>
+  <filter id="cloud" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".006 .018" numOctaves="7" seed="44"></feTurbulence>
+    <feColorMatrix values="0 0 0 0 .76  0 0 0 0 .91  0 0 0 0 1  2.3 1.35 0 0 -2.03"></feColorMatrix>
+  </filter>
+  <filter id="grain" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" seed="17" baseFrequency=".72" numOctaves="3"></feTurbulence>
+    <feColorMatrix type="saturate" values="0"></feColorMatrix>
+  </filter>
+  <filter id="night" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".012 .02" seed="10" numOctaves="6" result="settlements"></feTurbulence>
+    <feTurbulence type="fractalNoise" baseFrequency=".39 .56" seed="27" numOctaves="2" result="detail"></feTurbulence>
+    <feComposite in="settlements" in2="detail" operator="arithmetic" k1="0" k2=".55" k3=".45" k4="0"></feComposite>
+    <feColorMatrix values="0 0 0 0 .67  0 0 0 0 .91  0 0 0 0 1  11 0 0 0 -7.06"></feColorMatrix>
+  </filter>
+  <path id="land" d="M240 838 450 649 638 600 730 524 823 534 858 507 937 511 1039 468 1116 481 1104 520 1036 570 989 584 972 626 898 648 876 684 743 687 781 705 752 752 733 781 808 820 918 830 905 886 1078 966 239 1014Z
+  M1052 90 1279 74 1219 189 1161 229 1187 270 1322 218 1420 207 1463 174 1636 129 1692 384 1574 386 1499 360 1392 385 1351 420 1296 448 1290 390 1241 364 1157 360 1081 387 1039 425 959 432 943 387 966 365 905 317 937 248Z
+  M1739 460 1561 462 1521 488 1543 541 1463 576 1454 645 1371 652 1352 724 1260 775 1285 812 1210 860 1186 967 1706 968Z
+  M1050 704 1082 698 1129 741 1112 754 1053 754 1011 737Z M1282 520 1310 503 1329 524 1314 541 1282 547Z"></path>
+</defs>
+<rect width="1600" height="900" fill="url(#space)"></rect>
+<path d="M95 1000A1870 1870 0 0 1 1720 105" fill="none" stroke="#2f9cfa" stroke-width="64" opacity=".38" filter="url(#mist)"></path>
+<path d="M95 1000A1870 1870 0 0 1 1720 105" fill="none" stroke="#70cbff" stroke-width="14" opacity=".53" filter="url(#rim)"></path>
+<g clip-path="url(#surface)">
+  <rect width="1600" height="900" fill="url(#ocean)"></rect>
+  <g filter="url(#coast)">
+    <use href="#land" fill="#032752" opacity=".31" stroke="#7ac9ff" stroke-width="1"></use>
+    <use href="#land" filter="url(#night)" opacity=".76"></use>
+  </g>
+  <g transform="rotate(-22 1050 500)">
+    <rect x="30" y="-80" width="1900" height="1320" filter="url(#cloud)" opacity=".33"></rect>
+  </g>
+  <g stroke="#9bd5fa" fill="none" stroke-width="1.25" opacity=".22">
+    <path d="M180 807Q748 292 1650 172M165 899Q795 411 1640 275M295 951Q924 517 1660 400M554 971Q1103 651 1640 551M920 984Q1285 781 1675 709"></path>
+    <path d="M1034 157Q411 602 502 1020M1073 161Q724 518 772 1000M1118 155Q984 592 1084 970M1186 131Q1313 790 1478 990M1261 119Q1468 410 1670 542M1335 108Q1494 257 1660 295"></path>
+  </g>
+</g>
+<circle cx="1690" cy="1975" r="1870" fill="none" stroke="#c3edff" stroke-width="2" opacity=".76"></circle>
+<rect width="1600" height="900" fill="url(#falloff)"></rect>
+<rect width="1600" height="900" fill="url(#dusk)"></rect>
+<rect width="1600" height="900" opacity=".047" filter="url(#grain)"></rect>
+</svg>
+<svg data-role="visual" data-group="flight" class="scene" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A passenger jet on an illustrative air route linking two points on the globe">
+<defs>
+ <filter id="bloom" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="10"></feGaussianBlur></filter>
+ <filter id="trailGlow" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="6"></feGaussianBlur></filter>
+ <filter id="cast" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"></feGaussianBlur></filter>
+ <g id="port">
+  <circle r="24" fill="#66e3ff" opacity=".48" filter="url(#bloom)"></circle>
+  <circle r="30" stroke="#97f6ff" stroke-width="1.3" fill="none" opacity=".45"></circle>
+  <circle r="17.5" stroke="#93fbff" stroke-width="2" fill="#08668d"></circle>
+  <circle r="8" fill="#fff"></circle>
+ </g>
+ <linearGradient id="fuselage">
+  <stop stop-color="#6087ad"></stop><stop offset=".055" stop-color="#bfd6e8"></stop><stop offset=".19" stop-color="#f7fcff"></stop>
+  <stop offset=".37" stop-color="#fff"></stop><stop offset=".56" stop-color="#eaf3f8"></stop><stop offset=".77" stop-color="#c7d9e8"></stop>
+  <stop offset=".94" stop-color="#87a7c5"></stop><stop offset="1" stop-color="#54799f"></stop>
+ </linearGradient>
+ <linearGradient id="wingMetal" x1="0" y1="0" x2=".18" y2="1">
+  <stop stop-color="#f7fcff"></stop><stop offset=".38" stop-color="#e6f2fc"></stop>
+  <stop offset=".75" stop-color="#d8e5ee"></stop><stop offset="1" stop-color="#94adca"></stop>
+ </linearGradient>
+ <linearGradient id="turbine">
+  <stop stop-color="#718ea8"></stop><stop offset=".14" stop-color="#d6e6f1"></stop><stop offset=".35" stop-color="white"></stop><stop offset=".63" stop-color="#e5eff6"></stop><stop offset="1" stop-color="#7799b9"></stop>
+ </linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+   <stop stop-color="#f8ffff"></stop><stop offset="1" stop-color="#7699b5"></stop>
+ </linearGradient>
+ <linearGradient id="fin">
+   <stop stop-color="#193f67"></stop><stop offset=".55" stop-color="#007dba"></stop><stop offset="1" stop-color="#30c7e1"></stop>
+ </linearGradient>
+ <linearGradient id="tailpaint" x1="0" y1="0" x2=".08" y2="1">
+   <stop stop-color="#009cce"></stop><stop offset=".7" stop-color="#07517f"></stop><stop offset="1" stop-color="#042e56"></stop>
+ </linearGradient>
+ <linearGradient id="cockpit" x1="0" y1="0" x2=".15" y2="1">
+  <stop stop-color="#102d47"></stop><stop offset=".67" stop-color="#284765"></stop><stop offset="1" stop-color="#6088a4"></stop>
+ </linearGradient>
+ <g id="engine">
+  <path d="M-11 -13L-10 6Q0 11 10 6L11 -13Z" fill="#314962"></path>
+  <path d="M-13 -24L-13 2Q0 5 13 2L14 -24Z" fill="url(#turbine)"></path>
+  <path d="M-14 -56C-18 -50 -19 -29 -15 -9Q-1 -5 15 -9Q20 -42 14 -56Z" fill="url(#turbine)" stroke="#698ba6" stroke-width=".8"></path>
+  <path d="M-15 -53Q-17 -59 0 -59T15 -53Q0 -55 -15 -53" fill="#e5ecf1"></path>
+  <path d="M-15 -54Q0 -58 15 -54M-16 -50Q0 -52 16 -50M-17 -23Q0 -20 17 -23" stroke="#7897b3" stroke-width=".9" fill="none"></path>
+  <path d="M-4 -29L-6 18H7L4 -29Q0 -36 -4 -29" fill="url(#turbine)"></path>
+ </g>
+ <g id="flap">
+   <path d="M-3 0L-2 20Q0 29 2 20L3 0Z" fill="url(#turbine)" stroke="#97aabe" stroke-width=".55"></path>
+ </g>
+ <g id="airfoil">
+   <use href="#engine" transform="translate(89 -18)"></use>
+   <use href="#flap" transform="translate(67 56)"></use>
+   <use href="#flap" transform="translate(135 69) scale(.9)"></use>
+   <use href="#flap" transform="translate(193 80) scale(.68)"></use>
+   <path d="M15 -42Q23 -39 44 -29L231 65Q249 74 266 76L266 93Q258 96 244 94L102 72L25 69L14 53Z" fill="url(#wingMetal)" stroke="#7394af" stroke-width=".9"></path>
+   <path d="M20 -41L230 65Q247 73 263 76L262 81Q246 80 230 72L51 -13L20 -25Z" fill="url(#edge)"></path>
+   <path d="M26 -39L230 64Q247 73 261 75" stroke="#f6fdff" stroke-width="2.25" fill="none"></path>
+   <path d="M22 43L97 50L238 87L249 95L102 72L24 69Z" fill="#a4bbd0" opacity=".65"></path>
+   <path d="M33 -19L55 -10L228 72M29 43L100 51L238 87M30 49L101 56L238 89M103 53L103 72M130 59V76M156 66V80M187 74V85M217 81V90M59 46V70M44 -16V-27M99 11V-1M158 39V29M214 65V55" stroke="#788fa7" stroke-width=".85" fill="none" opacity=".73"></path>
+   <path d="M20 32L101 43L190 71" stroke="#a5bacc" stroke-width="1" fill="none"></path>
+   <path d="M243 70Q255 76 264 74L280 63Q284 61 284 64L269 91Q264 97 248 94L242 92Z" fill="url(#fin)"></path>
+   <path d="M250 93L254 76L258 76L255 94Z" fill="#4ce3ec"></path>
+   <path d="M243 70Q255 76 264 74L280 63" stroke="#bfe9ff" stroke-width="1.5" fill="none"></path>
+ </g>
+ <g id="stab">
+  <path d="M7 190L87 236Q98 243 98 263Q97 266 91 264L9 244Z" fill="url(#wingMetal)" stroke="#83a2bd" stroke-width=".8"></path>
+  <path d="M11 192L89 238L96 247L89 243L11 200Z" fill="url(#edge)"></path>
+  <path d="M10 230L94 259M48 243L48 253M87 257L87 263" stroke="#718ea9" fill="none" stroke-width=".85"></path>
+ </g>
+ <g id="halfGlass">
+  <path d="M1 -270Q6 -270 10 -267L12 -258L1 -261Z M11.5 -266Q16 -263 18 -258L18.5 -251L14 -257Z M19 -256L21 -250L20.5 -244L19.3 -248Z" fill="url(#cockpit)"></path>
+ </g>
+ <g id="doors" stroke="#8ca3bb" stroke-width=".8" fill="none">
+  <rect x="19" y="-234" width="3.3" height="14" rx="1.65"></rect>
+  <rect x="19.5" y="-36" width="3" height="11" rx="1.5"></rect>
+  <rect x="19.5" y="-20" width="3" height="11" rx="1.5"></rect>
+  <rect x="19" y="152" width="3.4" height="15" rx="1.7"></rect>
+  <path d="M23 -211V-44M23 0V142" stroke="#527997" stroke-width="1.7" stroke-dasharray="2.8 4.6" stroke-linecap="round"></path>
+ </g>
+ <g id="jet">
+  <use href="#airfoil" transform="scale(-1 1)"></use>
+  <use href="#airfoil"></use>
+  <path d="M19 -36L57 -16Q43 22 67 71L19 69Z" opacity=".18" fill="#365572"></path>
+  <path d="M-18 -64Q-24 -37 -31 -15L-36 47Q-36 64 -19 91H19Q36 64 36 47L31 -15Q24 -37 18 -64Z" fill="url(#fuselage)"></path>
+  <use href="#stab" transform="scale(-1 1)"></use><use href="#stab"></use>
+  <path d="M0 -297C-10 -297 -22 -275 -24 -247Q-25 -233 -25 -191L-25 140C-24 172 -17 211 -13 228Q-7 281 0 281Q7 281 13 228C17 211 24 172 25 140L25 -191Q25 -233 24 -247C22 -275 10 -297 0 -297Z" fill="url(#fuselage)" stroke="#779cbb" stroke-width=".8"></path>
+  <path d="M-18 -273Q-6 -304 5 -295Q10 -291 14 -282Q-4 -302 -18 -273" fill="#fff"></path>
+  <path d="M-19 -276Q0 -280 19 -276M-24 -240Q0 -244 24 -240M-24 172Q0 176 24 172" stroke="#91a8bd" stroke-width=".65" fill="none" opacity=".7"></path>
+  <use href="#halfGlass"></use><use href="#halfGlass" transform="scale(-1 1)"></use>
+  <use href="#doors"></use><use href="#doors" transform="scale(-1 1)"></use>
+  <path d="M-18 198Q-2 224 19 198L12 234Q6 279 0 281Q-6 279 -12 234Z" fill="url(#tailpaint)"></path>
+  <path d="M-18 199Q0 219 18 198L19 192Q0 212 -19 193Z" fill="#14bace"></path>
+  <path d="M0 167Q4 178 7 206L31 247L8 242L0 222Z" fill="#2c496a" opacity=".25"></path>
+  <path d="M0 157C-4 173 -8 214 -5 238L-2 287Q0 291 2 287L5 238C8 214 4 173 0 157Z" fill="url(#fin)"></path>
+  <path d="M0 158L-.5 285" stroke="#abdeee" stroke-width="1.5"></path>
+  <path d="M-.5 -185L1 -176M-.5 100L1 111" stroke="#a3b6c5" stroke-width="2.5" stroke-linecap="round"></path>
+ </g>
+</defs>
+<path d="M425 739C614 774 786 751 939 627L990 586" stroke="#37dcff" fill="none" stroke-width="8" opacity=".78" filter="url(#trailGlow)"></path>
+<path d="M425 739C614 774 786 751 939 627L990 586" stroke="#89f6ff" fill="none" stroke-width="3.8" stroke-linecap="round"></path>
+<path d="M1350 294L1480 189" stroke="#d4faff" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="3 11"></path>
+<use href="#port" x="425" y="739"></use>
+<use href="#port" x="1480" y="189"></use>
+<g transform="translate(1140 464) rotate(51)">
+ <g transform="translate(22 22)" filter="url(#cast)" opacity=".5">
+  <path d="M0 -294Q-25 -279 -25 -227V-35L-274 83L-267 98L-26 69L-14 203L-98 239L-98 265L-8 242L0 285L8 242L98 265L98 239L14 203L26 69L267 98L274 83L25 -35V-227Q25 -279 0 -294" fill="#001228"></path>
+ </g>
+ <use href="#jet"></use>
+</g>
+</svg>
+<div data-role="label" data-group="context" class="eyebrow">
+<svg width="51" height="32" viewBox="0 0 51 32" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <path d="M4 25C12 24 19 21 26 15C34 8 39 7 47 7" stroke="#72ebf5" stroke-width="2.7"></path>
+  <path d="M4 25Q24 -6 47 7" stroke="#72ebf5" stroke-width="2.7"></path>
+  <circle cx="5" cy="25" r="4.4" fill="#f2fbff"></circle><circle cx="46" cy="7" r="4.4" fill="#f2fbff"></circle>
+</svg>
+NETWORK PLANNING</div>
+<div data-role="meta" data-group="context" class="study">Concept study</div>
+<h1 data-role="title" data-group="topic">The next<br>regional route</h1>
+<p data-role="subtitle" data-group="topic">Evaluating potential air links between cities</p>
+</main>
+
+
+</body></html>

@@ -1,0 +1,176 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1200,
+  "height": 1200,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "15d86f1372633068a6639ac0d980457dcc6bc1298222a1ab868117473573c166",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RDDDDDLDDLDDRRU",
+      "sha256": "9f1a5d48a3a52caac32f2170967fe88219769cc551d9059f392b1b98d6de8c82",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 2,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 61.258,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 0.0,
+        "small": 0.0,
+        "fineprint": 0.0,
+        "alignment": 92.47,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 15.29,
+        "proximity": 96.67,
+        "center": [
+          0.4589,
+          0.5043
+        ],
+        "text_fill": 0.0143,
+        "detail": 0.446,
+        "contrast_checked": 38,
+        "contrast_unknown": 0,
+        "min_contrast": 4.774
+      },
+      "issues": [
+        {
+          "kind": "edge",
+          "ids": [
+            "n1"
+          ],
+          "amount": 2.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n1"
+          ],
+          "amount": 5.4,
+          "target": 20.4
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n2"
+          ],
+          "amount": 2.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 36.6,
+          "target": 51.6
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n3"
+          ],
+          "amount": 42.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n4"
+          ],
+          "amount": 9.2,
+          "target": 25.2
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n5"
+          ],
+          "amount": 5.4,
+          "target": 20.4
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n7"
+          ],
+          "amount": 42.0
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n8"
+          ],
+          "amount": 42.0
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n9"
+          ],
+          "amount": 42.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n11"
+          ],
+          "amount": 5.4,
+          "target": 20.4
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n1",
+            "n3"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "collision",
+          "ids": [
+            "n2",
+            "n3"
+          ],
+          "amount": 1.0
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n4",
+            "n10",
+            "n1",
+            "n5",
+            "n2"
+          ],
+          "amount": 1.0,
+          "target": 22.8
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n2",
+            "n4"
+          ],
+          "amount": 0.8471,
+          "ratio": 1.0
+        }
+      ]
+    }
+  ]
+}

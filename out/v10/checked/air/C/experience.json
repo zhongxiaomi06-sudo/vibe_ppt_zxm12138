@@ -1,0 +1,31 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "bc54b86ddff4de0f0a0123cd765b501742f51125e2128ba9263d67c6f084ecee"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "bc54b86ddff4de0f0a0123cd765b501742f51125e2128ba9263d67c6f084ecee"
+  },
+  "action": "authored",
+  "actual_changes": {},
+  "observations": [
+    {
+      "id": "proximity",
+      "cause": "测量偏离建议范围，组内说明应靠近所属内容",
+      "method": "比较其他分区的实际渲染",
+      "principle": "组内说明应靠近所属内容",
+      "limits": "无显式分组不推测远近关系",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}
