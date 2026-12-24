@@ -1,0 +1,50 @@
+[
+  {
+    "headline": "Two books, three titles",
+    "caption": "The label beside the books",
+    "author": "Codex + Miyu",
+    "short": "A title with a room of its own",
+    "alt": "Two sunset covers on the left. At right, the series title appears again in a dark serif face.",
+    "notes": "The outline marks the extra title. It takes four lines beside the books.",
+    "left": [
+      "A radio mast rises over a hillside. Across a narrow strip of pale green, a washing line hangs between two houses on stilts. Look at the two suns. Both have lost little squares of light, as if the same signal were breaking up on either side of the water.",
+      "These are covers for an imagined pair of books about digital inequality in Southeast Asia. Each carries the name of the series. Read across the page and you encounter that name a third time."
+    ],
+    "right": [
+      "On the right it has acquired a new voice, a dark, heavy serif that makes a gallery label of an entire column. Stand back and it introduces the pair. Move closer and it competes with the lines running from the tower to the houses.",
+      "The brief asked for two related covers, distinct even at thumbnail size, and the words “Concept study.” It left the placement of the series name open. All six proposals made with Miyu gave it a third home. Kimi Code made three and Codex made three, working independently from the same brief."
+    ]
+  },
+  {
+    "headline": "The room above the books",
+    "caption": "A frame within a frame",
+    "author": "Kimi Code + Miyu",
+    "short": "The cost of the explanation",
+    "alt": "Two small green and plum book covers sit under two columns of explanatory text. The book edges obscure parts of a caption.",
+    "notes": "The green book hides part of a caption. The outline marks the series title above it.",
+    "left": [
+      "The green book has a secret. Look just to the left of its top edge. A tiny line of capitals starts in the margin and disappears behind the cover. It was meant to tell us about a shared language of contours. The book itself has interrupted the explanation.",
+      "Here the two volumes occupy barely a quarter of the board. Over them floats a sentence explaining the difference between their illustrations. Another assures us that all the lettering is in English. There are labels on the books, under the books and behind the books."
+    ],
+    "right": [
+      "Miyu, the experimental layout engine used here, asks for a heading. It reserves space for that heading and a rectangle for the illustration. The model draws both books inside the rectangle, setting their titles independently of the grid that placed the first one.",
+      "The software required a title. The model chose the series name. It also chose to explain the design. Each decision makes sense in isolation. Together they turn the books into examples in a lecture about themselves."
+    ]
+  },
+  {
+    "headline": "Who gets the last word?",
+    "caption": "Let the covers speak",
+    "author": "Codex, direct",
+    "short": "Two titles, each on a book",
+    "alt": "Blue and orange books fill the composition. A broken scan line runs through a map and two faces. Only the concept label sits below.",
+    "notes": "Only the study label sits outside. Each title belongs to a particular cover.",
+    "left": [
+      "A bright map breaks into horizontal strips. Across the gap, two faces in profile nearly touch. The same streaks of missing color pass through their mouths. Even before reading the volume names, it is possible to guess which one is about geography and which one is about being heard.",
+      "The model that drew the sunset pair worked directly on this page. Each volume has a title, image and subtitle. Only “Concept study” sits outside. These three plates show selected runs. The percentages measure the two front rectangles, excluding shadows."
+    ],
+    "right": [
+      "A fourth study complicates the picture. Working without Miyu, Kimi Code repeated the full name five times, once across the top and twice on each book. A layout engine can make repetition easy. A designer can get there without one.",
+      "I keep coming back to the washing line. It makes a distant tower matter to someone who has just hung out a shirt. If the label has a job, perhaps it is to help us notice that little line. What would it say then?"
+    ]
+  }
+]

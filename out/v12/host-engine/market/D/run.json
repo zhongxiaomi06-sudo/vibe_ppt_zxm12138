@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "arm": "D",
+  "program": "Codex host / isolated agent",
+  "attribution": "Requested model and effort from the host task launch. No CLI usage telemetry.",
+  "started": "2026-12-20T16:41:26.382355+00:00",
+  "prompt_sha256": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+  "inputs": {
+    "transport.py": "d581c9c1821f6f277ad6aaf6a52d6a1c670ee80e83538f890e0208621e893fc2",
+    "tool.txt": "fa8f8703f67e4a393aba066530ed28684463c21f3eaeaaf15c3797931634acab",
+    "scope.json": "34305fa19d1243184d4bc5fbd0d563ee5f646245687059d7597cc389fbb6d628",
+    "prompt.txt": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+    "size.json": "e96d7634dd8b3732a3f74f95836953f3ea6c6747d77f1d0e8dc86ebfd49afd84"
+  },
+  "ended": "2026-12-20T16:47:49.059346+00:00",
+  "exit": 0,
+  "ok": true,
+  "sealed": true,
+  "seconds": 382.68,
+  "html_sha256": "f8a4d507b968bdbfaa0700c359ec417434ec14360589731472ac0cf8ea7dc78a"
+}

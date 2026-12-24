@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 593">
+  <defs>
+    <clipPath id="panel"><rect width="944" height="593" rx="34"/></clipPath>
+    <clipPath id="windowOne"><rect x="730" y="62" width="82" height="112" rx="39"/></clipPath>
+    <clipPath id="windowTwo"><rect x="836" y="62" width="82" height="112" rx="39"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="944" height="593" fill="#13283A"/>
+    <path d="M-80 525C182 362 354 476 561 328S852 126 1040 235" fill="none" stroke="#335064" stroke-width="76" opacity=".38"/>
+    <path d="M-45 555C190 408 384 507 590 353S856 191 1000 267" fill="none" stroke="#F4E9D7" stroke-width="3" stroke-dasharray="4 15" stroke-linecap="round" opacity=".28"/>
+    <circle cx="74" cy="501" r="8" fill="#F15A3A"/>
+    <circle cx="892" cy="269" r="8" fill="#F15A3A"/>
+
+    <!-- Cabin windows -->
+    <g>
+      <rect x="718" y="50" width="106" height="136" rx="51" fill="#F4E9D7"/>
+      <rect x="730" y="62" width="82" height="112" rx="39" fill="#9CC7D1"/>
+      <g clip-path="url(#windowOne)">
+        <circle cx="787" cy="96" r="23" fill="#F15A3A"/>
+        <path d="M718 150C750 122 785 133 826 105V184H718Z" fill="#DCE9E6"/>
+        <path d="M718 166C756 139 790 155 826 131V184H718Z" fill="#F4E9D7"/>
+      </g>
+      <rect x="824" y="50" width="106" height="136" rx="51" fill="#F4E9D7"/>
+      <rect x="836" y="62" width="82" height="112" rx="39" fill="#9CC7D1"/>
+      <g clip-path="url(#windowTwo)">
+        <path d="M823 132C857 110 886 120 932 89V184H823Z" fill="#DCE9E6"/>
+        <path d="M823 157C861 132 895 144 932 119V184H823Z" fill="#F4E9D7"/>
+      </g>
+    </g>
+
+    <!-- Open overhead bin and stowed bag -->
+    <path d="M-20 28H339C365 28 382 46 378 70L369 119H-20Z" fill="#29475A" stroke="#F4E9D7" stroke-width="5"/>
+    <path d="M-8 120H369L345 151H-8Z" fill="#0B1C29" stroke="#F4E9D7" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M49 39V15M137 39V15M225 39V15M313 39V15" stroke="#6E8997" stroke-width="4" stroke-linecap="round"/>
+    <g>
+      <rect x="102" y="55" width="137" height="64" rx="13" fill="#F15A3A" stroke="#0B1C29" stroke-width="5"/>
+      <path d="M142 56V44C142 35 149 31 158 31H184C194 31 200 37 200 45V56" fill="none" stroke="#F4E9D7" stroke-width="6" stroke-linecap="round"/>
+      <path d="M124 72H217M124 101H217" stroke="#FF9B77" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="124" cy="119" r="5" fill="#F4E9D7"/>
+      <circle cx="218" cy="119" r="5" fill="#F4E9D7"/>
+    </g>
+    <path d="M272 174C254 151 254 127 271 105" fill="none" stroke="#F15A3A" stroke-width="5" stroke-dasharray="3 12" stroke-linecap="round"/>
+    <path d="M259 116L273 100L281 121" fill="none" stroke="#F15A3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Seat the traveler is sitting in -->
+    <path d="M227 185C227 162 244 149 267 151L328 157C349 159 360 174 356 196L333 340H254Z" fill="#6E9CA8" stroke="#0B1C29" stroke-width="7"/>
+    <path d="M248 179L320 185L302 318H265Z" fill="#91B7BF"/>
+    <path d="M246 334H450C473 334 486 349 480 370L469 411H252C231 411 218 396 223 376L231 349C234 340 239 334 246 334Z" fill="#6E9CA8" stroke="#0B1C29" stroke-width="7"/>
+    <path d="M254 411L243 548M443 411L457 548" stroke="#F4E9D7" stroke-width="10" stroke-linecap="round"/>
+    <path d="M217 548H271M432 548H485" stroke="#F4E9D7" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- Traveler: raised arm behind torso -->
+    <path d="M369 234C342 206 322 177 301 143L279 108" fill="none" stroke="#9A513A" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M279 109C270 98 267 87 271 79C275 72 283 77 288 86C289 74 295 68 301 73C307 79 305 95 298 108Z" fill="#B96B4B" stroke="#0B1C29" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Hair, head and neck -->
+    <path d="M350 147C338 120 349 84 380 72C414 58 451 76 460 107C469 139 451 166 429 178L381 176Z" fill="#081720"/>
+    <circle cx="348" cy="112" r="29" fill="#081720" stroke="#F4E9D7" stroke-width="4"/>
+    <path d="M384 116C384 91 405 80 427 89C445 97 452 116 447 137L459 149L445 156C441 174 424 181 407 174C389 166 380 144 384 116Z" fill="#B96B4B" stroke="#0B1C29" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M397 171L394 201L433 209L432 168" fill="#B96B4B" stroke="#0B1C29" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M384 121C390 100 406 93 426 96C416 108 405 117 384 121Z" fill="#081720"/>
+    <path d="M429 126L435 125" stroke="#0B1C29" stroke-width="4" stroke-linecap="round"/>
+    <path d="M428 153C434 158 440 157 444 152" fill="none" stroke="#0B1C29" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="390" cy="142" r="7" fill="#F15A3A"/>
+
+    <!-- Torso and lap arm -->
+    <path d="M362 202C376 190 397 189 416 197L443 207C460 214 468 230 464 250L446 343H337L340 243C341 224 348 211 362 202Z" fill="#F15A3A" stroke="#0B1C29" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M361 208C371 224 390 230 410 224" fill="none" stroke="#FF9B77" stroke-width="5" stroke-linecap="round"/>
+    <path d="M445 247C461 276 456 305 430 322L395 343" fill="none" stroke="#B96B4B" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M396 343C383 350 369 351 362 344C357 338 364 331 375 328C365 325 362 318 369 314C378 309 391 317 401 325Z" fill="#B96B4B" stroke="#0B1C29" stroke-width="4"/>
+
+    <!-- Extra-long zigzag trousers -->
+    <path d="M392 338L547 365L647 413L563 524L698 524" fill="none" stroke="#0B1C29" stroke-width="66" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M392 338L547 365L647 413L563 524L698 524" fill="none" stroke="#D9C9B4" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M381 354L522 402L578 459L475 538L606 556" fill="none" stroke="#0B1C29" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M381 354L522 402L578 459L475 538L606 556" fill="none" stroke="#F4E9D7" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M678 499C702 498 720 503 735 517C741 523 738 536 729 538L680 540Z" fill="#F15A3A" stroke="#0B1C29" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M588 532C611 532 632 541 642 555C648 563 642 574 632 574L582 568Z" fill="#F15A3A" stroke="#0B1C29" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M702 523H729M606 555H635" stroke="#F4E9D7" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Seat in front leaves a small pocket of foot space -->
+    <path d="M771 218C771 197 787 184 809 184H861C884 184 897 201 893 224L869 385H786Z" fill="#6E9CA8" stroke="#0B1C29" stroke-width="7"/>
+    <path d="M798 214H861L843 354H797Z" fill="#91B7BF"/>
+    <rect x="793" y="257" width="62" height="43" rx="8" fill="#547E8C" stroke="#0B1C29" stroke-width="5"/>
+    <path d="M788 385H905V431H777Z" fill="#6E9CA8" stroke="#0B1C29" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M812 431L804 554M876 431L888 554" stroke="#F4E9D7" stroke-width="10" stroke-linecap="round"/>
+    <path d="M785 554H824M869 554H909" stroke="#F4E9D7" stroke-width="10" stroke-linecap="round"/>
+    <path d="M747 472V552M737 472H757M737 552H757" stroke="#F15A3A" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Victory sparks -->
+    <path d="M315 55L321 70L337 75L322 82L317 98L310 83L294 78L309 71Z" fill="#F4E9D7"/>
+    <path d="M501 99L506 110L518 114L507 120L503 132L497 121L485 117L496 111Z" fill="#F15A3A"/>
+    <circle cx="540" cy="83" r="6" fill="#F4E9D7"/>
+    <path d="M59 244H126M92 211V277" stroke="#335064" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

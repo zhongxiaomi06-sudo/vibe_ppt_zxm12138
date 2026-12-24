@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1462 524">
+<rect width="1462" height="524" fill="#E8E5DF"/>
+<g stroke="#D4D0C9" stroke-width="1"><path d="M80 94H1382M80 430H1382M196 24V500M1266 24V500"/><path d="M720 250H742M731 239V261" stroke="#AAA59D"/></g>
+<!-- Volume I -->
+<rect x="340" y="30" width="330" height="480" fill="#111318" opacity=".18"/>
+<rect x="336" y="25" width="330" height="480" fill="#F4F0E7" stroke="#111318" stroke-width="2"/>
+<g transform="translate(330 20)">
+<rect width="330" height="480" fill="#2457D6"/>
+<rect width="330" height="45" fill="#111318"/><rect width="10" height="480" fill="#111318"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.8" fill="#F4F0E7">
+<text x="28" y="28">CONCEPT STUDY</text><text x="302" y="28" text-anchor="end">VOLUME 01</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#F4F0E7">
+<text x="28" y="82" font-size="25">DIGITAL</text><text x="28" y="119" font-size="25">INEQUALITY</text>
+<text x="28" y="150" font-size="18" letter-spacing=".2">IN SOUTHEAST ASIA</text>
+</g>
+<rect x="28" y="164" width="274" height="2" fill="#F2BE3E"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="800">
+<text x="28" y="204" font-size="32" fill="#F4F0E7">REGIONAL</text><text x="28" y="245" font-size="26" fill="#F2BE3E">PERSPECTIVES</text>
+</g>
+<g fill="none" stroke="#F2BE3E" stroke-width="2" stroke-linecap="square">
+<path d="M70 270V259H187V254M188 338V361H274V300M114 380H145V405H239"/>
+<path d="M70 420H35M274 436H307" stroke-dasharray="14 7"/>
+</g>
+<rect x="28" y="270" width="86" height="110" fill="none" stroke="#F4F0E7" stroke-width="3"/>
+<rect x="43" y="285" width="56" height="80" fill="#111318"/>
+<rect x="151" y="260" width="74" height="78" fill="#F2BE3E"/>
+<rect x="164" y="273" width="48" height="52" fill="#2457D6" stroke="#111318" stroke-width="2"/>
+<rect x="239" y="300" width="63" height="136" fill="none" stroke="#F4F0E7" stroke-width="3"/>
+<rect x="252" y="314" width="37" height="108" fill="#111318"/>
+<rect x="128" y="382" width="34" height="34" fill="#F4F0E7"/>
+<circle cx="70" cy="259" r="5" fill="#F2BE3E"/><circle cx="225" cy="361" r="5" fill="#F2BE3E"/><circle cx="145" cy="405" r="5" fill="#111318"/>
+<path d="M28 450H302" stroke="#F4F0E7" stroke-width="1" opacity=".7"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.4" fill="#F4F0E7"><text x="28" y="469">REGIONAL PERSPECTIVES</text><text x="302" y="469" text-anchor="end">01 / 02</text></g>
+</g>
+<!-- Volume II -->
+<rect x="812" y="30" width="330" height="480" fill="#111318" opacity=".18"/>
+<rect x="808" y="25" width="330" height="480" fill="#F4F0E7" stroke="#111318" stroke-width="2"/>
+<g transform="translate(802 20)">
+<rect width="330" height="480" fill="#F2BE3E"/>
+<rect width="330" height="45" fill="#111318"/><rect width="10" height="480" fill="#111318"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.8" fill="#F4F0E7">
+<text x="28" y="28">CONCEPT STUDY</text><text x="302" y="28" text-anchor="end">VOLUME 02</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#111318">
+<text x="28" y="82" font-size="25">DIGITAL</text><text x="28" y="119" font-size="25">INEQUALITY</text>
+<text x="28" y="150" font-size="18" letter-spacing=".2">IN SOUTHEAST ASIA</text>
+</g>
+<rect x="28" y="164" width="274" height="2" fill="#2457D6"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#111318">
+<text x="28" y="204" font-size="30">COMMUNITY</text><text x="28" y="250" font-size="36">VOICES</text>
+</g>
+<path d="M28 269H143V337H79L55 356V337H28Z" fill="#111318"/>
+<circle cx="85" cy="302" r="17" fill="#F2BE3E"/><circle cx="85" cy="302" r="6" fill="#111318"/>
+<path d="M174 264H302V327H268L246 345V327H174Z" fill="#2457D6"/>
+<circle cx="237" cy="292" r="15" fill="#F2BE3E"/><circle cx="237" cy="292" r="5" fill="#2457D6"/>
+<path d="M72 365H220V430H112L91 447V430H72Z" fill="#F4F0E7" stroke="#111318" stroke-width="2"/>
+<circle cx="145" cy="397" r="16" fill="#111318"/><circle cx="145" cy="397" r="6" fill="#F4F0E7"/>
+<path d="M246 365H302V421H285L270 435V421H246Z" fill="#111318"/>
+<circle cx="274" cy="392" r="10" fill="#F2BE3E"/>
+<g fill="none" stroke="#111318" stroke-width="2"><path d="M28 379H50V354M151 348V358M226 397H238"/><path d="M31 429H52" stroke-dasharray="8 5"/></g>
+<path d="M28 450H302" stroke="#111318" stroke-width="1" opacity=".7"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.4" fill="#111318"><text x="28" y="469">COMMUNITY VOICES</text><text x="302" y="469" text-anchor="end">02 / 02</text></g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.8" fill="#111318">
+<text x="495" y="518" text-anchor="middle">01 / REGIONAL PERSPECTIVES</text><text x="967" y="518" text-anchor="middle">02 / COMMUNITY VOICES</text>
+</g>
+</svg>

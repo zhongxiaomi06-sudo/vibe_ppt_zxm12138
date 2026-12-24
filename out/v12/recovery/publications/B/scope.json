@@ -1,0 +1,15 @@
+{
+  "ideas": 3,
+  "rules": [
+    {
+      "id": "explicit",
+      "scope": "each",
+      "terms": [
+        "Digital Inequality in Southeast Asia",
+        "Regional Perspectives",
+        "Community Voices",
+        "Concept study"
+      ]
+    }
+  ]
+}

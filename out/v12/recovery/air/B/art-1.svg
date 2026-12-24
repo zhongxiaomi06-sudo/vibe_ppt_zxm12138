@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="967" height="900" viewBox="0 0 967 900">
+  <defs>
+    <radialGradient id="s1-bg" cx="72%" cy="27%" r="88%">
+      <stop offset="0" stop-color="#12394A"/>
+      <stop offset="0.48" stop-color="#0A2634"/>
+      <stop offset="1" stop-color="#071A26"/>
+    </radialGradient>
+    <linearGradient id="s1-route" x1="210" y1="650" x2="740" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#78D9C4"/>
+      <stop offset="0.48" stop-color="#B8F35A"/>
+      <stop offset="1" stop-color="#E5FF9A"/>
+    </linearGradient>
+    <linearGradient id="s1-panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#153746" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0B2532" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="s1-grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0V54" fill="none" stroke="#6B8C98" stroke-opacity="0.12" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.4" fill="#87A6AF" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="s1-clip"><rect width="967" height="900"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#s1-clip)">
+    <rect width="967" height="900" fill="url(#s1-bg)"/>
+    <path d="M-80 900L602 -40H790L108 900Z" fill="#1B4653" opacity="0.12"/>
+    <path d="M376 900L967 302V502L606 900Z" fill="#2D5A60" opacity="0.08"/>
+    <rect x="28" y="28" width="911" height="844" fill="url(#s1-grid)"/>
+
+    <g fill="none" stroke="#74909A" stroke-width="1" opacity="0.18">
+      <path d="M-90 177C108 71 265 93 381 143S615 219 783 115 1050 45 1102 96"/>
+      <path d="M-95 205C99 104 250 119 374 169S619 245 790 143 1040 76 1094 123"/>
+      <path d="M-102 235C95 136 242 148 365 196S619 275 801 172 1041 110 1090 151"/>
+      <path d="M-58 782C133 680 261 705 387 756S629 833 780 742 1012 670 1083 721"/>
+      <path d="M-47 813C137 716 261 736 380 783S624 862 790 769 1016 707 1076 748"/>
+    </g>
+
+    <g fill="none" stroke="#7CA4AE" opacity="0.25">
+      <circle cx="232" cy="638" r="92"/>
+      <circle cx="232" cy="638" r="164" stroke-dasharray="3 10"/>
+      <circle cx="232" cy="638" r="264" opacity="0.65"/>
+      <circle cx="718" cy="274" r="82"/>
+      <circle cx="718" cy="274" r="148" stroke-dasharray="3 10"/>
+      <circle cx="718" cy="274" r="235" opacity="0.6"/>
+      <path d="M232 345V931M-61 638H525" stroke-dasharray="2 11"/>
+      <path d="M718 15V533M459 274H977" stroke-dasharray="2 11"/>
+    </g>
+
+    <g stroke="#6FA0AB" stroke-width="1.3" fill="none" opacity="0.38">
+      <path d="M83 328L189 245L340 182L462 207" stroke-dasharray="4 8"/>
+      <path d="M83 328L133 477L232 638" stroke-dasharray="4 8"/>
+      <path d="M340 182L492 91L640 123L718 274" stroke-dasharray="4 8"/>
+      <path d="M718 274L842 422L799 580L655 735" stroke-dasharray="4 8"/>
+      <path d="M232 638L405 730L655 735L799 580" stroke-dasharray="4 8"/>
+      <path d="M405 730L331 838" stroke-dasharray="4 8"/>
+      <path d="M842 422L927 353" stroke-dasharray="4 8"/>
+    </g>
+    <g fill="#8BB6BC">
+      <circle cx="83" cy="328" r="4" opacity="0.6"/>
+      <circle cx="189" cy="245" r="3" opacity="0.5"/>
+      <circle cx="340" cy="182" r="5" opacity="0.65"/>
+      <circle cx="462" cy="207" r="3" opacity="0.45"/>
+      <circle cx="492" cy="91" r="3" opacity="0.55"/>
+      <circle cx="640" cy="123" r="4" opacity="0.55"/>
+      <circle cx="842" cy="422" r="5" opacity="0.65"/>
+      <circle cx="799" cy="580" r="3.5" opacity="0.6"/>
+      <circle cx="655" cy="735" r="5" opacity="0.65"/>
+      <circle cx="405" cy="730" r="4" opacity="0.6"/>
+      <circle cx="331" cy="838" r="3" opacity="0.45"/>
+      <circle cx="927" cy="353" r="3" opacity="0.45"/>
+      <circle cx="133" cy="477" r="3" opacity="0.5"/>
+    </g>
+
+    <path d="M232 638C252 398 462 168 718 274" fill="none" stroke="#B8F35A" stroke-opacity="0.09" stroke-width="26" stroke-linecap="round"/>
+    <path d="M232 638C252 398 462 168 718 274" fill="none" stroke="#B8F35A" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round"/>
+    <path d="M232 638C252 398 462 168 718 274" fill="none" stroke="url(#s1-route)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M718 274C793 249 841 178 895 108" fill="none" stroke="#B8F35A" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 8"/>
+    <path d="M232 638C182 699 131 742 62 777" fill="none" stroke="#79D9C4" stroke-opacity="0.42" stroke-width="1.5" stroke-dasharray="3 8"/>
+
+    <g transform="translate(494 279) rotate(-28)">
+      <path d="M-38 -2L-12 -5L2 -31L10 -31L6 -5L31 -2Q39 0 31 3L6 6L10 31L2 31L-12 6L-38 3L-45 11L-49 11L-46 1L-49 -10L-45 -10Z" fill="#071A26" stroke="#071A26" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M-38 -2L-12 -5L2 -31L10 -31L6 -5L31 -2Q39 0 31 3L6 6L10 31L2 31L-12 6L-38 3L-45 11L-49 11L-46 1L-49 -10L-45 -10Z" fill="#E9FFC0"/>
+    </g>
+
+    <g transform="translate(232 638)">
+      <circle r="39" fill="#0C2733" stroke="#88D9B8" stroke-opacity="0.4"/>
+      <circle r="23" fill="none" stroke="#B8F35A" stroke-width="1.5"/>
+      <circle r="8" fill="#B8F35A"/>
+      <circle r="3" fill="#F4FFE4"/>
+      <path d="M-54 0H-31M31 0H54M0-54V-31M0 31V54" stroke="#B8F35A" stroke-width="1"/>
+    </g>
+    <g transform="translate(718 274)">
+      <circle r="39" fill="#102F3A" stroke="#B8F35A" stroke-opacity="0.45"/>
+      <circle r="23" fill="none" stroke="#DFFF9E" stroke-width="1.5"/>
+      <circle r="8" fill="#DFFF9E"/>
+      <circle r="3" fill="#FFFFFF"/>
+      <path d="M-54 0H-31M31 0H54M0-54V-31M0 31V54" stroke="#DFFF9E" stroke-width="1"/>
+    </g>
+
+    <g fill="#8FB4B9" opacity="0.65">
+      <rect x="174" y="700" width="12" height="24" rx="2"/>
+      <rect x="191" y="687" width="15" height="37" rx="2"/>
+      <rect x="212" y="706" width="10" height="18" rx="2"/>
+      <rect x="228" y="679" width="18" height="45" rx="2"/>
+      <rect x="252" y="693" width="12" height="31" rx="2"/>
+      <rect x="270" y="683" width="9" height="41" rx="2"/>
+      <rect x="285" y="704" width="14" height="20" rx="2"/>
+    </g>
+    <g fill="#C4E78B" opacity="0.68">
+      <rect x="654" y="328" width="11" height="25" rx="2"/>
+      <rect x="671" y="312" width="16" height="41" rx="2"/>
+      <rect x="693" y="321" width="10" height="32" rx="2"/>
+      <rect x="709" y="300" width="18" height="53" rx="2"/>
+      <rect x="733" y="316" width="12" height="37" rx="2"/>
+      <rect x="751" y="307" width="9" height="46" rx="2"/>
+      <rect x="766" y="330" width="15" height="23" rx="2"/>
+    </g>
+    <path d="M163 731H311M643 360H792" stroke="#8FB4B9" stroke-opacity="0.35"/>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="62" y="69" fill="#F2F5ED" font-size="13" font-weight="700" letter-spacing="3.2">CONNECTION MODEL</text>
+      <text x="62" y="93" fill="#8CA8B1" font-size="11" letter-spacing="1.8">ABSTRACT REGIONAL NETWORK</text>
+      <path d="M62 111H189" stroke="#B8F35A" stroke-width="2"/>
+      <path d="M197 111H230" stroke="#698690" stroke-width="1"/>
+
+      <text x="167" y="606" fill="#D8E7E3" font-size="11" font-weight="700" letter-spacing="1.8">ORIGIN NODE</text>
+      <path d="M173 615L206 630" stroke="#A5C2C7" stroke-width="1"/>
+      <text x="747" y="241" fill="#E8F3E6" font-size="11" font-weight="700" letter-spacing="1.8">DESTINATION</text>
+      <text x="747" y="258" fill="#A9C2C4" font-size="10" letter-spacing="1.6">NETWORK NODE</text>
+      <path d="M738 246L729 257" stroke="#C8DECE" stroke-width="1"/>
+
+      <g transform="translate(353 425)">
+        <rect width="231" height="42" rx="21" fill="#0A222E" stroke="#7EAB78" stroke-opacity="0.55"/>
+        <circle cx="22" cy="21" r="4" fill="#B8F35A"/>
+        <text x="37" y="26" fill="#DFFFAC" font-size="11" font-weight="700" letter-spacing="1.7">PROPOSED REGIONAL LINK</text>
+      </g>
+    </g>
+
+    <g transform="translate(596 645)">
+      <rect width="302" height="142" rx="8" fill="url(#s1-panel)" stroke="#6E8D94" stroke-opacity="0.35"/>
+      <path d="M24 43H278" stroke="#6C8991" stroke-opacity="0.32"/>
+      <text x="24" y="27" fill="#9AB5B9" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.1">CITY-TO-CITY LOGIC</text>
+      <circle cx="43" cy="80" r="10" fill="none" stroke="#83D7BC" stroke-width="2"/>
+      <circle cx="258" cy="80" r="10" fill="none" stroke="#DFFF9E" stroke-width="2"/>
+      <path d="M59 80C112 43 188 43 242 80" fill="none" stroke="#B8F35A" stroke-width="2.5"/>
+      <path d="M65 80H239" stroke="#66858D" stroke-opacity="0.45" stroke-dasharray="2 6"/>
+      <text x="24" y="119" fill="#D5E3DF" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.2">TWO NODES</text>
+      <text x="188" y="119" fill="#D5E3DF" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.2">ONE LINK</text>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.4" fill="#78969E">
+      <text x="62" y="842">ABSTRACT GEOMETRY  /  NOT TO SCALE</text>
+      <text x="760" y="842">NETWORK VIEW</text>
+    </g>
+    <path d="M62 817H898" stroke="#68868E" stroke-opacity="0.3"/>
+    <path d="M937 29V870" stroke="#8BA4AA" stroke-opacity="0.18"/>
+    <path d="M929 69H945M929 450H945M929 831H945" stroke="#B8F35A" stroke-opacity="0.55"/>
+  </g>
+</svg>

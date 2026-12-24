@@ -1,0 +1,755 @@
+{
+  "schema": "miyu.directions/1",
+  "directions": [
+    {
+      "slot": 1,
+      "content_hits": {},
+      "passed": false,
+      "quality": "needs_review",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 6
+      },
+      "selected": "authored",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            61,
+            61,
+            1078,
+            776
+          ],
+          "eyebrow": [
+            61,
+            905,
+            480,
+            65
+          ],
+          "lead": [
+            597,
+            905,
+            542,
+            151
+          ],
+          "note": [
+            597,
+            1072,
+            542,
+            55
+          ],
+          "title": [
+            61,
+            986,
+            480,
+            142
+          ]
+        },
+        "problems": [],
+        "warnings": [
+          [
+            "fine_label",
+            0
+          ],
+          [
+            "fine_label",
+            1
+          ],
+          [
+            "fine_label",
+            3
+          ],
+          [
+            "fine_label",
+            5
+          ],
+          [
+            "fine_label",
+            6
+          ],
+          [
+            "fine_label",
+            7
+          ],
+          [
+            "fine_label",
+            8
+          ],
+          [
+            "fine_label",
+            9
+          ],
+          [
+            "fine_label",
+            10
+          ],
+          [
+            "fine_label",
+            13
+          ],
+          [
+            "fine_label",
+            14
+          ],
+          [
+            "fine_label",
+            15
+          ],
+          [
+            "fine_label",
+            16
+          ],
+          [
+            "fine_label",
+            17
+          ],
+          [
+            "fine_label",
+            19
+          ],
+          [
+            "fine_label",
+            20
+          ],
+          [
+            "fine_label",
+            22
+          ],
+          [
+            "fine_label",
+            23
+          ],
+          [
+            "fine_label",
+            25
+          ],
+          [
+            "fine_label",
+            26
+          ],
+          [
+            "fine_label",
+            27
+          ],
+          [
+            "fine_label",
+            28
+          ],
+          [
+            "fine_label",
+            29
+          ],
+          [
+            "fine_label",
+            30
+          ],
+          [
+            "fine_label",
+            31
+          ],
+          [
+            "fine_label",
+            32
+          ],
+          [
+            "fine_label",
+            33
+          ],
+          [
+            "fine_label",
+            34
+          ],
+          [
+            "fine_label",
+            35
+          ],
+          [
+            "fine_label",
+            36
+          ],
+          [
+            "fine_label",
+            37
+          ],
+          [
+            "fine_label",
+            38
+          ],
+          [
+            "fine_label",
+            39
+          ],
+          [
+            "fine_label",
+            40
+          ],
+          [
+            "fine_label",
+            41
+          ]
+        ],
+        "labels": 42,
+        "loadedFaces": [
+          "barlow-condensed",
+          "dm-sans",
+          "lora"
+        ]
+      },
+      "file": "1/index.png"
+    },
+    {
+      "slot": 2,
+      "content_hits": {},
+      "passed": false,
+      "quality": "needs_review",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 1,
+        "contrast": 6
+      },
+      "selected": "authored",
+      "layout": "middle",
+      "preflight": {
+        "boxes": {
+          "art": [
+            61,
+            333,
+            1078,
+            637
+          ],
+          "eyebrow": [
+            61,
+            64,
+            1078,
+            33
+          ],
+          "lead": [
+            61,
+            1027,
+            1078,
+            76
+          ],
+          "note": [
+            61,
+            1110,
+            1078,
+            28
+          ],
+          "title": [
+            61,
+            111,
+            1078,
+            164
+          ]
+        },
+        "problems": [],
+        "warnings": [
+          [
+            "fine_label",
+            0
+          ],
+          [
+            "fine_label",
+            1
+          ],
+          [
+            "fine_label",
+            2
+          ],
+          [
+            "fine_label",
+            4
+          ],
+          [
+            "fine_label",
+            6
+          ],
+          [
+            "fine_label",
+            7
+          ],
+          [
+            "fine_label",
+            8
+          ],
+          [
+            "fine_label",
+            9
+          ],
+          [
+            "fine_label",
+            12
+          ],
+          [
+            "fine_label",
+            13
+          ],
+          [
+            "fine_label",
+            17
+          ],
+          [
+            "fine_label",
+            18
+          ],
+          [
+            "fine_label",
+            19
+          ],
+          [
+            "fine_label",
+            20
+          ]
+        ],
+        "labels": 21,
+        "loadedFaces": [
+          "dm-sans",
+          "lora",
+          "playfair-display"
+        ]
+      },
+      "file": "2/index.png"
+    },
+    {
+      "slot": 3,
+      "content_hits": {},
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "paint-1",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            61,
+            363,
+            1078,
+            776
+          ],
+          "eyebrow": [
+            61,
+            97,
+            480,
+            57
+          ],
+          "lead": [
+            597,
+            70,
+            542,
+            156
+          ],
+          "note": [
+            597,
+            242,
+            542,
+            57
+          ],
+          "title": [
+            61,
+            170,
+            480,
+            101
+          ]
+        },
+        "problems": [],
+        "warnings": [
+          [
+            "fine_label",
+            0
+          ],
+          [
+            "fine_label",
+            1
+          ],
+          [
+            "fine_label",
+            3
+          ],
+          [
+            "fine_label",
+            4
+          ],
+          [
+            "fine_label",
+            5
+          ],
+          [
+            "fine_label",
+            6
+          ],
+          [
+            "fine_label",
+            7
+          ],
+          [
+            "fine_label",
+            9
+          ],
+          [
+            "fine_label",
+            11
+          ],
+          [
+            "fine_label",
+            12
+          ],
+          [
+            "fine_label",
+            13
+          ],
+          [
+            "fine_label",
+            14
+          ],
+          [
+            "fine_label",
+            15
+          ],
+          [
+            "fine_label",
+            16
+          ],
+          [
+            "fine_label",
+            18
+          ],
+          [
+            "fine_label",
+            19
+          ],
+          [
+            "fine_label",
+            20
+          ],
+          [
+            "fine_label",
+            21
+          ],
+          [
+            "fine_label",
+            22
+          ],
+          [
+            "fine_label",
+            23
+          ],
+          [
+            "fine_label",
+            24
+          ],
+          [
+            "fine_label",
+            25
+          ],
+          [
+            "fine_label",
+            26
+          ],
+          [
+            "fine_label",
+            27
+          ],
+          [
+            "fine_label",
+            28
+          ],
+          [
+            "fine_label",
+            29
+          ],
+          [
+            "fine_label",
+            30
+          ],
+          [
+            "fine_label",
+            31
+          ],
+          [
+            "fine_label",
+            32
+          ],
+          [
+            "fine_label",
+            33
+          ]
+        ],
+        "labels": 34,
+        "loadedFaces": [
+          "ibm-plex-mono",
+          "lora"
+        ]
+      },
+      "file": "3/index.png"
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "passed": false,
+      "distinct": true,
+      "geometry": 0.68806,
+      "position": 0.60272,
+      "scale": 0.45539,
+      "visual": 0.27499,
+      "edge": 0.33413,
+      "regions": 0.20257,
+      "local": 0.34116,
+      "focus": 0.14744,
+      "distance": 0.39294,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "passed": false,
+      "distinct": true,
+      "geometry": 0.82389,
+      "position": 0.82389,
+      "scale": 0.06672,
+      "visual": 0.29964,
+      "edge": 0.3331,
+      "regions": 0.23374,
+      "local": 0.31516,
+      "focus": 0.30553,
+      "distance": 0.43945,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "passed": false,
+      "distinct": true,
+      "geometry": 0.58655,
+      "position": 0.46736,
+      "scale": 0.46013,
+      "visual": 0.37406,
+      "edge": 0.35224,
+      "regions": 0.2288,
+      "local": 0.55754,
+      "focus": 0.36128,
+      "distance": 0.45681,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    }
+  ],
+  "usable_count": 1,
+  "technical_pass": false,
+  "creative_review": {
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "b958221136fbfe1657385fb64b4aacae9199665a6f46bd470216f097f93ffb09",
+      "render": "25552c481c16728d7827858b882319a13c344178fffb92eaa2693a444057e812"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 0,
+      "render": 0
+    },
+    "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "plan": [
+      "pending",
+      "pending",
+      "pending"
+    ],
+    "render": [
+      "pending",
+      "pending",
+      "pending"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "revise",
+    "verified_three": false,
+    "redraw": [
+      1,
+      2
+    ],
+    "png_sha256": [
+      "eaad9767d38be708465de1b815c70fa1f4a9652af0f119c1e63ce2942ac67450",
+      "8706c6b73f6f4a60b9027f6d46eed87572d92cf6373c0ed997a87ca0bce823a1",
+      "bd2b11f81659a3bbd3ddf80fd3d552e560dcffef6071f2c5981c9c3ec01d7bea"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.21081
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.21667
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.25
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.45516
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.4316
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.34905
+        }
+      ]
+    }
+  },
+  "scope_index": {
+    "ideas": 3,
+    "rules": []
+  },
+  "delivery": {
+    "state": "revise",
+    "delivery_pass": false,
+    "candidate": [
+      1,
+      2,
+      3
+    ],
+    "selected": [],
+    "redraw": [
+      1,
+      2
+    ],
+    "issues": [
+      {
+        "code": "technical",
+        "slots": [
+          1
+        ]
+      },
+      {
+        "code": "technical",
+        "slots": [
+          2
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "plan",
+        "slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "render",
+        "slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "plan",
+        "slots": [
+          1,
+          3
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "render",
+        "slots": [
+          1,
+          3
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "plan",
+        "slots": [
+          2,
+          3
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "render",
+        "slots": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "proof_key": "08f038c469f9be200ae87e0e2df3dfcc437e69abdc0c65d89c3991953987a70b"
+}

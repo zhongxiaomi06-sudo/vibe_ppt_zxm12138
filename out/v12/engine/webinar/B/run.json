@@ -1,0 +1,33 @@
+{
+  "arm": "B",
+  "program": "Kimi Code",
+  "model": "kimi-code/k3.1-pro",
+  "version": "2.8.1",
+  "prompt_sha256": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+  "inputs": {
+    "agent.md": "4c3e5aaf12af254de8570d6e08840fd2fb4b601172cd880d782b1d19042cf03e",
+    "transport.py": "9288f87b7ddae87eda1e9f10e9c9849173e20afe6ef70ae81b5da9e517ebb09f",
+    "tool.txt": "fa8f8703f67e4a393aba066530ed28684463c21f3eaeaaf15c3797931634acab",
+    "scope.json": "fe3201a8d7862076079da6ceed06e4ab3bc1080151af594343d7d35962bb7e59",
+    "prompt.txt": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+    "size.json": "2ba808d0a9d768851d46aeb6aa65fa509700a6f1ca70f7b8adfa94de6de58562"
+  },
+  "started": "2026-12-20T16:32:14.192928+00:00",
+  "exit": 0,
+  "elapsed_s": 328.04,
+  "ended": "2026-12-20T16:37:42.215453+00:00",
+  "sealed": false,
+  "ok": false,
+  "seconds": 328.04,
+  "usage": {
+    "status": "observed",
+    "calls": 8,
+    "models": [
+      "kimi-code/k3.1-pro"
+    ],
+    "inputOther": 11546,
+    "output": 11574,
+    "inputCacheRead": 35999,
+    "inputCacheCreation": 0
+  }
+}

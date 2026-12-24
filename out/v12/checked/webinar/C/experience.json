@@ -1,0 +1,31 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "81ea93f3496ce4b48aa15f00604f7c3d4606e714eb6b0477db93d5cbb17a9c4c"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "81ea93f3496ce4b48aa15f00604f7c3d4606e714eb6b0477db93d5cbb17a9c4c"
+  },
+  "action": "authored",
+  "actual_changes": {},
+  "observations": [
+    {
+      "id": "alignment",
+      "cause": "测量偏离建议范围，阅读单元共享边线、中心线或基线",
+      "method": "微调到最近的共享轴线",
+      "principle": "阅读单元共享边线、中心线或基线",
+      "limits": "独立插图与自由装饰不要求对齐",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

@@ -1,0 +1,943 @@
+[
+  {
+    "id": "air-d1",
+    "target": [
+      1080,
+      1080
+    ],
+    "change": {
+      "kind": "reflow",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [
+          [
+            "art",
+            "eyebrow",
+            "left",
+            "above"
+          ],
+          [
+            "art",
+            "lead",
+            "left",
+            "above"
+          ],
+          [
+            "art",
+            "title",
+            "left",
+            "above"
+          ],
+          [
+            "lead",
+            "title",
+            "below",
+            "right"
+          ]
+        ],
+        "relative_resize": [
+          [
+            "art",
+            "eyebrow",
+            "width"
+          ],
+          [
+            "art",
+            "lead",
+            "width"
+          ],
+          [
+            "art",
+            "lead",
+            "height"
+          ],
+          [
+            "art",
+            "title",
+            "width"
+          ],
+          [
+            "art",
+            "title",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "title",
+            "height"
+          ],
+          [
+            "lead",
+            "title",
+            "width"
+          ],
+          [
+            "lead",
+            "title",
+            "height"
+          ]
+        ],
+        "max_relative_shift": 0.973644,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "title"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "air-d1",
+    "target": [
+      1080,
+      1350
+    ],
+    "change": {
+      "kind": "reflow",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [
+          [
+            "art",
+            "eyebrow",
+            "left",
+            "above"
+          ],
+          [
+            "art",
+            "lead",
+            "left",
+            "above"
+          ],
+          [
+            "art",
+            "title",
+            "left",
+            "above"
+          ],
+          [
+            "lead",
+            "title",
+            "below",
+            "right"
+          ]
+        ],
+        "relative_resize": [
+          [
+            "art",
+            "eyebrow",
+            "height"
+          ],
+          [
+            "art",
+            "lead",
+            "width"
+          ],
+          [
+            "art",
+            "lead",
+            "height"
+          ],
+          [
+            "art",
+            "title",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "title",
+            "height"
+          ],
+          [
+            "lead",
+            "title",
+            "width"
+          ],
+          [
+            "lead",
+            "title",
+            "height"
+          ]
+        ],
+        "max_relative_shift": 0.986581,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "title"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "air-d1",
+    "target": [
+      1080,
+      1920
+    ],
+    "change": {
+      "kind": "reflow",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [
+          [
+            "art",
+            "eyebrow",
+            "left",
+            "above"
+          ],
+          [
+            "art",
+            "lead",
+            "left",
+            "above"
+          ],
+          [
+            "art",
+            "title",
+            "left",
+            "above"
+          ]
+        ],
+        "relative_resize": [
+          [
+            "art",
+            "eyebrow",
+            "width"
+          ],
+          [
+            "art",
+            "lead",
+            "width"
+          ],
+          [
+            "art",
+            "lead",
+            "height"
+          ],
+          [
+            "art",
+            "title",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "title",
+            "height"
+          ],
+          [
+            "lead",
+            "title",
+            "height"
+          ]
+        ],
+        "max_relative_shift": 0.810554,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "title"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "identity-b1",
+    "target": [
+      1080,
+      1080
+    ],
+    "change": {
+      "kind": "unknown",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [],
+        "relative_resize": [],
+        "max_relative_shift": 0.001861,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "note",
+          "title"
+        ],
+        "reason": "no_clear_reflow_or_uniform_scale"
+      }
+    },
+    "passed": false
+  },
+  {
+    "id": "identity-b1",
+    "target": [
+      1080,
+      1350
+    ],
+    "change": {
+      "kind": "reflow",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [
+          [
+            "eyebrow",
+            "lead",
+            "left",
+            "above"
+          ],
+          [
+            "lead",
+            "title",
+            "right",
+            "below"
+          ],
+          [
+            "note",
+            "title",
+            "right",
+            "below"
+          ]
+        ],
+        "relative_resize": [
+          [
+            "art",
+            "eyebrow",
+            "width"
+          ],
+          [
+            "art",
+            "eyebrow",
+            "height"
+          ],
+          [
+            "art",
+            "lead",
+            "width"
+          ],
+          [
+            "art",
+            "lead",
+            "height"
+          ],
+          [
+            "art",
+            "note",
+            "width"
+          ],
+          [
+            "art",
+            "note",
+            "height"
+          ],
+          [
+            "art",
+            "title",
+            "width"
+          ],
+          [
+            "art",
+            "title",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "note",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "title",
+            "height"
+          ],
+          [
+            "lead",
+            "note",
+            "height"
+          ],
+          [
+            "lead",
+            "title",
+            "width"
+          ],
+          [
+            "lead",
+            "title",
+            "height"
+          ],
+          [
+            "note",
+            "title",
+            "width"
+          ],
+          [
+            "note",
+            "title",
+            "height"
+          ]
+        ],
+        "max_relative_shift": 0.524899,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "note",
+          "title"
+        ]
+      }
+    },
+    "passed": false
+  },
+  {
+    "id": "identity-b1",
+    "target": [
+      1080,
+      1920
+    ],
+    "change": {
+      "kind": "reflow",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [
+          [
+            "eyebrow",
+            "lead",
+            "left",
+            "above"
+          ],
+          [
+            "lead",
+            "title",
+            "right",
+            "below"
+          ],
+          [
+            "note",
+            "title",
+            "right",
+            "below"
+          ]
+        ],
+        "relative_resize": [
+          [
+            "art",
+            "eyebrow",
+            "width"
+          ],
+          [
+            "art",
+            "eyebrow",
+            "height"
+          ],
+          [
+            "art",
+            "lead",
+            "width"
+          ],
+          [
+            "art",
+            "lead",
+            "height"
+          ],
+          [
+            "art",
+            "note",
+            "width"
+          ],
+          [
+            "art",
+            "note",
+            "height"
+          ],
+          [
+            "art",
+            "title",
+            "width"
+          ],
+          [
+            "art",
+            "title",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "note",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "note",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "title",
+            "height"
+          ],
+          [
+            "lead",
+            "note",
+            "height"
+          ],
+          [
+            "lead",
+            "title",
+            "width"
+          ],
+          [
+            "lead",
+            "title",
+            "height"
+          ],
+          [
+            "note",
+            "title",
+            "width"
+          ],
+          [
+            "note",
+            "title",
+            "height"
+          ]
+        ],
+        "max_relative_shift": 0.586835,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "note",
+          "title"
+        ]
+      }
+    },
+    "passed": false
+  },
+  {
+    "id": "social-d1",
+    "target": [
+      1080,
+      1080
+    ],
+    "change": {
+      "kind": "reflow",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [
+          [
+            "eyebrow",
+            "lead",
+            "above",
+            "left"
+          ],
+          [
+            "lead",
+            "title",
+            "below",
+            "right"
+          ],
+          [
+            "note",
+            "title",
+            "below",
+            "right"
+          ]
+        ],
+        "relative_resize": [
+          [
+            "art",
+            "eyebrow",
+            "width"
+          ],
+          [
+            "art",
+            "eyebrow",
+            "height"
+          ],
+          [
+            "art",
+            "lead",
+            "width"
+          ],
+          [
+            "art",
+            "lead",
+            "height"
+          ],
+          [
+            "art",
+            "note",
+            "width"
+          ],
+          [
+            "art",
+            "note",
+            "height"
+          ],
+          [
+            "art",
+            "title",
+            "width"
+          ],
+          [
+            "art",
+            "title",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "lead",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "note",
+            "width"
+          ],
+          [
+            "eyebrow",
+            "note",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "title",
+            "height"
+          ],
+          [
+            "lead",
+            "note",
+            "height"
+          ],
+          [
+            "lead",
+            "title",
+            "width"
+          ],
+          [
+            "lead",
+            "title",
+            "height"
+          ],
+          [
+            "note",
+            "title",
+            "width"
+          ],
+          [
+            "note",
+            "title",
+            "height"
+          ]
+        ],
+        "max_relative_shift": 0.52611,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "note",
+          "title"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "social-d1",
+    "target": [
+      1080,
+      1350
+    ],
+    "change": {
+      "kind": "scale",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [],
+        "relative_resize": [],
+        "max_relative_shift": 0.0,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "note",
+          "title"
+        ],
+        "scale": 1.0,
+        "translation": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "social-d1",
+    "target": [
+      1080,
+      1920
+    ],
+    "change": {
+      "kind": "reflow",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "window_changed": false,
+        "relations": [],
+        "relative_resize": [
+          [
+            "art",
+            "eyebrow",
+            "height"
+          ],
+          [
+            "art",
+            "lead",
+            "height"
+          ],
+          [
+            "art",
+            "note",
+            "height"
+          ],
+          [
+            "art",
+            "title",
+            "height"
+          ],
+          [
+            "eyebrow",
+            "title",
+            "height"
+          ],
+          [
+            "lead",
+            "title",
+            "height"
+          ],
+          [
+            "note",
+            "title",
+            "height"
+          ]
+        ],
+        "max_relative_shift": 0.038924,
+        "roles": [
+          "art",
+          "eyebrow",
+          "lead",
+          "note",
+          "title"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "simfiction",
+    "target": [
+      550,
+      850
+    ],
+    "change": {
+      "kind": "crop",
+      "evidence": {
+        "windows": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.027777777777777776,
+            0.4782608695652174,
+            0.9444444444444444
+          ]
+        ],
+        "window_changed": true,
+        "relations": [],
+        "relative_resize": [],
+        "max_relative_shift": 0.0,
+        "roles": [
+          "art"
+        ]
+      }
+    }
+  }
+]

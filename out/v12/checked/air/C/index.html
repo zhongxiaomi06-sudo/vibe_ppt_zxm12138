@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; script-src 'none'" data-miyu-policy="">
+<meta charset="utf-8">
+<title>The next regional route</title>
+<style>
+*{box-sizing:border-box}
+html,body,main,h1,p{margin:0;padding:0}
+body{font-family:"Helvetica Neue",Arial,sans-serif;background:#061327}
+main{position:relative;width:1600px;height:900px;overflow:hidden;background:#061327;color:#f6fbff}
+main>*{position:absolute}
+#illustration{inset:0;display:block}
+.kicker{left:104px;top:88px;display:flex;align-items:center;gap:20px;font-size:24px;font-weight:500;letter-spacing:.7px;line-height:32px}
+.kicker::before{content:"";width:54px;height:4px;background:#ffac64}
+h1{left:98px;top:288px;font-size:116px;font-weight:700;line-height:1.005;letter-spacing:-6.5px;white-space:nowrap}
+.summary{left:104px;top:567px;color:#bed6e8;font-size:32px;font-weight:400;line-height:44px;letter-spacing:-.65px}
+</style>
+<style data-miyu-freeze="">*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}</style></head>
+<body>
+<main>
+<svg id="illustration" data-role="visual" width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="A passenger jet seen from above, following a proposed air link between two illuminated coastal cities at night">
+<defs>
+<radialGradient id="ocean" cx=".73" cy=".42" r=".69">
+<stop stop-color="#125879"></stop><stop offset=".34" stop-color="#0b3a5b"></stop><stop offset=".7" stop-color="#092441"></stop><stop offset="1" stop-color="#061327"></stop>
+</radialGradient>
+<linearGradient id="shade">
+<stop stop-color="#061327"></stop><stop offset=".26" stop-color="#061327" stop-opacity=".95"></stop><stop offset=".42" stop-color="#061327" stop-opacity=".75"></stop><stop offset=".56" stop-color="#061327" stop-opacity=".1"></stop><stop offset=".7" stop-color="#061327" stop-opacity="0"></stop>
+</linearGradient>
+<linearGradient id="north" x2="1" y2="1">
+<stop stop-color="#102844"></stop><stop offset=".55" stop-color="#132a43"></stop><stop offset="1" stop-color="#071934"></stop>
+</linearGradient>
+<filter id="terrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".013 .018" numOctaves="6" seed="7"></feTurbulence>
+<feColorMatrix type="matrix" values="0.22 0 0 0 -0.06  0.45 0 0 0 -0.09  0.57 0 0 0 -0.08  0 0 0 1 0"></feColorMatrix>
+</filter>
+<filter id="paper" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+<feColorMatrix type="saturate" values="0"></feColorMatrix>
+</filter>
+<filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="12"></feGaussianBlur></filter>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3.7"></feGaussianBlur></filter>
+<radialGradient id="halo">
+<stop stop-color="#ffcf87" stop-opacity=".88"></stop><stop offset=".2" stop-color="#ffa043" stop-opacity=".52"></stop><stop offset=".54" stop-color="#ff8438" stop-opacity=".17"></stop><stop offset="1" stop-color="#ff8541" stop-opacity="0"></stop>
+</radialGradient>
+<radialGradient id="cityFalloff">
+<stop stop-color="white"></stop><stop offset=".41" stop-color="white" stop-opacity=".9"></stop><stop offset=".77" stop-color="white" stop-opacity=".28"></stop><stop offset="1" stop-color="white" stop-opacity="0"></stop>
+</radialGradient>
+<mask id="cityMask" maskUnits="userSpaceOnUse" x="-360" y="-330" width="720" height="660">
+<ellipse rx="345" ry="262" fill="url(#cityFalloff)"></ellipse>
+</mask>
+<pattern id="grid" width="105" height="105" patternUnits="userSpaceOnUse">
+<path d="M0 105V0H105" stroke="#b6edff" opacity=".11" stroke-width="1.2" fill="none"></path>
+<path d="M0 5V0H5M100 0H105V5M105 100V105H100M5 105H0V100" fill="none" stroke="#c3eaff" opacity=".25"></path>
+</pattern>
+<pattern id="lamps" width="69" height="57" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+<g fill="none" stroke-linecap="round">
+<path d="M0 2H69M0 18H31M35 18H65M15 42H69M3 30H57M5 51H53M3 0V32M18 15V43M32 0V57M47 0V44M63 14V57" stroke="#f69952" stroke-width=".85" opacity=".48"></path>
+<path d="M2 4H45M2 7H32M39 7H64M18 13H48M1 25H16M20 20H64M5 32H69M21 39H52M4 49H31M43 51H66M11 0V57M35 0V57M58 0V57" stroke="#ffd797" stroke-width="1.7" stroke-dasharray=".2 4 1 5 .2 2 2 8"></path>
+<path d="M0 41H60M23 0V57M52 0V31M0 17H69" stroke="#fff5cb" stroke-width="2.1" stroke-dasharray=".5 11 .2 7 1 18"></path>
+</g>
+</pattern>
+<pattern id="scatter" width="113" height="91" patternUnits="userSpaceOnUse" patternTransform="rotate(16)">
+<path d="M4 18l1 1m6 0h2m25-6h1m10 7h1m4-3h2m-3 7h.1m25 4h1m-56 20h1m6-8h1m3 12h.1m40 16h1m15 11h2m11-5h.1M8 75h1m2 9h2M98 8h.1" stroke="#ffbc6a" stroke-width="2.2" stroke-linecap="round"></path>
+<path d="M5 27h1m31 15h.1m27-3h.1m-8 12h1m7 13h.1m36 1h1m8-12h.1M27 70h1m34-67h1" stroke="#e0f8ff" stroke-width="1.6" stroke-linecap="round"></path>
+</pattern>
+<path id="land" d="M747 -40L800 24 838 26 853 14 871 21 889 16 900 37 948 46 966 39 984 59 1023 60 1036 53 1055 63 1075 41 1101 53 1104 76 1139 87 1147 109 1168 118 1183 106 1203 116 1210 144 1239 165 1272 157 1281 170 1310 174 1316 185 1338 182 1343 209 1361 213 1360 229 1371 240 1364 265 1383 286 1405 285 1416 306 1411 327 1399 338 1412 357 1400 371 1411 391 1457 414 1461 443 1478 460 1469 479 1481 501 1486 539 1509 561 1517 553 1544 578 1548 611 1574 626 1587 620 1595 633 1650 650V-40Z
+M-20 458L365 450 445 481 494 477 519 497 540 487 557 501 605 508 630 530 655 525 683 541 682 556 712 555 734 573 755 571 783 597 789 617 819 620 835 637 850 633 879 648 908 636 920 651 917 671 944 682 962 676 980 690 996 689 1008 715 1039 717 1047 740 1036 756 1063 775 1076 770 1104 799 1129 796 1139 815 1184 833 1196 858 1228 868 1246 893 1291 937H-20Z
+M1025 664l16 2 10 14-5 8-15-8zM1090 723l33 12 13 23-21-2-8-14-20-6zM1342 357l12-21 15 9-3 32-12 5-9-14zM1284 143l-6-14-18-2-4 8 7 10zM787 565l14 4 7 11-19-3z"></path>
+<clipPath id="coast"><use xlink:href="#land"></use></clipPath>
+<g id="arteries" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M-401 84L-281 80 -204 87 -131 50 -58 39 0 0 48 -24 92 -29 127 -59 183 -67 235 -105 380 -112M-350 -137L-301 -128 -266 -129 -225 -94 -185 -83 -166 -67 -121 -69 -72 -47 0 0 18 17 44 31 74 77 164 93 218 152 310 185M-47 320L-64 233 -48 171 -57 128 -20 58 0 0 -7 -53 12 -103 10 -122 43 -171 46 -220 59 -240 64 -341M-293 263Q-242 160 -161 134L-139 107 -91 96 -60 61 1 6 47 -89 109 -164 122 -222 159 -247 170 -313"></path>
+<path d="M-107 -41Q-41 -116 54 -83T134 7Q121 88 25 107T-118 69Q-151 10 -107 -41ZM-57 -21L-38 -40 26 -49 52 -21 60 22 25 48 -24 54 -67 18Z"></path>
+<path d="M-340 -29L-215 -12 -173 8 -112 7 -56 17 -29 10 33 -3 68 10 132 11 170 32 253 41 363 16M-187 -250L-142 -174 -145 -123 -117 -92 -107 -41 -87 7 -84 62 -60 114 -29 122 26 107 77 126 135 227 229 281M-250 173L-200 174 -116 219 -53 216 13 174 93 164 166 130 192 57 201 -5 171 -74 143 -135 23 -158 -44 -138 -99 -152 -197 -109"></path>
+</g>
+<g id="metro">
+<ellipse rx="247" ry="194" fill="url(#halo)" opacity=".6"></ellipse>
+<g mask="url(#cityMask)">
+<rect x="-350" y="-280" width="700" height="560" fill="url(#lamps)" opacity=".78"></rect>
+<rect x="-350" y="-280" width="700" height="560" fill="url(#scatter)"></rect>
+<use xlink:href="#arteries" stroke="#ff8c32" stroke-width="5" opacity=".81" filter="url(#glow)"></use>
+<use xlink:href="#arteries" stroke="#ffc073" stroke-width="1.35" opacity=".86"></use>
+<use xlink:href="#arteries" stroke="#ffefc3" stroke-width="2.2" stroke-dasharray=".2 5 1 7 1.5 5"></use>
+<circle cx="-157" cy="61" r="43" fill="url(#halo)"></circle><circle cx="88" cy="80" r="41" fill="url(#halo)"></circle><circle cx="-92" cy="-73" r="37" fill="url(#halo)"></circle>
+</g>
+</g>
+<g id="node">
+<circle r="75" fill="url(#halo)"></circle>
+<circle r="30" fill="#0c2946" fill-opacity=".36" stroke="#ffeabd" stroke-width="1.5" stroke-opacity=".7"></circle>
+<circle r="17" fill="#ffab58" stroke="#fff3d7" stroke-width="3"></circle>
+<circle r="7.5" fill="white"></circle>
+</g>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#b4d0da"></stop><stop offset=".15" stop-color="#f3fdff"></stop><stop offset=".35" stop-color="#fff"></stop><stop offset=".61" stop-color="#e4eff5"></stop><stop offset=".85" stop-color="#adc2d4"></stop><stop offset="1" stop-color="#627f98"></stop>
+</linearGradient>
+<linearGradient id="foil">
+<stop stop-color="#7495ad"></stop><stop offset=".19" stop-color="#a7c2d5"></stop><stop offset=".38" stop-color="#e3eff7"></stop><stop offset=".7" stop-color="#eff8fb"></stop><stop offset="1" stop-color="#d4e2ea"></stop>
+</linearGradient>
+<linearGradient id="turbine">
+<stop stop-color="#4b6b84"></stop><stop offset=".13" stop-color="#b2c7d2"></stop><stop offset=".32" stop-color="#e2f2fb"></stop><stop offset=".83" stop-color="#fcfeff"></stop><stop offset=".93" stop-color="#d4e4ef"></stop><stop offset="1" stop-color="#66829c"></stop>
+</linearGradient>
+<linearGradient id="fin" x2="0" y2="1">
+<stop stop-color="#ffcf84"></stop><stop offset=".45" stop-color="#ffa44a"></stop><stop offset="1" stop-color="#ce6127"></stop>
+</linearGradient>
+<g id="wing">
+<path d="M-4 60L15 56 35 56 35 81 14 81 -4 76Z" fill="#455d73"></path>
+<path d="M14 56Q41 49 69 53L71 55V81L69 84Q44 88 14 80Z" fill="url(#turbine)" stroke="#8ba6b8" stroke-width=".8"></path>
+<path d="M63 53V84M23 55V81" fill="none" stroke="#8da6b8"></path>
+<path d="M36 55V81" stroke="white" stroke-width="1.5"></path>
+<path d="M-69 161L-85 174Q-95 182 -83 181L-62 175ZM-47 107L-68 117Q-80 125 -63 123L-40 118ZM-39 52L-63 55Q-75 61 -65 62L-38 63Z" fill="#afc6d6"></path>
+<path d="M65 17L-64 204 -85 220 -86 211 -76 193 -43 79 -49 30 -62 17Z" fill="url(#foil)" stroke="#c0d8e6" stroke-width="1"></path>
+<path d="M56 21L-67 203" fill="none" stroke="#fff" stroke-width="2.5"></path>
+<path d="M37 28L-61 184 -33 76 -35 33Z" fill="#92afc2" opacity=".22"></path>
+<g stroke="#7996a9" fill="none" stroke-width="1" opacity=".78">
+<path d="M43 26L-69 202M-44 31L-38 79 -71 193M-41 48H27M-42 79L12 73M-52 112L-15 109M-61 142L-37 141M-74 184L-62 182"></path>
+<path d="M-30 37L-27 72 -61 168M-37 78L-27 72M-48 115L-42 114M-57 146L-54 145"></path>
+</g>
+<path d="M-54 190L-64 205 -85 220 -86 211 -76 193 -74 187Z" fill="url(#fin)"></path>
+<path d="M-76 193L-64 204 -85 220 -86 211Z" fill="#ec7c36"></path>
+<path d="M-157 10L-204 72 -221 76 -204 11Z" fill="url(#foil)" stroke="#c1d6df"></path>
+<path d="M-170 11L-206 69M-199 13L-216 73" fill="none" stroke="#8ba5b5" stroke-width="1.5"></path>
+<path d="M-204 72L-221 76 -219 68 -199 65Z" fill="#ff9e49"></path>
+</g>
+<g id="jet">
+<use xlink:href="#wing"></use>
+<use xlink:href="#wing" transform="scale(1 -1)"></use>
+<path d="M-86 0L-70 23 -47 32 18 32 61 23 83 0 61 -23 18 -32 -47 -32 -70 -23Z" fill="#c6d9e2"></path>
+<path d="M-222 0Q-222 -4 -214 -6L-144 -20Q-129 -23 -105 -23H164C189 -23 206 -19 222 -9Q236 0 222 9C206 19 189 23 164 23H-105Q-129 23 -144 20L-214 6Q-222 4 -222 0Z" fill="url(#skin)" stroke="#d5e3eb" stroke-width=".8"></path>
+<path d="M-141 -14Q-79 -18 45 -17L176 -16" fill="none" stroke="#fff" stroke-width="2" opacity=".8"></path>
+<path d="M-144 18H178M-136 -19L179 -19" stroke="#526f86" stroke-width="1.9" stroke-dasharray="1.3 4" opacity=".65"></path>
+<path d="M-124 -18V18M161 -18V18" stroke="#9ab0bf" stroke-width=".8" opacity=".5"></path>
+<path d="M198 -1L195 -9 187 -15 193 -15 202 -10 206 -1ZM198 1L195 9 187 15 193 15 202 10 206 1Z" fill="#163851"></path>
+<path d="M198 -11L194 -8M198 11L194 8" stroke="#c4dce7" stroke-width="1.2"></path>
+<path d="M-130 1L-218 10 -208 4Z" fill="#67859c" opacity=".55"></path>
+<path d="M-132 0Q-177 -3 -203 -5L-228 -2V2L-203 5Q-177 3 -132 0Z" fill="url(#fin)"></path>
+<path d="M-223 -1L-158 -1" stroke="#ffdc9d" stroke-width="1.6"></path>
+</g>
+<path id="track" d="M810 727Q879 549 984 463L1176 305Q1281 219 1422 170"></path>
+</defs>
+<rect width="1600" height="900" fill="url(#ocean)"></rect>
+<g fill="none" stroke="#68d4e9">
+<use xlink:href="#land" stroke-width="26" filter="url(#soft)" opacity=".2"></use>
+<use xlink:href="#land" stroke-width="2" opacity=".46"></use>
+<use xlink:href="#land" stroke-width="10" opacity=".08"></use>
+<use xlink:href="#land" stroke-width="35" opacity=".045"></use>
+</g>
+<g clip-path="url(#coast)">
+<rect width="1600" height="900" fill="url(#north)"></rect>
+<rect width="1600" height="900" filter="url(#terrain)" opacity=".77"></rect>
+<rect width="1600" height="900" fill="url(#scatter)" opacity=".17"></rect>
+<use xlink:href="#metro" transform="translate(810 727) rotate(13)"></use>
+<use xlink:href="#metro" transform="translate(1422 170) rotate(49) scale(1.08 .9)"></use>
+<use xlink:href="#metro" transform="translate(1518 473) rotate(78) scale(.51 .37)" opacity=".56"></use>
+<use xlink:href="#metro" transform="translate(1131 43) rotate(16) scale(.52 .35)" opacity=".73"></use>
+<use xlink:href="#metro" transform="translate(1067 867) rotate(24) scale(.58 .43)" opacity=".72"></use>
+<path d="M647 938C692 863 746 883 746 803S667 713 741 692Q795 676 766 627L769 580M1333 226Q1417 244 1468 201T1514 93Q1500 11 1586 -17" stroke="#16415b" stroke-width="10" fill="none"></path>
+</g>
+<rect width="1600" height="900" fill="url(#grid)"></rect>
+<rect width="1600" height="900" fill="url(#shade)"></rect>
+<rect width="1600" height="900" filter="url(#paper)" opacity=".047" style="mix-blend-mode:screen"></rect>
+<use xlink:href="#track" stroke="#f89840" fill="none" stroke-width="14" opacity=".48" filter="url(#soft)"></use>
+<use xlink:href="#track" stroke="#ff9c42" fill="none" stroke-width="8" opacity=".78" filter="url(#glow)"></use>
+<use xlink:href="#track" stroke="#ffc478" fill="none" stroke-width="5"></use>
+<use xlink:href="#node" x="810" y="727"></use>
+<use xlink:href="#node" x="1422" y="170"></use>
+<g transform="translate(1080 384) rotate(-39.45)">
+<use xlink:href="#jet" transform="translate(-16 32)" filter="url(#soft)" opacity=".57" style="filter:brightness(0) blur(16px)"></use>
+<use xlink:href="#jet"></use>
+</g>
+</svg>
+<p data-role="label" class="kicker">Concept study</p>
+<h1 data-role="title" data-group="proposal">The next<br>regional route</h1>
+<p data-role="subtitle" class="summary" data-group="proposal">Evaluating a new air link between two cities</p>
+</main>
+
+
+</body></html>

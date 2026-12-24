@@ -1,0 +1,214 @@
+[
+  {
+    "age": "old",
+    "arm": "A",
+    "n": 6,
+    "technical": 0,
+    "score": 65.33,
+    "fit": 27.5,
+    "originality": 11.83,
+    "legibility": 13.5,
+    "finish": 12.5
+  },
+  {
+    "age": "old",
+    "arm": "B",
+    "n": 18,
+    "technical": 14,
+    "score": 67.33,
+    "fit": 26.56,
+    "originality": 12.39,
+    "legibility": 15.94,
+    "finish": 12.44,
+    "both": 10,
+    "baseline": [
+      5,
+      4,
+      1
+    ],
+    "two_P": [
+      5,
+      2,
+      0
+    ],
+    "vs_direct": [
+      -12.67,
+      2.67,
+      39.67,
+      7,
+      2.33,
+      -27
+    ]
+  },
+  {
+    "age": "old",
+    "arm": "C",
+    "n": 6,
+    "technical": 4,
+    "score": 91.83,
+    "fit": 33.67,
+    "originality": 17.17,
+    "legibility": 22.5,
+    "finish": 18.5
+  },
+  {
+    "age": "old",
+    "arm": "D",
+    "n": 18,
+    "technical": 18,
+    "score": 88.17,
+    "fit": 31.5,
+    "originality": 17.44,
+    "legibility": 21.56,
+    "finish": 17.67,
+    "both": 16,
+    "baseline": [
+      6,
+      6,
+      6
+    ],
+    "two_P": [
+      6,
+      5,
+      5
+    ],
+    "vs_direct": [
+      -1,
+      -5,
+      -15.33,
+      5.33,
+      -9.67,
+      3.67
+    ]
+  },
+  {
+    "age": "new",
+    "arm": "A",
+    "n": 6,
+    "technical": 0,
+    "score": 72.67,
+    "fit": 30.5,
+    "originality": 13,
+    "legibility": 14.83,
+    "finish": 14.33,
+    "all": {
+      "calls": 6,
+      "seconds": 2654.13,
+      "tokens": 380512,
+      "cached": 191346
+    },
+    "success": {
+      "calls": 6,
+      "seconds": 2654.13,
+      "tokens": 380512,
+      "cached": 191346
+    }
+  },
+  {
+    "age": "new",
+    "arm": "B",
+    "n": 18,
+    "technical": 16,
+    "score": 73.5,
+    "fit": 29.39,
+    "originality": 13.22,
+    "legibility": 16.94,
+    "finish": 13.94,
+    "both": 15,
+    "baseline": [
+      6,
+      4,
+      1
+    ],
+    "two_P": [
+      5,
+      4,
+      1
+    ],
+    "vs_direct": [
+      2.67,
+      10.33,
+      -3,
+      2.33,
+      -3.33,
+      -4
+    ],
+    "all": {
+      "calls": 11,
+      "seconds": 5664.16,
+      "tokens": 1190337,
+      "cached": 756953
+    },
+    "success": {
+      "calls": 6,
+      "seconds": 3913.13,
+      "tokens": 887743,
+      "cached": 574507
+    }
+  },
+  {
+    "age": "new",
+    "arm": "C",
+    "n": 6,
+    "technical": 5,
+    "score": 95,
+    "fit": 34.83,
+    "originality": 18.17,
+    "legibility": 23.17,
+    "finish": 18.83,
+    "all": {
+      "calls": 6,
+      "seconds": 1666.08,
+      "tokens": null,
+      "cached": null
+    },
+    "success": {
+      "calls": 6,
+      "seconds": 1666.08,
+      "tokens": null,
+      "cached": null
+    }
+  },
+  {
+    "age": "new",
+    "arm": "D",
+    "n": 18,
+    "technical": 18,
+    "score": 89.11,
+    "fit": 31.78,
+    "originality": 17.89,
+    "legibility": 21.56,
+    "finish": 17.89,
+    "both": 15,
+    "baseline": [
+      6,
+      6,
+      5
+    ],
+    "two_P": [
+      6,
+      5,
+      3
+    ],
+    "vs_direct": [
+      6.33,
+      -12.33,
+      -7.67,
+      -2,
+      -12,
+      -7.67
+    ],
+    "all": {
+      "calls": 6,
+      "seconds": 2157.8,
+      "tokens": null,
+      "cached": null
+    },
+    "success": {
+      "calls": 6,
+      "seconds": 2157.8,
+      "tokens": null,
+      "cached": null
+    }
+  }
+]

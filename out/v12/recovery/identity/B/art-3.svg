@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078 776" role="img" aria-label="CHOCO-LINE gift packaging system with circular seal and five product icons">
+  <defs>
+    <symbol id="gift-mark" viewBox="0 0 120 120">
+      <path d="M91 25H57C31 25 15 41 15 63C15 88 34 103 59 103H99" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M83 48H94C111 48 111 75 94 75H82" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+      <path d="M56 4C49 11 63 15 56 23" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="g-pastry" viewBox="0 0 52 52">
+      <path d="M26 7C31 2 38 8 34 14C42 11 46 21 39 25C46 30 40 39 33 35C32 44 21 44 19 36C12 42 4 33 10 27C2 23 7 13 15 16C11 8 21 3 26 7Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="26" cy="25" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="18" cy="16" r="1.5" fill="currentColor"/><circle cx="36" cy="29" r="1.5" fill="currentColor"/><circle cx="22" cy="37" r="1.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="g-pizza" viewBox="0 0 52 52">
+      <circle cx="26" cy="26" r="20" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <circle cx="26" cy="26" r="15.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      <circle cx="19" cy="19" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="33" cy="21" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="24" cy="34" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M15 29L20 27M32 34L37 29M26 13L27 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="g-cupcake" viewBox="0 0 52 52">
+      <path d="M13 27H39L35 45H18L13 27Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M14 26C7 20 14 12 21 16C19 8 31 5 34 14C43 11 47 24 38 27" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M21 30L22 42M30 30L29 42" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <circle cx="30" cy="6" r="2.7" fill="currentColor"/>
+    </symbol>
+    <symbol id="g-cookie" viewBox="0 0 52 52">
+      <path d="M41 14C48 26 41 43 27 46C13 49 2 36 6 22C10 8 26 2 37 9C35 17 40 20 41 14Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="18" cy="19" r="2.2" fill="currentColor"/><circle cx="30" cy="26" r="2.2" fill="currentColor"/><circle cx="18" cy="35" r="2.2" fill="currentColor"/><circle cx="34" cy="38" r="1.7" fill="currentColor"/>
+    </symbol>
+    <symbol id="g-cup" viewBox="0 0 52 52">
+      <path d="M8 19H37V31C37 40 31 44 23 44C14 44 8 39 8 31V19Z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <path d="M37 23H41C49 23 49 35 41 35H37M12 49H41" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M18 4C13 10 22 11 17 17M29 4C24 10 33 11 28 17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+    <pattern id="gift-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#F8E9CC" stroke-width="0.7" opacity="0.07"/>
+    </pattern>
+    <linearGradient id="seal-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EE6B5D"/><stop offset="1" stop-color="#D94B42"/>
+    </linearGradient>
+    <style>
+      .sans{font-family:Arial,Helvetica,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:'Courier New',monospace}.cream{fill:#F8E9CC}.dark{fill:#34231F}.red{fill:#E35C4F}.micro{font-family:'Courier New',monospace;font-size:9px;font-weight:700;letter-spacing:1.4px}
+    </style>
+  </defs>
+
+  <rect width="1078" height="776" fill="#34231F"/>
+  <rect width="1078" height="776" fill="url(#gift-grid)"/>
+  <circle cx="1050" cy="20" r="160" fill="none" stroke="#E35C4F" stroke-width="1" opacity="0.16"/>
+  <circle cx="1050" cy="20" r="132" fill="none" stroke="#E35C4F" stroke-width="1" opacity="0.12"/>
+  <text x="34" y="29" class="micro cream">03 / THE GIFTABLE EDITION</text>
+  <text x="1044" y="29" text-anchor="end" class="micro cream">FIVE FAVOURITES. ONE UNMISTAKABLE SEAL.</text>
+  <path d="M32 43H1046" stroke="#F8E9CC" opacity="0.24"/>
+
+  <!-- Top-view gift box -->
+  <rect x="32" y="56" width="672" height="466" rx="22" fill="#472F29"/>
+  <rect x="32.5" y="56.5" width="671" height="465" rx="21.5" fill="none" stroke="#F8E9CC" opacity="0.14"/>
+  <rect x="72" y="108" width="590" height="350" rx="12" fill="#1F1412" opacity="0.35"/>
+  <rect x="58" y="91" width="590" height="350" rx="10" fill="#F8E9CC"/>
+  <path d="M58 144H648M58 393H648M105 91V441M601 91V441" fill="none" stroke="#34231F" stroke-width="1.2" opacity="0.22"/>
+  <path d="M58 112H648M58 420H648" fill="none" stroke="#34231F" stroke-dasharray="3 5" opacity="0.2"/>
+  <rect x="58" y="91" width="112" height="350" rx="10" fill="url(#seal-red)"/>
+  <path d="M170 91V441" stroke="#34231F" stroke-width="1.5" opacity="0.28"/>
+  <text x="81" y="166" class="mono cream" font-size="59" font-weight="700">05</text>
+  <text x="82" y="191" class="mono cream" font-size="9" font-weight="700" letter-spacing="1">FAVOURITES</text>
+  <path d="M82 211H145" stroke="#F8E9CC" opacity="0.55"/>
+  <use href="#gift-mark" x="77" y="235" width="76" height="76" color="#F8E9CC"/>
+  <text x="82" y="345" class="mono cream" font-size="10" font-weight="700" letter-spacing="1">SEAL / SHARE</text>
+  <text x="82" y="369" class="mono cream" font-size="8" letter-spacing="1">GOOD THINGS</text>
+  <text x="82" y="385" class="mono cream" font-size="8" letter-spacing="1">INSIDE</text>
+
+  <text x="198" y="127" class="micro dark">THE GIFT BOX / TOP VIEW</text>
+  <text x="194" y="216" class="mono dark" font-size="48" font-weight="700">CHOCO-LINE</text>
+  <text x="198" y="250" class="sans dark" font-size="10" font-weight="700" letter-spacing="2.5">CAFÉ &amp; BAKERY · SMALL BATCH</text>
+  <path d="M198 273H596" stroke="#E35C4F" stroke-width="5"/>
+  <text x="198" y="316" class="serif dark" font-size="27" font-style="italic">Good things, lined up.</text>
+  <text x="198" y="353" class="micro dark">BAKED · BOXED · READY TO GIFT</text>
+  <text x="198" y="416" class="mono dark" font-size="9" font-weight="700" letter-spacing="1">TAKE A LITTLE JOY WITH YOU</text>
+  <text x="198" y="433" class="mono dark" font-size="7.5" letter-spacing="1" opacity="0.65">NO. 005 / OVEN-FRESH / HANDLE WITH CARE</text>
+
+  <!-- Matching box seal -->
+  <circle cx="536" cy="342" r="69" fill="#34231F" opacity="0.13"/>
+  <circle cx="532" cy="337" r="69" fill="url(#seal-red)"/>
+  <circle cx="532" cy="337" r="59" fill="none" stroke="#F8E9CC" stroke-width="1.5"/>
+  <circle cx="532" cy="337" r="53" fill="none" stroke="#F8E9CC" stroke-width="1" stroke-dasharray="2 4" opacity="0.8"/>
+  <use href="#gift-mark" x="497" y="292" width="70" height="70" color="#F8E9CC"/>
+  <text x="532" y="379" text-anchor="middle" class="mono cream" font-size="11" font-weight="700">CHOCO-LINE</text>
+  <text x="532" y="395" text-anchor="middle" class="mono cream" font-size="7" letter-spacing="1">SEALED WITH JOY</text>
+
+  <!-- Seal specification panel -->
+  <rect x="728" y="56" width="318" height="466" rx="22" fill="url(#seal-red)"/>
+  <text x="754" y="88" class="micro cream">THE CIRCULAR SEAL</text>
+  <circle cx="887" cy="220" r="111" fill="#F8E9CC"/>
+  <circle cx="887" cy="220" r="99" fill="none" stroke="#34231F" stroke-width="2.5"/>
+  <circle cx="887" cy="220" r="91" fill="none" stroke="#34231F" stroke-width="1" stroke-dasharray="2 5" opacity="0.7"/>
+  <use href="#gift-mark" x="832" y="137" width="110" height="110" color="#34231F"/>
+  <text x="887" y="276" text-anchor="middle" class="mono dark" font-size="17" font-weight="700">CHOCO-LINE</text>
+  <text x="887" y="300" text-anchor="middle" class="sans dark" font-size="8" font-weight="700" letter-spacing="2">CAFÉ &amp; BAKERY</text>
+  <text x="887" y="361" text-anchor="middle" class="mono cream" font-size="11" font-weight="700" letter-spacing="1.5">PEEL · SEAL · SHARE</text>
+  <path d="M754 384H1020" stroke="#F8E9CC" opacity="0.45"/>
+  <text x="754" y="410" class="micro cream">ONE COLOUR / SMALL SIZES</text>
+  <use href="#gift-mark" x="758" y="432" width="50" height="50" color="#F8E9CC"/>
+  <use href="#gift-mark" x="848" y="439" width="40" height="40" color="#F8E9CC"/>
+  <use href="#gift-mark" x="927" y="446" width="30" height="30" color="#F8E9CC"/>
+  <use href="#gift-mark" x="986" y="452" width="22" height="22" color="#F8E9CC"/>
+  <text x="887" y="504" text-anchor="middle" class="mono cream" font-size="8" letter-spacing="1">50 / 40 / 30 / 22 PX</text>
+
+  <!-- Product icon index -->
+  <rect x="32" y="546" width="1014" height="198" rx="20" fill="#3E2924" stroke="#F8E9CC" stroke-opacity="0.15"/>
+  <text x="58" y="575" class="micro cream">PRODUCT INDEX / FIVE SIMPLE ICONS</text>
+  <text x="1020" y="575" text-anchor="end" class="micro red">FOR LABELS, SLEEVES &amp; CUPS</text>
+  <path d="M230 592V719M424 592V719M618 592V719M812 592V719" stroke="#F8E9CC" opacity="0.13"/>
+  <g color="#F8E9CC">
+    <use href="#g-pastry" x="110" y="596" width="52" height="52"/>
+    <use href="#g-pizza" x="304" y="596" width="52" height="52"/>
+    <use href="#g-cupcake" x="498" y="596" width="52" height="52"/>
+    <use href="#g-cookie" x="692" y="596" width="52" height="52"/>
+    <use href="#g-cup" x="886" y="596" width="52" height="52"/>
+  </g>
+  <g class="mono cream" font-size="11" font-weight="700" text-anchor="middle">
+    <text x="136" y="676">TURKISH PASTRY</text>
+    <text x="330" y="676">MINI PIZZA</text>
+    <text x="524" y="676">CUPCAKE</text>
+    <text x="718" y="676">COOKIE</text>
+    <text x="912" y="676">HOT CHOCOLATE</text>
+  </g>
+  <g class="sans red" font-size="8" font-weight="700" letter-spacing="1" text-anchor="middle">
+    <text x="136" y="701">FLAKY + BUTTERY</text>
+    <text x="330" y="701">SMALL + SAVOURY</text>
+    <text x="524" y="701">SWIRLED + SWEET</text>
+    <text x="718" y="701">BAKED + DIPPED</text>
+    <text x="912" y="701">WARM + COCOA</text>
+  </g>
+  <g fill="#E35C4F">
+    <circle cx="136" cy="721" r="2.5"/><circle cx="330" cy="721" r="2.5"/><circle cx="524" cy="721" r="2.5"/><circle cx="718" cy="721" r="2.5"/><circle cx="912" cy="721" r="2.5"/>
+  </g>
+</svg>

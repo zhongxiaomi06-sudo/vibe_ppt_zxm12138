@@ -1,0 +1,10 @@
+{
+  "task": "air",
+  "arm": "C",
+  "input_dir": "host-control/air/C",
+  "model": "gpt-6.3-astra",
+  "prompt_hash": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+  "seconds": 314.35,
+  "status": "verified",
+  "count": 1
+}

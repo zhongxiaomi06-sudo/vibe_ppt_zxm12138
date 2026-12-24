@@ -1,0 +1,1 @@
+{"candidate": [1, 2, 3], "delivery_pass": false, "evidence_sha256": "5fadda07ab6dabe13412bb6964a24c2963e2baad899cbfcee3543864684c61ef", "issues": [], "key": "11d50c4e391d6a8862a335b07008b2f1fa072ddc6e5945cd055cc7f63c31823a", "plan": ["D", "D", "D"], "redraw": [], "review_counts": {"plan": 2}, "selected": [], "state": "ready"}

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563 888" role="img" aria-label="潮生实验印章：贝壳、陶器、织物与木纹组成的几何图腾">
+  <defs>
+    <clipPath id="tl"><rect x="63" y="65" width="214" height="214"/></clipPath>
+    <clipPath id="tr"><rect x="286" y="65" width="214" height="214"/></clipPath>
+    <clipPath id="bl"><rect x="63" y="288" width="214" height="214"/></clipPath>
+    <clipPath id="br"><rect x="286" y="288" width="214" height="214"/></clipPath>
+    <clipPath id="lowSun"><circle cx="282" cy="755" r="116"/></clipPath>
+    <pattern id="microGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 0H16V16" fill="none" stroke="#172C59" stroke-width=".8" opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <rect width="563" height="888" fill="#F6F0E5"/>
+
+  <!-- measured border and tidal datum -->
+  <g fill="none" stroke="#172C59">
+    <path d="M27 28H536M27 28V860M536 28V860" stroke-width="1" opacity=".32"/>
+    <path d="M27 49H44M27 91H37M27 133H37M27 175H44M27 217H37M27 259H37M27 301H44M27 343H37M27 385H37M27 427H44M27 469H37M27 511H37M27 553H44M27 595H37M27 637H37M27 679H44M27 721H37M27 763H37M27 805H44M27 847H37" stroke-width="2"/>
+    <path d="M519 49H536M526 91H536M526 133H536M519 175H536M526 217H536M526 259H536M519 301H536M526 343H536M526 385H536M519 427H536M526 469H536M526 511H536M519 553H536M526 595H536M526 637H536M519 679H536M526 721H536M526 763H536M519 805H536M526 847H536" stroke-width="2"/>
+  </g>
+  <g fill="#172C59">
+    <circle cx="63" cy="28" r="4"/>
+    <circle cx="282" cy="28" r="4"/>
+    <circle cx="500" cy="28" r="4"/>
+  </g>
+  <path d="M63 42H500" stroke="#172C59" stroke-width="3"/>
+
+  <!-- square seal: four materials, one tide -->
+  <rect x="55" y="57" width="453" height="453" fill="#172C59"/>
+  <rect x="63" y="65" width="214" height="214" fill="#172C59"/>
+  <rect x="286" y="65" width="214" height="214" fill="#F06449"/>
+  <rect x="63" y="288" width="214" height="214" fill="#F6F0E5"/>
+  <rect x="286" y="288" width="214" height="214" fill="#172C59"/>
+
+  <!-- shell spiral -->
+  <g clip-path="url(#tl)">
+    <circle cx="169" cy="172" r="91" fill="none" stroke="#F06449" stroke-width="2"/>
+    <circle cx="169" cy="172" r="75" fill="none" stroke="#F6F0E5" stroke-width="2" opacity=".35"/>
+    <g transform="translate(103 107)" fill="none" stroke="#F6F0E5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 76C0 31 36-4 80 2C126 8 150 56 130 94C109 135 52 143 22 109C-5 79 9 35 43 25C74 16 105 38 105 67C105 94 78 112 55 101C34 91 30 63 46 49C60 37 82 44 85 60C88 73 75 84 64 79" stroke-width="9"/>
+      <path d="M-5 135C38 153 102 151 143 119" stroke="#F06449" stroke-width="7"/>
+    </g>
+    <g stroke="#F6F0E5" stroke-width="2" opacity=".55">
+      <path d="M169 65V84M169 260V279M63 172H82M256 172H277M94 97L107 110M231 237L244 250M94 247L107 234M231 110L244 97"/>
+    </g>
+    <circle cx="169" cy="172" r="6" fill="#F06449"/>
+  </g>
+
+  <!-- pottery cross-section -->
+  <g clip-path="url(#tr)">
+    <path d="M355 98H431L425 125C423 137 442 143 452 158C474 190 466 236 438 257C420 270 369 270 349 256C321 236 315 190 336 158C346 143 363 137 361 124Z" fill="#F6F0E5" stroke="#172C59" stroke-width="5"/>
+    <ellipse cx="393" cy="98" rx="38" ry="12" fill="#172C59" stroke="#F6F0E5" stroke-width="4"/>
+    <ellipse cx="393" cy="98" rx="22" ry="5" fill="#F06449"/>
+    <path d="M333 179C368 195 422 195 459 176M326 211C365 229 428 229 465 208M337 242C369 254 418 256 450 242" fill="none" stroke="#172C59" stroke-width="5"/>
+    <path d="M354 158C330 143 311 157 313 181C315 200 326 208 324 224M435 157C459 141 479 157 475 181C472 199 462 208 464 224" fill="none" stroke="#172C59" stroke-width="4"/>
+    <path d="M393 113V259" stroke="#F06449" stroke-width="2" stroke-dasharray="5 7"/>
+    <path d="M301 269H486" stroke="#172C59" stroke-width="3"/>
+  </g>
+
+  <!-- woven crossing -->
+  <g clip-path="url(#bl)">
+    <rect x="63" y="288" width="214" height="214" fill="url(#microGrid)"/>
+    <g fill="#172C59">
+      <rect x="82" y="274" width="22" height="245" transform="rotate(-8 93 396)"/>
+      <rect x="127" y="274" width="22" height="245" transform="rotate(-8 138 396)"/>
+      <rect x="172" y="274" width="22" height="245" transform="rotate(-8 183 396)"/>
+      <rect x="217" y="274" width="22" height="245" transform="rotate(-8 228 396)"/>
+    </g>
+    <g fill="#F06449">
+      <rect x="49" y="311" width="246" height="20" transform="rotate(7 172 321)"/>
+      <rect x="49" y="356" width="246" height="20" transform="rotate(7 172 366)"/>
+      <rect x="49" y="401" width="246" height="20" transform="rotate(7 172 411)"/>
+      <rect x="49" y="446" width="246" height="20" transform="rotate(7 172 456)"/>
+    </g>
+    <!-- small paper cuts make the interlacing legible -->
+    <g fill="#F6F0E5">
+      <path d="M83 318L105 320L104 338L82 336Z"/>
+      <path d="M128 363L150 365L149 383L127 381Z"/>
+      <path d="M174 408L196 410L195 428L173 426Z"/>
+      <path d="M219 453L241 455L240 473L218 471Z"/>
+      <path d="M127 319L149 321L148 331L126 329Z"/>
+      <path d="M172 364L194 366L193 376L171 374Z"/>
+      <path d="M217 409L239 411L238 421L216 419Z"/>
+    </g>
+    <rect x="70" y="295" width="200" height="200" fill="none" stroke="#172C59" stroke-width="3"/>
+  </g>
+
+  <!-- wood growth, drawn as a coastal contour map -->
+  <g clip-path="url(#br)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M310 475C289 429 295 366 331 329C366 293 432 296 469 329C507 363 510 431 480 470C450 510 339 523 310 475Z" stroke="#F6F0E5" stroke-width="5"/>
+    <path d="M329 457C310 421 316 376 343 348C371 319 421 319 451 345C483 372 486 421 462 451C437 483 353 497 329 457Z" stroke="#F06449" stroke-width="7"/>
+    <path d="M350 438C336 414 340 385 359 366C379 346 413 345 434 363C456 382 459 414 443 435C425 458 368 468 350 438Z" stroke="#F6F0E5" stroke-width="5"/>
+    <path d="M371 420C363 407 366 390 377 380C390 369 409 370 420 381C433 393 432 411 423 422C412 436 382 438 371 420Z" stroke="#F06449" stroke-width="6"/>
+    <path d="M392 404C398 397 409 401 408 410C407 419 392 420 388 413" stroke="#F6F0E5" stroke-width="4"/>
+    <path d="M393 288V321M393 469V502M286 395H317M469 395H500" stroke="#F6F0E5" stroke-width="2" opacity=".55"/>
+  </g>
+
+  <!-- water radical / registration drops -->
+  <g fill="#F06449" stroke="#172C59" stroke-width="2">
+    <path d="M42 119C42 119 28 139 28 150C28 160 34 166 42 166C50 166 56 160 56 150C56 139 42 119 42 119Z"/>
+    <path d="M42 254C42 254 28 274 28 285C28 295 34 301 42 301C50 301 56 295 56 285C56 274 42 254 42 254Z"/>
+    <path d="M42 389C42 389 28 409 28 420C28 430 34 436 42 436C50 436 56 430 56 420C56 409 42 389 42 389Z"/>
+  </g>
+
+  <!-- tide notation below the seal -->
+  <path d="M63 543H500" stroke="#172C59" stroke-width="3"/>
+  <g stroke="#172C59" stroke-width="2">
+    <path d="M63 534V552M118 538V548M173 538V548M227 538V548M282 534V552M336 538V548M391 538V548M445 538V548M500 534V552"/>
+  </g>
+  <g fill="#172C59">
+    <rect x="63" y="568" width="58" height="8"/>
+    <rect x="130" y="568" width="21" height="8" fill="#F06449"/>
+    <rect x="160" y="568" width="91" height="8"/>
+  </g>
+  <circle cx="477" cy="572" r="15" fill="none" stroke="#F06449" stroke-width="5"/>
+  <circle cx="477" cy="572" r="4" fill="#172C59"/>
+
+  <!-- low sun, pressed by three tidal rules -->
+  <circle cx="282" cy="755" r="132" fill="none" stroke="#172C59" stroke-width="2"/>
+  <circle cx="282" cy="755" r="116" fill="#F06449"/>
+  <g clip-path="url(#lowSun)" fill="none" stroke="#F6F0E5">
+    <path d="M139 705C200 668 244 680 283 706C326 735 367 738 427 699" stroke-width="7"/>
+    <path d="M139 742C200 705 244 717 283 743C326 772 367 775 427 736" stroke-width="3"/>
+    <path d="M139 779C200 742 244 754 283 780C326 809 367 812 427 773" stroke-width="3" opacity=".65"/>
+  </g>
+  <path d="M42 733C112 690 176 692 232 724C294 760 339 768 395 731C444 699 486 696 521 710" fill="none" stroke="#172C59" stroke-width="15" stroke-linecap="round"/>
+  <path d="M42 780C112 737 176 739 232 771C294 807 339 815 395 778C444 746 486 743 521 757" fill="none" stroke="#172C59" stroke-width="5" stroke-linecap="round"/>
+  <path d="M42 817C112 774 176 776 232 808C294 844 339 852 395 815C444 783 486 780 521 794" fill="none" stroke="#172C59" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#172C59">
+    <circle cx="64" cy="850" r="5"/>
+    <circle cx="282" cy="850" r="5"/>
+    <circle cx="500" cy="850" r="5"/>
+  </g>
+  <path d="M63 860H500" stroke="#172C59" stroke-width="3"/>
+</svg>

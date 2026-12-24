@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1039" height="597" viewBox="0 0 1039 597">
+  <defs>
+    <linearGradient id="s3-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="0.55" stop-color="#DDEBFF"/>
+      <stop offset="1" stop-color="#C4D9F8"/>
+    </linearGradient>
+    <linearGradient id="s3-board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="0.55" stop-color="#EEF5FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#D3E5FF" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="s3-route" x1="282" y1="371" x2="748" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00A8D8"/>
+      <stop offset="0.42" stop-color="#165DFF"/>
+      <stop offset="1" stop-color="#1246C7"/>
+    </linearGradient>
+    <linearGradient id="s3-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#EDF4FF" stop-opacity="0.94"/>
+    </linearGradient>
+    <clipPath id="s3-clip"><rect width="1039" height="597"/></clipPath>
+    <clipPath id="s3-board-clip"><path d="M-116 400L614 28L1101 318L370 654Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#s3-clip)">
+    <rect width="1039" height="597" fill="url(#s3-bg)"/>
+    <circle cx="968" cy="25" r="182" fill="#165DFF" opacity="0.045"/>
+    <circle cx="968" cy="25" r="137" fill="none" stroke="#165DFF" stroke-opacity="0.12"/>
+    <circle cx="968" cy="25" r="105" fill="none" stroke="#165DFF" stroke-opacity="0.1" stroke-dasharray="3 9"/>
+
+    <g fill="none" stroke="#477ECA" stroke-width="1" opacity="0.15">
+      <path d="M-94 81C65 9 176 19 258 70S417 140 535 85 741 32 842 66"/>
+      <path d="M-91 105C62 36 169 46 252 95S418 167 540 110 744 59 847 92"/>
+      <path d="M-88 130C62 63 165 71 247 121S417 193 545 136 749 85 852 118"/>
+      <path d="M677 561C770 492 845 488 923 515S1076 563 1143 512"/>
+      <path d="M694 584C783 519 851 516 927 541S1075 588 1140 540"/>
+    </g>
+
+    <path d="M-116 419L614 47L1101 337L370 673Z" fill="#092B62" opacity="0.1"/>
+    <path d="M-116 409L614 37L1101 327L370 663Z" fill="#8FB4E8" opacity="0.32"/>
+    <path d="M-116 400L614 28L1101 318L370 654Z" fill="url(#s3-board)" stroke="#6C9DDC" stroke-opacity="0.55" stroke-width="1.5"/>
+
+    <g clip-path="url(#s3-board-clip)" fill="none" stroke="#6591CB" stroke-width="1" opacity="0.2">
+      <path d="M-230 454L628 -38M-184 480L674 -12M-138 506L720 14M-92 532L766 40M-46 558L812 66M0 584L858 92M46 610L904 118M92 636L950 144M138 662L996 170M184 688L1042 196M230 714L1088 222M276 740L1134 248"/>
+      <path d="M-105 90L670 542M-128 139L606 579M-150 188L542 616M-172 237L478 653M-194 286L414 690M34 30L852 506M112 -2L930 478M190 -34L1008 450M268 -66L1086 422"/>
+      <path d="M-50 422L650 75L1035 316L335 629Z" stroke="#165DFF" stroke-opacity="0.32"/>
+    </g>
+
+    <g fill="none" stroke="#4C82CA" opacity="0.38">
+      <ellipse cx="282" cy="419" rx="151" ry="65" transform="rotate(-27 282 419)"/>
+      <ellipse cx="282" cy="419" rx="105" ry="44" transform="rotate(-27 282 419)" stroke-dasharray="3 8"/>
+      <ellipse cx="748" cy="239" rx="131" ry="56" transform="rotate(-27 748 239)"/>
+      <ellipse cx="748" cy="239" rx="90" ry="38" transform="rotate(-27 748 239)" stroke-dasharray="3 8"/>
+    </g>
+
+    <g fill="none" stroke="#3272CC" stroke-width="1.4" opacity="0.52">
+      <path d="M89 343L174 293L282 419L443 462L594 389L748 239L892 286L968 252" stroke-dasharray="5 7"/>
+      <path d="M174 293L332 205L481 268L594 389" stroke-dasharray="5 7"/>
+      <path d="M443 462L401 540M594 389L698 487L832 453" stroke-dasharray="5 7"/>
+      <path d="M481 268L601 169L748 239" stroke-dasharray="5 7"/>
+    </g>
+    <g fill="#F5F9FF" stroke="#3272CC" stroke-width="1.5">
+      <circle cx="89" cy="343" r="5"/>
+      <circle cx="174" cy="293" r="6"/>
+      <circle cx="332" cy="205" r="5"/>
+      <circle cx="481" cy="268" r="5"/>
+      <circle cx="443" cy="462" r="6"/>
+      <circle cx="594" cy="389" r="6"/>
+      <circle cx="892" cy="286" r="6"/>
+      <circle cx="968" cy="252" r="4"/>
+      <circle cx="401" cy="540" r="4"/>
+      <circle cx="698" cy="487" r="5"/>
+      <circle cx="832" cy="453" r="4"/>
+      <circle cx="601" cy="169" r="4"/>
+    </g>
+
+    <g transform="translate(532 346) rotate(-26) scale(1.25)" opacity="0.12">
+      <path d="M-38 -2L-12 -5L2 -31L10 -31L6 -5L31 -2Q39 0 31 3L6 6L10 31L2 31L-12 6L-38 3L-45 11L-49 11L-46 1L-49 -10L-45 -10Z" fill="#092B62"/>
+    </g>
+
+    <g>
+      <g transform="translate(172 333)">
+        <polygon points="0,18 25,3 50,18 25,33" fill="#F2F7FF"/>
+        <polygon points="0,18 25,33 25,77 0,62" fill="#9DBFF0"/>
+        <polygon points="25,33 50,18 50,62 25,77" fill="#6E9BDD"/>
+      </g>
+      <g transform="translate(217 292)">
+        <polygon points="0,20 28,4 56,20 28,36" fill="#EAF3FF"/>
+        <polygon points="0,20 28,36 28,104 0,88" fill="#8DB5ED"/>
+        <polygon points="28,36 56,20 56,88 28,104" fill="#477FD1"/>
+        <path d="M9 42L19 48M9 57L19 63M9 72L19 78M37 43L47 37M37 59L47 53M37 75L47 69" stroke="#DDEBFF" stroke-width="2" opacity="0.8"/>
+      </g>
+      <g transform="translate(278 323)">
+        <polygon points="0,16 22,3 44,16 22,29" fill="#F6FAFF"/>
+        <polygon points="0,16 22,29 22,75 0,62" fill="#A8C7F2"/>
+        <polygon points="22,29 44,16 44,62 22,75" fill="#729FDD"/>
+      </g>
+      <g transform="translate(321 351)">
+        <polygon points="0,13 18,2 36,13 18,24" fill="#EDF5FF"/>
+        <polygon points="0,13 18,24 18,55 0,44" fill="#91B7EB"/>
+        <polygon points="18,24 36,13 36,44 18,55" fill="#5D8DD5"/>
+      </g>
+      <path d="M157 420L279 356L376 410L254 474Z" fill="#165DFF" opacity="0.06"/>
+    </g>
+
+    <g>
+      <g transform="translate(653 180)">
+        <polygon points="0,15 21,3 42,15 21,27" fill="#F5F9FF"/>
+        <polygon points="0,15 21,27 21,65 0,53" fill="#A3C2EF"/>
+        <polygon points="21,27 42,15 42,53 21,65" fill="#6A97D9"/>
+      </g>
+      <g transform="translate(695 130)">
+        <polygon points="0,19 27,4 54,19 27,34" fill="#EDF5FF"/>
+        <polygon points="0,19 27,34 27,94 0,79" fill="#91B6EB"/>
+        <polygon points="27,34 54,19 54,79 27,94" fill="#4E82D0"/>
+        <path d="M8 39L19 45M8 54L19 60M8 69L19 75M35 41L46 35M35 56L46 50M35 71L46 65" stroke="#E6F1FF" stroke-width="2" opacity="0.85"/>
+      </g>
+      <g transform="translate(754 160)">
+        <polygon points="0,17 24,3 48,17 24,31" fill="#F5F9FF"/>
+        <polygon points="0,17 24,31 24,80 0,66" fill="#9EBFEE"/>
+        <polygon points="24,31 48,17 48,66 24,80" fill="#6493D8"/>
+      </g>
+      <g transform="translate(800 191)">
+        <polygon points="0,12 17,2 34,12 17,22" fill="#EDF5FF"/>
+        <polygon points="0,12 17,22 17,50 0,40" fill="#9BBCE9"/>
+        <polygon points="17,22 34,12 34,40 17,50" fill="#6C98D7"/>
+      </g>
+      <path d="M638 249L746 189L841 241L733 301Z" fill="#165DFF" opacity="0.06"/>
+    </g>
+
+    <path d="M282 371V419M748 190V239" stroke="#165DFF" stroke-width="2" stroke-dasharray="3 5" opacity="0.65"/>
+    <ellipse cx="282" cy="419" rx="22" ry="9" transform="rotate(-27 282 419)" fill="#165DFF" opacity="0.2"/>
+    <ellipse cx="748" cy="239" rx="22" ry="9" transform="rotate(-27 748 239)" fill="#165DFF" opacity="0.2"/>
+
+    <path d="M282 371C330 150 612 66 748 190" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="17" stroke-linecap="round"/>
+    <path d="M282 371C330 150 612 66 748 190" fill="none" stroke="#165DFF" stroke-opacity="0.11" stroke-width="13" stroke-linecap="round"/>
+    <path d="M282 371C330 150 612 66 748 190" fill="none" stroke="url(#s3-route)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M282 371C229 393 185 407 131 404" fill="none" stroke="#00A8D8" stroke-width="1.7" stroke-dasharray="3 7"/>
+    <path d="M748 190C812 135 857 102 915 79" fill="none" stroke="#165DFF" stroke-width="1.7" stroke-dasharray="3 7"/>
+
+    <g transform="translate(282 371)">
+      <circle r="29" fill="#F4F8FF" stroke="#165DFF" stroke-opacity="0.3"/>
+      <circle r="17" fill="#FFFFFF" stroke="#165DFF" stroke-width="2"/>
+      <circle r="7" fill="#165DFF"/>
+      <circle r="2.5" fill="#BFEAFF"/>
+    </g>
+    <g transform="translate(748 190)">
+      <circle r="29" fill="#F4F8FF" stroke="#165DFF" stroke-opacity="0.3"/>
+      <circle r="17" fill="#FFFFFF" stroke="#165DFF" stroke-width="2"/>
+      <circle r="7" fill="#165DFF"/>
+      <circle r="2.5" fill="#BFEAFF"/>
+    </g>
+
+    <g transform="translate(496 141) rotate(-5)">
+      <path d="M-37 -2L-12 -5L2 -30L10 -30L6 -5L30 -2Q38 0 30 3L6 6L10 30L2 30L-12 6L-37 3L-44 10L-48 10L-45 1L-48 -9L-44 -9Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M-37 -2L-12 -5L2 -30L10 -30L6 -5L30 -2Q38 0 30 3L6 6L10 30L2 30L-12 6L-37 3L-44 10L-48 10L-45 1L-48 -9L-44 -9Z" fill="#092B62"/>
+      <path d="M-9 -4L5 -5" stroke="#78CFFF" stroke-width="2"/>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(410 48)">
+        <rect width="224" height="42" rx="21" fill="#092B62"/>
+        <circle cx="22" cy="21" r="4" fill="#75D7FF"/>
+        <text x="38" y="26" fill="#F1F7FF" font-size="11" font-weight="700" letter-spacing="1.8">PROPOSED CONNECTION</text>
+      </g>
+
+      <text x="111" y="462" fill="#092B62" font-size="11" font-weight="700" letter-spacing="2">ORIGIN NODE</text>
+      <path d="M112 443H202L254 403" fill="none" stroke="#165DFF" stroke-width="1"/>
+      <text x="786" y="180" fill="#092B62" font-size="11" font-weight="700" letter-spacing="2">DESTINATION</text>
+      <text x="786" y="198" fill="#4B6C9E" font-size="9.5" letter-spacing="1.5">NETWORK NODE</text>
+      <path d="M780 184H769L759 190" fill="none" stroke="#165DFF" stroke-width="1"/>
+
+      <text x="43" y="53" fill="#092B62" font-size="12" font-weight="700" letter-spacing="2.7">CONNECTION LOGIC</text>
+      <text x="43" y="75" fill="#4D70A4" font-size="10" letter-spacing="1.5">REGIONAL NETWORK / ABSTRACT VIEW</text>
+      <path d="M43 91H202" stroke="#165DFF" stroke-width="2"/>
+      <path d="M211 91H251" stroke="#092B62" stroke-opacity="0.35"/>
+    </g>
+
+    <g transform="translate(690 394)">
+      <rect x="7" y="9" width="300" height="139" rx="8" fill="#092B62" opacity="0.1"/>
+      <rect width="300" height="139" rx="8" fill="url(#s3-card)" stroke="#7CA4DE" stroke-opacity="0.55"/>
+      <text x="22" y="28" fill="#456A9E" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2">CITY-TO-CITY HYPOTHESIS</text>
+      <path d="M22 43H278" stroke="#7299D0" stroke-opacity="0.35"/>
+      <circle cx="45" cy="79" r="10" fill="#FFFFFF" stroke="#00A8D8" stroke-width="2"/>
+      <circle cx="255" cy="79" r="10" fill="#FFFFFF" stroke="#165DFF" stroke-width="2"/>
+      <path d="M58 79C107 39 194 39 242 79" fill="none" stroke="#165DFF" stroke-width="3"/>
+      <path d="M59 79H241" stroke="#6E95CB" stroke-opacity="0.4" stroke-dasharray="2 6"/>
+      <text x="22" y="117" fill="#092B62" font-family="Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.3">TWO CITIES</text>
+      <text x="187" y="117" fill="#092B62" font-family="Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.3">ONE ROUTE</text>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.4" fill="#496C9F">
+      <text x="43" y="562">ABSTRACT GEOMETRY  /  NOT TO SCALE</text>
+      <text x="435" y="562">PLANNING SURFACE</text>
+    </g>
+    <path d="M43 540H608" stroke="#5E85BB" stroke-opacity="0.35"/>
+    <path d="M19 24H31M25 18V30M1008 562H1020M1014 556V568" stroke="#165DFF" stroke-width="1.2" opacity="0.65"/>
+  </g>
+</svg>

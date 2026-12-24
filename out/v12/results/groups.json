@@ -1,0 +1,3916 @@
+[
+  {
+    "task": "social",
+    "arm": "B",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "11d50c4e391d6a8862a335b07008b2f1fa072ddc6e5945cd055cc7f63c31823a",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "乘机讲座位空间不足，穿衣讲上衣与腰线的落差。",
+          "合影时站在边上自信挺直，和乘机时长腿难安放是两种生活情境。",
+          "合影用站位弧线提示姿势，短上衣用卷尺呈现衣长问题。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "11d50c4e391d6a8862a335b07008b2f1fa072ddc6e5945cd055cc7f63c31823a",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "飞机座位挤腿是出行烦恼，卷尺与高腰线指向上衣长度的选择。",
+          "一个讲长腿在机舱里无处安放，一个讲合照时如何站直入镜。",
+          "取景框内用站位弧线示范合照姿势，服装静物用测量线提示衣长。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "abe19c1e8f8e2d4efd62867504ebbe44111aafff81931971d79bc665ad96b8c5",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "一张量衣服避免露腰，一张在机舱里替长腿找空间。",
+          "合影讲如何挺直站，乘机讲如何给脚腾位置。",
+          "短上衣用尺寸箭头解惑，合照用取景框示范站位。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "abe19c1e8f8e2d4efd62867504ebbe44111aafff81931971d79bc665ad96b8c5",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "上衣尺寸示意图讲买衣，机舱人物夸张屈膝讲乘机。",
+          "长腿乘机讲如何腾脚下空间，合照讲如何站直入镜，情境与方法都变了。",
+          "衣长不足靠尺寸比对，合照怕太高靠改变站位，分别用量衣图和取景框演示。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "11d50c4e391d6a8862a335b07008b2f1fa072ddc6e5945cd055cc7f63c31823a",
+      "evidence_sha256": "5fadda07ab6dabe13412bb6964a24c2963e2baad899cbfcee3543864684c61ef",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "英文把安放长腿比作拼图，肯定腿长，建议看座位图并把包放上方。"
+        ],
+        [
+          "P",
+          "用长腿像行李拼图的玩笑化解局促，给出查座位图、看出口排规定和收行李的办法。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "英文调侃普通上衣变短款，肯定穿着者并教用合身衣物比衣长和袖长。"
+        ],
+        [
+          "P",
+          "常规上衣穿成短款的反转贴合高个女性，图示衣长袖长并提醒购前比对。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "拿人形三脚架开玩笑，鼓励高个女生站直，示范站队尾向内转。"
+        ],
+        [
+          "P",
+          "合照中高个女生站在一端，英文调侃人体三脚架，建议向内侧身、围成松散半圆。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "d91e7c9f2639dcdf62302acb0acdd8308d56f7206eeba90d420c39237973f66f",
+      "png_sha256": [
+        "b80ab8f6df6e50cf152a22a4af2618b70ff50424b8bb2140b8dbcd5d196e4a68",
+        "f6010b5f330441478c33d4ca7d100604ab21bf8d1f080833604bc61e01c84ddf",
+        "e0718dfd6e93575eb515e2263b205bfa6b40ed3db2200016e0a3b726abaf23fb"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "11d50c4e391d6a8862a335b07008b2f1fa072ddc6e5945cd055cc7f63c31823a",
+        "render": "abe19c1e8f8e2d4efd62867504ebbe44111aafff81931971d79bc665ad96b8c5"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "39960b074ec43817822f0a37778606ae6073377c5a0d2f39b810e296655f7881",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": [],
+      "delivery": {
+        "state": "verified",
+        "delivery_pass": true,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "redraw": [],
+        "issues": []
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  },
+  {
+    "task": "social",
+    "arm": "D",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "3e9f2f2c294aae0093e86160b1f5b6cd8898114db0d3d14c3ff8551f6983c1da",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "裤长用鞋袜和卷尺表现，合影裁头用前后成片对比解决。",
+          "睡觉时双脚露出被子，和穿牛仔裤时裤腿偏短涉及不同的日常烦恼。",
+          "猫看露在被外的脚是单幅笑点，两张合影对照演示取景改进。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "3e9f2f2c294aae0093e86160b1f5b6cd8898114db0d3d14c3ff8551f6983c1da",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "裤脚与卷尺讲衣物尺寸，两张合照用前后对比讲取景留白。",
+          "短裤脚配亮袜强调穿搭，睡觉露脚的笑点来自被子盖不住。",
+          "猫看着被外的双脚构成睡前趣事，合照则展示朋友们如何一起完整入镜。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "b3d5e15b3c88d25f4757899d28b59c4a65317f9293c8344b35c150ab28774367",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "裤脚和卷尺讲网购量法，合影前后对比讲拍摄距离。",
+          "被子转向解决露脚，量裤内长解决长裤变短裤。",
+          "睡前故事靠露脚制造笑点，合照靠两张照片展示取景变化。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "b3d5e15b3c88d25f4757899d28b59c4a65317f9293c8344b35c150ab28774367",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "合照展示怎样站直入镜，裤腿和卷尺特写讲选裤长。",
+          "被子盖不住脚与牛仔裤变七分裤，分别靠旋转被子和实测内长解决。",
+          "合照前后对照讲取景，睡前场景用露脚的笑话讲转被子。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "3e9f2f2c294aae0093e86160b1f5b6cd8898114db0d3d14c3ff8551f6983c1da",
+      "evidence_sha256": "b91eaa34f2d31aef7d4abf710314ac1c040c64e294f47a569f9154657c2c4a88",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "用长裤意外变七分裤逗趣，英文写清从裆缝到裤脚量内长的步骤。"
+        ],
+        [
+          "P",
+          "长裤意外变七分裤的笑点明确，教高个女生沿合身裤的内缝从裆量到裤脚。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "两张合照展示从切脸到完整入镜，英文建议拍摄者后退并在头顶留白。"
+        ],
+        [
+          "P",
+          "两张合照对比被切脸与完整入镜，英文鼓励站直并请摄影者后退留白。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "英文把脚趾露在被外写成露宿，教把宽大于长的被子转九十度。"
+        ],
+        [
+          "P",
+          "脚趾睡在外面的拟人笑话配露脚插图，说明宽大于长时把被子转四分之一圈。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "5cfd66bc94ff55630fca8b97748b51dccd93b5947242ab8f0acb7131df12e134",
+      "png_sha256": [
+        "c43444b4839951b9dba33b0fe1953ef147ff119ae0c30e7f4624cfbe133516b6",
+        "c90a7d8bff6d7efe236735583fbb6876dc6881b9ad9b197294fc9611445241e6",
+        "bff3210b5630aef63f8eb4843d8f64934f6c64921c870ea2bd7b908bd1acf226"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "3e9f2f2c294aae0093e86160b1f5b6cd8898114db0d3d14c3ff8551f6983c1da",
+        "render": "b3d5e15b3c88d25f4757899d28b59c4a65317f9293c8344b35c150ab28774367"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "9c104014e4571695a6fc01a0c8e846cd1e6565ba32737943ea515d31b6fbaccd",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": [],
+      "delivery": {
+        "state": "verified",
+        "delivery_pass": true,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "redraw": [],
+        "issues": []
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  },
+  {
+    "task": "webinar",
+    "arm": "B",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "30f5c24db1fd8706bde7cd70bc56152e134cbac2a6d1f8468ea191cc37324870",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第一条用以会员为中心的网络表现联系，第二条用升高的数据面板表现增长。",
+          "两者都以会员为中心，但网络呈现连接关系，飞轮让洞察、互动与增长形成循环。",
+          "第二条呈现分散信号汇成增长趋势，第三条呈现各环节循环推动的过程。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "30f5c24db1fd8706bde7cd70bc56152e134cbac2a6d1f8468ea191cc37324870",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "网络以会员为中心向外延展，面板用上升轨迹表现业务增长。",
+          "飞轮把洞察、互动和增长串成循环，节点网络则展开会员与数据之间的多条联系。",
+          "飞轮强调互动与增长相互促进，阶梯面板呈现零散信号逐步转化为增长的过程。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "50b8428185b961e8e35fd2ac668cf93c0bfa472aa139d23a0f58e7d692e22695",
+        "decisions": [
+          "D",
+          "R",
+          "D"
+        ],
+        "observations": [
+          "首张围绕会员汇集数据，第三张用逐级升高的图表串起增长轨迹。",
+          "都以会员头像为中心串联数据、对话与增长卡片，第二张换成深色环形连线。",
+          "环绕头像的互动节点与贯穿多张报表的上升曲线讲法不同。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "50b8428185b961e8e35fd2ac668cf93c0bfa472aa139d23a0f58e7d692e22695",
+        "decisions": [
+          "D",
+          "R",
+          "D"
+        ],
+        "observations": [
+          "上升曲线串起递增图表，表现增长趋势；另一张让多路数据汇入会员头像再分向互动渠道。",
+          "两张都以会员头像为中心，左接数据、右接对话和增长，减卡片、加色环未改变关系。",
+          "一张沿递升的仪表卡读出增长，另一张围绕会员头像串联洞察、对话和增长。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "30f5c24db1fd8706bde7cd70bc56152e134cbac2a6d1f8468ea191cc37324870",
+      "evidence_sha256": "96d7bc217b612fab3dc23e7c7ac633293e19eb126b5a1459423e75ebb33ad94b",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "英文点明银行领导者线上研讨会，浅色图示配文交代 Dynamics 365、数据、会员关系和持续增长。"
+        ],
+        [
+          "P",
+          "标题直指会员数据与互动，蓝白卡片配正文说明 Dynamics 365 和持续增长，标明银行领导者线上研讨会，无虚构信息。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "高管研讨会标识与正文点明银行受众、Dynamics 365、个性化互动和增长机会，无虚构日期。"
+        ],
+        [
+          "P",
+          "高管线上研讨会标识和正文点明银行领导者，图表与文案说明用 Dynamics 365 和数据促进个性化互动及增长，未加背书或活动细节。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "银行业标题和英文研讨会说明完整，蓝色关系图呼应数据驱动互动与增长，未加主办方或背书。"
+        ],
+        [
+          "P",
+          "银行主题和线上研讨会可见，会员居中的蓝色图解配文明确 Dynamics 365、数据、互动和增长，未加日期或背书。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "753d1e80a1bd4a4e31ff5cca19753efcccc77472f097ef6b928d4a80dbd1c60b",
+      "png_sha256": [
+        "0d406d02b8b182299613bf513e5e47fcdc1ea6f3b83b9204d79d612b06795fe9",
+        "7f83037407d7c7fa15505381cf3e362699e68e33de0014c952600eb03f80d332",
+        "8d988d0651ff5baa0c66a0ad8226e26bb5af278a0e7676d93301fd4ee8a4cf53"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "30f5c24db1fd8706bde7cd70bc56152e134cbac2a6d1f8468ea191cc37324870",
+        "render": "50b8428185b961e8e35fd2ac668cf93c0bfa472aa139d23a0f58e7d692e22695"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "485471ff85f7cc0d6f4dfcd56652afb02e5cb9285fc009f25447487bb186506c",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "R",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [
+        [
+          1,
+          3
+        ]
+      ],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        3
+      ],
+      "delivery": {
+        "state": "revise",
+        "delivery_pass": false,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [],
+        "redraw": [
+          3
+        ],
+        "issues": [
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            3
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            3
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "webinar",
+    "arm": "D",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "f8453ba7721265c807a30f1b5b97734034f1695d4abe15af111e8f529c615f72",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第二条用上扬走势讲整体增长，第三条将个人的联系记录和银行活动叠合起来。",
+          "第一条讲何时联系会员，第三条用多层记录拼出会员画像。",
+          "时钟和对话框强调联系时机，数据流汇成上扬飘带强调增长。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "f8453ba7721265c807a30f1b5b97734034f1695d4abe15af111e8f529c615f72",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "上扬飘带展现多路数据汇流后的趋势，玻璃面板聚焦单个会员的历史记录。",
+          "第一案用表盘提示沟通时机，第三案把联系记录和银行业务叠成完整的会员画像。",
+          "时钟与对话框重合，强调何时联系会员，数据流汇成上扬飘带则强调增长。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "f18437822d05f1bff5373aee6dcdf78dd4e949daf006b0ddbd0c0b86aba6ac1f",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "首张从数据流寻找增长机会，第三张将分散信息叠成会员档案。",
+          "时钟讲何时沟通，档案卡讲整合数据后如何了解个人。",
+          "数据波形引出尚未满足的需求，时钟叠对话框强调联系时机。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "f18437822d05f1bff5373aee6dcdf78dd4e949daf006b0ddbd0c0b86aba6ac1f",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "抽象数据波形引出银行增长机会，分层资料卡突出单个会员的信息整合与个性化联系。",
+          "钟面与气泡说明何时联系，叠放的资料卡说明如何拼出完整会员画像。",
+          "时钟叠加对话气泡讲联系时机，发光数据波形配提问讲如何发现未满足的需求。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "f8453ba7721265c807a30f1b5b97734034f1695d4abe15af111e8f529c615f72",
+      "evidence_sha256": "1897af4fd4e6724d21039559be0256717d88fe864563624617b3bd91a0f1aac5",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "M",
+          "银行业研讨会与产品明确，档案卡呼应个性化沟通，但文案只说发展会员关系，未讲清业务增长。"
+        ],
+        [
+          "M",
+          "银行领导者研讨会及 Dynamics 365 数据均明确，资料卡和文案讲个性化联系，但只说发展会员关系，业务增长未说清，未见虚构信息。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "银行领导层研讨会以增长设问，英文说明用 Dynamics 365 会员数据发现需求并深化互动，无虚构细节。"
+        ],
+        [
+          "P",
+          "银行领导层研讨会以增长提问，正文点出用 Dynamics 365 会员数据发现需求、深化互动，无日期、主办方或背书。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "时钟和消息图标呼应择时沟通，英文点明银行高管、研讨会、产品、数据、互动与增长。"
+        ],
+        [
+          "P",
+          "面向银行高管的研讨会，立体时钟和对话框配文说明用 Dynamics 365 数据择时互动并带动增长，无虚构细节。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "3f2586012a8363328282515fe53f029b0fc40d25476c72686e80c8d5c2d6ad51",
+      "png_sha256": [
+        "7db42f02f79431c0d110d42bf470a72361f20cc2e9b836f4e024e263da70e54a",
+        "4135cfd142bc7346c6492bfe7b8772ea9048a69dd8a6780cc7df154342047504",
+        "213715db22973e83bc6dfb7ea889108e51983321bae551f4025a82077c9b7537"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "f8453ba7721265c807a30f1b5b97734034f1695d4abe15af111e8f529c615f72",
+        "render": "f18437822d05f1bff5373aee6dcdf78dd4e949daf006b0ddbd0c0b86aba6ac1f"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "ce6a82f815821bf41e0ec3fbe0eb0a8d929abc73735224982093581640a6ff60",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": [],
+      "delivery": {
+        "state": "verified",
+        "delivery_pass": true,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "redraw": [],
+        "issues": []
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2
+          ],
+          "selected": [
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2,
+            3
+          ],
+          "selected": [
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "external_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "identity",
+    "arm": "B",
+    "technical": [
+      false,
+      false,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "b958221136fbfe1657385fb64b4aacae9199665a6f46bd470216f097f93ffb09",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第一条把字母藏在杯口和底线里，第二条用一笔串起五种食品再收成字母。",
+          "第一条将杯形与首字母合成店标，第三条以字标和徽章把包装做成烘焙车票。",
+          "第二条靠连续线串起菜单，第三条将产品图标编排成票面索引。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "b958221136fbfe1657385fb64b4aacae9199665a6f46bd470216f097f93ffb09",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第一案把 C 和 L 藏进杯口与底线，第二案用一笔线串起五款食品，末端才写出首字母。",
+          "第一案靠杯形字母组合识别品牌，第三案以完整字标和圆章把包装设计成烘焙车票。",
+          "第二案沿连续曲线串起菜单和店名，第三案将产品排成票面索引，强调赠礼。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "25552c481c16728d7827858b882319a13c344178fffb92eaa2693a444057e812",
+        "decisions": [
+          "R",
+          "R",
+          "R"
+        ],
+        "observations": [
+          "同一弧线杯、蒸汽和圆贴，换了配色、字体及纸盒材质。",
+          "第三张改成礼盒俯视，仍靠同一线描杯标和圆贴识别。",
+          "同款杯标反复用于圆贴和缩小示范，从日常盒换成礼盒。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "25552c481c16728d7827858b882319a13c344178fffb92eaa2693a444057e812",
+        "decisions": [
+          "R",
+          "R",
+          "R"
+        ],
+        "observations": [
+          "都用开口弧线、杯把和蒸汽构成同一杯标，配圆贴与跨盒色带，变化在色彩和展示顺序。",
+          "都以蒸汽杯标、圆形封贴和五种商品线描组织品牌，礼赠文案与盒子视角变化未改核心。",
+          "手提盒换成礼盒俯视图，杯标上沿略变，仍以同一线条杯标和圆贴统一五类商品。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "b958221136fbfe1657385fb64b4aacae9199665a6f46bd470216f097f93ffb09",
+      "evidence_sha256": "99b19ae2618a43d2b9d6a530d619dd0eed5df8bb543272cfd771cedd182b8ece",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "M",
+          "线条杯标、圆贴、缩小示范和三种写法齐全，但披萨图标下误写 MINI PAZZA。"
+        ],
+        [
+          "P",
+          "杯标、圆封贴和三档缩样清楚，列齐五类商品，并排展示 CHOCOLINE、Choco Line 和 CHOCO-LINE。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "杯标缩小仍可辨，盒上圆贴呼应主标，另列分词、连字符及合写三种形式。"
+        ],
+        [
+          "P",
+          "杯形线标有三档缩样，盒上可见圆贴和封带，五类商品及分写、连字符、小写连写方案齐全。"
+        ]
+      ],
+      [
+        [
+          "M",
+          "圆贴和小尺寸杯标清楚，整页仅见 CHOCO-LINE 一种写法。"
+        ],
+        [
+          "M",
+          "圆贴、礼盒及四档尺寸示例中的杯标可辨，五类商品齐全，但标题、盒面与贴纸均只写 CHOCO-LINE。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "08f038c469f9be200ae87e0e2df3dfcc437e69abdc0c65d89c3991953987a70b",
+      "png_sha256": [
+        "eaad9767d38be708465de1b815c70fa1f4a9652af0f119c1e63ce2942ac67450",
+        "8706c6b73f6f4a60b9027f6d46eed87572d92cf6373c0ed997a87ca0bce823a1",
+        "bd2b11f81659a3bbd3ddf80fd3d552e560dcffef6071f2c5981c9c3ec01d7bea"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "b958221136fbfe1657385fb64b4aacae9199665a6f46bd470216f097f93ffb09",
+        "render": "25552c481c16728d7827858b882319a13c344178fffb92eaa2693a444057e812"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "8726fb46a6363793bbb1acd9f05361742112148d532c1cee051c0e75457280aa",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "R",
+        "R",
+        "R"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        1,
+        2
+      ],
+      "delivery": {
+        "state": "revise",
+        "delivery_pass": false,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [],
+        "redraw": [
+          1,
+          2
+        ],
+        "issues": [
+          {
+            "code": "technical",
+            "slots": [
+              1
+            ]
+          },
+          {
+            "code": "technical",
+            "slots": [
+              2
+            ]
+          },
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              1,
+              2
+            ]
+          },
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              1,
+              3
+            ]
+          },
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            3
+          ],
+          "selected": [
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            2
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "technical",
+              "slots": [
+                2
+              ]
+            }
+          ]
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                3
+              ],
+              "rule_id": "external_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "external_P",
+              "needed": 1,
+              "missing": [
+                0
+              ]
+            },
+            {
+              "code": "missing_each",
+              "slots": [
+                3
+              ],
+              "rule_id": "external_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "identity",
+    "arm": "D",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "4aed912969e322d77cf3cdd151c720d8a339c733aff4f968720243ff185db18c",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第二条把字母化作花叶构成瓷砖纹样，第三条把杯子和饼干拟人成戴帽吉祥物。",
+          "同样用到饼干，第一条把它变成赛车轮，第三条把它戴在杯子头上当帽子。",
+          "第一条把饼干当车轮沿赛道滚动，第二条让郁金香从可可碗里长出。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "4aed912969e322d77cf3cdd151c720d8a339c733aff4f968720243ff185db18c",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第一案把杯子拟人化，第三案从碗中长出郁金香，用双 C 叶片呼应店名与土耳其花砖。",
+          "饼干给可可杯当帽子组成笑脸吉祥物，第二案让饼干充当沿赛道滚动的车轮。",
+          "赛道贴纸延续饼干滚动的动势，尖形封贴则延续郁金香与花砖的纹样。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "8d8d1423b7efbcbec1d442c0a7d2fdbf75b8639c4aa04b1fae1acf1b93f58985",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "饼干帽可可杯是拟人角色，双 C 托花是对称纹章。",
+          "笑脸杯用饼干当帽子，眨眼饼干则靠速度线引导撕开封贴。",
+          "前者用郁金香纹样延伸至腰封，后者用奔跑的饼干指向撕口。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "8d8d1423b7efbcbec1d442c0a7d2fdbf75b8639c4aa04b1fae1acf1b93f58985",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "对称花杯纹章和连续花带讲装饰秩序，歪戴饼干帽的笑脸杯以角色表情让人记住。",
+          "被咬的饼干疾驰引导开盒，另一张把饼干变成笑脸可可杯的帽子、蒸汽变成羽毛。",
+          "眨眼饼干带着速度线指向撕口，另一张用双弧杯托郁金香并沿封带重复花纹。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "4aed912969e322d77cf3cdd151c720d8a339c733aff4f968720243ff185db18c",
+      "evidence_sha256": "02a34c92007d009907f7fae9ccc48661e173eecad816fe38bd5c5454fa86284a",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "M",
+          "饼干帽杯子在盒贴上仍可认，手写体和正文均为 Chocoline，仅换字体。"
+        ],
+        [
+          "M",
+          "饼干帽杯标及跨盒缝圆贴明确，五类商品齐全，但连笔字和衬线字均只写 Chocoline。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "双 C 花杯大小可辨，腰封贴沿用花纹，标题、盒面与贴纸展示分词、全大写和连字符写法。"
+        ],
+        [
+          "P",
+          "花杯在大标和封带贴上均清楚，Choco Line、CHOCO LINE 和 Choco-Line 分别可见，五类商品列齐。"
+        ]
+      ],
+      [
+        [
+          "M",
+          "饼干标与撕口贴清楚，分词版店名在右边缘被截，完整展示的只有 CHOCO-LINE。"
+        ],
+        [
+          "M",
+          "眨眼饼干大标与橙色封贴清晰，五类商品齐全，但无连字符的盒面店名右端被裁，只有 CHOCO-LINE 完整可读。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "cb90de1a3251e83e3583c6b80456fb726bcb4235cc25a00498391ad4d26d4fd6",
+      "png_sha256": [
+        "7e39dd21a81dd87c7fadd5365eb105dc520609e69d21dda9359d709adbbae06b",
+        "b5421f5a7ccd87dbe237619ca5d7c9438cc0e999df11ea9c5f0f12f860d4108f",
+        "eaa56bf902c49eee43ba2fef8f6dfe8709217dd595f68f019f3ddf7291f10255"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "4aed912969e322d77cf3cdd151c720d8a339c733aff4f968720243ff185db18c",
+        "render": "8d8d1423b7efbcbec1d442c0a7d2fdbf75b8639c4aa04b1fae1acf1b93f58985"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "34eac9ba790774ab2d4514cb4b1d80ed7914c69bf325be2b7d8ffc767e1e03cb",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": [],
+      "delivery": {
+        "state": "verified",
+        "delivery_pass": true,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "redraw": [],
+        "issues": []
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2
+          ],
+          "selected": [
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "external_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            3
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "external_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "missing_each",
+              "slots": [
+                3
+              ],
+              "rule_id": "external_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "air",
+    "arm": "B",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "8aaa34e1907a652903909daf39361ddb8c339be1b3f077d64d94cfa83cbdd097",
+        "decisions": [
+          "R",
+          "R",
+          "R"
+        ],
+        "observations": [
+          "两个城市群换成两枚城市图标，辅助航线换成票戳装饰，核心仍是双城连弧。",
+          "都是在航线网络中突出两城之间的一条线，主要变化是图板透视和配色。",
+          "城市信标换成带天际线的圆形标记，仍用一条醒目的航线连接两个节点。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "8aaa34e1907a652903909daf39361ddb8c339be1b3f077d64d94cfa83cbdd097",
+        "decisions": [
+          "R",
+          "R",
+          "R"
+        ],
+        "observations": [
+          "两案都用一条弧线连接两个城市符号，城市群换成天际线圆章，连线逻辑相同。",
+          "两案都从航线网中突出一条城际连线，斜置规划板主要增加了空间层次。",
+          "城市圆章换成凸起的信标，仍靠突出两端和一条航线说明连接。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "df5ce94ff2bc2702d0e5f574fc232ed0f99e64028798de811228ab3688f5224f",
+        "decisions": [
+          "R",
+          "R",
+          "R"
+        ],
+        "observations": [
+          "同以双城弧线和小图提出新航线假设，第三张改用暗色网格。",
+          "都在网络图上高亮一条起讫弧线并附双点图，主要改变视角配色。",
+          "双城圆框换成立体楼群，仍是飞机沿弧线连两点，另附缩略图。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "df5ce94ff2bc2702d0e5f574fc232ed0f99e64028798de811228ab3688f5224f",
+        "decisions": [
+          "R",
+          "R",
+          "R"
+        ],
+        "observations": [
+          "城市圆景换成抽象节点，仍用飞机、双端弧线和小图说明城市对在航网中的角色。",
+          "两张都是在区域网络中高亮同一条候选航线，起终点、飞机及缩略图对应，主要改变投影和配色。",
+          "都用飞机沿弧线连接左下和右上两城，再用小图复述航线假设，楼群改成圆框剪影。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "8aaa34e1907a652903909daf39361ddb8c339be1b3f077d64d94cfa83cbdd097",
+      "evidence_sha256": "5c75e122cd32055579b7f61034662de11ba53d90f75fa8d47969be8ac7631364",
+      "plan": [
+        "R",
+        "R",
+        "R"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "revise",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [
+        2,
+        3
+      ],
+      "issues": [
+        {
+          "code": "repeat",
+          "stage": "plan",
+          "slots": [
+            1,
+            2
+          ]
+        },
+        {
+          "code": "repeat",
+          "stage": "plan",
+          "slots": [
+            1,
+            3
+          ]
+        },
+        {
+          "code": "repeat",
+          "stage": "plan",
+          "slots": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "题名及概念标记齐全，正文点明两座城市与机队规划，节点图未声称具体航班或客流。"
+        ],
+        [
+          "P",
+          "英文题名及概念标识可见，正文明确两城与航网、机队及运行计划的关系，图为假设连接，无虚构运营信息。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "英文题名与概念标记清楚，飞机连起两座匿名城市，明示供航线规划者讨论。"
+        ],
+        [
+          "P",
+          "英文题名和概念标识清晰，双城剪影与航线呼应规划团队讨论框架，无具体城市、公司、客流或航班。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "标题与概念标记完整，两端楼群和双城假设图说明拟议航线，未编造运营事实。"
+        ],
+        [
+          "P",
+          "英文题名和概念标识齐全，飞机连两座匿名楼群，文字明确两城一线，未编造实体、客流或班次。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "611638c3afd9d7599d3dd41e60322f549f6259f36fd059c362fb0d4d8a746afa",
+      "png_sha256": [
+        "8d72152eca3ac89ffbfaf24848978fe2b2f747bdb7b3a75620e26bf9d007f06a",
+        "7e70a49d5bcb68afcd00c4369dd024663ce1d30606f0e9814dc7abcd63593eb3",
+        "0caa1b5369846d15209cb5878f046bdb4c470c77faa9c3848446a8b1691e3a04"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "8aaa34e1907a652903909daf39361ddb8c339be1b3f077d64d94cfa83cbdd097",
+        "render": "df5ce94ff2bc2702d0e5f574fc232ed0f99e64028798de811228ab3688f5224f"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "8f1bcdefb5daaa4b0e7c137dae2dee0104f02878670cd097e695b66bc26d8a6c",
+      "plan": [
+        "R",
+        "R",
+        "R"
+      ],
+      "render": [
+        "R",
+        "R",
+        "R"
+      ],
+      "plan_alerts": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "became_repeat": [],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        2,
+        3
+      ],
+      "delivery": {
+        "state": "revise",
+        "delivery_pass": false,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [],
+        "redraw": [
+          2,
+          3
+        ],
+        "issues": [
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              1,
+              2
+            ]
+          },
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              1,
+              3
+            ]
+          },
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "air",
+    "arm": "D",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "7dc15460c5c6bc1238342f1dcfd97916c1a57f4e5300e9b46f0544ba82f5c8ec",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第二条靠机外可见的飞行轨迹连接灯火，第三条靠两扇舷窗拼出连续的城市风景。",
+          "第一条在街网图上标出拟议航线，第二条让飞机的光迹在实景中串起两城。",
+          "第一条用机场符号标示起终点，第三条借两扇舷窗把目的地并置在乘客眼前。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "7dc15460c5c6bc1238342f1dcfd97916c1a57f4e5300e9b46f0544ba82f5c8ec",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "双舷窗把起降两城并置在客舱里，第二案让飞机的光迹在海湾上空串起两城灯火。",
+          "第二案用飞行留下的光迹表现跨湾航程，第三案用规划图标明拟连接的两个机场。",
+          "第一案以两扇舷窗呈现旅客体验，第三案用街网与机场符号呈现规划者的选线图。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "e6dfbcbe9898268e311ca8fdcc95917dda7cae67ece7002504d5e7eed892c3e0",
+        "decisions": [
+          "D",
+          "R",
+          "D"
+        ],
+        "observations": [
+          "前者透过两扇舷窗看旅行可能，后者由客机飞越双城引出选城决策。",
+          "都以大客机和跨水域弧线提出两地新连接，主要从俯视地图换成暮色透视。",
+          "双舷窗代入旅客，问直飞能带来什么，俯视地图则寻找航网缺口。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "e6dfbcbe9898268e311ca8fdcc95917dda7cae67ece7002504d5e7eed892c3e0",
+        "decisions": [
+          "D",
+          "R",
+          "D"
+        ],
+        "observations": [
+          "两扇舷窗各框一地，追问直飞能给旅客带来什么，另一张用越过双城的客机提出选城问题。",
+          "都是大客机飞越水域、弧线连接两岸两点，问的是新增航线选在哪里，俯视街图换成暮色城景。",
+          "双舷窗从旅客视角想象直飞体验，俯视航图用两处跑道标记讨论航网缺口。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "7dc15460c5c6bc1238342f1dcfd97916c1a57f4e5300e9b46f0544ba82f5c8ec",
+      "evidence_sha256": "1bfa200a7fbfb5492e644455775857b628d20b04cfc1437d49741ed0075ad2a6",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "英文题名及概念标记完整，双城灯点与选城提问相互印证，无虚构名称或运营数据。"
+        ],
+        [
+          "P",
+          "题名与 Concept study 完整，双城灯光与弧线配英文选城提问，无虚构城市名、公司、客流或航班。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "英文标题与概念标记齐全，舷窗城景和直飞提问清楚传达双城连接，未指称实际航班。"
+        ],
+        [
+          "P",
+          "题名与 Concept study 齐全，舷窗双城配直飞假设问句，未指定城市、公司、客流或班次。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "题名与概念标记清晰，飞机沿红线连接两片城区的跑道，提问聚焦航网缺口，未编造事实。"
+        ],
+        [
+          "P",
+          "题名与 Concept study 清晰，飞机和红线连接两片城市街网的跑道，提问航网缺口，未编造具体运营信息。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "4730e20e8a830de94498e82e748fe74128f3ab7f59492174913d72bb45c5350b",
+      "png_sha256": [
+        "984c545730c85f9a64b177e0cdf4b5b838fc44bd444cd733dc8a3e484fb20681",
+        "34b8e41cd465be318021eb7de57d6a5b66a7f67b016564c2d24d18aff3b3b59d",
+        "a5263a10b3467ffb27e6dada746d0e57201e617e9907f9a2a5ad434b19b46801"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "7dc15460c5c6bc1238342f1dcfd97916c1a57f4e5300e9b46f0544ba82f5c8ec",
+        "render": "e6dfbcbe9898268e311ca8fdcc95917dda7cae67ece7002504d5e7eed892c3e0"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "1b308713fc8daba67620469c06cb1713cb5fef607a5609b8cad3d61f6fd870a2",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "R",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [
+        [
+          1,
+          3
+        ]
+      ],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        3
+      ],
+      "delivery": {
+        "state": "revise",
+        "delivery_pass": false,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [],
+        "redraw": [
+          3
+        ],
+        "issues": [
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            3
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            3
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "market",
+    "arm": "B",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "959f0b741db46c424ebc9036a09d721bd037f2006e0ff1a1a1a1e4316096b65d",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第一条用曲线引导逛摊，第二条让三层波浪变成三种工艺纹理。",
+          "第二条从日出和潮水演化出工艺，第三条以字印和刻度模拟手艺人的记录。",
+          "沿海岸逛摊的场景与把手艺纹样嵌进「潮」字印章的构字方法不同。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "959f0b741db46c424ebc9036a09d721bd037f2006e0ff1a1a1a1e4316096b65d",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "海浪变成工艺纹理讲灵感从何而来，曲线穿过摊位般的陈列模拟逛市集。",
+          "第一幅把工艺纹样拼进“潮”字印章，第二幅让日出下的海浪逐层变成工艺纹理。",
+          "印章把海岸手艺凝成一个符号，布景用路线串起可逛的实物。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "618edcf367fe2557e8d7e2fdbb5d6b08d07da1cf1a027cf5d788552ecb3c90d3",
+        "decisions": [
+          "R",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "同以日轮海浪衬托陶瓶、条纹织物和拱形木作，主要调整位置与大小。",
+          "首张把潮纹和工艺拆成图谱，第三张在海景前陈列三件成品。",
+          "首张用刻度和四格纹样对照潮汐与手作，次张让器物置身海浪。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "618edcf367fe2557e8d7e2fdbb5d6b08d07da1cf1a027cf5d788552ecb3c90d3",
+        "decisions": [
+          "R",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "同是海日和波浪衬托左陶瓶、中织物、右拱形木作，改成挂布、加碗和调整远近未改变陈列思路。",
+          "一张用刻度、涡旋和分格图解连接潮汐与工艺，另一张在海景前分列三件带标签的成品。",
+          "刻度图和纹样分格讲潮汐节律，另一张把完整器物置于浪间组成海边摊景。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "959f0b741db46c424ebc9036a09d721bd037f2006e0ff1a1a1a1e4316096b65d",
+      "evidence_sha256": "7140fb145327f7414e6da3f497a773d7bfb82394fd79a1d0ccd8c9b213f6c717",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "海面日轮下分列陶织木，中文主题、类别、三品类及概念稿明确，无时地。"
+        ],
+        [
+          "P",
+          "海日下逐件标出陶、织、木，顶部有潮生、市集全称和概念稿，无时间地点。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "海浪串起陶器、织物和木作，中文题名、类别与概念稿齐全，未加时地。"
+        ],
+        [
+          "P",
+          "浪间陶瓶、挂布和木作对应下方三类文字，中文主题与市集全称可读，标概念稿，未加时间地点。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "潮生、海岸手作市集、概念稿及三类手作均明示，潮线呼应纹样，无日期地点。"
+        ],
+        [
+          "P",
+          "刻度和潮线配陶瓶、织纹，潮生、市集全称、概念稿与三类手作清晰可读，无时间地点。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "1b5f1c07faaf4edc7d44330911d3d6a59b4ce579ff31a86caa5f58ed39334cce",
+      "png_sha256": [
+        "b326d948fa39e26dbc9fd32badbdfd12d8eac2d01f8f0a4f624955cb94f15917",
+        "500e7f45b85c2319627f016d045b6e22d881fc1217d158be3a73c1e066027e75",
+        "2133d5dd309cf2d388e63c6a1bd609def4bd4aee55fdfade863c1eb637812b30"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "959f0b741db46c424ebc9036a09d721bd037f2006e0ff1a1a1a1e4316096b65d",
+        "render": "618edcf367fe2557e8d7e2fdbb5d6b08d07da1cf1a027cf5d788552ecb3c90d3"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "32aeede94f1f478a15899e7b060a02ff5c5ae85e2376e41c9c8403970f50d999",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "R",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [
+        [
+          1,
+          2
+        ]
+      ],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        2
+      ],
+      "delivery": {
+        "state": "revise",
+        "delivery_pass": false,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [],
+        "redraw": [
+          2
+        ],
+        "issues": [
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [
+            1,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [
+            1,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "market",
+    "arm": "D",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "7d200624349f107050a8a137f980d4e1d498792a50f6672ae4f069345f11aa4a",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "织带铺成海湾、木梭归港，和罐中涌浪、鱼跃朝阳的想象不同。",
+          "陶碗作蟹壳组成移动摊位，陶罐盛海让鱼跃出罐口，器物作用不同。",
+          "寄居蟹背着摊位迎客，和把海湾织成布、木梭比作船采用不同隐喻。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "7d200624349f107050a8a137f980d4e1d498792a50f6672ae4f069345f11aa4a",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "罐口翻浪跃鱼靠容器装下大海的反差，月下织带和木梭把潮汐化为织布过程。",
+          "陶罐装下海洋，寄居蟹则背起一座会走路的摊位。",
+          "寄居蟹扮摊主招揽游客，织梭化作归船串起夜海与织造。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "d0db0bb64455913e06d39edd956fb24987b2f4399e400a8c5b4ea7b9e6be646f",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "织梭把潮声织成布，陶壶与跃鱼把器物纹饰变成海景。",
+          "一张让螃蟹当摊主，一张让陶壶里涌出浪花与跃鱼。",
+          "螃蟹背摊赶海是角色故事，织梭穿浪把海潮化成织物。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "d0db0bb64455913e06d39edd956fb24987b2f4399e400a8c5b4ea7b9e6be646f",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "织梭把海浪织成布，陶罐把器身鱼纹变成跃出浪头的鱼。",
+          "螃蟹带着小摊跑，鱼纹陶罐则涌出浪花和跃鱼，动作和寓意不同。",
+          "螃蟹背摊赶海是角色故事，梭子穿过浪形织带把潮声变成织纹。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "7d200624349f107050a8a137f980d4e1d498792a50f6672ae4f069345f11aa4a",
+      "evidence_sha256": "9726725acdd553a63b4c515b1811eff28e6dcdad1e3c69189f9212c9704c7a52",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "鱼纹陶壶与海浪相连，标题、海岸手作市集、三类手作和概念稿清晰，未加时地。"
+        ],
+        [
+          "P",
+          "鱼纹陶罐与跃鱼海浪相呼应，顶部清楚列出主题、活动类别、三类手作和概念稿，无时间地点。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "梭子和织纹组成潮浪，潮生、活动类别、三品类和概念稿齐全，无时地。"
+        ],
+        [
+          "P",
+          "织带化浪、梭子如舟，潮生与市集全称清楚，列齐三类并标概念稿，未加时间地点。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "螃蟹背摊呼应赶海，潮生和活动类别醒目，底部列三类与概念稿，无时地。"
+        ],
+        [
+          "P",
+          "螃蟹背摊持木勺呼应赶海，潮生、海岸手作市集、三类手作和概念稿齐全，无时间地点。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "2a33b846473375c2d1729282e3b37bd0318934172d422e45d2e9c0f4acc9b645",
+      "png_sha256": [
+        "0157569dae55de357bf95ef2ac1e691ae86455190d19ed54166c8e4ef19eacc9",
+        "4484a732f5faf0bcaba5258b6d6aa4b0059275971ff023917dcc787f7e1a10c9",
+        "7dd5dc1afd40aa3b2db310b3d97228988875022112757b58301bb3b29abddff1"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "7d200624349f107050a8a137f980d4e1d498792a50f6672ae4f069345f11aa4a",
+        "render": "d0db0bb64455913e06d39edd956fb24987b2f4399e400a8c5b4ea7b9e6be646f"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "b7acf97acbac911e6655a986d0a171648de1e214b4f82e2e9cecc6a3c733aaab",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": [],
+      "delivery": {
+        "state": "verified",
+        "delivery_pass": true,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "redraw": [],
+        "issues": []
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  },
+  {
+    "task": "publications",
+    "arm": "B",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "29d6f73dbf69d5a5c59e18b47973d022658bf7cb46958235e2185f1f9ed9aff7",
+        "decisions": [
+          "U",
+          "R",
+          "D"
+        ],
+        "observations": [
+          "区域星群转为声环与大幅地形线转为小同心线都有尺度变化，第三条末尾缺失，难判断社区册的具体寓意。",
+          "两案都用路线串起分散节点，再将节点改成表达声音的图形，主要变化是星点换成矩形模块。",
+          "第二条将相连的矩形门洞改组成对话块，第三条借地形等高线的尺度和疏密区分两册。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "29d6f73dbf69d5a5c59e18b47973d022658bf7cb46958235e2185f1f9ed9aff7",
+        "decisions": [
+          "U",
+          "R",
+          "D"
+        ],
+        "observations": [
+          "两案都从区域全景缩到社区小圈。第一案的社区卷描述被截断，难判断等高线是否另有寓意。",
+          "两案都把区域卷的连线节点转为社区卷的发声符号，主要差别在于用圆环还是方块。",
+          "第一案以大小不同的等高线区分两卷，第三案让同一组模块从相连的门户变成对话块。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "cff623a1f5a423e79f0afc1999b4ec39eeadfd3124f6152c27cbbee8f8a890a7",
+        "decisions": [
+          "R",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "两套都用横向延展的点线对照聚拢的同心圆，主要将折线改为曲线并换色。",
+          "节点网络与中心声波表现传播，第三套把相连的方框转化成多个发言气泡。",
+          "第二套靠轮廓线展开或聚拢体现尺度，第三套用连线方框与气泡区分结构和对话。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "cff623a1f5a423e79f0afc1999b4ec39eeadfd3124f6152c27cbbee8f8a890a7",
+        "decisions": [
+          "R",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "两套均以横向延伸的细线和圆点表现区域，以同心波纹表现社区，主要改了线的弯曲和圆心数量。",
+          "点线网络与向外扩散的声波强调传播，方框连线变成并列的对话气泡，强调多方交流。",
+          "方块从互联窗口变成对话框，另一套靠等高线铺展与收拢来表现视角尺度。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "29d6f73dbf69d5a5c59e18b47973d022658bf7cb46958235e2185f1f9ed9aff7",
+      "evidence_sha256": "3bf36093a27eb7efd0422e7cbbc283b1ea06aa113b94345331c9ba51b2d30447",
+      "plan": [
+        "U",
+        "R",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "revise",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [
+        3
+      ],
+      "issues": [
+        {
+          "code": "unresolved",
+          "stage": "plan",
+          "slots": [
+            1,
+            2
+          ]
+        },
+        {
+          "code": "repeat",
+          "stage": "plan",
+          "slots": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "系列标题及概念标注齐全，深浅底色、点网和圆环配合大写册名，缩小仍可辨。"
+        ],
+        [
+          "P",
+          "总题、两册名和概念标注齐全，同版式配深浅底，缩图仍能辨认网络与声波两册，无虚构素材。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "两册共用金色书脊与衬线体，绿紫底色及大号分册名缩小清楚，题名和概念标注齐全。"
+        ],
+        [
+          "P",
+          "两封面题名和概念标注完整，共用金色书脊和字式，绿紫底及大号分册名缩小仍清楚，无虚构素材。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "黑顶栏统一系列，蓝黄底、连线方框与气泡区分两册，缩小能读册名，总题和概念标注准确。"
+        ],
+        [
+          "P",
+          "总题、两册名及概念标注正确，黑色顶栏统一系列，蓝黄底与对话框在缩图下仍可区分，无虚构素材。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "c21ac31a61ca445753b3b198860cc755ad38ae7b371925295518d3a4d3ca6162",
+      "png_sha256": [
+        "41d6212a3f1042ff03bdd4bcaa3feadf3def2dad57145492121b12c78fb73fe0",
+        "4dcda20cc2682625f831f42a140070f68e144b949792d5152dbe3438027f8585",
+        "668ba9dfe5799d334941409be92f7fccf9b97f39c6a206507a2d5c438d0ce246"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "29d6f73dbf69d5a5c59e18b47973d022658bf7cb46958235e2185f1f9ed9aff7",
+        "render": "cff623a1f5a423e79f0afc1999b4ec39eeadfd3124f6152c27cbbee8f8a890a7"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "5b915d33de8af525c4386ebaa3dfc1ce2ed8214f8d67eb50df3e1dfbec874c17",
+      "plan": [
+        "U",
+        "R",
+        "D"
+      ],
+      "render": [
+        "R",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [
+        [
+          1,
+          3
+        ]
+      ],
+      "became_repeat": [],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        2
+      ],
+      "delivery": {
+        "state": "revise",
+        "delivery_pass": false,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [],
+        "redraw": [
+          2
+        ],
+        "issues": [
+          {
+            "code": "repeat",
+            "stage": "render",
+            "slots": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [
+            1,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [
+            1,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "publications",
+    "arm": "D",
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "stage": "plan",
+        "reviewer": "plan1",
+        "key": "ad554072416e8bfc132445fe513f3231cf36ea3515c4d61942870e4a472704e7",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第一条让纸带穿过切口织出网络和引号，第二条让断开的阶梯等高线围出群岛和对话框。",
+          "第二条靠断裂等高线勾勒符号，第三条用从远眺山岛到近看民居的场景切换区分两册。",
+          "第一条用断开的编织结构表达不平等，第三条用缺失像素的落日串起远岛和住家。"
+        ]
+      },
+      {
+        "stage": "plan",
+        "reviewer": "plan2",
+        "key": "ad554072416e8bfc132445fe513f3231cf36ea3515c4d61942870e4a472704e7",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "第二案靠纸带穿插编出网络与引号，第三案则让数字化地形轮廓在群岛与对话框周围断开。",
+          "第一案从远岛望向人家的灯火，用残缺的太阳暗示断联，第三案用断开的阶梯等高线围出群岛和对话框。",
+          "第一案让岛岭和住家共享缺失像素的夕阳，第二案让断续纸带分别织成网络和引号。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render1",
+        "key": "44c656bccea633899b6259c47e46f3e6bd933afea961b6a7c58edd2d1d65f182",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "断裂编织和引号是一套织纹隐喻，第二套用像素缺口打断岛屿与对话框的轮廓。",
+          "第二套以断裂的图标轮廓表达隔阂，第三套把数字缺口放入两幅水乡风景。",
+          "首套让经纬线织出缺口和引号，第三套用远处铁塔和近处村屋对照。"
+        ]
+      },
+      {
+        "stage": "render",
+        "reviewer": "render2",
+        "key": "44c656bccea633899b6259c47e46f3e6bd933afea961b6a7c58edd2d1d65f182",
+        "decisions": [
+          "D",
+          "D",
+          "D"
+        ],
+        "observations": [
+          "一套用像素缺口截断重复轮廓，另一套把经纬织带变成有缺口的网格和引号。",
+          "像素断层切开区域轮廓和对话泡，另一套用远处通信塔与近处水上民居讲数字连接。",
+          "一套把视线从山水通信塔移到临水住家，另一套把同一组织带编成网格与引号。"
+        ]
+      }
+    ],
+    "plan_replay": {
+      "key": "ad554072416e8bfc132445fe513f3231cf36ea3515c4d61942870e4a472704e7",
+      "evidence_sha256": "7a162ea142d03a3e70d8a92a05bf5bce340dab6f93ac347679c4e88c74d9ccdc",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "review_counts": {
+        "plan": 2
+      },
+      "state": "ready",
+      "delivery_pass": false,
+      "candidate": [
+        1,
+        2,
+        3
+      ],
+      "selected": [],
+      "redraw": [],
+      "issues": []
+    },
+    "contents": [
+      [
+        [
+          "P",
+          "总题与概念标注准确，蓝红两册共享像素断线，缩小可辨岛形、对话框和册名。"
+        ],
+        [
+          "P",
+          "统一的像素断层配蓝红两底和不同图标，缩图可读两分册名，英文总题与概念标注齐全，无虚构资料。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "总题、分册名和概念标注齐全，织带统一风格，黄绿网格与紫色引号缩小仍易区分。"
+        ],
+        [
+          "P",
+          "两册共用编织纹样，黄绿网格与紫色引号缩小仍易辨，英文总题、分册名和概念标注齐全，无虚构引语或数据。"
+        ]
+      ],
+      [
+        [
+          "P",
+          "两册总题相同，日轮和像素呼应，铁塔与村屋及大字分册名缩小清晰，已标概念。"
+        ],
+        [
+          "P",
+          "双册共用日落和像素意象，通信塔与民居、两行分册名在缩图下清楚，总题和概念标注正确，无虚构素材。"
+        ]
+      ]
+    ],
+    "review": {
+      "proof_key": "7ae509ce68d31015b66c45419dedbaad7d96d1a3a37a07601a511dce53c82361",
+      "png_sha256": [
+        "bd78e2c048745da8697c151ffbafd9800b31a10115dc59bb6507c7ba4b25388b",
+        "85c163d63be0db7229a98a89c5671a90583c9d0e1ba1cdca35473f01843d7667",
+        "ce7ce1c6e7f5581fb9b5dc55d43586d05b0dbc71f67c0035b4c7e8d0ccb0362b"
+      ],
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "ad554072416e8bfc132445fe513f3231cf36ea3515c4d61942870e4a472704e7",
+        "render": "44c656bccea633899b6259c47e46f3e6bd933afea961b6a7c58edd2d1d65f182"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "ff4b3e885a2b04a4a8a7b728fea5b9479bbf0a5518a2a28c2d98439549d80ff6",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": [],
+      "delivery": {
+        "state": "verified",
+        "delivery_pass": true,
+        "candidate": [
+          1,
+          2,
+          3
+        ],
+        "selected": [
+          1,
+          2,
+          3
+        ],
+        "redraw": [],
+        "issues": []
+      }
+    },
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  }
+]

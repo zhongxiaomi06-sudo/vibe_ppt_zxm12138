@@ -1,0 +1,13 @@
+{
+  "ideas": 3,
+  "rules": [
+    {
+      "id": "explicit",
+      "scope": "each",
+      "terms": [
+        "The next regional route",
+        "Concept study"
+      ]
+    }
+  ]
+}

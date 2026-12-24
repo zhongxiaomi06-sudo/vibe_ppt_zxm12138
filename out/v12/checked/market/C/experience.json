@@ -1,0 +1,42 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "c4d0b8e031ab69d6e2586af4151b75b203f292d8427f7744e27ebbbbe46f7ceb"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "c4d0b8e031ab69d6e2586af4151b75b203f292d8427f7744e27ebbbbe46f7ceb"
+  },
+  "action": "authored",
+  "actual_changes": {},
+  "observations": [
+    {
+      "id": "density",
+      "cause": "测量偏离建议范围，控制内容拥挤与过度缩聚",
+      "method": "比较其他分区的实际渲染",
+      "principle": "控制内容拥挤与过度缩聚",
+      "limits": "大幅主体和稀疏单题允许更多留白",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "proximity",
+      "cause": "测量偏离建议范围，组内说明应靠近所属内容",
+      "method": "比较其他分区的实际渲染",
+      "principle": "组内说明应靠近所属内容",
+      "limits": "无显式分组不推测远近关系",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

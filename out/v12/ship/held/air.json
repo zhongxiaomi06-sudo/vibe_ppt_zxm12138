@@ -1,0 +1,47 @@
+[
+  {
+    "idea": "A cinematic night-navy network planning cover: two abstract urban clusters sit on a precise chart grid, linked by one luminous lime great-circle arc with a small aircraft silhouette. Faint alternate routes and orbital range rings show network context without geography, city names or data. Editorial,",
+    "title": "The next regional route",
+    "eyebrow": "CONCEPT STUDY  /  NETWORK PLANNING",
+    "lead": "A structured case for one new regional connection: how two cities could meet the network, the fleet and the operating plan.",
+    "note": "CITY PAIR  /  CONNECTION  /  NETWORK ROLE",
+    "focus": "art",
+    "face": "sans",
+    "align": "left",
+    "aspect": 1.42,
+    "bleed": true,
+    "paper": "#071A26",
+    "ink": "#F2F5ED",
+    "accent": "#B8F35A"
+  },
+  {
+    "idea": "A warm ivory modernist editorial cover built around two large abstract city circles, each containing a different minimal skyline and airport runway mark. A vermilion arc physically bridges the circles, with offset ticket-stamp geometry and fine drafting lines; no map, statistics, named places orCar",
+    "title": "The next regional route",
+    "eyebrow": "CONCEPT STUDY  /  ROUTE PROPOSAL",
+    "lead": "Start with the city pair. Test the connection. Understand its role in the wider regional network.",
+    "note": "A DISCUSSION FRAMEWORK FOR AIRLINE ROUTE PLANNERS",
+    "focus": "pair",
+    "face": "serif",
+    "align": "left",
+    "aspect": 1.12,
+    "bleed": false,
+    "paper": "#F1EDE3",
+    "ink": "#152C35",
+    "accent": "#E6532F"
+  },
+  {
+    "idea": "A crisp aerial strategy-table composition in ice blue and cobalt: a tilted translucent planning board holds an abstract node network while a single bold blue route connects two elevated city beacons. Layered airspace contours, a subtle aircraft shadow and precision registration marks create depth,",
+    "title": "The next regional route",
+    "eyebrow": "CONCEPT STUDY  /  REGIONAL CONNECTIVITY",
+    "lead": "From network question to route hypothesis: a clear view of the decisions behind a new regional link.",
+    "note": "CONNECTION LOGIC  •  OPERATIONAL FIT  •  NETWORK VALUE",
+    "focus": "balanced",
+    "face": "humanist",
+    "align": "left",
+    "aspect": 1.62,
+    "bleed": true,
+    "paper": "#DDEBFF",
+    "ink": "#092B62",
+    "accent": "#165DFF"
+  }
+]

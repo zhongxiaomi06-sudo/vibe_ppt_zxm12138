@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 841" role="img" aria-label="海岸手作市集撞色画面：陶器、条纹织物与木作陈列在海浪之间">
+  <defs>
+    <pattern id="clothStripes" width="72" height="72" patternUnits="userSpaceOnUse" patternTransform="rotate(-7)">
+      <rect width="72" height="72" fill="#F7F0DF"/>
+      <rect width="25" height="72" fill="#EF6A4B"/>
+      <rect x="25" width="8" height="72" fill="#173F38"/>
+      <path d="M44 0V72M57 0V72" stroke="#2D7F95" stroke-width="3"/>
+    </pattern>
+    <pattern id="tinyGrid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 0H18V18" fill="none" stroke="#173F38" stroke-width="1.2" opacity=".2"/>
+    </pattern>
+    <clipPath id="clothShape">
+      <path d="M390 180C455 164 549 177 622 156L638 580C603 601 574 577 541 592C505 609 478 581 443 597C419 608 395 596 377 579Z"/>
+    </clipPath>
+    <clipPath id="potShape">
+      <path d="M214 365H318L306 413C303 432 330 443 345 465C376 510 374 604 337 671C315 710 279 727 243 721C198 715 168 684 156 638C137 567 151 492 184 454C201 435 220 426 218 407Z"/>
+    </clipPath>
+    <clipPath id="woodShape">
+      <path d="M700 451C700 425 722 406 748 406H811C837 406 858 425 858 451V519C858 542 874 555 881 580L918 714H642L677 580C684 554 700 542 700 519Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1000" height="841" fill="#DCE9E4"/>
+
+  <!-- coastal sun and wind -->
+  <circle cx="155" cy="141" r="91" fill="#F0A43A"/>
+  <circle cx="155" cy="141" r="111" fill="none" stroke="#173F38" stroke-width="2" stroke-dasharray="3 12"/>
+  <g stroke="#173F38" stroke-width="4" stroke-linecap="round">
+    <path d="M155 13V0M155 282V269M27 141H12M298 141H283M64 50L53 39M257 243L246 232M64 232L53 243M257 39L246 50"/>
+  </g>
+  <g fill="none" stroke="#173F38" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M315 85C360 65 402 66 441 81"/>
+    <path d="M337 111C373 97 407 98 436 108"/>
+    <path d="M773 104C819 82 865 84 907 101"/>
+    <path d="M797 132C832 117 867 119 898 130"/>
+  </g>
+  <g transform="translate(913 210)" fill="#EF6A4B">
+    <path d="M0-30L8-8L30 0L8 8L0 30L-8 8L-30 0L-8-8Z"/>
+    <circle cx="-54" cy="45" r="8"/>
+  </g>
+
+  <!-- architectural backdrop -->
+  <path d="M326 622V278C326 151 407 74 514 74C621 74 702 151 702 278V622Z" fill="#F7F0DF" stroke="#173F38" stroke-width="4"/>
+  <path d="M356 621V288C356 181 422 111 514 111C606 111 672 181 672 288V621" fill="none" stroke="#F0A43A" stroke-width="12"/>
+  <path d="M384 287C411 206 465 165 533 158C586 152 627 168 660 199" fill="none" stroke="#173F38" stroke-width="2" opacity=".32"/>
+  <circle cx="522" cy="261" r="83" fill="#2D7F95"/>
+  <path d="M460 274C491 250 532 248 561 267C589 285 615 284 634 272" fill="none" stroke="#F7F0DF" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- sea field -->
+  <path d="M0 507C118 459 210 474 303 521C401 570 474 568 575 504C688 432 764 430 851 466C907 490 954 487 1000 459V841H0Z" fill="#2D7F95"/>
+  <path d="M0 552C113 510 211 523 305 566C402 611 483 608 582 550C690 486 774 483 858 515C913 536 959 533 1000 510" fill="none" stroke="#DCE9E4" stroke-width="9"/>
+  <path d="M0 601C117 563 214 576 307 615C405 656 487 656 589 599C694 541 779 540 863 568C916 586 960 585 1000 565" fill="none" stroke="#DCE9E4" stroke-width="3" opacity=".7"/>
+  <path d="M0 790C147 733 262 760 378 792C507 827 616 810 728 757C830 709 914 714 1000 746V841H0Z" fill="#173F38"/>
+  <path d="M40 767C148 727 243 738 331 767" fill="none" stroke="#F7F0DF" stroke-width="3" opacity=".5"/>
+  <path d="M748 711C837 675 918 682 984 707" fill="none" stroke="#F7F0DF" stroke-width="3" opacity=".5"/>
+
+  <!-- cloth hanging like a sail -->
+  <path d="M363 174C449 155 552 173 644 146" fill="none" stroke="#173F38" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="361" cy="174" r="12" fill="#F0A43A" stroke="#173F38" stroke-width="4"/>
+  <circle cx="646" cy="146" r="12" fill="#F0A43A" stroke="#173F38" stroke-width="4"/>
+  <path d="M390 180C455 164 549 177 622 156L638 580C603 601 574 577 541 592C505 609 478 581 443 597C419 608 395 596 377 579Z" fill="url(#clothStripes)" stroke="#173F38" stroke-width="4" stroke-linejoin="round"/>
+  <g clip-path="url(#clothShape)">
+    <rect x="360" y="150" width="300" height="470" fill="url(#tinyGrid)"/>
+    <path d="M395 183C421 303 400 444 414 590M487 171C507 295 490 451 500 593M579 166C600 286 585 441 601 583" fill="none" stroke="#F7F0DF" stroke-width="5" opacity=".42"/>
+  </g>
+  <g stroke="#173F38" stroke-width="3" stroke-linecap="round">
+    <path d="M389 583L383 618M405 591L402 626M423 597L422 632M443 597L445 631M462 591L466 626M482 588L488 622M502 592L508 628M522 597L528 632M542 592L549 626M562 585L570 619M582 585L591 619M603 591L612 624M623 587L633 619"/>
+  </g>
+
+  <!-- pottery -->
+  <ellipse cx="256" cy="724" rx="133" ry="22" fill="#102E2A" opacity=".22"/>
+  <path d="M214 365H318L306 413C303 432 330 443 345 465C376 510 374 604 337 671C315 710 279 727 243 721C198 715 168 684 156 638C137 567 151 492 184 454C201 435 220 426 218 407Z" fill="#EF6A4B" stroke="#173F38" stroke-width="5"/>
+  <g clip-path="url(#potShape)">
+    <path d="M132 503C196 468 284 476 369 522" fill="none" stroke="#F7F0DF" stroke-width="24"/>
+    <path d="M137 558C213 519 303 536 374 576" fill="none" stroke="#173F38" stroke-width="10"/>
+    <path d="M141 623C213 584 300 597 364 635" fill="none" stroke="#F0A43A" stroke-width="25"/>
+    <path d="M155 677C217 649 291 653 345 680" fill="none" stroke="#F7F0DF" stroke-width="6"/>
+  </g>
+  <ellipse cx="266" cy="365" rx="52" ry="17" fill="#F7F0DF" stroke="#173F38" stroke-width="5"/>
+  <ellipse cx="266" cy="365" rx="34" ry="9" fill="#173F38"/>
+  <path d="M184 454C141 430 111 459 116 504C120 541 143 558 143 591M344 464C388 439 415 471 405 514C398 545 377 560 376 589" fill="none" stroke="#173F38" stroke-width="5"/>
+  <path d="M197 695C229 711 275 713 307 696" fill="none" stroke="#173F38" stroke-width="3" opacity=".55"/>
+
+  <!-- small ceramic bowl -->
+  <g transform="translate(478 666)">
+    <ellipse cx="0" cy="67" rx="99" ry="16" fill="#102E2A" opacity=".22"/>
+    <path d="M-91 0H91C84 51 50 76 0 76C-50 76-84 51-91 0Z" fill="#F0A43A" stroke="#173F38" stroke-width="5"/>
+    <ellipse rx="91" ry="23" fill="#F7F0DF" stroke="#173F38" stroke-width="5"/>
+    <ellipse rx="64" ry="12" fill="#C56D43"/>
+    <path d="M-65 38C-27 57 27 57 65 38" fill="none" stroke="#173F38" stroke-width="4"/>
+  </g>
+
+  <!-- wood as functional sculpture -->
+  <ellipse cx="779" cy="724" rx="150" ry="23" fill="#102E2A" opacity=".22"/>
+  <path d="M700 451C700 425 722 406 748 406H811C837 406 858 425 858 451V519C858 542 874 555 881 580L918 714H642L677 580C684 554 700 542 700 519Z" fill="#C88B50" stroke="#173F38" stroke-width="5" stroke-linejoin="round"/>
+  <g clip-path="url(#woodShape)" fill="none" stroke="#173F38" stroke-linecap="round">
+    <path d="M686 458C729 429 822 431 870 465" stroke-width="4"/>
+    <path d="M680 490C729 459 829 464 875 498" stroke-width="2.5" opacity=".75"/>
+    <path d="M675 529C713 508 733 505 755 505M806 507C834 511 857 521 881 537" stroke-width="3" opacity=".7"/>
+    <path d="M657 608C704 577 730 578 754 579M812 580C849 589 875 601 896 617" stroke-width="3" opacity=".62"/>
+    <path d="M648 661C688 638 719 632 747 633M821 636C858 645 888 660 909 675" stroke-width="3" opacity=".5"/>
+  </g>
+  <path d="M713 714V626C713 590 739 566 780 566C821 566 847 590 847 626V714" fill="#F7F0DF" stroke="#173F38" stroke-width="5"/>
+  <ellipse cx="779" cy="450" rx="42" ry="21" fill="none" stroke="#173F38" stroke-width="4"/>
+  <ellipse cx="779" cy="450" rx="19" ry="9" fill="#173F38"/>
+
+  <!-- one continuous sea-blue route, with foam beads -->
+  <path d="M-35 698C103 645 166 640 264 665C364 691 405 739 520 723C628 708 665 630 759 610C856 589 927 631 1038 588" fill="none" stroke="#63BED0" stroke-width="19" stroke-linecap="round"/>
+  <path d="M-35 698C103 645 166 640 264 665C364 691 405 739 520 723C628 708 665 630 759 610C856 589 927 631 1038 588" fill="none" stroke="#173F38" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+  <g fill="#F7F0DF" stroke="#173F38" stroke-width="3">
+    <circle cx="80" cy="663" r="10"/>
+    <circle cx="534" cy="716" r="10"/>
+    <circle cx="918" cy="616" r="10"/>
+  </g>
+
+  <!-- foreground shells -->
+  <g transform="translate(91 771) rotate(-9)" fill="none" stroke="#F0A43A" stroke-width="4" stroke-linecap="round">
+    <path d="M0 22C2-4 29-18 52-8C75 2 81 31 65 48C48 65 17 58 9 38C2 20 14 5 30 5C46 5 56 19 50 32C45 44 29 46 22 37"/>
+  </g>
+  <g transform="translate(949 773)" fill="#F0A43A">
+    <path d="M0-26L7-7L26 0L7 7L0 26L-7 7L-26 0L-7-7Z"/>
+  </g>
+</svg>

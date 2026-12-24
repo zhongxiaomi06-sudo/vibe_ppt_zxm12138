@@ -1,0 +1,213 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "unresolved",
+  "width": 1200,
+  "height": 1200,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "6704161bf07fda91996fa711f6fea27e7808d36f2d00ff2935b4ea0a2e1c65bb",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "DDDDRRDDLL",
+      "sha256": "eaad9767d38be708465de1b815c70fa1f4a9652af0f119c1e63ce2942ac67450",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 6
+      },
+      "score": 89.308,
+      "metrics": {
+        "balance": 92.77,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 0.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4967,
+          0.5881
+        ],
+        "text_fill": 0.1107,
+        "detail": 0.3319,
+        "contrast_checked": 40,
+        "contrast_unknown": 0,
+        "min_contrast": 1.393
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.2232,
+          "ratio": 4.277,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 83
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 2.4767,
+          "ratio": 2.023,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 84
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 3.1071,
+          "ratio": 1.393,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 85
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.2232,
+          "ratio": 4.277,
+          "target": 4.5,
+          "suggested_color": "#BF4B42",
+          "owner": 91
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.2232,
+          "ratio": 4.277,
+          "target": 4.5,
+          "suggested_color": "#BF4B42",
+          "owner": 95
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.2232,
+          "ratio": 4.277,
+          "target": 4.5,
+          "suggested_color": "#000000",
+          "owner": 129
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0",
+            "n3"
+          ],
+          "amount": 1.0,
+          "target": 22.8
+        }
+      ]
+    },
+    {
+      "name": "paint-1",
+      "reasons": [
+        "contrast"
+      ],
+      "moves": {
+        "n0": {
+          "runColors": {
+            "83": "#000000",
+            "84": "#000000",
+            "85": "#000000",
+            "91": "#BF4B42",
+            "95": "#BF4B42",
+            "129": "#000000"
+          }
+        }
+      },
+      "structure": "DDDDRRDDLL",
+      "sha256": "067cbad0bb5abf2823f6488b6086a84d8f267b600273e8a3a454e3e38396eb31",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 2
+      },
+      "score": 89.316,
+      "metrics": {
+        "balance": 92.84,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 0.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4968,
+          0.5879
+        ],
+        "text_fill": 0.1107,
+        "detail": 0.3311,
+        "contrast_checked": 40,
+        "contrast_unknown": 0,
+        "min_contrast": 3.829
+      },
+      "issues": [
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.6706,
+          "ratio": 3.829,
+          "target": 4.5,
+          "owner": 84
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n0"
+          ],
+          "amount": 0.6706,
+          "ratio": 3.829,
+          "target": 4.5,
+          "owner": 85
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n0",
+            "n3"
+          ],
+          "amount": 1.0,
+          "target": 22.8
+        }
+      ]
+    }
+  ]
+}

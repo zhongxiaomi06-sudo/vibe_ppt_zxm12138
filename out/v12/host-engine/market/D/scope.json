@@ -1,0 +1,14 @@
+{
+  "ideas": 3,
+  "rules": [
+    {
+      "id": "explicit",
+      "scope": "each",
+      "terms": [
+        "潮生",
+        "海岸手作市集",
+        "概念稿"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# 秘语公开测试素材
+
+本分支基于 [0.12.0rc1 源码快照](https://github.com/zhongxiaomi06-sudo/vibe_ppt_zxm12138/tree/ac278eef8555ea1d7720d077c942cbbd8de5eb47)，保留当时的[测试文件](../tests/)、[输入示例](../examples/)和[实验材料](../experiments/)。以下为历史产物，本轮仅归档。
+
+- [写作任务与图版](v12/WRITING.md) · [双册封面原图](v12/business/third-title/src/figure/) · [图版数据](v12/business/third-title/src/evidence.json)
+- [六组设计对照 PDF](v12/output/pdf/Miyu-six-briefs.pdf) · [图册](v12/review-book/) · [逐图记录](v12/review-book/images.csv) · [尝试记录](v12/review-book/attempts.csv)
+- [历史评阅](v12/ballots/) · [分组结果](v12/results/groups.json) · [历史说明](../specs/013-delivery-scope/verification.md)
+
+六组需求包括高个女性社媒、银行研讨会、咖啡馆、区域航线、海岸市集和双册出版物。评阅为历史实验记录，不代表真实客户评价。为保护隐私，联系信息、原始邮件、署名校样、账号凭据、操作日志与外部客户文件均不随附。部分历史摘要、文件路径或校验值指向原始环境，无法仅凭归档复现实验全过程。

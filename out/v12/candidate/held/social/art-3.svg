@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 698">
+  <defs>
+    <clipPath id="photoPanel"><rect width="944" height="698" rx="34"/></clipPath>
+  </defs>
+  <g clip-path="url(#photoPanel)">
+    <rect width="944" height="698" fill="#ECE7FF"/>
+    <path d="M617-20C752 9 880 109 944 240V-20Z" fill="#FFB000"/>
+    <path d="M-40 513C161 449 286 501 434 477C609 449 751 391 984 479V738H-40Z" fill="#D9CFF7"/>
+    <path d="M-40 594C187 528 350 610 522 574C690 539 796 514 984 569V738H-40Z" fill="#C9BBF2"/>
+    <circle cx="753" cy="201" r="148" fill="#F8D878" opacity=".65"/>
+    <path d="M77 195C154 111 257 84 345 105" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" opacity=".52"/>
+    <path d="M89 583C268 680 650 690 865 552" fill="none" stroke="#25194D" stroke-width="5" stroke-dasharray="4 15" stroke-linecap="round" opacity=".48"/>
+    <circle cx="91" cy="583" r="8" fill="#FFB000" stroke="#25194D" stroke-width="3"/>
+    <circle cx="864" cy="552" r="8" fill="#FFB000" stroke="#25194D" stroke-width="3"/>
+
+    <!-- Friend at the left end -->
+    <g stroke="#25194D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M86 349C77 315 97 286 129 284C163 282 185 308 178 343L166 373H99Z" fill="#3A2448"/>
+      <path d="M101 321C101 300 118 291 137 296C155 300 166 315 162 337C158 359 143 371 124 366C107 361 99 343 101 321Z" fill="#D99B78"/>
+      <path d="M101 320C115 318 130 310 139 296C112 288 96 302 101 320Z" fill="#3A2448" stroke="none"/>
+      <path d="M114 336L118 337M143 335L147 334" fill="none" stroke-width="3"/>
+      <path d="M122 350C130 356 139 355 145 348" fill="none" stroke-width="3"/>
+      <path d="M116 365V384H151V361" fill="#D99B78"/>
+      <path d="M84 391C103 375 156 374 178 391L192 493H71Z" fill="#E56F91"/>
+      <path d="M84 399C62 427 55 464 62 502" fill="none" stroke="#D99B78" stroke-width="20"/>
+      <path d="M176 399C202 420 215 450 219 480" fill="none" stroke="#D99B78" stroke-width="20"/>
+      <path d="M78 487H184L174 583H137L129 515L120 583H82Z" fill="#574684"/>
+      <path d="M76 580H123V601H68C64 591 67 584 76 580ZM134 580H180C190 584 193 592 188 601H132Z" fill="#25194D"/>
+    </g>
+
+    <!-- Friend in a teal dress -->
+    <g stroke="#25194D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M251 266C244 222 273 193 311 198C351 202 368 238 353 278L341 306H260Z" fill="#172A36"/>
+      <circle cx="254" cy="232" r="20" fill="#172A36"/>
+      <circle cx="349" cy="229" r="21" fill="#172A36"/>
+      <path d="M270 235C272 211 290 204 310 207C334 211 345 229 339 253C334 277 316 289 295 283C275 278 267 258 270 235Z" fill="#704431"/>
+      <path d="M270 232C284 227 300 217 309 205C282 200 267 213 270 232Z" fill="#172A36" stroke="none"/>
+      <path d="M282 248L286 248M318 248L322 248" fill="none" stroke-width="3"/>
+      <path d="M290 264C299 271 310 270 317 262" fill="none" stroke="#ECE7FF" stroke-width="3"/>
+      <path d="M287 281V306H325V278" fill="#704431"/>
+      <path d="M259 310C281 292 332 293 353 312L372 474H238Z" fill="#4B9A96"/>
+      <path d="M263 316C237 342 222 381 219 426" fill="none" stroke="#704431" stroke-width="21"/>
+      <path d="M348 315C377 337 390 370 398 405" fill="none" stroke="#704431" stroke-width="21"/>
+      <path d="M238 474H372L353 521H258Z" fill="#3D7E7C"/>
+      <path d="M270 517L264 593M340 517L347 593" fill="none" stroke="#704431" stroke-width="24"/>
+      <path d="M242 592H281V613H234C230 603 233 596 242 592ZM330 592H369C379 596 381 604 376 613H328Z" fill="#25194D"/>
+      <path d="M272 346C295 357 320 357 342 345" fill="none" stroke="#87C6BD" stroke-width="4"/>
+    </g>
+
+    <!-- Center friend -->
+    <g stroke="#25194D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M419 315C409 275 435 246 470 249C508 252 527 285 513 323L502 346H431Z" fill="#422A28"/>
+      <path d="M436 286C438 264 455 257 475 262C496 267 506 283 501 304C496 327 480 338 460 333C441 328 433 308 436 286Z" fill="#B66B4D"/>
+      <path d="M437 282C453 279 465 271 475 260C450 253 434 265 437 282Z" fill="#422A28" stroke="none"/>
+      <path d="M448 300L452 300M481 301L485 301" fill="none" stroke-width="3"/>
+      <path d="M456 316C464 321 474 321 482 314" fill="none" stroke-width="3"/>
+      <path d="M452 331V354H488V329" fill="#B66B4D"/>
+      <path d="M416 357C439 340 493 341 517 359L526 460H409Z" fill="#E98548"/>
+      <path d="M419 364C396 388 385 416 381 449" fill="none" stroke="#B66B4D" stroke-width="20"/>
+      <path d="M513 365C540 384 554 411 560 442" fill="none" stroke="#B66B4D" stroke-width="20"/>
+      <path d="M413 455H522L515 595H478L467 492L457 595H419Z" fill="#3A2B68"/>
+      <path d="M414 592H458V615H405C402 604 405 597 414 592ZM478 592H520C531 596 533 605 528 615H476Z" fill="#25194D"/>
+      <path d="M438 389H495" stroke="#F7B278" stroke-width="4"/>
+    </g>
+
+    <!-- Friend nearest the tall woman -->
+    <g stroke="#25194D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M574 359C565 324 586 296 620 295C653 294 675 320 669 354L657 382H585Z" fill="#201D35"/>
+      <path d="M589 329C590 308 606 301 625 305C645 309 656 325 651 346C647 366 631 378 612 373C594 369 587 350 589 329Z" fill="#EDB995"/>
+      <path d="M590 326C603 322 617 313 625 303C602 297 587 309 590 326Z" fill="#201D35" stroke="none"/>
+      <path d="M601 342L605 342M632 341L636 340" fill="none" stroke-width="3"/>
+      <path d="M609 356C616 362 626 361 633 354" fill="none" stroke-width="3"/>
+      <path d="M604 371V393H640V369" fill="#EDB995"/>
+      <path d="M572 395C592 380 645 379 666 396L678 491H563Z" fill="#6D78B9"/>
+      <path d="M575 400C553 424 545 452 544 480" fill="none" stroke="#EDB995" stroke-width="20"/>
+      <path d="M660 399C682 413 697 434 705 458" fill="none" stroke="#EDB995" stroke-width="20"/>
+      <path d="M568 486H673L664 577H629L620 512L611 577H575Z" fill="#EEE8FF"/>
+      <path d="M570 575H614V597H562C559 587 562 580 570 575ZM628 575H670C680 579 683 587 678 597H626Z" fill="#25194D"/>
+    </g>
+
+    <!-- Tall woman at the end: relaxed shoulders, straight knees, full height -->
+    <g stroke="#25194D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M716 147C699 106 719 60 758 48C806 33 854 61 861 108C867 146 848 179 820 196L745 188Z" fill="#25194D"/>
+      <circle cx="720" cy="94" r="31" fill="#25194D"/>
+      <circle cx="747" cy="58" r="30" fill="#25194D"/>
+      <circle cx="798" cy="53" r="31" fill="#25194D"/>
+      <circle cx="841" cy="78" r="30" fill="#25194D"/>
+      <path d="M740 102C742 73 764 62 790 67C818 72 834 94 827 123L839 136L824 143C817 167 795 180 771 171C746 162 736 133 740 102Z" fill="#935139"/>
+      <path d="M742 101C755 96 775 82 788 66C757 58 738 75 742 101Z" fill="#25194D" stroke="none"/>
+      <path d="M758 121L763 120M799 117L804 116" fill="none" stroke-width="4"/>
+      <path d="M768 146C778 154 791 153 800 143" fill="none" stroke="#ECE7FF" stroke-width="4"/>
+      <circle cx="737" cy="139" r="10" fill="#FFB000"/>
+      <path d="M761 169V202H811V164" fill="#935139"/>
+      <path d="M713 213C740 187 815 187 844 214L857 356H701Z" fill="#FFB000"/>
+      <path d="M724 214C709 238 690 262 665 282L626 310" fill="none" stroke="#935139" stroke-width="25"/>
+      <path d="M626 310C615 316 602 315 597 308C593 301 601 294 612 293C603 286 606 278 614 278C626 278 636 289 640 299Z" fill="#935139"/>
+      <path d="M841 218C863 266 864 324 845 382" fill="none" stroke="#935139" stroke-width="26"/>
+      <path d="M845 382C842 397 832 408 823 405C815 402 817 391 822 381C812 387 805 382 808 374C813 362 828 359 841 362Z" fill="#935139"/>
+      <path d="M704 349H854L877 605H811L783 438L763 605H695Z" fill="#574684"/>
+      <path d="M783 438L781 365" fill="none" stroke="#342553" stroke-width="5"/>
+      <path d="M717 377C752 389 812 389 842 376" fill="none" stroke="#7A67A4" stroke-width="5"/>
+      <path d="M695 601H762V629H683C679 616 683 607 695 601ZM811 601H874C888 606 892 616 886 629H809Z" fill="#25194D"/>
+      <path d="M698 603H754M817 603H873" stroke="#ECE7FF" stroke-width="4"/>
+    </g>
+
+    <!-- Viewfinder brackets and shutter motif -->
+    <g fill="none" stroke="#25194D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M43 116V48H116"/>
+      <path d="M828 48H901V116"/>
+      <path d="M43 581V650H116"/>
+      <path d="M828 650H901V581"/>
+    </g>
+    <g transform="translate(474 55)">
+      <rect x="-52" y="-18" width="104" height="36" rx="18" fill="#ECE7FF" stroke="#25194D" stroke-width="4"/>
+      <circle cx="-29" r="7" fill="#FFB000"/>
+      <path d="M-8 0H31" stroke="#25194D" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(874 182)">
+      <circle r="26" fill="#ECE7FF" stroke="#25194D" stroke-width="5"/>
+      <circle r="13" fill="#FFB000" stroke="#25194D" stroke-width="4"/>
+    </g>
+
+    <!-- Celebratory sparks -->
+    <path d="M656 85L665 107L688 115L666 125L658 148L648 126L625 118L647 108Z" fill="#FFB000" stroke="#25194D" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M192 167L198 181L213 186L199 193L194 208L187 194L172 189L186 182Z" fill="#25194D"/>
+    <path d="M533 164L538 175L550 180L539 185L534 197L529 186L517 181L528 176Z" fill="#FFB000"/>
+    <circle cx="592" cy="102" r="7" fill="#25194D"/>
+    <circle cx="239" cy="104" r="7" fill="#FFB000"/>
+  </g>
+</svg>

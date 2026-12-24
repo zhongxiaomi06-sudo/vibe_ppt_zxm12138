@@ -1,0 +1,78 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "c16f35e4611702674a5ebb9da662354c062022224aededaae3c69601a5cd08c9"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "bd2b11f81659a3bbd3ddf80fd3d552e560dcffef6071f2c5981c9c3ec01d7bea"
+  },
+  "action": "paint-1",
+  "actual_changes": {
+    "n0": {
+      "runColors": {
+        "55": "#3E3A33",
+        "56": "#000000",
+        "59": "#191714",
+        "60": "#191714",
+        "61": "#191714",
+        "75": "#191714",
+        "76": "#000000",
+        "78": "#25231F",
+        "85": "#191714",
+        "87": "#191714",
+        "92": "#191714",
+        "95": "#E77469",
+        "110": "#E77469",
+        "111": "#E77469",
+        "112": "#E77469",
+        "113": "#E77469",
+        "114": "#E77469"
+      },
+      "labelHalo": {
+        "76": "#DD5147"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "occlusion",
+      "cause": "图层局部遮字",
+      "method": "移动非锁定遮挡物或文字",
+      "principle": "按可见像素判断遮挡",
+      "limits": "透明形状、轮廓和装饰线需复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

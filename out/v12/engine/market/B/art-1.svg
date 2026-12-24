@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 898 1081" role="img" aria-label="潮生海岸手作市集主视觉：海日、浪潮、陶器、织物与木作">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F17855"/>
+      <stop offset="1" stop-color="#E45B3F"/>
+    </linearGradient>
+    <pattern id="sunLines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 9.5H10" stroke="#F3EBDD" stroke-width="1" opacity=".24"/>
+    </pattern>
+    <pattern id="weave" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0H28V28" fill="none" stroke="#123C46" stroke-width="2" opacity=".55"/>
+      <path d="M7 0V28M0 7H28" fill="none" stroke="#123C46" stroke-width=".7" opacity=".22"/>
+    </pattern>
+    <clipPath id="clothClip">
+      <path d="M388 683C430 655 490 658 526 692C551 716 543 755 558 786C578 827 574 890 544 948C508 963 439 965 391 947C373 899 380 858 365 816C350 774 355 713 388 683Z"/>
+    </clipPath>
+    <clipPath id="seaClip">
+      <path d="M0 438C102 388 181 390 269 432C365 478 423 531 523 505C632 477 671 369 777 368C826 368 865 384 898 407V697H0Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="898" height="1081" fill="#F3EBDD"/>
+
+  <!-- tidal registration marks -->
+  <g fill="none" stroke="#123C46" stroke-width="2" opacity=".48">
+    <path d="M63 90H107M85 68V112"/>
+    <circle cx="85" cy="90" r="18"/>
+    <path d="M791 90H835M813 68V112"/>
+    <circle cx="813" cy="90" r="18"/>
+  </g>
+  <g fill="#123C46">
+    <circle cx="141" cy="173" r="4"/>
+    <circle cx="755" cy="194" r="4"/>
+    <circle cx="701" cy="116" r="3"/>
+  </g>
+
+  <!-- sun and expanding tide lines -->
+  <g fill="none" stroke="#123C46" stroke-width="2">
+    <path d="M231 299A229 229 0 0 1 667 299" opacity=".22"/>
+    <path d="M270 299A190 190 0 0 1 628 299" opacity=".34"/>
+    <path d="M304 299A155 155 0 0 1 594 299" opacity=".48"/>
+  </g>
+  <circle cx="449" cy="293" r="128" fill="url(#sun)"/>
+  <circle cx="449" cy="293" r="128" fill="url(#sunLines)"/>
+  <path d="M355 228C405 205 493 205 543 228" fill="none" stroke="#F3EBDD" stroke-width="3" opacity=".48"/>
+
+  <!-- sea: three wave behaviors, one continuous body -->
+  <path d="M0 438C102 388 181 390 269 432C365 478 423 531 523 505C632 477 671 369 777 368C826 368 865 384 898 407V697H0Z" fill="#123C46"/>
+  <g clip-path="url(#seaClip)" fill="none" stroke="#F3EBDD" stroke-linecap="round">
+    <path d="M-45 496C70 422 175 432 273 481C379 534 452 573 556 526C654 482 705 409 798 414C859 417 905 446 944 477" stroke-width="17"/>
+    <path d="M-48 546C61 480 161 483 261 526C376 575 455 613 563 568C672 523 715 459 806 461C861 462 907 487 946 515" stroke-width="3" opacity=".78"/>
+    <path d="M-48 580C61 522 161 522 261 561C376 606 455 642 563 602C672 562 715 502 806 502C861 503 907 526 946 551" stroke-width="3" opacity=".48"/>
+    <path d="M-48 614C61 562 161 562 261 597C376 638 455 672 563 636C672 600 715 545 806 545C861 546 907 567 946 589" stroke-width="3" opacity=".28"/>
+  </g>
+  <path d="M0 438C102 388 181 390 269 432C365 478 423 531 523 505C632 477 671 369 777 368C826 368 865 384 898 407" fill="none" stroke="#123C46" stroke-width="4"/>
+  <path d="M654 432C694 379 746 362 798 374C747 378 720 407 713 446C706 486 675 504 629 500C662 488 674 462 654 432Z" fill="#F3EBDD"/>
+  <path d="M667 435C696 401 727 388 760 388C725 405 713 429 708 453C702 478 683 487 659 487C676 474 679 454 667 435Z" fill="#E45B3F"/>
+
+  <!-- shell spiral held inside the tide -->
+  <g transform="translate(122 520) rotate(-12)" fill="none" stroke="#F3EBDD" stroke-linecap="round">
+    <path d="M0 49C3 12 39-10 73 3C108 17 117 62 94 88C70 115 23 106 10 75C-2 47 17 20 43 19C69 18 87 42 78 64C70 84 43 89 30 73C18 58 27 39 42 37C56 35 65 47 61 58" stroke-width="5"/>
+    <path d="M-4 96C28 118 76 123 111 99" stroke-width="2" opacity=".6"/>
+  </g>
+  <g fill="#F3EBDD" opacity=".8">
+    <circle cx="352" cy="581" r="5"/>
+    <circle cx="376" cy="594" r="3"/>
+    <circle cx="402" cy="600" r="2"/>
+  </g>
+
+  <!-- craft horizon -->
+  <path d="M69 952H829" stroke="#123C46" stroke-width="3"/>
+  <path d="M110 971H788" stroke="#123C46" stroke-width="1" opacity=".32"/>
+
+  <!-- ceramic vessel -->
+  <g>
+    <ellipse cx="226" cy="946" rx="113" ry="15" fill="#123C46" opacity=".12"/>
+    <path d="M185 669H267L260 710C258 728 273 741 291 759C324 793 323 866 288 914C269 940 246 949 222 949C190 949 162 936 145 908C116 859 124 795 153 760C171 739 190 727 189 708Z" fill="#E45B3F" stroke="#123C46" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M185 669C185 653 267 653 267 669C267 686 185 686 185 669Z" fill="#F3EBDD" stroke="#123C46" stroke-width="4"/>
+    <ellipse cx="226" cy="669" rx="29" ry="7" fill="#123C46"/>
+    <path d="M147 787C189 811 257 811 307 783M134 833C184 860 268 858 316 827M137 879C185 902 266 904 307 878" fill="none" stroke="#F3EBDD" stroke-width="4" opacity=".82"/>
+    <path d="M159 759C132 748 112 768 115 796C118 825 137 839 132 861" fill="none" stroke="#123C46" stroke-width="4"/>
+    <path d="M290 758C319 745 339 766 335 795C331 821 315 837 320 857" fill="none" stroke="#123C46" stroke-width="4"/>
+    <path d="M174 915C193 927 219 932 241 928" fill="none" stroke="#123C46" stroke-width="2" opacity=".55"/>
+  </g>
+
+  <!-- woven cloth, treated as a small standing wave -->
+  <g>
+    <ellipse cx="466" cy="950" rx="117" ry="14" fill="#123C46" opacity=".12"/>
+    <path d="M388 683C430 655 490 658 526 692C551 716 543 755 558 786C578 827 574 890 544 948C508 963 439 965 391 947C373 899 380 858 365 816C350 774 355 713 388 683Z" fill="#E8D8BC" stroke="#123C46" stroke-width="4"/>
+    <g clip-path="url(#clothClip)">
+      <rect x="345" y="650" width="245" height="320" fill="url(#weave)"/>
+      <path d="M350 745C418 705 495 711 568 754" fill="none" stroke="#E45B3F" stroke-width="25"/>
+      <path d="M350 795C425 753 502 764 580 807" fill="none" stroke="#123C46" stroke-width="9"/>
+      <path d="M356 862C430 821 509 831 579 871" fill="none" stroke="#E45B3F" stroke-width="25"/>
+      <path d="M366 917C431 882 507 886 566 921" fill="none" stroke="#123C46" stroke-width="9"/>
+    </g>
+    <path d="M388 683C430 655 490 658 526 692C551 716 543 755 558 786C578 827 574 890 544 948C508 963 439 965 391 947C373 899 380 858 365 816C350 774 355 713 388 683Z" fill="none" stroke="#123C46" stroke-width="4"/>
+    <g stroke="#123C46" stroke-width="3" stroke-linecap="round">
+      <path d="M399 946L395 970M414 951L412 975M431 954L430 978M449 956V980M467 957L468 981M485 957L488 980M503 955L508 978M521 953L528 975M538 949L546 970"/>
+    </g>
+    <path d="M391 692C424 712 490 712 527 692" fill="none" stroke="#F3EBDD" stroke-width="3" opacity=".75"/>
+  </g>
+
+  <!-- wooden object and growth rings -->
+  <g>
+    <ellipse cx="701" cy="948" rx="104" ry="14" fill="#123C46" opacity=".12"/>
+    <path d="M660 702C660 680 678 665 700 665H732C754 665 772 680 772 702V751C772 774 789 793 793 819L810 931C813 944 802 951 789 951H615C602 951 592 943 595 930L613 819C617 793 634 775 634 751V723C634 714 642 705 660 702Z" fill="#C88E52" stroke="#123C46" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M668 951V858C668 832 684 817 704 817C725 817 741 833 741 858V951" fill="#F3EBDD" stroke="#123C46" stroke-width="4"/>
+    <g fill="none" stroke="#123C46" stroke-linecap="round">
+      <path d="M657 729C684 709 741 710 767 731" stroke-width="3"/>
+      <path d="M645 758C679 734 747 737 779 763" stroke-width="2" opacity=".75"/>
+      <path d="M628 794C644 782 657 779 674 777M761 779C774 784 783 791 790 801" stroke-width="2" opacity=".75"/>
+      <path d="M619 835C632 826 644 822 655 821M753 822C769 825 783 832 797 842" stroke-width="2" opacity=".65"/>
+      <path d="M611 882C625 873 640 869 654 868M755 869C773 873 790 881 803 891" stroke-width="2" opacity=".55"/>
+      <path d="M608 915C625 906 638 904 653 904M757 905C775 908 791 915 806 924" stroke-width="2" opacity=".45"/>
+    </g>
+    <ellipse cx="703" cy="703" rx="25" ry="12" fill="none" stroke="#123C46" stroke-width="3"/>
+    <ellipse cx="703" cy="703" rx="10" ry="5" fill="#123C46"/>
+  </g>
+
+  <!-- material signatures -->
+  <g font-family="sans-serif" text-anchor="middle" fill="#123C46">
+    <g transform="translate(225 1014)">
+      <circle r="24" fill="none" stroke="#123C46" stroke-width="2"/>
+      <text y="8" font-size="23" font-weight="700">陶</text>
+    </g>
+    <g transform="translate(464 1014)">
+      <circle r="24" fill="none" stroke="#123C46" stroke-width="2"/>
+      <text y="8" font-size="23" font-weight="700">织</text>
+    </g>
+    <g transform="translate(702 1014)">
+      <circle r="24" fill="none" stroke="#123C46" stroke-width="2"/>
+      <text y="8" font-size="23" font-weight="700">木</text>
+    </g>
+  </g>
+  <g stroke="#E45B3F" stroke-width="3">
+    <path d="M283 1014H345"/>
+    <path d="M522 1014H584"/>
+  </g>
+</svg>

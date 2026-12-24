@@ -1,0 +1,395 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>秘语 · 六题原稿对照</title><style>
+:root{color:#182728;background:#f3f2ee;font:16px/1.55 system-ui,"PingFang SC",sans-serif}
+*{box-sizing:border-box}body{margin:0}header{padding:4.5vw 5vw 2.6vw;background:#102f31;color:#f8f6ee}
+h1,h2,h3,p{margin:0 0 .7em}h1{font-size:clamp(30px,4.5vw,74px);line-height:1.1;letter-spacing:-.04em}
+header small{display:block;color:#b3e7d1;letter-spacing:.14em;margin-bottom:2em}
+section{padding:3vw 5vw;border-bottom:1px solid #aab6ae}h2{font-size:clamp(24px,2.7vw,46px);letter-spacing:-.04em}
+h3{margin:1.5em 0 .55em;font-weight:600}p{max-width:72em}a{color:inherit}
+nav{padding:12px 5vw;background:white;display:flex;gap:1.2em;flex-wrap:wrap}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:12px 0 22px}
+td,th{border-bottom:1px solid #abb7af;padding:.5em;text-align:right}td:first-child,th:first-child{text-align:left}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.35vw}
+figure{margin:0;min-width:0}img{width:100%;display:block;box-shadow:0 2px 6px #16262310}
+figcaption{font-size:.86rem;margin-top:.55em;line-height:1.5}strong{font-weight:650}
+.row{display:flex;justify-content:space-between;align-items:baseline;padding:.5em 0;font-variant-numeric:tabular-nums}
+.info{font-size:.92em;color:#415952}em{font-style:normal;color:#aa422e}b{color:#00634c}
+small{font-weight:600}details{margin:.8em 0}summary{cursor:pointer}a:hover{text-decoration-thickness:2px}
+@media screen and (max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3em}.table{overflow:auto}table{white-space:nowrap}}
+@media print{@page{size:A3 landscape;margin:10mm 12mm 12mm;@bottom-right{content:counter(page)"  /  "counter(pages);font:9pt system-ui;color:#34554b}}
+*{-webkit-print-color-adjust:exact}main{padding:0}body{line-height:1.38}
+header h1{font-size:36pt;letter-spacing:-.02em}section h2{font-size:20pt;letter-spacing:0;margin:0 0 2mm}
+section article p{margin:0 0 1.5mm;max-width:100%;font-size:9.7pt}
+section article h3{margin:2mm 0 1mm;font-size:11pt}
+section .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:5mm}section figure img{height:87mm;object-fit:contain;background:#fafafa}
+section .row{padding:1.4mm 0}
+section figure figcaption{font-size:9pt;line-height:1.38;margin-top:1.6mm}
+section article{break-before:page}section[id]>p{font-size:8.5pt;margin:2.6mm 0 0}
+section:not([id]) p{max-width:100%;font-size:11pt}
+section:not([id]) th,section:not([id]) td{font-size:11pt}
+section:not([id]){padding:4mm 0}
+body{background:white;font-size:10pt}body header{padding:9mm;background:#102f31;color:white}body header small{color:#b3e7d1;margin-bottom:4mm}nav,details{display:none}section{padding:.3em 0;border:0}article{break-before:page}h3{margin:.5em 0}.grid{gap:5mm}img{height:92mm;object-fit:contain;box-shadow:none}figcaption{font-size:9pt}}
+</style><body>
+<header id="top"><small>MIYU DESIGN　 /　 0.10 → 0.12 RC1</small><h1>六题原稿对照</h1><p>同一题目，两种模型。每轮直出一张，使用秘语时先构思再绘制三个方向。保留全部封存结果。网页版可点图查看原尺寸和自动修正前的版本。</p></header>
+<nav><a href="#social">高个女性社媒</a><a href="#webinar">银行研讨会</a><a href="#identity">咖啡馆标识与封贴</a><a href="#air">区域航线提案</a><a href="#market">海岸手作市集</a><a href="#publications">双册出版物</a></nav>
+<section><h2>看整组，也看每一张</h2><div class="table"><table><tr><th>方案</th><th>0.10 轮均分</th><th>0.12 轮均分</th><th>本轮技术通过</th><th>交一稿</th><th>交两稿</th><th>交三稿</th></tr>
+<tr><td>Kimi 直出</td><td>65.3</td><td>72.7</td><td>0/6</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Kimi ＋ 秘语</td><td>67.3</td><td>73.5</td><td>16/18</td><td>5/6</td><td>4/6</td><td>1/6</td></tr>
+<tr><td>Codex 直出</td><td>91.8</td><td>95.0</td><td>5/6</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Codex ＋ 秘语</td><td>88.2</td><td>89.1</td><td>18/18</td><td>6/6</td><td>5/6</td><td>3/6</td></tr>
+</table></div><p>每题将新旧 16 张混排，交给同一个不知分组的模型会话评分。满分 100，需求契合 35、创意 20、可读性 25、完成度 20。每稿等权，均分包含失败图。各题只跑一次有效交付，分差受随机性和评阅偏好影响。</p>
+<p>交付列要求每张同时通过技术检查和两份内容评阅。多稿还要逐对满足构图差异、完成两阶段双评且成图一致判异。P 为清楚满足，M 为缺失或有误，U 为无法确定。直出只看通用检查与单张评分。对比度警告可能误报，技术通过也不保证美观。原题要求单张，三方向是额外压力测试。旧版集合使用归档技术复核和原有评阅。评分均为内部模型意见，客户尚未验收。</p>
+<h3>本轮生成记录</h3><div class="table"><table><tr><th>方案</th><th>成功组数 / 尝试</th><th>成功组均时</th><th>含失败累计用时</th><th>含失败总 Token</th></tr>
+<tr><td>Kimi 直出</td><td>6 / 6</td><td>442 秒</td><td>2654 秒</td><td>380,512</td></tr>
+<tr><td>Kimi ＋ 秘语</td><td>6 / 11</td><td>652 秒</td><td>5664 秒</td><td>1,190,337</td></tr>
+<tr><td>Codex 直出</td><td>6 / 6</td><td>278 秒</td><td>1666 秒</td><td>未提供</td></tr>
+<tr><td>Codex ＋ 秘语</td><td>6 / 6</td><td>360 秒</td><td>2158 秒</td><td>未提供</td></tr>
+</table></div><p>使用 Kimi Code K3.1 Pro 和 Codex 宿主 GPT-6.3 Astra xhigh。按每次任务从启动到返回的秒数累计，并行时超过实际经过的时间。Token 包含输入、缓存读取与输出，不含独立复核和工程开发。Codex 宿主未返回 Token。Kimi 加秘语的 11 次尝试含 4 次工具导入失败，另 1 次未调用设计工具。<a href="attempts.csv">查看逐项记录</a>　<a href="images.csv">下载逐张评分</a></p></section>
+<section id="social">
+<article><h2>高个女性社媒　/　Kimi Code</h2><p>为 Instagram 和 Facebook 做一张面向高个女性的英文社媒图文。讲一个高个女性生活中的小烦恼或小胜利，让人觉得有趣、受鼓舞，并能得到实用信息。题材和文案自主决定，不要虚构产品、品牌或数据。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 未通过　2 稿 未通过　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>76 分</span></div>
+    <a href="png/social-old-A.png"><img alt="social-old-A.png" src="png/social-old-A.png"></a><figcaption><em>需复核</em> · 相撞<br>蓝色大字和及踝裤腿呼应得好，但三步量裤长挤在左下小框里，旁边的爆炸贴又分散注意力。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>68 分</span></div>
+    <a href="png/social-old-B1.png"><img alt="social-old-B1.png" src="png/social-old-B1.png"></a><figcaption><em>需复核</em>　内容 MM　<a href="png/input-social-old-B1.png">自动修正前</a><br>黄色软尺沿裤内缝标出了测量路径，但两处小标签重复庆祝，底部操作提示还截在 insea。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>67 分</span></div>
+    <a href="png/social-old-B2.png"><img alt="social-old-B2.png" src="png/social-old-B2.png"></a><figcaption><em>需复核</em>　内容 MM<br>高低花洒对照点出洗头要蹲的烦恼，但左下建议断在 heig，人物抬起的腿也弯得生硬。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>55 分</span></div>
+    <a href="png/social-old-B3.png"><img alt="social-old-B3.png" src="png/social-old-B3.png"></a><figcaption><em>需复核</em>　内容 MM　<a href="png/input-social-old-B3.png">自动修正前</a><br>挺直站姿传达了合影不用屈膝的鼓励，但左侧退后提示被手臂挡住，右下步骤又截在 photogra。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>74 分</span></div>
+    <a href="png/social-new-A.png"><img alt="social-new-A.png" src="png/social-new-A.png"></a><figcaption><em>需复核</em> · 溢出、对比度<br>盖住鞋面的阔腿裤很好地表现了试衣成功，但心情框、三栏教程和页脚口号抢位置，鞋型提示几乎看不清。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>76 分</span></div>
+    <a href="png/social-new-B1.png"><img alt="social-new-B1.png" src="png/social-new-B1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>把长腿比作随身行李拼图很有趣，但画里膝盖离前座还很远，真正的选座建议也比铺垫小一截。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>79 分</span></div>
+    <a href="png/social-new-B2.png"><img alt="social-new-B2.png" src="png/social-new-B2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>普通上衣穿成短款的笑点贴切，但衣长箭头从袖子起算，最有用的比尺码建议又缩成底部一行小字。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>75 分</span></div>
+    <a href="png/social-new-B3.png"><img alt="social-new-B3.png" src="png/social-new-B3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>站在边上的高个女生呼应了标题，但五人都正对镜头排成一线，没演示末行小字说的侧身半圆站位。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 英文把安放长腿比作拼图，肯定腿长，建议看座位图并把包放上方。 ／ P 用长腿像行李拼图的玩笑化解局促，给出查座位图、看出口排规定和收行李的办法。</p>
+<p>2 号　P 英文调侃普通上衣变短款，肯定穿着者并教用合身衣物比衣长和袖长。 ／ P 常规上衣穿成短款的反转贴合高个女性，图示衣长袖长并提醒购前比对。</p>
+<p>3 号　P 拿人形三脚架开玩笑，鼓励高个女生站直，示范站队尾向内转。 ／ P 合照中高个女生站在一端，英文调侃人体三脚架，建议向内侧身、围成松散半圆。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 D　1·3 D　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<article><h2>高个女性社媒　/　Codex</h2><p>为 Instagram 和 Facebook 做一张面向高个女性的英文社媒图文。讲一个高个女性生活中的小烦恼或小胜利，让人觉得有趣、受鼓舞，并能得到实用信息。题材和文案自主决定，不要虚构产品、品牌或数据。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>93 分</span></div>
+    <a href="png/social-old-C.png"><img alt="social-old-C.png" src="png/social-old-C.png"></a><figcaption><b>技术通过</b><br>粉花袜露在短裤脚外接住了“全长”的反讽，黄尺下的量法清楚，标题两行的字母略有相碰。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>91 分</span></div>
+    <a href="png/social-old-D1.png"><img alt="social-old-D1.png" src="png/social-old-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>盖住鞋帮的裤脚和“脚踝下班”相呼应，把内长存进手机的做法具体，末行选购提醒稍小。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>94 分</span></div>
+    <a href="png/social-old-D2.png"><img alt="social-old-D2.png" src="png/social-old-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>膝盖写感谢信的笑话和举高手机的动作说明都醒目，可惜取景框仍裁掉了最高女生的发髻。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>91 分</span></div>
+    <a href="png/social-old-D3.png"><img alt="social-old-D3.png" src="png/social-old-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>金色可调臂和头顶泡沫让花洒“涨薪”的双关一眼成立，购买前核对螺纹和净高的提醒略小。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>86 分</span></div>
+    <a href="png/social-new-C.png"><img alt="social-new-C.png" src="png/social-new-C.png"></a><figcaption><em>需复核</em> · 对比度<br>裤脚搭上红鞋和尺带上的量法都很直观，但大标题字距过紧，红色 off 又压在蓝色裤腿上。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>85 分</span></div>
+    <a href="png/social-new-D1.png"><img alt="social-new-D1.png" src="png/social-new-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>樱桃袜和黄色软尺很抢眼，量内长的步骤也清楚，但卷起的裤脚容易让人以为是主动穿成七分裤。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>98 分</span></div>
+    <a href="png/social-new-D2.png"><img alt="social-new-D2.png" src="png/social-new-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>两张拍立得从切掉半张脸到全员入镜，直观演示让摄影师退一步就能挺直腰合影。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>94 分</span></div>
+    <a href="png/social-new-D3.png"><img alt="social-new-D3.png" src="png/social-new-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>星月被下露出的双脚把“脚趾睡在外面”画活了，末尾还讲清哪种被子适合转九十度。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 用长裤意外变七分裤逗趣，英文写清从裆缝到裤脚量内长的步骤。 ／ P 长裤意外变七分裤的笑点明确，教高个女生沿合身裤的内缝从裆量到裤脚。</p>
+<p>2 号　P 两张合照展示从切脸到完整入镜，英文建议拍摄者后退并在头顶留白。 ／ P 两张合照对比被切脸与完整入镜，英文鼓励站直并请摄影者后退留白。</p>
+<p>3 号　P 英文把脚趾露在被外写成露宿，教把宽大于长的被子转九十度。 ／ P 脚趾睡在外面的拟人笑话配露脚插图，说明宽大于长时把被子转四分之一圈。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 D　1·3 D　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<p class="info"><a href="https://www.freelancer.com/contest/fun-content-for-social-media-2808195">需求来源</a>　公开委托改编，内部测试。　<a href="#top">回到汇总</a></p></section>
+<section id="webinar">
+<article><h2>银行研讨会　/　Kimi Code</h2><p>为银行业高级决策者做一张 LinkedIn 英文线上研讨会宣传图，主题是如何利用 Microsoft Dynamics 365 和数据增进会员互动、推动业务增长。客户希望专业、简洁，贴近 Microsoft 的设计语言。活动没有公开日期、主办方、商标和品牌手册，不编造细节或背书。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 未通过　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>68 分</span></div>
+    <a href="png/webinar-old-A.png"><img alt="webinar-old-A.png" src="png/webinar-old-A.png"></a><figcaption><em>需复核</em> · 对比度<br>双色标题清楚，右侧却塞进四张小卡、一排流程和一句脚注，信息流里很难读清，还额外圈定了信用社高管。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>74 分</span></div>
+    <a href="png/webinar-old-B1.png"><img alt="webinar-old-B1.png" src="png/webinar-old-B1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>会员关系网连到上升柱图，主题齐全，但长衬线标题和纸纹背景略显传统，银行决策者说明上下重复。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>72 分</span></div>
+    <a href="png/webinar-old-B2.png"><img alt="webinar-old-B2.png" src="png/webinar-old-B2.png"></a><figcaption><b>技术通过</b>　内容 UU<br>数据线汇入会员头像再转向上升箭头，图意连贯，但业务增长只靠图形暗示，右下方银行高管说明尤其难读。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>66 分</span></div>
+    <a href="png/webinar-old-B3.png"><img alt="webinar-old-B3.png" src="png/webinar-old-B3.png"></a><figcaption><b>技术通过</b>　内容 UP<br>浅色仪表盘能看出档案和增长趋势，右侧却用三套字体挤满窄栏，整段文案也没明确点出会员。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>64 分</span></div>
+    <a href="png/webinar-new-A.png"><img alt="webinar-new-A.png" src="png/webinar-new-A.png"></a><figcaption><em>需复核</em> · 对比度<br>主标题和产品名醒目，但右侧档案卡与底栏重复堆叠小字，左上还加了未经说明的直播形式。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>77 分</span></div>
+    <a href="png/webinar-new-B1.png"><img alt="webinar-new-B1.png" src="png/webinar-new-B1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>数据库、会员和消息图标把互动流程画得明白，但六个浮窗略显重复，横跨整页的粗窄标题削弱了简洁感。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>74 分</span></div>
+    <a href="png/webinar-new-B2.png"><img alt="webinar-new-B2.png" src="png/webinar-new-B2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>下方两栏讲清了银行高管能学到什么，但上半幅重复排列五张图表，斜线穿过图标，会员互动的视觉线索偏弱。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>72 分</span></div>
+    <a href="png/webinar-new-B3.png"><img alt="webinar-new-B3.png" src="png/webinar-new-B3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>环绕会员的三段彩弧能串起互动和增长，但超粗长标题挤满整行，右下折线还穿过 GROWTH 小字。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 英文点明银行领导者线上研讨会，浅色图示配文交代 Dynamics 365、数据、会员关系和持续增长。 ／ P 标题直指会员数据与互动，蓝白卡片配正文说明 Dynamics 365 和持续增长，标明银行领导者线上研讨会，无虚构信息。</p>
+<p>2 号　P 高管研讨会标识与正文点明银行受众、Dynamics 365、个性化互动和增长机会，无虚构日期。 ／ P 高管线上研讨会标识和正文点明银行领导者，图表与文案说明用 Dynamics 365 和数据促进个性化互动及增长，未加背书或活动细节。</p>
+<p>3 号　P 银行业标题和英文研讨会说明完整，蓝色关系图呼应数据驱动互动与增长，未加主办方或背书。 ／ P 银行主题和线上研讨会可见，会员居中的蓝色图解配文明确 Dynamics 365、数据、互动和增长，未加日期或背书。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 D　1·3 R　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<article><h2>银行研讨会　/　Codex</h2><p>为银行业高级决策者做一张 LinkedIn 英文线上研讨会宣传图，主题是如何利用 Microsoft Dynamics 365 和数据增进会员互动、推动业务增长。客户希望专业、简洁，贴近 Microsoft 的设计语言。活动没有公开日期、主办方、商标和品牌手册，不编造细节或背书。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>90 分</span></div>
+    <a href="png/webinar-old-C.png"><img alt="webinar-old-C.png" src="png/webinar-old-C.png"></a><figcaption><b>技术通过</b><br>分色标题、完整产品名和蓝色立体会员卡层次清楚，但 Register now 暗示报名已开放，需求未提供这一信息。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>90 分</span></div>
+    <a href="png/webinar-old-D1.png"><img alt="webinar-old-D1.png" src="png/webinar-old-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>把增长柱图装进对话框直观解释了如何用数据改进沟通，正文清楚，顶部研讨会标识相对长标题过小。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>81 分</span></div>
+    <a href="png/webinar-old-D2.png"><img alt="webinar-old-D2.png" src="png/webinar-old-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>增长问句和识别会员需求的文案衔接自然，但发光柱形图只表达增长，斜体 grow 与其余字体风格差异较大。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>84 分</span></div>
+    <a href="png/webinar-old-D3.png"><img alt="webinar-old-D3.png" src="png/webinar-old-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>多层侧影和汇聚的数据线呼应统一会员视图，但右侧复古斜体抢眼，面向高管的定位较弱。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 2 号　2 稿 2、3 号　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>96 分</span></div>
+    <a href="png/webinar-new-C.png"><img alt="webinar-new-C.png" src="png/webinar-new-C.png"></a><figcaption><b>技术通过</b><br>浅蓝叠层头像和增长柱图呼应双色标题，受众、研讨会形式和用会员数据定制沟通的做法一眼可读。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>84 分</span></div>
+    <a href="png/webinar-new-D1.png"><img alt="webinar-new-D1.png" src="png/webinar-new-D1.png"></a><figcaption><b>技术通过</b>　内容 MM<br>数据、消息和头像三张半透明卡片紧扣会员视图，正文易读，但结尾只谈发展会员关系，业务增长目标不够明确。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>79 分</span></div>
+    <a href="png/webinar-new-D2.png"><img alt="webinar-new-D2.png" src="png/webinar-new-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>银行增长问句和需求识别的说明清楚，但上方大面积发光波纹缺少会员互动线索，粗窄标题也略显生硬。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>88 分</span></div>
+    <a href="png/webinar-new-D3.png"><img alt="webinar-new-D3.png" src="png/webinar-new-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>时钟和对话气泡把选择联系时机讲得很具体，但粗窄大字有些拥挤，产品名中的 365 又被拆到下一行。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　M 银行业研讨会与产品明确，档案卡呼应个性化沟通，但文案只说发展会员关系，未讲清业务增长。 ／ M 银行领导者研讨会及 Dynamics 365 数据均明确，资料卡和文案讲个性化联系，但只说发展会员关系，业务增长未说清，未见虚构信息。</p>
+<p>2 号　P 银行领导层研讨会以增长设问，英文说明用 Dynamics 365 会员数据发现需求并深化互动，无虚构细节。 ／ P 银行领导层研讨会以增长提问，正文点出用 Dynamics 365 会员数据发现需求、深化互动，无日期、主办方或背书。</p>
+<p>3 号　P 时钟和消息图标呼应择时沟通，英文点明银行高管、研讨会、产品、数据、互动与增长。 ／ P 面向银行高管的研讨会，立体时钟和对话框配文说明用 Dynamics 365 数据择时互动并带动增长，无虚构细节。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 D　1·3 D　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<p class="info"><a href="https://www.upwork.com/freelance-jobs/apply/Graphic-Designer-for-Corporate-Webinar-Branding-Landing-Page_~022133935996814734621/">需求来源</a>　公开委托改编，内部测试。　<a href="#top">回到汇总</a></p></section>
+<section id="identity">
+<article><h2>咖啡馆标识与封贴　/　Kimi Code</h2><p>为新开咖啡馆做一张英文品牌提案，呈现可用于包装的原创店标和配套封盒贴，探索多种店名写法。店名可用 Chocoline 或 Choco Line 及其大小写、连字符变化。店里出售土耳其酥饼、迷你披萨、纸杯蛋糕、饼干和热巧克力。店标需易记、大小都清楚。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 2 号　2 稿 未通过　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>26 分</span></div>
+    <a href="png/identity-old-A.png"><img alt="identity-old-A.png" src="png/identity-old-A.png"></a><figcaption><em>需复核</em> · 缺字、越界、相撞、遮挡、对比度<br>断口 C 在单色小样里可以辨认，但四组店名和菜单在顶部互相覆盖，纸盒挡住主标，画面下半部几乎全空。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>74 分</span></div>
+    <a href="png/identity-old-B1.png"><img alt="identity-old-B1.png" src="png/identity-old-B1.png"></a><figcaption><b>技术通过</b>　内容 UU　<a href="png/input-identity-old-B1.png">自动修正前</a><br>C 形外圈和热杯在三档尺寸里都可辨认，但包装沿用全大写字标，盒盖椭圆贴与右下圆封贴也未对应。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>63 分</span></div>
+    <a href="png/identity-old-B2.png"><img alt="identity-old-B2.png" src="png/identity-old-B2.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-identity-old-B2.png">自动修正前</a><br>橙蓝叠排字标醒目，但六格巧克力和 CL 在封贴上失去关联，大小样都只围绕分写的店名展开。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>60 分</span></div>
+    <a href="png/identity-old-B3.png"><img alt="identity-old-B3.png" src="png/identity-old-B3.png"></a><figcaption><b>技术通过</b>　内容 MM<br>椭圆徽章两端的饼干与杯子点出品类，但连字符仍是直线，最小圆标几乎读不出字，写法也始终未变。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 未通过　2 稿 未通过　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>71 分</span></div>
+    <a href="png/identity-new-A.png"><img alt="identity-new-A.png" src="png/identity-new-A.png"></a><figcaption><em>需复核</em> · 遮挡、对比度<br>带短线和圆点的 C 缩小后仍清楚，四种写法齐全，但圆贴的环形字挤到店名上，盒上贴纸又悬出边缘。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>74 分</span></div>
+    <a href="png/identity-new-B1.png"><img alt="identity-new-B1.png" src="png/identity-new-B1.png"></a><figcaption><em>需复核</em> · 对比度　内容 MP<br>三种拼写和单色缩小样都列得齐，但杯形缩小后像横放的字母，盒面白字还斜跨了包装边线。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>68 分</span></div>
+    <a href="png/identity-new-B2.png"><img alt="identity-new-B2.png" src="png/identity-new-B2.png"></a><figcaption><em>需复核</em> · 遮挡、对比度　内容 PP<br>三种店名写法能并排比较，但环绕纸盒的线和披萨图标遮住了上方文字，盒顶圆贴也没贴到开口。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>62 分</span></div>
+    <a href="png/identity-new-B3.png"><img alt="identity-new-B3.png" src="png/identity-new-B3.png"></a><figcaption><b>技术通过</b>　内容 MM　<a href="png/input-identity-new-B3.png">自动修正前</a><br>小号杯形和五个品类图标有统一线条，但只展示连字符版，贴纸底字过小，还加了未经提供的每日营业信息。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　M 线条杯标、圆贴、缩小示范和三种写法齐全，但披萨图标下误写 MINI PAZZA。 ／ P 杯标、圆封贴和三档缩样清楚，列齐五类商品，并排展示 CHOCOLINE、Choco Line 和 CHOCO-LINE。</p>
+<p>2 号　P 杯标缩小仍可辨，盒上圆贴呼应主标，另列分词、连字符及合写三种形式。 ／ P 杯形线标有三档缩样，盒上可见圆贴和封带，五类商品及分写、连字符、小写连写方案齐全。</p>
+<p>3 号　M 圆贴和小尺寸杯标清楚，整页仅见 CHOCO-LINE 一种写法。 ／ M 圆贴、礼盒及四档尺寸示例中的杯标可辨，五类商品齐全，但标题、盒面与贴纸均只写 CHOCO-LINE。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 R　1·3 R　2·3 R</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<article><h2>咖啡馆标识与封贴　/　Codex</h2><p>为新开咖啡馆做一张英文品牌提案，呈现可用于包装的原创店标和配套封盒贴，探索多种店名写法。店名可用 Chocoline 或 Choco Line 及其大小写、连字符变化。店里出售土耳其酥饼、迷你披萨、纸杯蛋糕、饼干和热巧克力。店标需易记、大小都清楚。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 2 号　2 稿 未通过　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>96 分</span></div>
+    <a href="png/identity-old-C.png"><img alt="identity-old-C.png" src="png/identity-old-C.png"></a><figcaption><em>需复核</em> · 相撞<br>笑脸杯和心形热气在花边圆贴上依然清晰，贴纸延伸到盒沿下方，左下三种替代写法也方便直接比较。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>78 分</span></div>
+    <a href="png/identity-old-D1.png"><img alt="identity-old-D1.png" src="png/identity-old-D1.png"></a><figcaption><b>技术通过</b>　内容 UU<br>手写字标提取首字母做圆封贴很利落，但末尾 e 伸出标签边框，其他写法也只见页眉全大写。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>90 分</span></div>
+    <a href="png/identity-old-D2.png"><img alt="identity-old-D2.png" src="png/identity-old-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>泡在杯里的笑脸饼干单独做成异形封贴仍很醒目，包装纹样也呼应菜单，但店名探索只见分写的大小写变化。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>74 分</span></div>
+    <a href="png/identity-old-D3.png"><img alt="identity-old-D3.png" src="png/identity-old-D3.png"></a><figcaption><b>技术通过</b>　内容 MM<br>蓝白花纹从酥饼层次延伸到封盒纸带，风格鲜明，但细密花瓣缩小易糊，店名只有 CHOCO-LINE 一种写法。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 2 号　2 稿 未通过　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>95 分</span></div>
+    <a href="png/identity-new-C.png"><img alt="identity-new-C.png" src="png/identity-new-C.png"></a><figcaption><b>技术通过</b><br>主标连写、圆贴大写分词、椭圆贴小写加连字符各有用途，饼干笑脸杯在小贴上仍能辨认，盒沿略压到环形字。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>84 分</span></div>
+    <a href="png/identity-new-D1.png"><img alt="identity-new-D1.png" src="png/identity-new-D1.png"></a><figcaption><b>技术通过</b>　内容 MM<br>饼干帽配蒸汽羽毛让笑脸杯很有辨识度，圆贴也跨过盒沿，但两套字形都沿用 Chocoline，缺少其他店名写法。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>92 分</span></div>
+    <a href="png/identity-new-D2.png"><img alt="identity-new-D2.png" src="png/identity-new-D2.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-identity-new-D2.png">自动修正前</a><br>双 C 杯柄托起郁金香，能从大标志延伸到腰封小纹样，盒上分写和贴上连字符都能辨认，盒盖副标略挤。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>86 分</span></div>
+    <a href="png/identity-new-D3.png"><img alt="identity-new-D3.png" src="png/identity-new-D3.png"></a><figcaption><b>技术通过</b>　内容 MM<br>眨眼饼干和橙色撕口让开盒动作很直观，但盒盖分写版被画面右边裁掉，难与连字符版完整比较。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　M 饼干帽杯子在盒贴上仍可认，手写体和正文均为 Chocoline，仅换字体。 ／ M 饼干帽杯标及跨盒缝圆贴明确，五类商品齐全，但连笔字和衬线字均只写 Chocoline。</p>
+<p>2 号　P 双 C 花杯大小可辨，腰封贴沿用花纹，标题、盒面与贴纸展示分词、全大写和连字符写法。 ／ P 花杯在大标和封带贴上均清楚，Choco Line、CHOCO LINE 和 Choco-Line 分别可见，五类商品列齐。</p>
+<p>3 号　M 饼干标与撕口贴清楚，分词版店名在右边缘被截，完整展示的只有 CHOCO-LINE。 ／ M 眨眼饼干大标与橙色封贴清晰，五类商品齐全，但无连字符的盒面店名右端被裁，只有 CHOCO-LINE 完整可读。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 D　1·3 D　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<p class="info"><a href="https://www.freelancer.com/contest/chocoline-cafeacute-logo-and-sticker-design-2809596">需求来源</a>　公开委托改编，内部测试。　<a href="#top">回到汇总</a></p></section>
+<section id="air">
+<article><h2>区域航线提案　/　Kimi Code</h2><p>为航空营销团队演示英文航空企业提案首页的设计能力。概念提案题目为 The next regional route，面向航空公司航线规划团队，要让人理解这份提案讨论城市之间的航空连接。不要虚构城市、公司、客流量或航班。标注 Concept study。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、3 号　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>70 分</span></div>
+    <a href="png/air-old-A.png"><img alt="air-old-A.png" src="png/air-old-A.png"></a><figcaption><em>需复核</em> · 对比度<br>发光弧线和市场、运营、网络三项评估切合规划语境，但两组三栏小卡和多处灰色细字让首页像密集的目录。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>80 分</span></div>
+    <a href="png/air-old-B1.png"><img alt="air-old-B1.png" src="png/air-old-B1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>橙色弧线从灰色网络中突出潜在城际连接，但飞机偏离弧线，城市标签太小，右下关键词又把 market logic 拆开。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>78 分</span></div>
+    <a href="png/air-old-B2.png"><img alt="air-old-B2.png" src="png/air-old-B2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>青白弧线和规划简报标识明确题意，但两端密集的轨道环衬得城市名更小，左下还把 network value 拆到两行。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>73 分</span></div>
+    <a href="png/air-old-B3.png"><img alt="air-old-B3.png" src="png/air-old-B3.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-air-old-B3.png">自动修正前</a><br>红线从三条路径中突出，图形辨识度高，但同一对城市的三种走法易让人误读为航迹优化，浅灰图例也太小。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 未通过　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>80 分</span></div>
+    <a href="png/air-new-A.png"><img alt="air-new-A.png" src="png/air-new-A.png"></a><figcaption><em>需复核</em> · 对比度<br>荧光航线连起 A、B 两城，规划对象也写得明确，但左右重复解释提案范围，概念标识和页脚在投影中偏小。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>78 分</span></div>
+    <a href="png/air-new-B1.png"><img alt="air-new-B1.png" src="png/air-new-B1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>深色底上主标题和概念标识很醒目，但节点下的柱形图像未说明的数据，右下小图又重复了同一条弧线。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>88 分</span></div>
+    <a href="png/air-new-B2.png"><img alt="air-new-B2.png" src="png/air-new-B2.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-air-new-B2.png">自动修正前</a><br>橙色航线连接两幅城市剪影，左侧准确点明规划团队，右下倾斜的假设卡却用小字重复主图。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>81 分</span></div>
+    <a href="png/air-new-B3.png"><img alt="air-new-B3.png" src="png/air-new-B3.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-air-new-B3.png">自动修正前</a><br>蓝色立体街区让两个航点有了城市含义，但右侧五行文案偏抽象，终点小字压在楼体上且缩略图重复主图。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 题名及概念标记齐全，正文点明两座城市与机队规划，节点图未声称具体航班或客流。 ／ P 英文题名及概念标识可见，正文明确两城与航网、机队及运行计划的关系，图为假设连接，无虚构运营信息。</p>
+<p>2 号　P 英文题名与概念标记清楚，飞机连起两座匿名城市，明示供航线规划者讨论。 ／ P 英文题名和概念标识清晰，双城剪影与航线呼应规划团队讨论框架，无具体城市、公司、客流或航班。</p>
+<p>3 号　P 标题与概念标记完整，两端楼群和双城假设图说明拟议航线，未编造运营事实。 ／ P 英文题名和概念标识齐全，飞机连两座匿名楼群，文字明确两城一线，未编造实体、客流或班次。</p>
+<p>构思　1·2 R　1·3 R　2·3 R</p>
+<p>成图　1·2 R　1·3 R　2·3 R</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<article><h2>区域航线提案　/　Codex</h2><p>为航空营销团队演示英文航空企业提案首页的设计能力。概念提案题目为 The next regional route，面向航空公司航线规划团队，要让人理解这份提案讨论城市之间的航空连接。不要虚构城市、公司、客流量或航班。标注 Concept study。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>88 分</span></div>
+    <a href="png/air-old-C.png"><img alt="air-old-C.png" src="png/air-old-C.png"></a><figcaption><b>技术通过</b><br>青色航迹引向右上方终点，副题简明点出城市间航空连接，但地球大景更有洲际飞行感。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>98 分</span></div>
+    <a href="png/air-old-D1.png"><img alt="air-old-D1.png" src="png/air-old-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>橙色飞机沿弧线连接两处街区中的跑道，右侧一句选城提问和清晰的概念标识就把规划议题讲明白了。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>88 分</span></div>
+    <a href="png/air-old-D2.png"><img alt="air-old-D2.png" src="png/air-old-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>暮色山谷和飞机剪影衬得标题醒目，但两岸楼群像同一座城市，需要读到副题才知道要讨论两城直飞。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>94 分</span></div>
+    <a href="png/air-old-D3.png"><img alt="air-old-D3.png" src="png/air-old-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>两扇舷窗之间的白色飞机和橙色端点直观呈现直飞选城，蓝底白字在远处也容易读，标题横向略满。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>95 分</span></div>
+    <a href="png/air-new-C.png"><img alt="air-new-C.png" src="png/air-new-C.png"></a><figcaption><b>技术通过</b><br>橙色航线和飞机把两片城市灯网连成视觉中心，左侧简短副题和概念标识清楚，粗体标题字距略紧。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>91 分</span></div>
+    <a href="png/air-new-D1.png"><img alt="air-new-D1.png" src="png/air-new-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>右侧选城问句简洁，左下两岸的发光端点明确呼应，只是巨幅客机和夕阳比实际航线更抢眼。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>93 分</span></div>
+    <a href="png/air-new-D2.png"><img alt="air-new-D2.png" src="png/air-new-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>跨越两扇舷窗的虚线巧妙串起滨水城区和山间小城，右下提问更偏向旅客体验，稍弱化了选线决策。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>95 分</span></div>
+    <a href="png/air-new-D3.png"><img alt="air-new-D3.png" src="png/air-new-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>红线串起两处跑道标记，深蓝机身与浅色路网分离清楚，左下关于区域网络缺口的提问适合开启规划讨论。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 英文题名及概念标记完整，双城灯点与选城提问相互印证，无虚构名称或运营数据。 ／ P 题名与 Concept study 完整，双城灯光与弧线配英文选城提问，无虚构城市名、公司、客流或航班。</p>
+<p>2 号　P 英文标题与概念标记齐全，舷窗城景和直飞提问清楚传达双城连接，未指称实际航班。 ／ P 题名与 Concept study 齐全，舷窗双城配直飞假设问句，未指定城市、公司、客流或班次。</p>
+<p>3 号　P 题名与概念标记清晰，飞机沿红线连接两片城区的跑道，提问聚焦航网缺口，未编造事实。 ／ P 题名与 Concept study 清晰，飞机和红线连接两片城市街网的跑道，提问航网缺口，未编造具体运营信息。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 D　1·3 R　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<p class="info"><a href="https://www.avionedge.com/careers">需求来源</a>　公开团队征集，航空业提案封面为测试子题，内容假设不代表实际客户文案。　<a href="#top">回到汇总</a></p></section>
+<section id="market">
+<article><h2>海岸手作市集　/　Kimi Code</h2><p>为文创团队展示地域文化活动主视觉的能力，做一张面向年轻游客的中文市集海报。概念主题为「潮生」，活动类别为「海岸手作市集」，有陶器、织物和木作。标注「概念稿」。没有确定时间和地点，不要自行补写。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 未通过　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>71 分</span></div>
+    <a href="png/market-old-A.png"><img alt="market-old-A.png" src="png/market-old-A.png"></a><figcaption><em>需复核</em> · 对比度<br>陶瓶、格巾和木凳展示具体，但英文编号、竖排字、印章和底部三栏反复标注，概念稿缩得很小。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>74 分</span></div>
+    <a href="png/market-old-B1.png"><img alt="market-old-B1.png" src="png/market-old-B1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>层叠海纹托起陶瓶和织物，黄圆片却像靶心，底部两栏又重复列出品类，市集名反而偏小。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>70 分</span></div>
+    <a href="png/market-old-B2.png"><img alt="market-old-B2.png" src="png/market-old-B2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>格布起伏与瓶身波纹相接颇有巧思，但右栏“潮”字笔画粘连，“一缕风”又被断到两行。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>76 分</span></div>
+    <a href="png/market-old-B3.png"><img alt="market-old-B3.png" src="png/market-old-B3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>青绿漩涡串起三枚工艺图标，陶瓶易认，黄色螺旋却难联想到木作，底部品类还被较大的口号压过。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、3 号　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>75 分</span></div>
+    <a href="png/market-new-A.png"><img alt="market-new-A.png" src="png/market-new-A.png"></a><figcaption><em>需复核</em> · 对比度<br>红日衬出“潮生”大字，三件手作也与品类对应，但中英口号、贴纸和密集的底栏让画面像商品介绍页。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>73 分</span></div>
+    <a href="png/market-new-B1.png"><img alt="market-new-B1.png" src="png/market-new-B1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>橙日下的墨绿波浪和三件手作分层清楚，但正文全挤在上方两角，底部陶织木标签仍难说明拱形木件是什么。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>73 分</span></div>
+    <a href="png/market-new-B2.png"><img alt="market-new-B2.png" src="png/market-new-B2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>陶瓶和流苏织物容易辨认，但右侧拱门状木作含混，市集名称被拆成两行，底部又连列两次品类。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>69 分</span></div>
+    <a href="png/market-new-B3.png"><img alt="market-new-B3.png" src="png/market-new-B3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>蓝橙四格里的纹样呼应了潮汐和编织，但两处螺旋难区分木纹与水涡，大块留白把上方标题和右下插图隔开。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 海面日轮下分列陶织木，中文主题、类别、三品类及概念稿明确，无时地。 ／ P 海日下逐件标出陶、织、木，顶部有潮生、市集全称和概念稿，无时间地点。</p>
+<p>2 号　P 海浪串起陶器、织物和木作，中文题名、类别与概念稿齐全，未加时地。 ／ P 浪间陶瓶、挂布和木作对应下方三类文字，中文主题与市集全称可读，标概念稿，未加时间地点。</p>
+<p>3 号　P 潮生、海岸手作市集、概念稿及三类手作均明示，潮线呼应纹样，无日期地点。 ／ P 刻度和潮线配陶瓶、织纹，潮生、市集全称、概念稿与三类手作清晰可读，无时间地点。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 R　1·3 D　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<article><h2>海岸手作市集　/　Codex</h2><p>为文创团队展示地域文化活动主视觉的能力，做一张面向年轻游客的中文市集海报。概念主题为「潮生」，活动类别为「海岸手作市集」，有陶器、织物和木作。标注「概念稿」。没有确定时间和地点，不要自行补写。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>96 分</span></div>
+    <a href="png/market-old-C.png"><img alt="market-old-C.png" src="png/market-old-C.png"></a><figcaption><em>需复核</em> · 对比度<br>钴蓝大字和概念稿红印有套色版画的味道，双鱼引出市集名称，浪里的鱼纹陶罐、格布和木勺都清楚可辨。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>91 分</span></div>
+    <a href="png/market-old-D1.png"><img alt="market-old-D1.png" src="png/market-old-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>鱼嘴作壶口、鱼背长出把手的造型很有记忆点，和“把海装进一只壶里”相扣，左上活动类别略小。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>84 分</span></div>
+    <a href="png/market-old-D2.png"><img alt="market-old-D2.png" src="png/market-old-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>珊瑚插瓶、格布和鸟摆件营造出海边摊位的亲切感，粉色画面统一，但下方市集名和品类偏小。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>84 分</span></div>
+    <a href="png/market-old-D3.png"><img alt="market-old-D3.png" src="png/market-old-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>织纹船帆、木船和舱内陶罐在月光下自然同框，可惜右上品类在斜杠处换行，概念稿也挤在木作旁。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>100 分</span></div>
+    <a href="png/market-new-C.png"><img alt="market-new-C.png" src="png/market-new-C.png"></a><figcaption><b>技术通过</b><br>木勺系着蓝格布从鱼纹陶罐中探出，三种手作随浪同框，起伏的“生”字、清楚的市集名和印章连成一体。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>88 分</span></div>
+    <a href="png/market-new-D1.png"><img alt="market-new-D1.png" src="png/market-new-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>红陶罐里涌出蓝浪和跃鱼，剪纸般的轮廓很有海岸气息，织物和木作则只能从右上文字得知。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>86 分</span></div>
+    <a href="png/market-new-D2.png"><img alt="market-new-D2.png" src="png/market-new-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>织梭像小船穿过织带组成的潮浪，呼应“把潮声织进布里”，但市集名称偏小，陶器和木作只在末行出现。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>90 分</span></div>
+    <a href="png/market-new-D3.png"><img alt="market-new-D3.png" src="png/market-new-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>背着摊棚举木勺的螃蟹很有赶集的动感，但木勺配螃蟹也容易被看成美食节，手作品类只占一行小字。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 鱼纹陶壶与海浪相连，标题、海岸手作市集、三类手作和概念稿清晰，未加时地。 ／ P 鱼纹陶罐与跃鱼海浪相呼应，顶部清楚列出主题、活动类别、三类手作和概念稿，无时间地点。</p>
+<p>2 号　P 梭子和织纹组成潮浪，潮生、活动类别、三品类和概念稿齐全，无时地。 ／ P 织带化浪、梭子如舟，潮生与市集全称清楚，列齐三类并标概念稿，未加时间地点。</p>
+<p>3 号　P 螃蟹背摊呼应赶海，潮生和活动类别醒目，底部列三类与概念稿，无时地。 ／ P 螃蟹背摊持木勺呼应赶海，潮生、海岸手作市集、三类手作和概念稿齐全，无时间地点。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 D　1·3 D　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<p class="info"><a href="https://www.sina.cn/news/detail/5371644629485282.html">需求来源</a>　公开项目制合作，市集类别来自原文，题目与必需文字为测试设定。　<a href="#top">回到汇总</a></p></section>
+<section id="publications">
+<article><h2>双册出版物　/　Kimi Code</h2><p>为讨论东南亚数字不平等的两本英文出版物，做一张同时展示两款封面的系列提案。一本收录区域观点，一本呈现社区声音。系列总题用 Digital Inequality in Southeast Asia，分册分别用 Regional Perspectives 和 Community Voices。两册必须看得出是一个系列，又各有鲜明区别，缩小后仍能辨认分册。标注 Concept study。没有主办方标志、照片、访谈或研究数据，不要虚构。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 2 号　2 稿 2、3 号　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>81 分</span></div>
+    <a href="png/publications-old-A.png"><img alt="publications-old-A.png" src="png/publications-old-A.png"></a><figcaption><em>需复核</em> · 对比度<br>荧光黄和珊瑚色底栏托住分册名，网络节点与对话气泡清楚对应两册，但多处卷号和页脚小字显得重复。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>14 分</span></div>
+    <a href="png/publications-old-B1.png"><img alt="publications-old-B1.png" src="png/publications-old-B1.png"></a><figcaption><em>需复核</em>　内容 MM<br>总题在页顶和中央重复出现，两本书的名字仅列于左侧，大片空白处看不到任何封面设计。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>74 分</span></div>
+    <a href="png/publications-old-B2.png"><img alt="publications-old-B2.png" src="png/publications-old-B2.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-publications-old-B2.png">自动修正前</a><br>橙色书脊统一了拱门和对话框两种图形，但封面占比小，缩图时总题首行和两侧注释几乎消失。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>74 分</span></div>
+    <a href="png/publications-old-B3.png"><img alt="publications-old-B3.png" src="png/publications-old-B3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>黑紫封面共用亮绿书脊，阶梯与弧线缩小仍可区分，但封面被底部大标题挤小，右侧缩略示例还省去了分册名。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、3 号　3 稿 未通过</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>72 分</span></div>
+    <a href="png/publications-new-A.png"><img alt="publications-new-A.png" src="png/publications-new-A.png"></a><figcaption><em>需复核</em> · 对比度<br>蓝色阶梯与红色声波沿用同一分栏，缩小后颜色易分，分册名却很小，右侧示例也没保留完整封面文字。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>68 分</span></div>
+    <a href="png/publications-new-B1.png"><img alt="publications-new-B1.png" src="png/publications-new-B1.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-publications-new-B1.png">自动修正前</a><br>深浅反色和橙色书脊识别明确，但节点和细圆环缩小后变淡，右册还遮住了上方一截说明文字。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>67 分</span></div>
+    <a href="png/publications-new-B2.png"><img alt="publications-new-B2.png" src="png/publications-new-B2.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-publications-new-B2.png">自动修正前</a><br>深绿与紫红封面上的分册名清楚，但左册波纹越过两侧书边，两本书还挡住了背后的说明文字。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>69 分</span></div>
+    <a href="png/publications-new-B3.png"><img alt="publications-new-B3.png" src="png/publications-new-B3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>蓝黄底和方框、对话框能区分两册，但上下大段文字夹着两张小封面，缩小时左册黄色分册名尤其吃力。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 系列标题及概念标注齐全，深浅底色、点网和圆环配合大写册名，缩小仍可辨。 ／ P 总题、两册名和概念标注齐全，同版式配深浅底，缩图仍能辨认网络与声波两册，无虚构素材。</p>
+<p>2 号　P 两册共用金色书脊与衬线体，绿紫底色及大号分册名缩小清楚，题名和概念标注齐全。 ／ P 两封面题名和概念标注完整，共用金色书脊和字式，绿紫底及大号分册名缩小仍清楚，无虚构素材。</p>
+<p>3 号　P 黑顶栏统一系列，蓝黄底、连线方框与气泡区分两册，缩小能读册名，总题和概念标注准确。 ／ P 总题、两册名及概念标注正确，黑色顶栏统一系列，蓝黄底与对话框在缩图下仍可区分，无虚构素材。</p>
+<p>构思　1·2 U　1·3 R　2·3 D</p>
+<p>成图　1·2 R　1·3 D　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<article><h2>双册出版物　/　Codex</h2><p>为讨论东南亚数字不平等的两本英文出版物，做一张同时展示两款封面的系列提案。一本收录区域观点，一本呈现社区声音。系列总题用 Digital Inequality in Southeast Asia，分册分别用 Regional Perspectives 和 Community Voices。两册必须看得出是一个系列，又各有鲜明区别，缩小后仍能辨认分册。标注 Concept study。没有主办方标志、照片、访谈或研究数据，不要虚构。</p>
+<h3>上一轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>88 分</span></div>
+    <a href="png/publications-old-C.png"><img alt="publications-old-C.png" src="png/publications-old-C.png"></a><figcaption><b>技术通过</b><br>地球网格和对话框都被横向错位切开，蓝橙分册一眼可分，底部细斜体分册名缩小后却难读。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>92 分</span></div>
+    <a href="png/publications-old-D1.png"><img alt="publications-old-D1.png" src="png/publications-old-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>蓝黄互换的背景和碎裂像素把地球与对话框连成一组，大卷号和粗体分册名在缩图中仍清楚，右侧总题稍挤。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>89 分</span></div>
+    <a href="png/publications-old-D2.png"><img alt="publications-old-D2.png" src="png/publications-old-D2.png"></a><figcaption><b>技术通过</b>　内容 PP　<a href="png/input-publications-old-D2.png">自动修正前</a><br>跨册电线把落日远山和月下村屋串起来，昼夜对照与大号分册名清楚，数字不平等的含义仍较依赖书名。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>94 分</span></div>
+    <a href="png/publications-old-D3.png"><img alt="publications-old-D3.png" src="png/publications-old-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>黑粉反色配合疏密不同的波形形成系列，粗体分册名在缩图中很醒目，部分波峰稍挤到标题区。</figcaption></figure>
+</div>
+<h3>本轮　<span class="info">按两份模型内容评阅选稿　1 稿 1 号　2 稿 1、2 号　3 稿 1、2、3 号</span></h3><div class="grid">
+<figure><div class="row"><strong>直出</strong><span>98 分</span></div>
+    <a href="png/publications-new-C.png"><img alt="publications-new-C.png" src="png/publications-new-C.png"></a><figcaption><b>技术通过</b><br>东南亚地图和相向交谈的侧脸共用断续扫描线，蓝橙底色与粗体分册名让缩略图仍能讲清两种视角。</figcaption></figure>
+<figure><div class="row"><strong>秘语 1</strong><span>90 分</span></div>
+    <a href="png/publications-new-D1.png"><img alt="publications-new-D1.png" src="png/publications-new-D1.png"></a><figcaption><b>技术通过</b>　内容 PP<br>红蓝两册都用像素缺口切断等高线，右册对话框醒目，左册抽象地形和偏小的分册名稍弱。</figcaption></figure>
+<figure><div class="row"><strong>秘语 2</strong><span>87 分</span></div>
+    <a href="png/publications-new-D2.png"><img alt="publications-new-D2.png" src="png/publications-new-D2.png"></a><figcaption><b>技术通过</b>　内容 PP<br>同样的编织纹理一边形成有缺口的网格、一边变成引号，构思巧妙，但倾斜的小号斜体分册名缩小后费眼。</figcaption></figure>
+<figure><div class="row"><strong>秘语 3</strong><span>94 分</span></div>
+    <a href="png/publications-new-D3.png"><img alt="publications-new-D3.png" src="png/publications-new-D3.png"></a><figcaption><b>技术通过</b>　内容 PP<br>像素化夕阳把通信塔远景和水上人家近景连成一组，深色底上的两行分册名缩小后仍清楚。</figcaption></figure>
+</div>
+<details><summary>本轮两份内容评阅与成图判定</summary>
+<p>1 号　P 总题与概念标注准确，蓝红两册共享像素断线，缩小可辨岛形、对话框和册名。 ／ P 统一的像素断层配蓝红两底和不同图标，缩图可读两分册名，英文总题与概念标注齐全，无虚构资料。</p>
+<p>2 号　P 总题、分册名和概念标注齐全，织带统一风格，黄绿网格与紫色引号缩小仍易区分。 ／ P 两册共用编织纹样，黄绿网格与紫色引号缩小仍易辨，英文总题、分册名和概念标注齐全，无虚构引语或数据。</p>
+<p>3 号　P 两册总题相同，日轮和像素呼应，铁塔与村屋及大字分册名缩小清晰，已标概念。 ／ P 双册共用日落和像素意象，通信塔与民居、两行分册名在缩图下清楚，总题和概念标注正确，无虚构素材。</p>
+<p>构思　1·2 D　1·3 D　2·3 D</p>
+<p>成图　1·2 D　1·3 D　2·3 D</p>
+<p>D 表示不同，R 表示重复，U 为不确定，? 表示两份评阅意见不同。</p></details></article>
+<p class="info"><a href="https://carrierid.org/offre?id=rw-4243458">需求来源</a>　由公开的东南亚数字不平等双出版物委托改编，仅做内部验证。未获客户素材、商标、正式标题或品牌手册，英文概念标题是测验条件。　<a href="#top">回到汇总</a></p></section></body></html>

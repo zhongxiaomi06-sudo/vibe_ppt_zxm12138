@@ -1,0 +1,254 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1000,
+  "height": 1500,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "fd519cf5fda4bdf71867c153c50f00e108f4d1bd41980967d3922360c2747f82",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "LLDDLLDLDDDDDDDDDDDRRDDRDDDDDDDDDDDRRDDRDDDDDDDDDDDDLLDLDDDDDDDDDDLLDLDDDDDDDDDDDRDDDRDDDDDDDRDDDRDDDDDDDLLLDLDDDDDDRDRDRDDRDDLRDDDDDDDRDRDRRDDLDLLDLLRDRRDDLLDLLRRDDRLLLLD",
+      "sha256": "f50fc4f6c71cab5e2063a897210996dc722a8a126238742c016c2e4d1748ee0f",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 3
+      },
+      "score": 77.941,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 71.43,
+        "small": 0.0,
+        "fineprint": 0.0,
+        "alignment": 97.22,
+        "rhythm": 50.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 90.13,
+        "center": [
+          0.4476,
+          0.4727
+        ],
+        "text_fill": 0.1479,
+        "detail": 0.4438,
+        "contrast_checked": 40,
+        "contrast_unknown": 0,
+        "min_contrast": 2.636
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n7"
+          ],
+          "amount": 6.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n10"
+          ],
+          "amount": 8.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n12"
+          ],
+          "amount": 3.0,
+          "target": 21.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n13"
+          ],
+          "amount": 1.0,
+          "target": 17.0
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n14"
+          ],
+          "amount": 10.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n14"
+          ],
+          "amount": 8.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n16"
+          ],
+          "amount": 7.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n17"
+          ],
+          "amount": 7.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n19"
+          ],
+          "amount": 7.0,
+          "target": 17.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n22"
+          ],
+          "amount": 5.0,
+          "target": 21.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n24"
+          ],
+          "amount": 5.0,
+          "target": 21.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n26"
+          ],
+          "amount": 5.0,
+          "target": 21.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n28"
+          ],
+          "amount": 4.0,
+          "target": 21.0
+        },
+        {
+          "kind": "edge",
+          "ids": [
+            "n29"
+          ],
+          "amount": 7.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n29"
+          ],
+          "amount": 9.0,
+          "target": 17.0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n22"
+          ],
+          "amount": 1.8637,
+          "ratio": 2.636,
+          "target": 4.5,
+          "suggested_color": "#A74A34",
+          "owner": 2
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n24"
+          ],
+          "amount": 1.8637,
+          "ratio": 2.636,
+          "target": 4.5,
+          "suggested_color": "#A74A34",
+          "owner": 2
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n26"
+          ],
+          "amount": 1.8637,
+          "ratio": 2.636,
+          "target": 4.5,
+          "suggested_color": "#A74A34",
+          "owner": 2
+        },
+        {
+          "kind": "alignment",
+          "ids": [
+            "n14",
+            "n8"
+          ],
+          "amount": 25
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n13",
+            "n10"
+          ],
+          "amount": 93.1164
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n30",
+            "n29"
+          ],
+          "amount": 386.0358
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n29",
+            "n10",
+            "n16",
+            "n19",
+            "n17"
+          ],
+          "amount": 1.0,
+          "target": 19.0
+        },
+        {
+          "kind": "rhythm",
+          "ids": [
+            "n7",
+            "n16",
+            "n18",
+            "n29"
+          ],
+          "amount": 0.9793
+        }
+      ]
+    }
+  ]
+}

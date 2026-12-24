@@ -1,0 +1,13 @@
+{
+  "task": "identity",
+  "arm": "A",
+  "input_dir": "control/identity/A",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "8103ff8f0cd8e78921b613b86a5b32ee4abd6603cd80fb54b3ff473cde472a53",
+  "seconds": 578.55,
+  "input": 70698,
+  "cached": 49944,
+  "output": 20399,
+  "status": "needs_review",
+  "count": 0
+}

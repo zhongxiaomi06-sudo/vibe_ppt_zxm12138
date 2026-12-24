@@ -1,0 +1,197 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1600,
+  "height": 900,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "e3f267204ea71b82b5816cfdce3e8fc347ebe97cebce19f1f2a18eec1be879e5",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "LLDDDDDRRDDDDDRDDDDDRLDRDRDRDRRDRLRR",
+      "sha256": "652d12ad0cfaae95a38be8e117d3d42d5e6435b52874c70fe1c819d8bc849158",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 5
+      },
+      "score": 65.419,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 0.0,
+        "fineprint": 0.0,
+        "alignment": 87.5,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 23.81,
+        "proximity": 77.78,
+        "center": [
+          0.4874,
+          0.4836
+        ],
+        "text_fill": 0.1067,
+        "detail": 0.3073,
+        "contrast_checked": 28,
+        "contrast_unknown": 0,
+        "min_contrast": 2.946
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 4.3,
+          "target": 15.3
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n3"
+          ],
+          "amount": 4.3,
+          "target": 15.3
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n4"
+          ],
+          "amount": 22.7,
+          "target": 38.7
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n6"
+          ],
+          "amount": 7.9,
+          "target": 18.9
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n10"
+          ],
+          "amount": 4.5,
+          "target": 13.5
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n1"
+          ],
+          "amount": 0.7084,
+          "ratio": 3.792,
+          "target": 4.5,
+          "suggested_color": "#65737B",
+          "owner": 9
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n8"
+          ],
+          "amount": 1.1354,
+          "ratio": 3.365,
+          "target": 4.5,
+          "suggested_color": "#5F6C70",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n9"
+          ],
+          "amount": 1.163,
+          "ratio": 3.337,
+          "target": 4.5,
+          "suggested_color": "#5F6C70",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n10"
+          ],
+          "amount": 1.5543,
+          "ratio": 2.946,
+          "target": 4.5,
+          "suggested_color": "#626C70",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n11"
+          ],
+          "amount": 0.2373,
+          "ratio": 4.263,
+          "target": 4.5,
+          "suggested_color": "#7C98A6",
+          "owner": 106
+        },
+        {
+          "kind": "alignment",
+          "ids": [
+            "n2",
+            "n3"
+          ],
+          "amount": 99
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n1",
+            "n2"
+          ],
+          "amount": 245.1875
+        },
+        {
+          "kind": "proximity",
+          "ids": [
+            "n2",
+            "n1"
+          ],
+          "amount": 125.6875
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n11",
+            "n10",
+            "n1",
+            "n6",
+            "n3"
+          ],
+          "amount": 1.0,
+          "target": 17.1
+        },
+        {
+          "kind": "hierarchy",
+          "ids": [
+            "n4",
+            "n5"
+          ],
+          "amount": 0.7619,
+          "ratio": 1.299
+        }
+      ]
+    }
+  ]
+}

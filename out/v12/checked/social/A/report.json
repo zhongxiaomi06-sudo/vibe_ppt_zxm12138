@@ -1,0 +1,196 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "needs_review",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1080,
+  "height": 1350,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "6e90cad252849fefdc117847197681a1d23ca31cfcb9ad0cbdaa09c1e85afee3",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "DDDDRDDRDDDDDDDDRDDRDDDDDDDRDDRDDRDDLRDDRDDRDDRDDRDRRDDLLDLDDDDDRDRRDDRDRRDDLLDLDRRRRRDDLLD",
+      "sha256": "3eaa776e3df2400244fce443b18cdcd5e6a70b89d186fc222a150ea2dc43ce0c",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 2,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 3
+      },
+      "score": 89.539,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 30.9,
+        "fineprint": 27.12,
+        "alignment": 99.73,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 99.27,
+        "center": [
+          0.464,
+          0.4863
+        ],
+        "text_fill": 0.1922,
+        "detail": 0.6468,
+        "contrast_checked": 35,
+        "contrast_unknown": 0,
+        "min_contrast": 2.594
+      },
+      "issues": [
+        {
+          "kind": "small",
+          "ids": [
+            "n4"
+          ],
+          "amount": 1.36,
+          "target": 18.36
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n5"
+          ],
+          "amount": 50
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n7"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "overflow",
+          "ids": [
+            "n12"
+          ],
+          "amount": 3
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n12"
+          ],
+          "amount": 14.44,
+          "target": 46.44
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n13"
+          ],
+          "amount": 3.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n14"
+          ],
+          "amount": 5.36,
+          "target": 18.36
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n15"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n17"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n19"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n20"
+          ],
+          "amount": 6.68,
+          "target": 22.68
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n22"
+          ],
+          "amount": 2.28,
+          "target": 17.28
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n4"
+          ],
+          "amount": 1.0744,
+          "ratio": 3.426,
+          "target": 4.5,
+          "suggested_color": "#B84936",
+          "owner": 0
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n7"
+          ],
+          "amount": 0.3921,
+          "ratio": 4.108,
+          "target": 4.5,
+          "suggested_color": "#133231",
+          "owner": 1
+        },
+        {
+          "kind": "contrast",
+          "ids": [
+            "n22"
+          ],
+          "amount": 0.4058,
+          "ratio": 2.594,
+          "target": 3.0,
+          "suggested_color": "#DB6147",
+          "owner": 2
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n22",
+            "n20",
+            "n2",
+            "n19",
+            "n17"
+          ],
+          "amount": 0.7288,
+          "target": 20.52
+        }
+      ]
+    }
+  ]
+}

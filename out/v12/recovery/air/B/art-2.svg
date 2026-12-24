@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="938" height="808" viewBox="0 0 938 808">
+  <defs>
+    <linearGradient id="s2-paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6F2E9"/>
+      <stop offset="1" stop-color="#E7DFD1"/>
+    </linearGradient>
+    <linearGradient id="s2-origin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8E0D2"/>
+      <stop offset="1" stop-color="#AEBFB2"/>
+    </linearGradient>
+    <linearGradient id="s2-destination" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7D6B9"/>
+      <stop offset="1" stop-color="#C8AE8D"/>
+    </linearGradient>
+    <pattern id="s2-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#152C35" opacity="0.12"/>
+    </pattern>
+    <pattern id="s2-windows" width="17" height="20" patternUnits="userSpaceOnUse">
+      <rect x="4" y="5" width="5" height="7" fill="#F1EDE3" opacity="0.65"/>
+    </pattern>
+    <clipPath id="s2-origin-clip"><circle cx="252" cy="510" r="164"/></clipPath>
+    <clipPath id="s2-destination-clip"><circle cx="686" cy="278" r="164"/></clipPath>
+    <clipPath id="s2-frame-clip"><rect x="1" y="1" width="936" height="806" rx="3"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#s2-frame-clip)">
+    <rect x="1" y="1" width="936" height="806" fill="url(#s2-paper)"/>
+    <rect x="30" y="86" width="878" height="630" fill="url(#s2-dots)" opacity="0.7"/>
+    <path d="M0 0H18V808H0Z" fill="#E6532F"/>
+    <path d="M920 0H938V808H920Z" fill="#152C35"/>
+    <path d="M0 716H938V808H0Z" fill="#F4F0E7" opacity="0.9"/>
+
+    <g fill="none" stroke="#152C35" opacity="0.14">
+      <circle cx="467" cy="390" r="341"/>
+      <circle cx="467" cy="390" r="300" stroke-dasharray="2 9"/>
+      <path d="M47 390H891M467 72V704" stroke-dasharray="2 9"/>
+      <path d="M62 665L867 95M70 690L875 120" opacity="0.6"/>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="48" y="50" fill="#152C35" font-size="12" font-weight="700" letter-spacing="2.7">TWO MARKETS  /  ONE CONNECTION</text>
+      <text x="48" y="72" fill="#65737A" font-size="10" letter-spacing="1.6">AN ABSTRACT CITY-PAIR STUDY</text>
+      <path d="M48 88H278" stroke="#152C35" stroke-width="1"/>
+      <path d="M286 88H337" stroke="#E6532F" stroke-width="3"/>
+    </g>
+
+    <circle cx="263" cy="522" r="164" fill="#152C35" opacity="0.13"/>
+    <circle cx="697" cy="290" r="164" fill="#152C35" opacity="0.13"/>
+
+    <g clip-path="url(#s2-origin-clip)">
+      <circle cx="252" cy="510" r="164" fill="url(#s2-origin)"/>
+      <circle cx="185" cy="430" r="62" fill="#F4F0E7" opacity="0.82"/>
+      <g fill="none" stroke="#F4F0E7" stroke-opacity="0.5">
+        <path d="M65 459C140 427 207 450 261 469S375 486 437 450"/>
+        <path d="M62 477C137 445 204 468 258 487S372 504 441 468"/>
+        <path d="M60 495C135 463 202 486 256 505S370 522 444 486"/>
+      </g>
+      <g fill="#152C35">
+        <path d="M82 580V518H116V490H145V580Z"/>
+        <path d="M137 580V455H178V430H193V580Z"/>
+        <path d="M185 580V500H221V472H250V580Z"/>
+        <path d="M239 580V412H274V391H291V580Z"/>
+        <path d="M283 580V477H321V448H346V580Z"/>
+        <path d="M335 580V510H374V485H411V580Z"/>
+      </g>
+      <g fill="url(#s2-windows)" opacity="0.9">
+        <rect x="145" y="463" width="42" height="111"/>
+        <rect x="246" y="423" width="39" height="151"/>
+        <rect x="291" y="483" width="48" height="91"/>
+      </g>
+      <path d="M60 584H441V690H60Z" fill="#243F45"/>
+      <path d="M78 631L414 568" stroke="#F1EDE3" stroke-opacity="0.75" stroke-width="25"/>
+      <path d="M78 631L414 568" stroke="#152C35" stroke-width="17"/>
+      <path d="M100 626L393 571" stroke="#F1EDE3" stroke-width="2" stroke-dasharray="14 12"/>
+      <g stroke="#9DB2A5" stroke-width="2" opacity="0.7">
+        <path d="M61 604H440M61 655H440M61 679H440"/>
+      </g>
+    </g>
+    <circle cx="252" cy="510" r="164" fill="none" stroke="#152C35" stroke-width="2"/>
+    <circle cx="252" cy="510" r="174" fill="none" stroke="#152C35" stroke-opacity="0.26" stroke-dasharray="2 8"/>
+
+    <g clip-path="url(#s2-destination-clip)">
+      <circle cx="686" cy="278" r="164" fill="url(#s2-destination)"/>
+      <circle cx="747" cy="203" r="68" fill="#E6532F"/>
+      <circle cx="747" cy="203" r="82" fill="none" stroke="#F1EDE3" stroke-opacity="0.55"/>
+      <g fill="none" stroke="#F4F0E7" stroke-opacity="0.46">
+        <path d="M506 237C571 204 626 221 685 247S799 272 866 230"/>
+        <path d="M505 257C570 224 625 241 684 267S798 292 868 250"/>
+        <path d="M504 277C569 244 624 261 683 287S797 312 870 270"/>
+      </g>
+      <g fill="#152C35">
+        <path d="M515 360V299H550V267H580V360Z"/>
+        <path d="M566 360V226H608V199H624V360Z"/>
+        <path d="M616 360V283H655V243H678V360Z"/>
+        <path d="M667 360V175H704V151H720V360Z"/>
+        <path d="M711 360V250H750V225H778V360Z"/>
+        <path d="M767 360V290H807V265H849V360Z"/>
+      </g>
+      <g fill="url(#s2-windows)">
+        <rect x="574" y="235" width="43" height="119"/>
+        <rect x="674" y="184" width="40" height="170"/>
+        <rect x="719" y="258" width="52" height="96"/>
+      </g>
+      <path d="M502 360H866V466H502Z" fill="#203A42"/>
+      <path d="M527 411L842 349" stroke="#F1EDE3" stroke-opacity="0.78" stroke-width="25"/>
+      <path d="M527 411L842 349" stroke="#152C35" stroke-width="17"/>
+      <path d="M546 407L823 353" stroke="#F1EDE3" stroke-width="2" stroke-dasharray="14 12"/>
+      <g stroke="#B99F80" stroke-width="2" opacity="0.75">
+        <path d="M502 382H866M502 433H866M502 457H866"/>
+      </g>
+    </g>
+    <circle cx="686" cy="278" r="164" fill="none" stroke="#152C35" stroke-width="2"/>
+    <circle cx="686" cy="278" r="174" fill="none" stroke="#152C35" stroke-opacity="0.26" stroke-dasharray="2 8"/>
+
+    <path d="M252 510C284 215 545 87 686 278" fill="none" stroke="#F1EDE3" stroke-width="18" stroke-linecap="round" opacity="0.85"/>
+    <path d="M252 510C284 215 545 87 686 278" fill="none" stroke="#E6532F" stroke-opacity="0.15" stroke-width="13" stroke-linecap="round"/>
+    <path d="M252 510C284 215 545 87 686 278" fill="none" stroke="#E6532F" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M252 510C210 573 158 614 93 645" fill="none" stroke="#E6532F" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <path d="M686 278C763 223 813 152 858 92" fill="none" stroke="#E6532F" stroke-width="1.5" stroke-dasharray="3 7"/>
+
+    <g transform="translate(252 510)">
+      <circle r="24" fill="#F1EDE3" stroke="#E6532F" stroke-width="2"/>
+      <circle r="8" fill="#E6532F"/>
+      <path d="M-36 0H-27M27 0H36M0-36V-27M0 27V36" stroke="#E6532F"/>
+    </g>
+    <g transform="translate(686 278)">
+      <circle r="24" fill="#F1EDE3" stroke="#E6532F" stroke-width="2"/>
+      <circle r="8" fill="#E6532F"/>
+      <path d="M-36 0H-27M27 0H36M0-36V-27M0 27V36" stroke="#E6532F"/>
+    </g>
+
+    <g transform="translate(487 174) rotate(-5)">
+      <path d="M-34 -2L-11 -5L2 -28L9 -28L6 -5L28 -2Q36 0 28 3L6 6L9 28L2 28L-11 6L-34 3L-41 10L-45 10L-42 1L-45 -9L-41 -9Z" fill="#F1EDE3" stroke="#F1EDE3" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M-34 -2L-11 -5L2 -28L9 -28L6 -5L28 -2Q36 0 28 3L6 6L9 28L2 28L-11 6L-34 3L-41 10L-45 10L-42 1L-45 -9L-41 -9Z" fill="#152C35"/>
+    </g>
+
+    <g transform="translate(375 91)">
+      <rect width="218" height="42" rx="2" fill="#E6532F"/>
+      <text x="109" y="26" text-anchor="middle" fill="#FFF8EC" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.9">PROPOSED CONNECTION</text>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="85" y="704" fill="#152C35" font-size="12" font-weight="700" letter-spacing="2.1">ORIGIN MARKET</text>
+      <path d="M85 683H211" stroke="#E6532F" stroke-width="2"/>
+      <text x="608" y="486" fill="#152C35" font-size="12" font-weight="700" letter-spacing="2.1">DESTINATION MARKET</text>
+      <path d="M608 465H767" stroke="#E6532F" stroke-width="2"/>
+    </g>
+
+    <g transform="translate(417 521) rotate(-7 101 76)">
+      <rect x="5" y="7" width="202" height="150" fill="#152C35" opacity="0.12"/>
+      <rect width="202" height="150" fill="#F8F4EB" stroke="#152C35" stroke-width="1.5"/>
+      <path d="M16 42H186M16 113H186" stroke="#152C35" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+      <circle cx="16" cy="75" r="5" fill="#E7DFD1"/>
+      <circle cx="186" cy="75" r="5" fill="#E7DFD1"/>
+      <text x="18" y="26" fill="#152C35" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.8">ROUTE HYPOTHESIS</text>
+      <circle cx="41" cy="77" r="8" fill="none" stroke="#152C35" stroke-width="2"/>
+      <circle cx="161" cy="77" r="8" fill="none" stroke="#152C35" stroke-width="2"/>
+      <path d="M51 77C80 45 124 45 151 77" fill="none" stroke="#E6532F" stroke-width="3"/>
+      <path d="M53 77H149" stroke="#152C35" stroke-opacity="0.32" stroke-dasharray="2 5"/>
+      <text x="18" y="134" fill="#5F6E72" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.4">CITY PAIR  /  NOT TO SCALE</text>
+    </g>
+
+    <g stroke="#152C35" stroke-width="1" opacity="0.5">
+      <path d="M899 112V670"/>
+      <path d="M890 112H908M894 152H908M894 192H908M890 232H908M894 272H908M894 312H908M890 352H908M894 392H908M894 432H908M890 472H908M894 512H908M894 552H908M890 592H908M894 632H908M890 670H908"/>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path d="M48 739H890" stroke="#152C35" stroke-opacity="0.4"/>
+      <circle cx="58" cy="768" r="4" fill="#E6532F"/>
+      <text x="74" y="772" fill="#152C35" font-size="10" font-weight="700" letter-spacing="1.6">CITY PAIR</text>
+      <path d="M196 768H303" stroke="#152C35" stroke-opacity="0.3"/>
+      <circle cx="333" cy="768" r="4" fill="#E6532F"/>
+      <text x="349" y="772" fill="#152C35" font-size="10" font-weight="700" letter-spacing="1.6">CONNECTION</text>
+      <path d="M489 768H596" stroke="#152C35" stroke-opacity="0.3"/>
+      <circle cx="626" cy="768" r="4" fill="#E6532F"/>
+      <text x="642" y="772" fill="#152C35" font-size="10" font-weight="700" letter-spacing="1.6">NETWORK ROLE</text>
+    </g>
+    <rect x="1" y="1" width="936" height="806" fill="none" stroke="#152C35" stroke-opacity="0.45"/>
+  </g>
+</svg>

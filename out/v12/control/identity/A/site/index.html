@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200, initial-scale=1.0">
+<title>Chocoline — Café &amp; Bakeshop Brand Proposal</title>
+<style>
+  :root{
+    --cocoa:#352019;
+    --cocoa-2:#5b382b;
+    --cream:#f5ecdf;
+    --paper:#fffaf2;
+    --caramel:#dfa269;
+    --rust:#c86445;
+    --pistachio:#a9b08d;
+    --sage:#e1e4d5;
+    --muted:#8a776b;
+    --line:#ddcfbf;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;width:1200px;height:1200px;background:var(--cream)}
+  body{font-family:Arial,Helvetica,sans-serif;color:var(--cocoa)}
+  main{position:absolute;left:0;top:0;width:1200px;height:1200px;overflow:hidden;background:var(--cream)}
+  .paper-card{position:absolute;background:var(--paper);border:1px solid rgba(53,32,25,.10);border-radius:24px;box-shadow:0 7px 20px rgba(70,42,28,.045)}
+  .eyebrow{font-size:10px;line-height:1;font-weight:700;letter-spacing:2.1px;text-transform:uppercase}
+  .micro{font-size:9px;line-height:1.2;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+  .serif{font-family:Georgia,'Times New Roman',serif}
+  .wordmark{font-family:Arial,Helvetica,sans-serif;font-weight:900;letter-spacing:-4px}
+  .muted{color:var(--muted)}
+  .hairline{height:1px;background:var(--line)}
+  svg{display:block}
+</style>
+</head>
+<body>
+<main>
+  <svg width="0" height="0" style="position:absolute" data-role="decor" aria-hidden="true">
+    <defs>
+      <symbol id="c-line" viewBox="0 0 120 120">
+        <path d="M91 25C81 16 69 12 55 12C30 12 11 32 11 59C11 86 30 106 56 106C71 106 83 101 93 91" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round"/>
+        <path d="M48 59H88" fill="none" stroke="var(--mark-accent,#dfa269)" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="106" cy="59" r="6" fill="var(--mark-accent,#dfa269)"/>
+      </symbol>
+      <symbol id="i-shortbread" viewBox="0 0 30 30">
+        <rect x="3" y="7" width="24" height="16" rx="8" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M10 10.5L8 15M16 10.5L14 15M22 10.5L20 15M11 18.5h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-pizza" viewBox="0 0 30 30">
+        <circle cx="15" cy="15" r="11.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="15" cy="15" r="8.5" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="11" cy="11" r="2" fill="currentColor"/><circle cx="19" cy="13" r="2" fill="currentColor"/><circle cx="14" cy="20" r="2" fill="currentColor"/>
+        <path d="M9 18l2-2M20 19l2-2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-cupcake" viewBox="0 0 30 30">
+        <path d="M7 15h16l-2.5 11h-11zM10 18l1 6M15 18v6M20 18l-1 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M8 14c-2-3 1-6 4-5c-1-4 5-6 7-2c4-1 6 4 3 7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        <circle cx="17" cy="4" r="1.4" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-cookie" viewBox="0 0 30 30">
+        <path d="M23 7c-4-4-11-4-15 0s-5 11-1 15s11 5 15 1c2-2 3-4 3-7c-3 1-5-1-4-4c-3 1-5-2-3-4c1-1 3-1 5-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="10" cy="12" r="1.6" fill="currentColor"/><circle cx="16" cy="18" r="1.6" fill="currentColor"/><circle cx="9" cy="20" r="1.3" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-chocolate" viewBox="0 0 30 30">
+        <path d="M5 11h17v9c0 4-3 6-7 6h-3c-4 0-7-2-7-6zM22 13h2c4 0 4 7 0 7h-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M10 8c-2-2 2-3 0-5M16 8c-2-2 2-3 0-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M8 15h11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </symbol>
+      <filter id="soft-shadow" x="-30%" y="-50%" width="160%" height="220%">
+        <feGaussianBlur stdDeviation="8"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <div data-role="background" style="position:absolute;inset:0;background-image:radial-gradient(rgba(53,32,25,.065) .7px,transparent .7px);background-size:12px 12px;opacity:.32"></div>
+  <div data-role="decor" style="position:absolute;right:-84px;top:-94px;width:270px;height:270px;border:1px solid rgba(53,32,25,.10);border-radius:50%"></div>
+  <div data-role="decor" style="position:absolute;left:-36px;bottom:92px;width:90px;height:90px;border:14px solid rgba(223,162,105,.16);border-radius:50%"></div>
+
+  <header data-role="title" style="position:absolute;left:48px;top:30px;width:1104px;height:54px;border-bottom:1px solid rgba(53,32,25,.22)">
+    <div style="position:absolute;left:0;top:0;display:flex;align-items:center;gap:10px;color:var(--cocoa)">
+      <svg width="29" height="29" viewBox="0 0 120 120"><use href="#c-line"/></svg>
+      <span style="font-size:14px;font-weight:900;letter-spacing:2.4px">CHOCOLINE</span>
+      <span style="margin-left:7px;padding-left:17px;border-left:1px solid rgba(53,32,25,.25);font-size:9px;font-weight:700;letter-spacing:1.7px">CAFÉ + BAKESHOP</span>
+    </div>
+    <div style="position:absolute;right:0;top:8px;text-align:right">
+      <div class="eyebrow">English brand proposal</div>
+      <div style="margin-top:7px;font-size:9px;letter-spacing:1.4px;color:var(--muted)">IDENTITY + PACKAGING&nbsp;&nbsp; / &nbsp;&nbsp;CONCEPT 01</div>
+    </div>
+  </header>
+
+  <section data-role="visual" data-group="primary-identity" style="position:absolute;left:48px;top:98px;width:704px;height:322px;border-radius:26px;overflow:hidden;background:var(--cocoa);color:var(--cream);box-shadow:0 10px 24px rgba(53,32,25,.13)">
+    <div style="position:absolute;right:-46px;top:-66px;width:220px;height:220px;border:1px solid rgba(245,236,223,.12);border-radius:50%"></div>
+    <div style="position:absolute;right:33px;top:32px;width:7px;height:7px;border-radius:50%;background:var(--caramel);box-shadow:18px 0 0 var(--rust),36px 0 0 var(--pistachio)"></div>
+    <div class="eyebrow" style="position:absolute;left:30px;top:28px;color:var(--caramel)">The primary lockup</div>
+    <div class="micro" style="position:absolute;right:30px;top:28px;color:rgba(245,236,223,.64)">Café culture / everyday joy</div>
+    <svg x="0" y="0" width="640" height="178" viewBox="0 0 640 178" style="position:absolute;left:28px;top:66px;color:var(--cream)">
+      <use href="#c-line" x="5" y="11" width="143" height="143"/>
+      <text x="174" y="105" fill="var(--cream)" class="wordmark" font-size="88">chocoline</text>
+      <text x="180" y="143" fill="var(--caramel)" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="4.1">A LITTLE LINE OF JOY</text>
+    </svg>
+    <div style="position:absolute;left:30px;right:30px;bottom:55px;height:1px;background:rgba(245,236,223,.18)"></div>
+    <div style="position:absolute;left:30px;bottom:25px;display:flex;align-items:center;gap:9px">
+      <span style="width:24px;height:5px;border-radius:5px;background:var(--caramel)"></span>
+      <span class="micro" style="color:rgba(245,236,223,.82)">Baked fresh. Boxed with care.</span>
+    </div>
+    <div class="micro" style="position:absolute;right:30px;bottom:25px;color:rgba(245,236,223,.55)">C / COCOA / CONNECTION</div>
+  </section>
+
+  <section data-role="body" data-group="primary-identity" class="paper-card" style="left:776px;top:98px;width:376px;height:322px;padding:27px 28px">
+    <div class="eyebrow" style="color:var(--rust)">Brand essence</div>
+    <div class="serif" style="margin-top:17px;font-size:43px;line-height:1.03;letter-spacing:-1.7px">A little line<br>of joy.</div>
+    <p style="margin:16px 0 0;font-size:13.5px;line-height:1.48;color:#725e53">A friendly café identity drawn from one<br>generous chocolate stroke.</p>
+    <div style="position:absolute;left:28px;top:208px;display:flex;gap:7px">
+      <span class="micro" style="padding:7px 10px;border:1px solid var(--line);border-radius:20px">Warm</span>
+      <span class="micro" style="padding:7px 10px;border:1px solid var(--line);border-radius:20px">Modern</span>
+      <span class="micro" style="padding:7px 10px;border:1px solid var(--line);border-radius:20px">Memorable</span>
+    </div>
+    <div style="position:absolute;left:28px;right:28px;top:252px;display:flex;justify-content:space-between">
+      <div style="width:48px;text-align:center"><div style="height:27px;border-radius:8px;background:var(--cocoa)"></div><div style="margin-top:8px;font-size:8px;font-weight:700;letter-spacing:.6px">COCOA</div></div>
+      <div style="width:48px;text-align:center"><div style="height:27px;border-radius:8px;background:var(--cream);border:1px solid var(--line)"></div><div style="margin-top:8px;font-size:8px;font-weight:700;letter-spacing:.6px">CREAM</div></div>
+      <div style="width:48px;text-align:center"><div style="height:27px;border-radius:8px;background:var(--caramel)"></div><div style="margin-top:8px;font-size:8px;font-weight:700;letter-spacing:.3px">CARAMEL</div></div>
+      <div style="width:48px;text-align:center"><div style="height:27px;border-radius:8px;background:var(--pistachio)"></div><div style="margin-top:8px;font-size:8px;font-weight:700;letter-spacing:.1px">PISTACHIO</div></div>
+      <div style="width:48px;text-align:center"><div style="height:27px;border-radius:8px;background:var(--rust)"></div><div style="margin-top:8px;font-size:8px;font-weight:700;letter-spacing:.6px">CHERRY</div></div>
+    </div>
+  </section>
+
+  <section data-role="visual" data-group="packaging" class="paper-card" style="left:48px;top:444px;width:704px;height:372px;overflow:hidden">
+    <div class="eyebrow" style="position:absolute;left:24px;top:24px">01 / Packaging in the wild</div>
+    <div class="micro muted" style="position:absolute;right:24px;top:24px">Kraft + cocoa + caramel</div>
+    <svg width="668" height="280" viewBox="0 0 668 280" style="position:absolute;left:18px;top:53px">
+      <defs>
+        <pattern id="kraft-speckle" width="17" height="17" patternUnits="userSpaceOnUse">
+          <circle cx="3" cy="5" r=".7" fill="#6f5037" opacity=".16"/>
+          <circle cx="13" cy="12" r=".5" fill="#fff8e9" opacity=".28"/>
+          <path d="M7 15l2-1" stroke="#6f5037" stroke-width=".5" opacity=".12"/>
+        </pattern>
+      </defs>
+      <ellipse cx="335" cy="253" rx="249" ry="17" fill="#4d2f22" opacity=".15" filter="url(#soft-shadow)"/>
+      <path d="M90 72L430 34L568 110L228 154Z" fill="#d8b88c" stroke="#a27f5c" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M90 72L228 154V274L90 190Z" fill="#b88e63" stroke="#98724f" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M228 154L568 110V230L228 274Z" fill="#caa476" stroke="#98724f" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M90 72L430 34L568 110L228 154Z" fill="url(#kraft-speckle)"/>
+      <path d="M90 72L228 154V274L90 190Z" fill="url(#kraft-speckle)" opacity=".65"/>
+      <path d="M228 154L568 110V230L228 274Z" fill="url(#kraft-speckle)" opacity=".7"/>
+      <path d="M104 79L226 150M239 159L555 118" fill="none" stroke="#f0d6b1" stroke-width="1.2" opacity=".65"/>
+      <path d="M222 59L342 44L480 120L360 135Z" fill="var(--cocoa)"/>
+      <path d="M360 135L480 120V240L360 260Z" fill="var(--cocoa)"/>
+      <path d="M222 59L360 135V260" fill="none" stroke="#64483a" stroke-width="1"/>
+      <g transform="matrix(.75,-.093,.9,.55,265 65)" style="color:var(--cream);--mark-accent:var(--caramel)">
+        <use href="#c-line" width="64" height="64"/>
+      </g>
+      <g transform="matrix(1,-.147,0,1,370 161)" style="color:var(--cream);--mark-accent:var(--caramel)">
+        <use href="#c-line" width="34" height="34"/>
+        <text x="41" y="24" fill="var(--cream)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="900" letter-spacing="-.9">chocoline</text>
+        <text x="42" y="36" fill="var(--caramel)" font-family="Arial,Helvetica,sans-serif" font-size="4.7" font-weight="700" letter-spacing="1">A LITTLE LINE OF JOY</text>
+      </g>
+      <g transform="translate(492 79) rotate(-7) scale(1 .68)">
+        <circle r="40" fill="var(--rust)" stroke="var(--cocoa)" stroke-width="2"/>
+        <circle r="33.5" fill="none" stroke="var(--cream)" stroke-width="1.2" stroke-dasharray="2 3"/>
+        <g transform="translate(-20 -25)" style="color:var(--cream);--mark-accent:var(--cream)">
+          <use href="#c-line" width="40" height="40"/>
+        </g>
+        <text x="0" y="24" text-anchor="middle" fill="var(--cream)" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="700" letter-spacing="1.2">SEALED WITH JOY</text>
+      </g>
+      <g transform="translate(119 139) rotate(30)" opacity=".75">
+        <path d="M0 0h44" stroke="#6f5037" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="54" cy="0" r="3" fill="#6f5037"/>
+        <text x="0" y="18" fill="#6f5037" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="700" letter-spacing="1.4">GOOD THINGS INSIDE</text>
+      </g>
+      <path d="M506 168l35-5" stroke="#9b7652" stroke-width="1"/>
+      <text x="524" y="183" text-anchor="middle" transform="rotate(-7.5 524 183)" fill="#876445" font-family="Arial,Helvetica,sans-serif" font-size="7" font-weight="700" letter-spacing="1">BAKED FRESH</text>
+      <circle cx="72" cy="213" r="3" fill="var(--caramel)"/><circle cx="84" cy="217" r="2" fill="var(--rust)"/>
+      <path d="M580 77h25M592.5 64.5v25" stroke="var(--pistachio)" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <div style="position:absolute;left:24px;right:24px;bottom:18px;border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;align-items:center">
+      <span class="micro">One mark. Every box.</span>
+      <span style="font-size:10px;color:var(--muted)">Paper sleeve + 70 mm closure seal / easy to repeat</span>
+    </div>
+  </section>
+
+  <section data-role="visual" data-group="packaging" style="position:absolute;left:776px;top:444px;width:376px;height:372px;border-radius:24px;background:var(--sage);border:1px solid rgba(53,32,25,.10);overflow:hidden">
+    <div class="eyebrow" style="position:absolute;left:24px;top:24px">The closure seal</div>
+    <div class="micro" style="position:absolute;right:24px;top:24px;color:#6f775f">02 / 70 mm</div>
+    <svg width="260" height="260" viewBox="0 0 260 260" style="position:absolute;left:58px;top:47px">
+      <defs>
+        <path id="seal-top" d="M42 126A88 88 0 0 1 218 126"/>
+        <path id="seal-bottom" d="M44 146A88 88 0 0 0 216 146"/>
+      </defs>
+      <circle cx="130" cy="130" r="123" fill="var(--caramel)" stroke="var(--cocoa)" stroke-width="2.5"/>
+      <circle cx="130" cy="130" r="111" fill="none" stroke="var(--cocoa)" stroke-width="1.2" stroke-dasharray="2 5" opacity=".75"/>
+      <text fill="var(--cocoa)" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1.65">
+        <textPath href="#seal-top" startOffset="50%" text-anchor="middle">CHOCOLINE • CAFÉ + BAKESHOP</textPath>
+      </text>
+      <text fill="var(--cocoa)" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.55">
+        <textPath href="#seal-bottom" startOffset="50%" text-anchor="middle">SEALED WITH JOY • BAKED FRESH</textPath>
+      </text>
+      <g style="color:var(--cocoa);--mark-accent:var(--cocoa)">
+        <use href="#c-line" x="80" y="67" width="100" height="100"/>
+      </g>
+      <text x="130" y="188" text-anchor="middle" fill="var(--cocoa)" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.5">chocoline</text>
+      <path d="M101 199h58" stroke="var(--cocoa)" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="94" cy="199" r="2.5" fill="var(--cocoa)"/>
+      <path d="M33 128h10M38 123v10M217 128h10M222 123v10" stroke="var(--cocoa)" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    <div style="position:absolute;left:24px;right:24px;bottom:17px;border-top:1px solid rgba(53,32,25,.18);padding-top:12px;display:flex;align-items:center;justify-content:space-between">
+      <div><div class="micro">Kiss-cut paper sticker</div><div style="margin-top:5px;font-size:9px;color:#6f775f">Two inks / no fine detail</div></div>
+      <div style="display:flex;align-items:flex-end;gap:9px;color:var(--cocoa)">
+        <svg width="22" height="22" viewBox="0 0 120 120" style="--mark-accent:currentColor"><use href="#c-line"/></svg>
+        <svg width="30" height="30" viewBox="0 0 120 120" style="--mark-accent:currentColor"><use href="#c-line"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section data-role="body" data-group="wordmarks" class="paper-card" style="left:48px;top:840px;width:1104px;height:276px">
+    <div class="eyebrow" style="position:absolute;left:24px;top:24px">02 / Name exploration</div>
+    <div class="micro muted" style="position:absolute;left:235px;top:24px">One name, four moods</div>
+    <div style="position:absolute;left:728px;top:22px;bottom:22px;width:1px;background:var(--line)"></div>
+    <div class="eyebrow" style="position:absolute;left:752px;top:24px">03 / Small, but clear</div>
+
+    <div style="position:absolute;left:24px;top:57px;width:326px;height:80px;border:1px solid #e4d8c9;border-radius:14px;background:#f8f1e7">
+      <div class="micro muted" style="position:absolute;left:14px;top:12px">A / Primary lowercase</div>
+      <div style="position:absolute;left:14px;top:29px;display:flex;align-items:center;color:var(--cocoa)">
+        <svg width="39" height="39" viewBox="0 0 120 120"><use href="#c-line"/></svg>
+        <span class="wordmark" style="margin-left:10px;font-size:40px;line-height:1">chocoline</span>
+      </div>
+    </div>
+    <div style="position:absolute;left:366px;top:57px;width:326px;height:80px;border:1px solid #e4d8c9;border-radius:14px;background:#f8f1e7">
+      <div class="micro muted" style="position:absolute;left:14px;top:12px">B / Open + spaced</div>
+      <div style="position:absolute;left:14px;right:14px;top:37px;text-align:center;font-size:27px;font-weight:900;letter-spacing:2.2px">CHOCO LINE</div>
+      <div style="position:absolute;left:118px;right:118px;bottom:10px;height:3px;border-radius:2px;background:var(--caramel)"></div>
+    </div>
+    <div style="position:absolute;left:24px;top:149px;width:326px;height:80px;border:1px solid #e4d8c9;border-radius:14px;background:#f8f1e7">
+      <div class="micro muted" style="position:absolute;left:14px;top:12px">C / Rhythmic hyphen</div>
+      <div style="position:absolute;left:14px;right:14px;top:36px;text-align:center;font-size:29px;font-weight:900;letter-spacing:.6px">CHOCO<span style="color:var(--rust)">-</span>LINE</div>
+      <div class="micro" style="position:absolute;right:13px;bottom:9px;font-size:7px;color:#aa9688">CRAFTED</div>
+    </div>
+    <div style="position:absolute;left:366px;top:149px;width:326px;height:80px;border:1px solid #e4d8c9;border-radius:14px;background:#f8f1e7">
+      <div class="micro muted" style="position:absolute;left:14px;top:12px">D / Camel case</div>
+      <div style="position:absolute;left:14px;right:14px;top:34px;text-align:center;font-size:37px;font-weight:900;letter-spacing:-1.9px">Choco<span style="color:var(--rust)">Line</span></div>
+      <div class="micro" style="position:absolute;right:13px;bottom:9px;font-size:7px;color:#aa9688">DIGITAL</div>
+    </div>
+    <div style="position:absolute;left:24px;bottom:13px;font-size:9px;color:var(--muted)">Recommended: lowercase for warmth; uppercase lockups for stamps, sleeves and signage.</div>
+
+    <div style="position:absolute;left:752px;right:24px;top:56px;height:102px;border-bottom:1px solid var(--line);display:flex;align-items:flex-end;justify-content:space-around;padding:0 7px 14px;color:var(--cocoa)">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="64" height="64" viewBox="0 0 120 120"><use href="#c-line"/></svg><span class="micro muted" style="font-size:8px">64 PX</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="40" height="40" viewBox="0 0 120 120"><use href="#c-line"/></svg><span class="micro muted" style="font-size:8px">40 PX</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="24" height="24" viewBox="0 0 120 120"><use href="#c-line"/></svg><span class="micro muted" style="font-size:8px">24 PX</span></div>
+    </div>
+    <div style="position:absolute;left:752px;top:174px;font-size:15px;font-weight:800">The C-Line</div>
+    <p style="position:absolute;left:752px;right:24px;top:197px;margin:0;font-size:12px;line-height:1.45;color:#725e53">A bold C, one cocoa stroke and one crumb.<br>No fine detail to disappear—from cup<br>stamp to storefront.</p>
+    <div class="micro" style="position:absolute;left:752px;bottom:13px;color:var(--rust);font-size:8px">ONE-COLOUR READY / 24 PX MINIMUM</div>
+  </section>
+
+  <footer data-role="meta" style="position:absolute;left:48px;top:1136px;width:1104px;height:37px;border-top:1px solid rgba(53,32,25,.20);border-bottom:1px solid rgba(53,32,25,.20);display:flex;align-items:center">
+    <div style="flex:1;height:24px;display:flex;align-items:center;justify-content:center;gap:8px;border-right:1px solid rgba(53,32,25,.16)"><svg width="23" height="23" viewBox="0 0 30 30"><use href="#i-shortbread"/></svg><span class="micro" style="font-size:8.7px;letter-spacing:.7px">Turkish shortbread</span></div>
+    <div style="flex:1;height:24px;display:flex;align-items:center;justify-content:center;gap:8px;border-right:1px solid rgba(53,32,25,.16)"><svg width="23" height="23" viewBox="0 0 30 30"><use href="#i-pizza"/></svg><span class="micro" style="font-size:8.7px;letter-spacing:.7px">Mini pizza</span></div>
+    <div style="flex:1;height:24px;display:flex;align-items:center;justify-content:center;gap:8px;border-right:1px solid rgba(53,32,25,.16)"><svg width="23" height="23" viewBox="0 0 30 30"><use href="#i-cupcake"/></svg><span class="micro" style="font-size:8.7px;letter-spacing:.7px">Cupcakes</span></div>
+    <div style="flex:1;height:24px;display:flex;align-items:center;justify-content:center;gap:8px;border-right:1px solid rgba(53,32,25,.16)"><svg width="23" height="23" viewBox="0 0 30 30"><use href="#i-cookie"/></svg><span class="micro" style="font-size:8.7px;letter-spacing:.7px">Cookies</span></div>
+    <div style="flex:1;height:24px;display:flex;align-items:center;justify-content:center;gap:8px"><svg width="23" height="23" viewBox="0 0 30 30"><use href="#i-chocolate"/></svg><span class="micro" style="font-size:8.7px;letter-spacing:.7px">Hot chocolate</span></div>
+  </footer>
+  <div data-role="source" style="position:absolute;left:48px;top:1183px;width:1104px;display:flex;justify-content:space-between;font-size:8px;font-weight:700;letter-spacing:1.25px;color:var(--muted)">
+    <span>CHOCOLINE / THE C-LINE IDENTITY SYSTEM</span>
+    <span>PRIMARY MARK • PACKAGING SLEEVE • CLOSURE SEAL • WORDMARK FAMILY</span>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,120 @@
+{
+  "pages": [
+    {
+      "code": "D3",
+      "png": "publications-new-D3.png",
+      "sha256": "ce7ce1c6e7f5581fb9b5dc55d43586d05b0dbc71f67c0035b4c7e8d0ccb0362b",
+      "width": 470,
+      "height": 744,
+      "coverage": 39.7,
+      "covers": [
+        [
+          76,
+          165,
+          470,
+          744
+        ],
+        [
+          594,
+          165,
+          470,
+          744
+        ]
+      ],
+      "outside": [
+        1141,
+        436,
+        403,
+        289
+      ]
+    },
+    {
+      "code": "B2",
+      "png": "publications-new-B2.png",
+      "sha256": "4dcda20cc2682625f831f42a140070f68e144b949792d5152dbe3438027f8585",
+      "width": 390,
+      "height": 560,
+      "coverage": 24.8,
+      "covers": [
+        [
+          329,
+          436,
+          390,
+          560
+        ],
+        [
+          881,
+          436,
+          390,
+          560
+        ]
+      ],
+      "outside": [
+        69,
+        162,
+        663,
+        185
+      ]
+    },
+    {
+      "code": "C",
+      "png": "publications-new-C.png",
+      "sha256": "70417160a6df352af005edba00db81d7dad270ca3f83e7a3c2707a50917ba956",
+      "width": 602,
+      "height": 842,
+      "coverage": 57.6,
+      "covers": [
+        [
+          158,
+          108,
+          602,
+          842
+        ],
+        [
+          840,
+          108,
+          602,
+          842
+        ]
+      ],
+      "outside": null
+    }
+  ],
+  "records": {
+    "B1": {
+      "repetitions": 3,
+      "source": "recovery/publications/B/art-1.svg",
+      "sha256": "14c6e9b350cfd1c62e7d9669358a575f3cc0e16828cdcad554692fa97cbff9ee"
+    },
+    "B2": {
+      "repetitions": 3,
+      "source": "recovery/publications/B/art-2.svg",
+      "sha256": "4de73ed5a3522c5f9fb5271333a1b3fdf5e910bb9962e6f757e91fd02332c347"
+    },
+    "B3": {
+      "repetitions": 3,
+      "source": "recovery/publications/B/art-3.svg",
+      "sha256": "432e88c481c5ab39e7d631acbcc8b6155c241ca93b6b7a427a86aafe0e3f22d7"
+    },
+    "D1": {
+      "repetitions": 3,
+      "source": "host-engine/publications/D/art-1.svg",
+      "sha256": "0f2ca2bd6b5f1fd2dc1f182a3e141103aa2dabcdb6651068620b8ee8dd1a3600"
+    },
+    "D2": {
+      "repetitions": 3,
+      "source": "host-engine/publications/D/art-2.svg",
+      "sha256": "1a2e0fb8b6af9fd22d7d0e71095bf513a7af110d9a9e339f57affb40e6a66824"
+    },
+    "D3": {
+      "repetitions": 3,
+      "source": "host-engine/publications/D/art-3.svg",
+      "sha256": "0e103e989ff9f86e040c64716db70f1ce00bd1ea10e103e6fe8b3c20938b50ab"
+    },
+    "C": {
+      "repetitions": 2,
+      "source": "checked/publications/C/source.html",
+      "sha256": "981afc91a489a23aed159d3240284a2e1beb21ca847c77254a131cbbcf126649"
+    }
+  }
+}

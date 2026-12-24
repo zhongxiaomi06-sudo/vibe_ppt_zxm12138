@@ -1,0 +1,66 @@
+[
+  {
+    "time": 1797785390750,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 181,
+    "output": 1695,
+    "inputCacheRead": 1024,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797785408277,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 1750,
+    "output": 684,
+    "inputCacheRead": 1205,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797785424243,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 739,
+    "output": 540,
+    "inputCacheRead": 2955,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797785584303,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 1835,
+    "output": 6319,
+    "inputCacheRead": 3694,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797785713653,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 6391,
+    "output": 5326,
+    "inputCacheRead": 5529,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797785887737,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 5398,
+    "output": 7372,
+    "inputCacheRead": 11920,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797785892063,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 7444,
+    "output": 66,
+    "inputCacheRead": 17318,
+    "inputCacheCreation": 0
+  },
+  {
+    "time": 1797785908323,
+    "model": "kimi-code/k3.1-pro",
+    "inputOther": 138,
+    "output": 522,
+    "inputCacheRead": 24762,
+    "inputCacheCreation": 0
+  }
+]

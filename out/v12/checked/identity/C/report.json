@@ -1,0 +1,107 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "verified",
+  "selected": "authored",
+  "reason": "observe",
+  "width": 1200,
+  "height": 1200,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "a5268baa67a96f116ecc57a60e8c01b0e9d3ef0d02084a5a1bd267389a7b86b4",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRDDRDDLDDDDDDDRDDDRRDRRRDDD",
+      "sha256": "04b9567c2792f7f70e59028662b1b56285412ba57ba9715fbaeac651a09d3b33",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 89.326,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 57.14,
+        "small": 73.86,
+        "fineprint": 69.97,
+        "alignment": 66.67,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.4905,
+          0.5364
+        ],
+        "text_fill": 0.0139,
+        "detail": 0.4665,
+        "contrast_checked": 9,
+        "contrast_unknown": 0,
+        "min_contrast": 5.752
+      },
+      "issues": [
+        {
+          "kind": "edge",
+          "ids": [
+            "n0"
+          ],
+          "amount": 18.0
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n1"
+          ],
+          "amount": 2.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n2"
+          ],
+          "amount": 2.4,
+          "target": 20.4
+        },
+        {
+          "kind": "small",
+          "ids": [
+            "n5"
+          ],
+          "amount": 1.2,
+          "target": 25.2
+        },
+        {
+          "kind": "alignment",
+          "ids": [
+            "n5",
+            "n2"
+          ],
+          "amount": 229.3281
+        },
+        {
+          "kind": "fineprint",
+          "ids": [
+            "n7",
+            "n8",
+            "n2",
+            "n1"
+          ],
+          "amount": 0.3003,
+          "target": 22.8
+        }
+      ]
+    }
+  ]
+}

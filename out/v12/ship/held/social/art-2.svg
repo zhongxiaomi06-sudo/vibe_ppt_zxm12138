@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 817">
+  <defs>
+    <clipPath id="fitPanel"><rect width="944" height="817" rx="34"/></clipPath>
+    <marker id="fitArrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#FFF2E8"/>
+    </marker>
+    <path id="tapeCurve" d="M-70 671C84 546 152 710 297 707C445 704 448 590 580 583C723 575 771 727 1012 618"/>
+  </defs>
+  <g clip-path="url(#fitPanel)">
+    <rect width="944" height="817" fill="#24352C"/>
+    <path d="M-63 93C130-35 273 30 332 134C392 240 558 182 645 83C731-15 872-8 1007 62V-30H-63Z" fill="#314A3D"/>
+    <circle cx="474" cy="400" r="314" fill="#2C4236" stroke="#3D5748" stroke-width="3"/>
+    <circle cx="474" cy="400" r="278" fill="none" stroke="#FFF2E8" stroke-width="2" stroke-dasharray="3 15" opacity=".18"/>
+    <path d="M30 499C119 445 150 405 172 332M814 273C863 324 890 384 915 463" fill="none" stroke="#D93A5F" stroke-width="18" stroke-linecap="round" opacity=".55"/>
+
+    <!-- Sculptural hanger -->
+    <path d="M471 151V125C471 108 484 100 496 94C513 85 518 67 508 52C498 37 475 35 461 47C453 54 450 63 450 72" fill="none" stroke="#FFF2E8" stroke-width="12" stroke-linecap="round"/>
+    <path d="M188 236L451 145C465 140 480 140 494 145L756 236" fill="none" stroke="#FFF2E8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="472" cy="145" r="11" fill="#D93A5F"/>
+
+    <!-- T-shirt shadow and body -->
+    <path d="M350 164L260 190L120 316L212 420L290 352L278 506C396 536 548 536 666 506L654 352L732 420L824 316L684 190L594 164C574 194 524 209 472 209C420 209 370 194 350 164Z" fill="#15231C" opacity=".75"/>
+    <path d="M350 150L260 176L120 302L212 406L290 338L278 492C396 522 548 522 666 492L654 338L732 406L824 302L684 190L684 176L594 150C574 180 524 195 472 195C420 195 370 180 350 150Z" fill="#D93A5F" stroke="#17271F" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M350 150C370 180 420 195 472 195C524 195 574 180 594 150L557 137C543 155 510 165 472 165C434 165 401 155 387 137Z" fill="#A92849" stroke="#17271F" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M401 149C418 160 443 166 472 166C501 166 526 160 543 149" fill="none" stroke="#F585A2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M145 306L218 382M799 306L726 382" stroke="#F585A2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M291 466C403 491 541 491 653 466" fill="none" stroke="#F585A2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M329 216C316 284 315 367 320 445M615 216C628 284 629 367 624 445" fill="none" stroke="#B62D50" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+
+    <!-- Chest, sleeve and body measurement guides -->
+    <g fill="none" stroke="#FFF2E8" stroke-width="3" stroke-linecap="round">
+      <path d="M312 307H632" stroke-dasharray="5 10" marker-start="url(#fitArrow)" marker-end="url(#fitArrow)"/>
+      <path d="M286 208L177 315" stroke-dasharray="5 10" marker-start="url(#fitArrow)" marker-end="url(#fitArrow)"/>
+      <path d="M705 220V489" stroke-dasharray="5 10" marker-start="url(#fitArrow)" marker-end="url(#fitArrow)"/>
+      <path d="M672 220H731M672 489H731" opacity=".7"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#24352C">
+      <rect x="421" y="278" width="102" height="35" rx="17.5" fill="#FFF2E8"/>
+      <text x="472" y="302" text-anchor="middle">CHEST</text>
+      <g transform="translate(186 220) rotate(-48)">
+        <rect x="-5" y="-4" width="105" height="34" rx="17" fill="#FFF2E8"/>
+        <text x="47" y="19" text-anchor="middle">SLEEVE</text>
+      </g>
+      <g transform="translate(742 393) rotate(-90)">
+        <rect x="-7" y="-5" width="158" height="35" rx="17.5" fill="#FFF2E8"/>
+        <text x="72" y="19" text-anchor="middle">BODY LENGTH</text>
+      </g>
+    </g>
+
+    <!-- The conspicuous gap above a high waistline -->
+    <path d="M321 562C425 541 526 541 630 562" fill="none" stroke="#FFF2E8" stroke-width="3" stroke-dasharray="4 12" stroke-linecap="round" opacity=".6"/>
+    <path d="M472 524V551M462 533L472 523L482 533M462 542L472 552L482 542" fill="none" stroke="#FFF2E8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+    <path d="M291 626C405 600 539 600 653 626L697 846H511L472 709L433 846H247Z" fill="#FFF2E8" stroke="#17271F" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M291 626C405 650 539 650 653 626L649 674C533 696 411 696 295 674Z" fill="#F4C65E" stroke="#17271F" stroke-width="6"/>
+    <path d="M472 695V747M326 690L300 817M618 690L644 817" fill="none" stroke="#D7CDBF" stroke-width="5" stroke-linecap="round"/>
+    <path d="M439 622V646C439 660 451 670 472 670C493 670 505 660 505 646V622" fill="none" stroke="#17271F" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="472" cy="638" r="6" fill="#D93A5F"/>
+
+    <!-- Measuring tape as a sweeping ribbon -->
+    <use href="#tapeCurve" fill="none" stroke="#17271F" stroke-width="64" stroke-linecap="round"/>
+    <use href="#tapeCurve" fill="none" stroke="#F4C65E" stroke-width="52" stroke-linecap="round"/>
+    <use href="#tapeCurve" fill="none" stroke="#24352C" stroke-width="38" stroke-dasharray="3 24" stroke-linecap="butt" opacity=".72"/>
+    <use href="#tapeCurve" fill="none" stroke="#FFF2E8" stroke-width="2" stroke-dasharray="1 26" opacity=".7"/>
+    <g transform="translate(825 677) rotate(-16)">
+      <rect x="-62" y="-26" width="124" height="52" rx="26" fill="#F4C65E" stroke="#17271F" stroke-width="6"/>
+      <circle r="11" fill="#D93A5F" stroke="#17271F" stroke-width="4"/>
+    </g>
+
+    <!-- Small victory stars -->
+    <path d="M778 93L787 116L811 124L788 134L780 158L770 135L746 127L769 117Z" fill="#F4C65E" stroke="#17271F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M111 141L117 155L132 160L118 167L113 182L106 168L91 163L105 156Z" fill="#D93A5F"/>
+    <path d="M796 507L801 519L814 524L802 530L797 543L791 531L778 526L790 520Z" fill="#FFF2E8"/>
+    <circle cx="832" cy="177" r="8" fill="#D93A5F"/>
+    <circle cx="139" cy="513" r="7" fill="#F4C65E"/>
+    <path d="M67 354H103M85 336V372" stroke="#F4C65E" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

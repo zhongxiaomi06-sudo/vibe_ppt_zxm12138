@@ -1,0 +1,47 @@
+[
+  {
+    "idea": "A tall traveler smiles in an airplane seat, her long legs zigzagging around the seatback as she stows a bag overhead. Bold flat shapes and curved seat-map lines.",
+    "title": "YOUR KNEES DESERVE A BOARDING STRATEGY.",
+    "eyebrow": "TALL GIRL TRAVEL NOTES",
+    "lead": "Another flight, another round of Where do these legs go? Your legs are long, not a carry-on puzzle.",
+    "note": "Check seat maps before booking. Read exit-row rules; stow bags overhead to free space for feet.",
+    "focus": "balanced",
+    "face": "sans",
+    "align": "auto",
+    "aspect": 1.0,
+    "bleed": false,
+    "paper": "#F4E9D7",
+    "ink": "#13283A",
+    "accent": "#F15A3A"
+  },
+  {
+    "idea": "A coral T-shirt hangs above a high waistline while a measuring tape curls around it like a ribbon. Dashed garment guides and tiny stars create a witty fashion still life.",
+    "title": "THE SIZE TAG IS A SUGGESTION.",
+    "eyebrow": "TALL GIRL FIT NOTES",
+    "lead": "Plot twist: the cropped tee was a regular tee until it met your torso. Still cute. Just not the assignment.",
+    "note": "Measure a favorite tee. Compare body and sleeve lengths with garment measurements before buying.",
+    "focus": "balanced",
+    "face": "sans",
+    "align": "auto",
+    "aspect": 1.0,
+    "bleed": false,
+    "paper": "#FFF2E8",
+    "ink": "#24352C",
+    "accent": "#D93A5F"
+  },
+  {
+    "idea": "A tall woman stands confidently at one end of a semicircle of friends inside a camera viewfinder. A dotted posing arc, relaxed shoulders and bright stars celebrate her full height.",
+    "title": "STOP SHRINKING FOR THE GROUP PHOTO.",
+    "eyebrow": "TALL GIRL PHOTO CLUB",
+    "lead": "You are not the human tripod. No crouching, folding, or automatic exile to the back row required.",
+    "note": "Stand at one end and angle inward. Try a loose semicircle; relaxed shoulders, full height.",
+    "focus": "balanced",
+    "face": "sans",
+    "align": "auto",
+    "aspect": 1.0,
+    "bleed": false,
+    "paper": "#ECE7FF",
+    "ink": "#25194D",
+    "accent": "#FFB000"
+  }
+]

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; script-src 'none'" data-miyu-policy="">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, initial-scale=1">
+<title>The Jeans Touched the Floor — Tall Girl Field Notes</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;width:1080px;height:1350px;background:#f5efe3}
+  body{font-family:Arial,Helvetica,sans-serif;color:#163b3a}
+  main{position:relative;width:1080px;height:1350px;overflow:hidden;background:#f5efe3}
+  main>[data-role]{position:absolute}
+  .paper{inset:0;z-index:0}
+  .frame{inset:24px;border:2px solid #163b3a;z-index:20;pointer-events:none}
+  .header{left:60px;top:47px;width:960px;height:45px;display:flex;align-items:center;justify-content:space-between;z-index:3}
+  .series{display:flex;align-items:center;gap:12px;font-size:18px;line-height:1;font-weight:800;letter-spacing:2.5px}
+  .series-dot{width:17px;height:17px;border-radius:50%;background:#f36c4f;border:2px solid #163b3a}
+  .header-pill{padding:11px 17px 10px;border:1.8px solid #163b3a;border-radius:999px;background:#f3c94f;font-size:14px;font-weight:800;letter-spacing:1.7px}
+  .top-rule{left:60px;top:109px;width:960px;border-top:2px solid #163b3a;z-index:2}
+  .eyebrow{left:63px;top:139px;font-size:17px;font-weight:800;letter-spacing:2.6px;color:#d9563f;z-index:3}
+  .hero-title{left:58px;top:173px;width:545px;margin:0;font-family:"Arial Black",Arial,Helvetica,sans-serif;font-size:94px;line-height:.88;font-weight:900;letter-spacing:-4px;z-index:3}
+  .hero-title .line{display:block;white-space:nowrap}
+  .floor-word{position:relative;display:inline-block;color:#294bc6}
+  .floor-word:after{content:"";position:absolute;left:5px;right:-5px;bottom:-10px;height:10px;background:#f36c4f;border-radius:50%;transform:rotate(-1.4deg)}
+  .hero-subtitle{left:63px;top:466px;width:460px;margin:0;font-size:28px;line-height:1.26;font-weight:500;letter-spacing:-.5px;z-index:3}
+  .hero-subtitle strong{font-weight:800}
+  .mood-badge{left:60px;top:579px;width:472px;height:116px;padding:15px 22px;background:#f36c4f;border:2px solid #163b3a;box-shadow:7px 7px 0 #163b3a;z-index:3}
+  .badge-kicker{display:block;margin-bottom:8px;font-size:12px;font-weight:800;letter-spacing:2.1px}
+  .badge-text{display:block;font-family:"Arial Black",Arial,Helvetica,sans-serif;font-size:27px;line-height:1.08;font-weight:900;letter-spacing:-.6px}
+  .microcopy{left:63px;top:724px;font-size:19px;line-height:1.2;font-style:italic;font-weight:500;z-index:3}
+  .hero-art{left:568px;top:120px;width:458px;height:680px;z-index:2}
+  .guide-bg{left:44px;top:817px;width:992px;height:425px;border-radius:28px;background:#163b3a;z-index:1}
+  .guide-accent{left:44px;top:817px;width:992px;height:12px;border-radius:28px 28px 0 0;background:#294bc6;z-index:2}
+  .guide-title{left:77px;top:849px;margin:0;color:#fffaf0;font-family:"Arial Black",Arial,Helvetica,sans-serif;font-size:32px;line-height:1.15;font-weight:900;letter-spacing:-.8px;z-index:3}
+  .guide-subtitle{left:78px;top:896px;margin:0;color:#dce6da;font-size:19px;line-height:1.35;z-index:3}
+  .save-pill{right:75px;top:850px;padding:10px 15px 9px;border-radius:999px;background:#f3c94f;color:#163b3a;font-size:13px;line-height:1;font-weight:900;letter-spacing:1.6px;z-index:3}
+  .step{top:950px;width:270px;color:#fffaf0;z-index:3}
+  .step.one{left:78px}.step.two{left:397px}.step.three{left:716px}
+  .step-top{display:flex;align-items:center;justify-content:space-between;height:43px}
+  .step-num{color:#f3c94f;font-size:17px;font-weight:900;letter-spacing:1.8px}
+  .step-icon{width:42px;height:42px;color:#f3c94f}
+  .step h3{margin:13px 0 9px;font-size:20px;line-height:1.15;font-weight:900;letter-spacing:.1px}
+  .step p{margin:0;color:#f5efe3;font-size:18px;line-height:1.38}
+  .separator{top:955px;height:170px;border-left:1px solid rgba(245,239,227,.25);z-index:3}
+  .separator.a{left:369px}.separator.b{left:688px}
+  .fit-note{left:78px;top:1163px;width:924px;padding-top:15px;border-top:1px solid rgba(245,239,227,.35);display:flex;align-items:flex-start;gap:16px;color:#f5efe3;z-index:3}
+  .fit-label{flex:0 0 auto;padding-top:2px;color:#f3c94f;font-size:13px;font-weight:900;letter-spacing:1.6px}
+  .fit-copy{font-size:17px;line-height:1.35}
+  .footer-rule{left:60px;top:1267px;width:960px;border-top:1.5px solid #163b3a;z-index:3}
+  .footer{left:60px;top:1284px;width:960px;display:flex;align-items:center;justify-content:space-between;font-size:15px;line-height:1.2;font-weight:800;letter-spacing:.7px;z-index:3}
+  .footer-left{display:flex;align-items:center;gap:10px}
+  .footer-star{color:#f36c4f;font-size:24px;line-height:1}
+  .footer-right{color:#294bc6}
+</style>
+<style data-miyu-freeze="">*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}</style></head>
+<body>
+<main aria-label="A tall girl style victory and a practical guide to measuring your inseam">
+  <svg class="paper" data-role="background" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+    <defs>
+      <pattern id="paperDots" width="22" height="22" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1.05" fill="#163b3a" opacity=".065"></circle>
+      </pattern>
+    </defs>
+    <rect width="1080" height="1350" fill="#f5efe3"></rect>
+    <rect width="1080" height="1350" fill="url(#paperDots)"></rect>
+    <path d="M0 758 C165 729 310 772 467 751 C612 731 753 687 1080 735 L1080 811 L0 811Z" fill="#eadfcd" opacity=".7"></path>
+  </svg>
+  <div class="frame" data-role="decor" aria-hidden="true"></div>
+
+  <header class="header" data-role="brand" data-group="header">
+    <div class="series"><span class="series-dot"></span>TALL GIRL FIELD NOTES</div>
+    <div class="header-pill">A FITTING-ROOM WIN</div>
+  </header>
+  <div class="top-rule" data-role="decor" data-group="header" aria-hidden="true"></div>
+
+  <div class="eyebrow" data-role="label" data-group="hero">TODAY, WE CELEBRATE:</div>
+  <h1 class="hero-title" data-role="title" data-group="hero">
+    <span class="line">THE JEANS</span>
+    <span class="line">TOUCHED</span>
+    <span class="line"><span class="floor-word">THE FLOOR.</span></span>
+  </h1>
+  <p class="hero-subtitle" data-role="subtitle" data-group="hero">Ankles: <strong>covered.</strong><br>Stride: <strong>fully activated.</strong></p>
+  <div class="mood-badge" data-role="metric" data-group="hero">
+    <span class="badge-kicker">CURRENT MOOD</span>
+    <span class="badge-text">NO HIGH-WATERS.<br>JUST HIGH STANDARDS.</span>
+  </div>
+  <div class="microcopy" data-role="meta" data-group="hero">A very specific kind of euphoria.</div>
+
+  <svg class="hero-art" data-role="visual" data-group="hero" viewBox="0 0 470 690" role="img" aria-labelledby="artTitle artDesc">
+    <title id="artTitle">A tall woman celebrating floor-length jeans</title>
+    <desc id="artDesc">Editorial illustration of a confident tall woman in a coral top and long cobalt wide-leg jeans, standing against a golden arch.</desc>
+    <defs>
+      <pattern id="archDots" width="15" height="15" patternUnits="userSpaceOnUse">
+        <circle cx="3" cy="3" r="1.7" fill="#163b3a" opacity=".14"></circle>
+      </pattern>
+      <clipPath id="archClip">
+        <path d="M54 625V207C54 101 135 25 237 25S420 101 420 207V625Z"></path>
+      </clipPath>
+    </defs>
+
+    <path d="M65 635V217C65 111 146 35 248 35S431 111 431 217V635Z" fill="#f36c4f" stroke="#163b3a" stroke-width="2.5"></path>
+    <path d="M54 625V207C54 101 135 25 237 25S420 101 420 207V625Z" fill="#f3c94f" stroke="#163b3a" stroke-width="2.5"></path>
+    <rect x="48" y="20" width="380" height="610" fill="url(#archDots)" clip-path="url(#archClip)"></rect>
+    <path d="M79 557C155 519 312 513 402 554V625H79Z" fill="#efc145" opacity=".65" clip-path="url(#archClip)"></path>
+
+    <g fill="none" stroke="#163b3a" stroke-width="2.5" stroke-linecap="round">
+      <path d="M24 209h29M38.5 194.5v29"></path>
+      <path d="M404 127h29M418.5 112.5v29"></path>
+      <path d="M23 477h21M33.5 466.5v21"></path>
+    </g>
+    <path d="M84 105l7 18 18 7-18 7-7 18-7-18-18-7 18-7Z" fill="#f5efe3" stroke="#163b3a" stroke-width="2.2"></path>
+    <path d="M404 327l5 13 13 5-13 5-5 13-5-13-13-5 13-5Z" fill="#f36c4f" stroke="#163b3a" stroke-width="2"></path>
+    <circle cx="44" cy="366" r="7" fill="#294bc6" stroke="#163b3a" stroke-width="2"></circle>
+    <circle cx="425" cy="431" r="6" fill="#f5efe3" stroke="#163b3a" stroke-width="2"></circle>
+
+    <ellipse cx="239" cy="646" rx="158" ry="18" fill="#163b3a" opacity=".18"></ellipse>
+    <path d="M17 648H448" fill="none" stroke="#163b3a" stroke-width="2.5" stroke-linecap="round"></path>
+
+    <!-- shoes, mostly hidden by the gloriously long hems -->
+    <path d="M108 614H215L224 641Q177 660 102 644Z" fill="#fffaf0" stroke="#163b3a" stroke-width="2.6" stroke-linejoin="round"></path>
+    <path d="M238 614H338L359 641Q313 659 239 644Z" fill="#fffaf0" stroke="#163b3a" stroke-width="2.6" stroke-linejoin="round"></path>
+    <path d="M105 641Q164 650 220 638M243 640Q306 651 353 638" fill="none" stroke="#294bc6" stroke-width="3" stroke-linecap="round"></path>
+
+    <!-- hair and head -->
+    <path d="M186 139C165 116 166 75 184 51C205 23 250 22 277 47C301 69 300 111 282 139L270 171L195 166Z" fill="#163b3a" stroke="#163b3a" stroke-width="2.5"></path>
+    <circle cx="188" cy="83" r="18" fill="#163b3a"></circle>
+    <circle cx="204" cy="51" r="19" fill="#163b3a"></circle>
+    <circle cx="242" cy="39" r="20" fill="#163b3a"></circle>
+    <circle cx="276" cy="57" r="19" fill="#163b3a"></circle>
+    <ellipse cx="234" cy="105" rx="40" ry="49" fill="#a86549" stroke="#163b3a" stroke-width="2.4"></ellipse>
+    <circle cx="194" cy="110" r="8" fill="#a86549" stroke="#163b3a" stroke-width="2"></circle>
+    <circle cx="274" cy="110" r="8" fill="#a86549" stroke="#163b3a" stroke-width="2"></circle>
+    <path d="M194 103C190 69 207 40 238 40C269 40 287 64 282 95C265 88 254 76 249 62C236 82 218 95 194 103Z" fill="#163b3a"></path>
+    <path d="M215 143H253V184H215Z" fill="#a86549" stroke="#163b3a" stroke-width="2.3"></path>
+    <path d="M216 148Q234 161 252 148V163Q234 175 216 162Z" fill="#884b38" opacity=".45"></path>
+    <g fill="none" stroke="#163b3a" stroke-width="2" stroke-linecap="round">
+      <path d="M211 102q7-5 14 0M244 102q7-5 14 0"></path>
+      <path d="M236 105l-3 13 6 1"></path>
+      <path d="M224 128q11 9 23-1"></path>
+    </g>
+    <circle cx="192" cy="126" r="6" fill="#f36c4f" stroke="#163b3a" stroke-width="1.8"></circle>
+    <circle cx="276" cy="126" r="6" fill="#f36c4f" stroke="#163b3a" stroke-width="1.8"></circle>
+
+    <!-- arms behind the top -->
+    <path d="M178 179C157 178 147 194 140 214L117 274C110 293 119 309 136 321L171 346L187 324L153 296L165 251L192 207Z" fill="#a86549" stroke="#163b3a" stroke-width="2.6" stroke-linejoin="round"></path>
+    <path d="M287 179C307 179 317 196 323 218L341 285C347 304 342 323 338 341L327 389C324 405 308 410 301 396C297 388 301 376 303 364L311 302L282 235Z" fill="#a86549" stroke="#163b3a" stroke-width="2.6" stroke-linejoin="round"></path>
+    <path d="M306 387q11 6 21-1M307 394q9 5 17 0" fill="none" stroke="#163b3a" stroke-width="1.6" stroke-linecap="round"></path>
+
+    <!-- coral top -->
+    <path d="M174 178Q193 164 215 163Q234 181 253 163Q278 164 299 180L291 318Q232 337 164 317Z" fill="#f36c4f" stroke="#163b3a" stroke-width="2.7" stroke-linejoin="round"></path>
+    <path d="M175 176Q150 175 141 204L155 235L184 216Z" fill="#f36c4f" stroke="#163b3a" stroke-width="2.7" stroke-linejoin="round"></path>
+    <path d="M290 177Q315 182 323 211L303 237L279 214Z" fill="#f36c4f" stroke="#163b3a" stroke-width="2.7" stroke-linejoin="round"></path>
+    <path d="M215 164Q234 188 253 164" fill="none" stroke="#163b3a" stroke-width="2.2"></path>
+    <path d="M170 301Q228 319 289 301M181 212l-4 72M280 211l5 69" fill="none" stroke="#d9563f" stroke-width="2.2" stroke-linecap="round"></path>
+    <path d="M165 316Q228 333 292 316" fill="none" stroke="#163b3a" stroke-width="2.4"></path>
+
+    <!-- hand resting at the waist -->
+    <path d="M169 323q12-7 22 3l8 10-12 17-18-12Z" fill="#a86549" stroke="#163b3a" stroke-width="2.2"></path>
+    <path d="M179 329l12 10M175 335l12 10" fill="none" stroke="#163b3a" stroke-width="1.5" stroke-linecap="round"></path>
+
+    <!-- very long, very celebratory jeans -->
+    <path d="M164 316Q229 331 294 316L298 353Q231 368 159 351Z" fill="#203b9e" stroke="#163b3a" stroke-width="2.7"></path>
+    <path d="M160 345L231 345L225 627Q169 640 107 627L132 457Z" fill="#294bc6" stroke="#163b3a" stroke-width="2.8" stroke-linejoin="round"></path>
+    <path d="M229 345L297 345Q319 477 346 627Q291 641 236 627L225 411Z" fill="#294bc6" stroke="#163b3a" stroke-width="2.8" stroke-linejoin="round"></path>
+    <path d="M225 350L225 411M228 354Q250 380 266 356" fill="none" stroke="#163b3a" stroke-width="2.2" stroke-linecap="round"></path>
+    <path d="M170 356q4 28 27 34M286 354q-5 26-25 34" fill="none" stroke="#9eb5ff" stroke-width="2.2" stroke-linecap="round"></path>
+    <circle cx="229" cy="339" r="4.5" fill="#f3c94f" stroke="#163b3a" stroke-width="1.7"></circle>
+    <path d="M145 402L116 610M307 402L336 610" fill="none" stroke="#9eb5ff" stroke-width="2" stroke-dasharray="5 8" opacity=".8"></path>
+    <path d="M111 605Q168 618 225 605L225 627Q169 640 107 627Z" fill="#203b9e" opacity=".62"></path>
+    <path d="M235 605Q290 619 342 605L346 627Q291 641 236 627Z" fill="#203b9e" opacity=".62"></path>
+    <path d="M111 607Q166 620 224 607M237 607Q290 620 341 607" fill="none" stroke="#f5efe3" stroke-width="2.2" stroke-dasharray="6 6"></path>
+
+    <!-- a tiny celebration at the hem -->
+    <path d="M375 566l7 18 18 7-18 7-7 18-7-18-18-7 18-7Z" fill="#f5efe3" stroke="#163b3a" stroke-width="2.2"></path>
+    <path d="M389 541l15-15M398 557h20" fill="none" stroke="#163b3a" stroke-width="2.4" stroke-linecap="round"></path>
+  </svg>
+
+  <div class="guide-bg" data-role="background" data-group="guide" aria-hidden="true"></div>
+  <div class="guide-accent" data-role="decor" data-group="guide" aria-hidden="true"></div>
+  <h2 class="guide-title" data-role="title" data-group="guide">MAKE THAT FIT REPEATABLE</h2>
+  <p class="guide-subtitle" data-role="subtitle" data-group="guide">One great pair can make the next denim search easier.</p>
+  <div class="save-pill" data-role="label" data-group="guide">SAVE THIS ↓</div>
+
+  <section class="step one" data-role="step" data-group="guide">
+    <div class="step-top">
+      <span class="step-num">01</span>
+      <svg class="step-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 5h20l3 33H24l-2-20-2 20H9L12 5Z"></path>
+        <path d="M11 11h22M22 5v13M14 14q1 5 5 6M30 14q-1 5-5 6"></path>
+      </svg>
+    </div>
+    <h3>START WITH A FAVORITE</h3>
+    <p>Pick jeans with a length you love. Button, zip and lay them flat.</p>
+  </section>
+
+  <div class="separator a" data-role="decor" data-group="guide" aria-hidden="true"></div>
+
+  <section class="step two" data-role="step" data-group="guide">
+    <div class="step-top">
+      <span class="step-num">02</span>
+      <svg class="step-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M15 4h14v36H15z"></path>
+        <path d="M15 10h7M15 16h4M15 22h7M15 28h4M15 34h7"></path>
+        <path d="M34 7v30M31 10l3-3 3 3M31 34l3 3 3-3"></path>
+      </svg>
+    </div>
+    <h3>MEASURE THE INSEAM</h3>
+    <p>Run a tape along the inside leg, from the crotch seam to the hem.</p>
+  </section>
+
+  <div class="separator b" data-role="decor" data-group="guide" aria-hidden="true"></div>
+
+  <section class="step three" data-role="step" data-group="guide">
+    <div class="step-top">
+      <span class="step-num">03</span>
+      <svg class="step-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="10" y="4" width="24" height="36" rx="4"></rect>
+        <path d="M18 8h8M19 35h6M15 21l4 4 10-11"></path>
+      </svg>
+    </div>
+    <h3>SAVE + COMPARE</h3>
+    <p>Keep that number in your notes. Compare it with the garment’s listed inseam.</p>
+  </section>
+
+  <div class="fit-note" data-role="body" data-group="guide">
+    <span class="fit-label">FIT NOTE</span>
+    <span class="fit-copy">Different shoes and cuts can change your ideal length; save a separate inseam for each go-to look.</span>
+  </div>
+
+  <div class="footer-rule" data-role="decor" data-group="footer" aria-hidden="true"></div>
+  <footer class="footer" data-role="meta" data-group="footer">
+    <span class="footer-left"><span class="footer-star">✳</span>TALL ISN’T A PROBLEM TO SOLVE.</span>
+    <span class="footer-right">IT’S A SILHOUETTE TO CELEBRATE.</span>
+  </footer>
+</main>
+
+
+</body></html>

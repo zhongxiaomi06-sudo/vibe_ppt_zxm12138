@@ -1,0 +1,10 @@
+{
+  "task": "publications",
+  "arm": "D",
+  "input_dir": "host-engine/publications/D",
+  "model": "gpt-6.3-astra",
+  "prompt_hash": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+  "seconds": 372.25,
+  "status": "multiple",
+  "count": 3
+}

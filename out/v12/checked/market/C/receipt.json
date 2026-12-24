@@ -1,0 +1,10 @@
+{
+  "task": "market",
+  "arm": "C",
+  "input_dir": "host-control/market/C",
+  "model": "gpt-6.3-astra",
+  "prompt_hash": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+  "seconds": 320.02,
+  "status": "verified",
+  "count": 1
+}

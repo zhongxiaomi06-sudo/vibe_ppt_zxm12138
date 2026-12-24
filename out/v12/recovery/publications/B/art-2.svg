@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1462 619">
+<rect width="1462" height="619" fill="#F3EBDD"/>
+<path d="M80 308H1382" stroke="#D9A52E" stroke-width="2"/>
+<path d="M80 300V316M1382 300V316" stroke="#B88620"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2.1" fill="#776D63">
+<text x="80" y="52">A SHARED CONTOUR LANGUAGE</text><text x="1382" y="52" text-anchor="end">TWO VOLUMES / TWO SCALES</text>
+</g>
+<!-- Volume I -->
+<rect x="272" y="37" width="390" height="560" fill="#9C8E7D" opacity=".25"/>
+<rect x="266" y="30" width="390" height="560" fill="#FFF9EE" stroke="#D5C9B8"/>
+<path d="M266 586H656M266 590H656" stroke="#B9AA96"/>
+<g transform="translate(260 24)">
+<rect width="390" height="560" fill="#153F36"/>
+<rect width="10" height="560" fill="#D9A52E"/><rect x="10" width="3" height="560" fill="#0C2B25"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2" fill="#D8D8C5">
+<text x="34" y="38">CONCEPT STUDY</text><text x="356" y="38" text-anchor="end">VOLUME I</text>
+</g>
+<path d="M34 58H356" stroke="#668377"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#F6EFE3" font-size="30" font-weight="700">
+<text x="34" y="101">Digital Inequality</text><text x="34" y="137">in Southeast Asia</text>
+</g>
+<text x="34" y="163" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.8" fill="#A8C5B5">TWO-VOLUME ENGLISH PUBLICATION SERIES</text>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#F6EFE3" font-weight="700">
+<text x="34" y="225" font-size="50">Regional</text><text x="34" y="274" font-size="43">Perspectives</text>
+</g>
+<rect x="34" y="298" width="118" height="8" fill="#D9A52E"/><rect x="163" y="298" width="46" height="8" fill="#F6EFE3"/><rect x="220" y="298" width="136" height="8" fill="#D9A52E"/>
+<!-- Expansive abstract contours -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-36 417C22 344 80 333 142 354C207 377 239 331 303 336C356 340 391 376 426 418" stroke="#7FA08D" stroke-width="1.5"/>
+<path d="M-40 443C19 369 83 358 145 380C207 402 248 355 306 362C359 368 393 401 430 445" stroke="#7FA08D" stroke-width="1.5"/>
+<path d="M-44 470C20 395 84 384 151 406C214 427 249 384 313 389C365 394 402 428 434 471" stroke="#D9A52E" stroke-width="2"/>
+<path d="M-40 497C23 425 93 410 157 433C219 455 259 413 318 417C368 421 402 451 430 493" stroke="#7FA08D" stroke-width="1.5"/>
+<path d="M-30 522C34 455 96 442 165 462C228 481 267 443 325 446C367 449 397 474 420 510" stroke="#7FA08D" stroke-width="1.5"/>
+<path d="M45 348C77 317 126 315 160 337C189 356 186 385 155 397C116 412 61 390 45 348Z" stroke="#D9A52E" stroke-width="1.5" stroke-dasharray="88 10 42 8"/>
+<path d="M70 350C91 333 122 333 143 346C160 357 157 374 138 381C112 390 82 376 70 350Z" stroke="#F6EFE3" stroke-width="1.3"/>
+<path d="M268 462C293 437 337 439 357 465C375 488 357 512 325 513C292 514 263 492 268 462Z" stroke="#D9A52E" stroke-width="1.6" stroke-dasharray="64 9 28 8"/>
+</g>
+<circle cx="160" cy="337" r="5" fill="#D9A52E"/><circle cx="268" cy="462" r="5" fill="#F6EFE3"/>
+<text x="356" y="510" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="none" stroke="#D9A52E" stroke-width="1" opacity=".65">01</text>
+<path d="M34 530H356" stroke="#668377"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.6" fill="#D8D8C5"><text x="34" y="550">REGIONAL PERSPECTIVES</text><text x="356" y="550" text-anchor="end">01 / 02</text></g>
+</g>
+<!-- Volume II -->
+<rect x="824" y="37" width="390" height="560" fill="#9C8E7D" opacity=".25"/>
+<rect x="818" y="30" width="390" height="560" fill="#FFF9EE" stroke="#D5C9B8"/>
+<path d="M818 586H1208M818 590H1208" stroke="#B9AA96"/>
+<g transform="translate(812 24)">
+<rect width="390" height="560" fill="#51233F"/>
+<rect width="10" height="560" fill="#D9A52E"/><rect x="10" width="3" height="560" fill="#351427"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2" fill="#E2CBD5">
+<text x="34" y="38">CONCEPT STUDY</text><text x="356" y="38" text-anchor="end">VOLUME II</text>
+</g>
+<path d="M34 58H356" stroke="#93667D"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#FFF4E6" font-size="30" font-weight="700">
+<text x="34" y="101">Digital Inequality</text><text x="34" y="137">in Southeast Asia</text>
+</g>
+<text x="34" y="163" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.8" fill="#E0AD9D">TWO-VOLUME ENGLISH PUBLICATION SERIES</text>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#FFF4E6" font-weight="700">
+<text x="34" y="225" font-size="47">Community</text><text x="34" y="274" font-size="50">Voices</text>
+</g>
+<rect x="34" y="298" width="118" height="8" fill="#D9A52E"/><rect x="163" y="298" width="46" height="8" fill="#FFF4E6"/><rect x="220" y="298" width="136" height="8" fill="#D9A52E"/>
+<!-- Intimate abstract contour clusters -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M36 399C39 348 91 323 137 340C182 357 190 409 159 443C128 477 69 466 45 431C39 422 36 411 36 399Z" stroke="#D990A5" stroke-width="1.5"/>
+<path d="M57 398C60 362 94 345 126 356C158 368 165 402 143 426C120 450 80 443 64 419C59 413 57 405 57 398Z" stroke="#D9A52E" stroke-width="2" stroke-dasharray="102 10 48 8"/>
+<path d="M79 397C81 376 101 366 120 373C140 380 144 401 131 415C116 430 92 425 83 411C80 407 79 402 79 397Z" stroke="#FFF4E6" stroke-width="1.4"/>
+<path d="M202 434C199 386 242 354 288 360C337 366 363 413 344 456C325 499 268 512 230 483C212 470 203 453 202 434Z" stroke="#D990A5" stroke-width="1.5"/>
+<path d="M225 432C223 399 252 378 283 382C316 386 333 417 321 446C308 475 270 484 245 464C232 454 226 443 225 432Z" stroke="#D9A52E" stroke-width="2" stroke-dasharray="88 9 42 8"/>
+<path d="M248 430C247 411 263 399 281 401C300 404 309 421 302 438C295 455 273 460 259 449C252 443 248 437 248 430Z" stroke="#FFF4E6" stroke-width="1.4"/>
+<path d="M144 477C170 460 194 459 220 471M151 493C176 479 196 479 216 487" stroke="#D990A5" stroke-width="1.3" stroke-dasharray="26 7"/>
+</g>
+<circle cx="137" cy="340" r="5" fill="#D9A52E"/><circle cx="288" cy="360" r="5" fill="#FFF4E6"/><circle cx="220" cy="471" r="4" fill="#D990A5"/>
+<text x="356" y="510" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="none" stroke="#D9A52E" stroke-width="1" opacity=".65">02</text>
+<path d="M34 530H356" stroke="#93667D"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.6" fill="#E2CBD5"><text x="34" y="550">COMMUNITY VOICES</text><text x="356" y="550" text-anchor="end">02 / 02</text></g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.8" fill="#252329">
+<text x="455" y="610" text-anchor="middle">I / REGIONAL PERSPECTIVES</text><text x="1007" y="610" text-anchor="middle">II / COMMUNITY VOICES</text>
+</g>
+</svg>

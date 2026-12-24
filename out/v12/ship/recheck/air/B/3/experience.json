@@ -1,0 +1,65 @@
+{
+  "schema": "miyu.observation/1",
+  "scope": "private",
+  "before": {
+    "file": "authored.png",
+    "sha256": "44dcf7c077e420eadce3fa202df611c0b5c526f03bd38433e15bba9b4ea19c5c"
+  },
+  "after": {
+    "file": "index.png",
+    "sha256": "0caa1b5369846d15209cb5878f046bdb4c470c77faa9c3848446a8b1691e3a04"
+  },
+  "action": "paint-1",
+  "actual_changes": {
+    "n0": {
+      "labelHalo": {
+        "133": "#E3EDFB"
+      },
+      "runColors": {
+        "133": "#1E2B3F",
+        "136": "#496A9C",
+        "151": "#3E5C87",
+        "152": "#456797"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "contrast",
+      "cause": "文字与局部底色过近",
+      "method": "按字形背后的颜色复核，优先尝试局部校色",
+      "principle": "文字在实际背景上可辨认",
+      "limits": "渐变、阴影和透明文字要求人工复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    },
+    {
+      "id": "fineprint",
+      "cause": "测量偏离建议范围，以可见行长估计小字负担，包含图解和复合面板",
+      "method": "比较候选中的小字负担，缺乏可行替代时交还作者简化图解",
+      "principle": "以可见行长估计小字负担，包含图解和复合面板",
+      "limits": "窄标签和印刷打样允许较小字号",
+      "automatable": true,
+      "present_before": true,
+      "resolved": false,
+      "introduced": false
+    },
+    {
+      "id": "occlusion",
+      "cause": "图层局部遮字",
+      "method": "移动非锁定遮挡物或文字",
+      "principle": "按可见像素判断遮挡",
+      "limits": "透明形状、轮廓和装饰线需复核",
+      "automatable": true,
+      "present_before": true,
+      "resolved": true,
+      "introduced": false
+    }
+  ],
+  "outcome": "verified",
+  "feedback": null,
+  "history": "feedback.jsonl",
+  "transfer": "untested"
+}

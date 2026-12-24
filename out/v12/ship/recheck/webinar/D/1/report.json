@@ -1,0 +1,56 @@
+{
+  "schema": "miyu.quality/1",
+  "status": "verified",
+  "selected": "authored",
+  "reason": "original",
+  "width": 1200,
+  "height": 628,
+  "alternatives": [
+    {
+      "name": "authored",
+      "html": "index.html",
+      "preview": "index.png"
+    }
+  ],
+  "source_sha256": "6fe5b010297deabad947b7f628e65112ccf466c1245f113c26ca88f3210c4502",
+  "candidates": [
+    {
+      "name": "authored",
+      "reasons": [],
+      "moves": {},
+      "structure": "RRRDDU",
+      "sha256": "7db42f02f79431c0d110d42bf470a72361f20cc2e9b836f4e024e263da70e54a",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "score": 100.0,
+      "metrics": {
+        "balance": 100.0,
+        "density": 100.0,
+        "edge": 100.0,
+        "small": 100.0,
+        "fineprint": 100.0,
+        "alignment": 100.0,
+        "rhythm": 100.0,
+        "crowding": 100.0,
+        "hierarchy": 100.0,
+        "proximity": 100.0,
+        "center": [
+          0.5468,
+          0.4943
+        ],
+        "text_fill": 0.2228,
+        "detail": 0.5017,
+        "contrast_checked": 8,
+        "contrast_unknown": 0,
+        "min_contrast": 5.958
+      },
+      "issues": []
+    }
+  ]
+}

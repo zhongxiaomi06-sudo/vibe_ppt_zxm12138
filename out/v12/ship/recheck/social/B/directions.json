@@ -1,0 +1,419 @@
+{
+  "schema": "miyu.directions/1",
+  "directions": [
+    {
+      "slot": 1,
+      "content_hits": {},
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "south",
+      "preflight": {
+        "boxes": {
+          "art": [
+            68,
+            689,
+            944,
+            593
+          ],
+          "eyebrow": [
+            68,
+            88,
+            944,
+            30
+          ],
+          "lead": [
+            68,
+            429,
+            944,
+            108
+          ],
+          "note": [
+            68,
+            565,
+            944,
+            63
+          ],
+          "title": [
+            68,
+            146,
+            944,
+            255
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "barlow-condensed",
+          "dm-sans",
+          "lora"
+        ]
+      },
+      "file": "1/index.png"
+    },
+    {
+      "slot": 2,
+      "content_hits": {},
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "middle",
+      "preflight": {
+        "boxes": {
+          "art": [
+            68,
+            288,
+            944,
+            817
+          ],
+          "eyebrow": [
+            68,
+            88,
+            944,
+            29
+          ],
+          "lead": [
+            68,
+            1157,
+            944,
+            87
+          ],
+          "note": [
+            68,
+            1252,
+            944,
+            26
+          ],
+          "title": [
+            68,
+            128,
+            944,
+            100
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 3,
+        "loadedFaces": [
+          "barlow-condensed",
+          "dm-sans",
+          "lora"
+        ]
+      },
+      "file": "2/index.png"
+    },
+    {
+      "slot": 3,
+      "content_hits": {},
+      "passed": true,
+      "quality": "verified",
+      "hard": {
+        "missing": 0,
+        "outside": 0,
+        "overflow": 0,
+        "collision": 0,
+        "occlusion": 0,
+        "contrast": 0
+      },
+      "selected": "authored",
+      "layout": "north",
+      "preflight": {
+        "boxes": {
+          "art": [
+            68,
+            68,
+            944,
+            698
+          ],
+          "eyebrow": [
+            68,
+            816,
+            944,
+            29
+          ],
+          "lead": [
+            68,
+            1120,
+            944,
+            103
+          ],
+          "note": [
+            68,
+            1251,
+            944,
+            30
+          ],
+          "title": [
+            68,
+            873,
+            944,
+            219
+          ]
+        },
+        "problems": [],
+        "warnings": [],
+        "labels": 0,
+        "loadedFaces": [
+          "dm-sans",
+          "lora",
+          "space-grotesk"
+        ]
+      },
+      "file": "3/index.png"
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.77081,
+      "position": 0.5608,
+      "scale": 0.48872,
+      "visual": 0.2934,
+      "edge": 0.33566,
+      "regions": 0.24113,
+      "local": 0.36352,
+      "focus": 0.16504,
+      "distance": 0.42502,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 1.0,
+      "position": 1.0,
+      "scale": 0.17239,
+      "visual": 0.27095,
+      "edge": 0.29896,
+      "regions": 0.22284,
+      "local": 0.33303,
+      "focus": 0.1823,
+      "distance": 0.42637,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "passed": true,
+      "distinct": true,
+      "geometry": 0.60739,
+      "position": 0.57118,
+      "scale": 0.2954,
+      "visual": 0.24719,
+      "edge": 0.28731,
+      "regions": 0.19856,
+      "local": 0.36086,
+      "focus": 0.04518,
+      "distance": 0.35138,
+      "reasons": [
+        "role_and_render_changed"
+      ]
+    }
+  ],
+  "usable_count": 3,
+  "technical_pass": true,
+  "creative_review": {
+    "schema": "miyu.creative/1",
+    "mode": "independent",
+    "keys": {
+      "plan": "11d50c4e391d6a8862a335b07008b2f1fa072ddc6e5945cd055cc7f63c31823a",
+      "render": "abe19c1e8f8e2d4efd62867504ebbe44111aafff81931971d79bc665ad96b8c5"
+    },
+    "pair_order": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "review_counts": {
+      "plan": 0,
+      "render": 0
+    },
+    "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "plan": [
+      "pending",
+      "pending",
+      "pending"
+    ],
+    "render": [
+      "pending",
+      "pending",
+      "pending"
+    ],
+    "plan_alerts": [],
+    "became_repeat": [],
+    "state": "pending",
+    "verified_three": false,
+    "redraw": [],
+    "png_sha256": [
+      "b80ab8f6df6e50cf152a22a4af2618b70ff50424b8bb2140b8dbcd5d196e4a68",
+      "f6010b5f330441478c33d4ca7d100604ab21bf8d1f080833604bc61e01c84ddf",
+      "e0718dfd6e93575eb515e2263b205bfa6b40ed3db2200016e0a3b726abaf23fb"
+    ],
+    "signals": {
+      "plan": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.02222
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.04762
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_idea_terms",
+          "similarity": 0.02174
+        }
+      ],
+      "render": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.26289
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.23986
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "risk": false,
+          "reason": "low_overlap_art_edges",
+          "similarity": 0.23668
+        }
+      ]
+    }
+  },
+  "scope_index": {
+    "ideas": 3,
+    "rules": []
+  },
+  "delivery": {
+    "state": "pending",
+    "delivery_pass": false,
+    "candidate": [
+      1,
+      2,
+      3
+    ],
+    "selected": [],
+    "redraw": [],
+    "issues": [
+      {
+        "code": "pending",
+        "stage": "plan",
+        "slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "render",
+        "slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "plan",
+        "slots": [
+          1,
+          3
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "render",
+        "slots": [
+          1,
+          3
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "plan",
+        "slots": [
+          2,
+          3
+        ]
+      },
+      {
+        "code": "pending",
+        "stage": "render",
+        "slots": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "proof_key": "d91e7c9f2639dcdf62302acb0acdd8308d56f7206eeba90d420c39237973f66f"
+}

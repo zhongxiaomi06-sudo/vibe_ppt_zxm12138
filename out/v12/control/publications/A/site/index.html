@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1600, initial-scale=1.0">
+<title>Digital Inequality in Southeast Asia — Concept Study</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 1600px; height: 1100px; }
+  body { background: #e9e6de; }
+  main {
+    position: relative;
+    width: 1600px;
+    height: 1100px;
+    overflow: hidden;
+    background: #efede6;
+    color: #19332f;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  }
+  .board-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(25,51,47,.025) 1px, transparent 1px),
+      linear-gradient(rgba(25,51,47,.025) 1px, transparent 1px),
+      radial-gradient(circle at 50% 40%, #f5f3ed 0%, #efede6 62%, #e9e6de 100%);
+    background-size: 40px 40px, 40px 40px, 100% 100%;
+  }
+  .registration { position: absolute; inset: 0; width: 1600px; height: 1100px; pointer-events: none; }
+  .kicker {
+    position: absolute;
+    left: 72px;
+    top: 47px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.3px;
+    text-transform: uppercase;
+  }
+  .kicker span { color: #75807a; font-weight: 500; margin-left: 23px; }
+  h1 {
+    position: absolute;
+    left: 68px;
+    top: 82px;
+    width: 1220px;
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 59px;
+    line-height: 1.08;
+    font-weight: 400;
+    letter-spacing: -2.25px;
+    color: #17332e;
+  }
+  h1 em { font-weight: 400; color: #425b53; }
+  .deck {
+    position: absolute;
+    left: 72px;
+    top: 166px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: .1px;
+    color: #5b6a64;
+  }
+  .concept {
+    position: absolute;
+    right: 72px;
+    top: 47px;
+    width: 205px;
+    height: 113px;
+    border: 1px solid #9aa39c;
+    padding: 16px 18px;
+    background: rgba(239,237,230,.72);
+  }
+  .concept .concept-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    line-height: 1;
+    color: #19332f;
+  }
+  .concept .concept-sub {
+    margin-top: 15px;
+    padding-top: 11px;
+    border-top: 1px solid #c4c8c1;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.75px;
+    text-transform: uppercase;
+    color: #68766f;
+  }
+  .header-rule {
+    position: absolute;
+    left: 72px;
+    right: 72px;
+    top: 225px;
+    height: 1px;
+    background: #b8bdb6;
+  }
+  .header-rule:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -2px;
+    width: 78px;
+    height: 5px;
+    background: #19332f;
+  }
+  .system-line {
+    position: absolute;
+    left: 72px;
+    right: 72px;
+    top: 246px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: 1.65px;
+    color: #748079;
+    text-transform: uppercase;
+  }
+  .book-wrap {
+    position: absolute;
+    top: 292px;
+    width: 432px;
+    height: 612px;
+  }
+  .regional { left: 272px; --field: #254aa5; --ink: #172c48; --accent: #edf28c; --spine: #17366f; }
+  .community { left: 896px; --field: #df513c; --ink: #3b202d; --accent: #f8c0ae; --spine: #9e342e; }
+  .book {
+    position: relative;
+    width: 432px;
+    height: 612px;
+    overflow: hidden;
+    background: #f8f3e8;
+    border: 1px solid rgba(27,40,36,.14);
+    border-radius: 1px 3px 3px 1px;
+    box-shadow: 0 2px 4px rgba(25,35,32,.12), 0 21px 40px rgba(25,35,32,.18), 0 42px 70px rgba(25,35,32,.07);
+  }
+  .book:before {
+    content: "";
+    position: absolute;
+    z-index: 8;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 15px;
+    background: linear-gradient(90deg, var(--spine) 0%, rgba(0,0,0,.18) 28%, rgba(255,255,255,.42) 68%, rgba(0,0,0,.14) 100%);
+    mix-blend-mode: multiply;
+    opacity: .72;
+  }
+  .book:after {
+    content: "";
+    position: absolute;
+    z-index: 9;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: rgba(255,255,255,.38);
+  }
+  .cover-top {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 270px;
+    background: #f8f3e8;
+    color: var(--ink);
+  }
+  .volume-tag {
+    position: absolute;
+    left: 37px;
+    top: 31px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--field);
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+  }
+  .volume-tag:before { content: ""; width: 23px; height: 4px; background: var(--field); }
+  .series-title {
+    position: absolute;
+    left: 34px;
+    top: 69px;
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 39px;
+    font-weight: 400;
+    line-height: .99;
+    letter-spacing: -1.35px;
+  }
+  .series-title span {
+    display: block;
+    margin-top: 10px;
+    font-size: 24px;
+    line-height: 1.1;
+    letter-spacing: -.55px;
+    font-style: italic;
+  }
+  .edition-note {
+    position: absolute;
+    left: 37px;
+    right: 31px;
+    bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px solid #cfcfc3;
+    color: #727970;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.45px;
+    text-transform: uppercase;
+  }
+  .edition-note b { color: var(--field); font-size: 10px; letter-spacing: .5px; }
+  .field {
+    position: absolute;
+    left: 0;
+    top: 270px;
+    width: 432px;
+    height: 342px;
+    overflow: hidden;
+    background: var(--field);
+  }
+  .volume-name {
+    position: absolute;
+    z-index: 4;
+    left: 35px;
+    top: 23px;
+    margin: 0;
+    width: 355px;
+    color: #fff8e9;
+    font-size: 28px;
+    line-height: 1.01;
+    font-weight: 800;
+    letter-spacing: -.75px;
+    text-transform: uppercase;
+  }
+  .artwork { position: absolute; z-index: 1; inset: 0; width: 432px; height: 342px; }
+  .field-index {
+    position: absolute;
+    z-index: 2;
+    right: 19px;
+    bottom: 7px;
+    color: #fff8e9;
+    opacity: .13;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 92px;
+    line-height: 1;
+    letter-spacing: -6px;
+  }
+  .field-footer {
+    position: absolute;
+    z-index: 5;
+    left: 36px;
+    right: 31px;
+    bottom: 18px;
+    display: flex;
+    justify-content: space-between;
+    color: #fff8e9;
+    font-size: 7.5px;
+    font-weight: 700;
+    letter-spacing: 1.35px;
+    text-transform: uppercase;
+  }
+  .field-footer span:last-child { opacity: .78; }
+  .caption {
+    position: absolute;
+    top: 932px;
+    width: 432px;
+    padding-top: 15px;
+    border-top: 1px solid #aeb6ae;
+  }
+  .caption.regional-caption { left: 272px; }
+  .caption.community-caption { left: 896px; }
+  .caption .caption-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .caption h3 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    line-height: 1.1;
+    font-weight: 400;
+    letter-spacing: -.4px;
+    color: #203a34;
+  }
+  .caption .caption-no {
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #7b857f;
+  }
+  .caption p {
+    margin: 9px 0 0;
+    max-width: 385px;
+    color: #65736c;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+  .side-note {
+    position: absolute;
+    top: 310px;
+    width: 150px;
+    color: #52645c;
+  }
+  .intent { left: 72px; }
+  .identifiers { right: 72px; }
+  .side-label {
+    margin-bottom: 17px;
+    font-size: 9px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 1.65px;
+    text-transform: uppercase;
+    color: #77827b;
+  }
+  .side-note .big-note {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    line-height: 1.14;
+    font-weight: 400;
+    letter-spacing: -.55px;
+    color: #29453d;
+  }
+  .side-note .small-copy {
+    margin: 20px 0 0;
+    padding-top: 17px;
+    border-top: 1px solid #bec4bc;
+    font-size: 11px;
+    line-height: 1.65;
+    color: #6a7770;
+  }
+  .identifier-row {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 0 0 15px;
+  }
+  .swatch { width: 25px; height: 25px; flex: 0 0 25px; }
+  .swatch.r { background: #254aa5; box-shadow: inset -8px -8px 0 #83d8cd; }
+  .swatch.c { background: #df513c; box-shadow: inset -8px -8px 0 #f8c0ae; border-radius: 50%; }
+  .identifier-row b { display: block; color: #2e463f; font-size: 11px; line-height: 1.2; font-weight: 700; }
+  .identifier-row small { display: block; margin-top: 3px; color: #7a857e; font-size: 8px; line-height: 1; letter-spacing: 1px; text-transform: uppercase; }
+  .thumbnail-block { margin-top: 47px; padding-top: 18px; border-top: 1px solid #bec4bc; }
+  .thumbnail-block .side-label { margin-bottom: 13px; }
+  .mini-pair { display: flex; gap: 16px; }
+  .mini-item { width: 55px; }
+  .mini-book {
+    position: relative;
+    width: 55px;
+    height: 78px;
+    overflow: hidden;
+    background: #f8f3e8;
+    border: 1px solid rgba(25,45,39,.15);
+    box-shadow: 0 4px 8px rgba(25,45,39,.12);
+  }
+  .mini-series { padding: 7px 5px 0; height: 31px; font-family: Georgia, serif; font-size: 6px; line-height: 1.02; color: #243a34; }
+  .mini-field { position: absolute; left: 0; right: 0; top: 31px; bottom: 0; overflow: hidden; }
+  .mini-r .mini-field { background: #254aa5; }
+  .mini-c .mini-field { background: #df513c; }
+  .mini-field strong { position: absolute; z-index: 2; left: 5px; top: 5px; color: #fff8e9; font-size: 7px; line-height: 1; letter-spacing: .2px; }
+  .mini-r .mini-field:after { content: ""; position: absolute; right: -7px; bottom: -4px; width: 34px; height: 30px; border: 7px solid #83d8cd; border-right-color: #edf28c; }
+  .mini-c .mini-field:after { content: ""; position: absolute; right: -7px; bottom: -8px; width: 38px; height: 38px; border: 7px solid #f8c0ae; border-radius: 50%; box-shadow: 0 0 0 5px #df513c, 0 0 0 9px #fff1df; }
+  .mini-item small { display: block; margin-top: 7px; font-size: 7px; font-weight: 700; letter-spacing: 1.2px; color: #7b867f; text-transform: uppercase; }
+  .footer-rule { position: absolute; left: 72px; right: 72px; top: 1030px; height: 1px; background: #b8bdb6; }
+  .footer {
+    position: absolute;
+    left: 72px;
+    right: 72px;
+    top: 1050px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #6a7770;
+    font-size: 9px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 1.25px;
+    text-transform: uppercase;
+  }
+  .footer b { color: #263f37; font-weight: 800; }
+  .footer .footer-center { font-family: Georgia, serif; font-size: 12px; font-style: italic; font-weight: 400; letter-spacing: 0; text-transform: none; color: #53665d; }
+</style>
+</head>
+<body>
+<main>
+  <div class="board-bg" data-role="background"></div>
+
+  <svg class="registration" data-role="decor" viewBox="0 0 1600 1100" aria-hidden="true">
+    <g fill="none" stroke="#6f7c74" stroke-width="1" opacity=".48">
+      <path d="M36 54H54 M45 45V63 M1546 54H1564 M1555 45V63"/>
+      <path d="M36 1046H54 M45 1037V1055 M1546 1046H1564 M1555 1037V1055"/>
+    </g>
+    <g fill="#7a857e" opacity=".55">
+      <circle cx="45" cy="550" r="2"/><circle cx="1555" cy="550" r="2"/>
+    </g>
+  </svg>
+
+  <div class="kicker" data-role="label" data-group="series">Independent publication series <span>02 volumes · English</span></div>
+  <h1 data-role="title" data-group="series">Digital Inequality <em>in Southeast Asia</em></h1>
+  <p class="deck" data-role="subtitle" data-group="series">Two vantage points, held together by one editorial and visual framework.</p>
+
+  <div class="concept" data-role="meta" data-group="series">
+    <div class="concept-title">Concept study</div>
+    <div class="concept-sub">Two-volume series proposal</div>
+  </div>
+
+  <div class="header-rule" data-role="decor"></div>
+  <div class="system-line" data-role="label" data-group="series">
+    <span>Front covers / series system</span>
+    <span>Shared grid · contrasting artwork</span>
+  </div>
+
+  <aside class="side-note intent" data-role="body" data-group="series">
+    <div class="side-label">Design intent</div>
+    <p class="big-note">Two volumes.<br>One coherent<br>series.</p>
+    <p class="small-copy">A common editorial frame creates continuity. Colour, rhythm and geometry give each volume its own immediate identity.</p>
+  </aside>
+
+  <aside class="side-note identifiers" data-role="body" data-group="series">
+    <div class="side-label">Volume identifiers</div>
+    <div class="identifier-row">
+      <span class="swatch r"></span>
+      <span><b>Regional</b><small>01 / Structure</small></span>
+    </div>
+    <div class="identifier-row">
+      <span class="swatch c"></span>
+      <span><b>Community</b><small>02 / Resonance</small></span>
+    </div>
+    <div class="thumbnail-block">
+      <div class="side-label">Small-format check</div>
+      <div class="mini-pair">
+        <div class="mini-item">
+          <div class="mini-book mini-r">
+            <div class="mini-series">Digital<br>Inequality</div>
+            <div class="mini-field"><strong>01</strong></div>
+          </div>
+          <small>Regional</small>
+        </div>
+        <div class="mini-item">
+          <div class="mini-book mini-c">
+            <div class="mini-series">Digital<br>Inequality</div>
+            <div class="mini-field"><strong>02</strong></div>
+          </div>
+          <small>Community</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <section class="book-wrap regional" data-role="visual" data-group="regional" aria-label="Regional Perspectives cover concept">
+    <article class="book">
+      <div class="cover-top">
+        <div class="volume-tag">Volume 01</div>
+        <div class="series-title">Digital<br>Inequality<span>in Southeast Asia</span></div>
+        <div class="edition-note"><span>English-language volume</span><b>01 / 02</b></div>
+      </div>
+      <div class="field">
+        <svg class="artwork" viewBox="0 0 432 342" aria-hidden="true">
+          <defs>
+            <pattern id="regional-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1.4" fill="#d9f2e9" opacity=".30"/>
+            </pattern>
+          </defs>
+          <rect width="432" height="342" fill="url(#regional-dots)"/>
+          <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+            <path d="M171 354V198H307V78H462" stroke="#83d8cd" stroke-width="36"/>
+            <path d="M238 354V254H367V139H462" stroke="#edf28c" stroke-width="20"/>
+            <path d="M300 354V305H402V211H462" stroke="#fff6e7" stroke-width="6"/>
+            <path d="M136 354V158H267V38H402" stroke="#b9e9df" stroke-width="1.5" opacity=".72"/>
+            <path d="M203 354V224H337V108H438" stroke="#173a85" stroke-width="2" opacity=".70"/>
+          </g>
+          <rect x="338" y="43" width="64" height="64" fill="none" stroke="#edf28c" stroke-width="2"/>
+          <rect x="356" y="61" width="28" height="28" fill="#edf28c"/>
+          <rect x="112" y="145" width="14" height="14" fill="#edf28c"/>
+          <rect x="92" y="224" width="11" height="11" fill="#83d8cd"/>
+          <rect x="120" y="252" width="7" height="7" fill="#fff6e7"/>
+          <g fill="#fff6e7">
+            <circle cx="171" cy="198" r="4"/><circle cx="307" cy="78" r="4"/>
+            <circle cx="238" cy="254" r="3.5"/><circle cx="367" cy="139" r="3.5"/>
+          </g>
+          <g stroke="#d9f2e9" stroke-width="1" opacity=".58">
+            <path d="M39 197H91 M39 214H75 M39 231H66"/>
+          </g>
+        </svg>
+        <h2 class="volume-name">Regional<br>Perspectives</h2>
+        <div class="field-index">01</div>
+        <div class="field-footer"><span>Digital Inequality in Southeast Asia</span><span>Vol. 01</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="book-wrap community" data-role="visual" data-group="community" aria-label="Community Voices cover concept">
+    <article class="book">
+      <div class="cover-top">
+        <div class="volume-tag">Volume 02</div>
+        <div class="series-title">Digital<br>Inequality<span>in Southeast Asia</span></div>
+        <div class="edition-note"><span>English-language volume</span><b>02 / 02</b></div>
+      </div>
+      <div class="field">
+        <svg class="artwork" viewBox="0 0 432 342" aria-hidden="true">
+          <g fill="none">
+            <circle cx="351" cy="250" r="184" stroke="#f8c0ae" stroke-width="34"/>
+            <circle cx="351" cy="250" r="145" stroke="#842f3b" stroke-width="2" opacity=".62"/>
+            <circle cx="351" cy="250" r="120" stroke="#fff1df" stroke-width="25"/>
+            <circle cx="351" cy="250" r="83" stroke="#842f3b" stroke-width="18"/>
+            <circle cx="351" cy="250" r="53" stroke="#f8c0ae" stroke-width="3"/>
+            <circle cx="351" cy="250" r="30" fill="#fff1df" stroke="none"/>
+          </g>
+          <path d="M0 165C80 165 87 250 176 250" fill="none" stroke="#f8c0ae" stroke-width="2" opacity=".8"/>
+          <path d="M0 202C64 202 98 283 180 283" fill="none" stroke="#fff1df" stroke-width="1.5" opacity=".68"/>
+          <path d="M0 240C48 240 91 311 156 311" fill="none" stroke="#842f3b" stroke-width="2" opacity=".72"/>
+          <circle cx="54" cy="181" r="24" fill="#842f3b"/>
+          <circle cx="54" cy="181" r="9" fill="#f8c0ae"/>
+          <circle cx="108" cy="231" r="15" fill="#fff1df"/>
+          <circle cx="63" cy="275" r="8" fill="#f8c0ae"/>
+          <circle cx="145" cy="285" r="5" fill="#842f3b"/>
+          <g fill="#fff1df" opacity=".7">
+            <circle cx="28" cy="132" r="2"/><circle cx="52" cy="132" r="2"/><circle cx="76" cy="132" r="2"/>
+            <circle cx="28" cy="309" r="2"/><circle cx="52" cy="309" r="2"/><circle cx="76" cy="309" r="2"/>
+          </g>
+        </svg>
+        <h2 class="volume-name">Community<br>Voices</h2>
+        <div class="field-index">02</div>
+        <div class="field-footer"><span>Digital Inequality in Southeast Asia</span><span>Vol. 02</span></div>
+      </div>
+    </article>
+  </section>
+
+  <div class="caption regional-caption" data-role="label" data-group="regional">
+    <div class="caption-top"><h3>Regional Perspectives</h3><span class="caption-no">VOLUME 01</span></div>
+    <p>A modular lattice and cool spectrum give the regional volume a structured, outward-looking character.</p>
+  </div>
+
+  <div class="caption community-caption" data-role="label" data-group="community">
+    <div class="caption-top"><h3>Community Voices</h3><span class="caption-no">VOLUME 02</span></div>
+    <p>Concentric forms and warm contrast create a more immediate, resonant identity for the community volume.</p>
+  </div>
+
+  <div class="footer-rule" data-role="decor"></div>
+  <footer class="footer" data-role="meta" data-group="series">
+    <span><b>Concept study</b> · Cover system</span>
+    <span class="footer-center">One shared architecture; two distinct fields of attention.</span>
+    <span>Abstract vector artwork · No research data represented</span>
+  </footer>
+</main>
+</body>
+</html>

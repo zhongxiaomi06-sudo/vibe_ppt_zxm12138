@@ -1,0 +1,13 @@
+{
+  "task": "webinar",
+  "arm": "B",
+  "input_dir": "recovery/webinar/B",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+  "seconds": 576.35,
+  "input": 92283,
+  "cached": 68407,
+  "output": 22524,
+  "status": "multiple",
+  "count": 3
+}

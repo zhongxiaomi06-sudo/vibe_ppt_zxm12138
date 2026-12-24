@@ -1,0 +1,2447 @@
+[
+  {
+    "task": "social",
+    "arm": "B",
+    "receipt_model": "kimi-code/k3.1-pro",
+    "input_dir": "recovery/social/B",
+    "prompt_sha256": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+    "png_sha256": [
+      "dac6bb46c2561eec1744541e78e9a4b455b56d9733828c44c5dc44070c248f63",
+      "47c6d039961805d981e7fada479bbdd89a8f4cb694f781a1d23cec0463bdf64a",
+      "cca6ead0165c8b14243e06efca685076a51a85e92867c87c8bfa3c484c25475e"
+    ],
+    "technical": [
+      false,
+      false,
+      false
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "8965d4876ea07f3f12f4d7b72dc146df8696f7cadb4dc0613d01735e3ebf4988",
+        "render": "6df64b3beb227c0a677052cb78a3a44f20d44ae810402e5daf31b7b5fa709264"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "6a73430039adead391e65e525b783f87ac60029820d892206b67ada049d103e4",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        1,
+        2,
+        3
+      ]
+    },
+    "content_votes": [
+      [
+        "M",
+        "M"
+      ],
+      [
+        "M",
+        "M"
+      ],
+      [
+        "M",
+        "M"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            }
+          ]
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                2
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                2
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                3
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            }
+          ]
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            2
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "missing_each",
+              "slots": [
+                2
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                2
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "missing_each",
+              "slots": [
+                2
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "missing_each",
+              "slots": [
+                3
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                2
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                3
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "social",
+    "arm": "D",
+    "receipt_model": "gpt-6.3-astra",
+    "input_dir": "host-engine/social/D",
+    "prompt_sha256": "e17117a04318ded417ceb1772030651f9b38ef90c6b9bc6c1bfd7a5f691ac842",
+    "png_sha256": [
+      "84e59fad0f54b645720fffb12103e725ce53e4b3a919b5707f60cfa358e02bf9",
+      "29f4e319dc6a03f152780679c5b4e2e0ecc137f4d850056be030ce3011d440b2",
+      "64773bcc18662c457fbf246ab040a6e9387beaf314b1f18903dea4fb23cd16fc"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "55c7bcc2b47c19d2d7838cf5a3e0648ebed3cd1757b5efaba67e04ca9921544f",
+        "render": "fa471bb6d7b9062b030c22c25d8433994cac44e4db60c6e095b57fbc7fcdfdda"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "e9491d5a55e53cd91b8ed9315562c081ca2abcc8f28cf2adaf035256568d7198",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": []
+    },
+    "content_votes": [
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  },
+  {
+    "task": "webinar",
+    "arm": "B",
+    "receipt_model": "kimi-code/k3.1-pro",
+    "input_dir": "recovery/webinar/B",
+    "prompt_sha256": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+    "png_sha256": [
+      "ac434d0df54241be8dca56ba76f5f2569a627ed191ea4e91aaee99f4e4931322",
+      "f26887351cf661993759985262cb204dcb2ece74c4b0e5a682d3675677da742c",
+      "c5fe9d8ca042a608d267133a2d76ab8a586e1b4df4fc5afc93169747fd0182ea"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "f149d442cb312fa4f1f662970a9c1e1ee56dd7bf559952340e352480965c4bfa",
+        "render": "123cb7fe568fadd4f5ee636f639912ffe2532456fdc376de393f47adb7192be0"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "8c923fae5c8745dc03c5d377a49a6e3b71147a8ef11c8ed5837a691983f1d10a",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "R",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [
+        [
+          1,
+          2
+        ]
+      ],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        2
+      ]
+    },
+    "content_votes": [
+      [
+        "P",
+        "P"
+      ],
+      [
+        "U",
+        "U"
+      ],
+      [
+        "U",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [
+            1,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            3
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                3
+              ],
+              "rule_id": "archived_P",
+              "needed": 1,
+              "missing": [
+                0
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2,
+            3
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                2
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "missing_each",
+              "slots": [
+                3
+              ],
+              "rule_id": "archived_P",
+              "needed": 1,
+              "missing": [
+                0
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "webinar",
+    "arm": "D",
+    "receipt_model": "gpt-6.3-astra",
+    "input_dir": "host-engine/webinar/D",
+    "prompt_sha256": "1aba1eb4af5a35657e9148ec08c333be28402d88b64dcd3885c760c368da7bdd",
+    "png_sha256": [
+      "edab741c4b860485284bc094f28d03006f18c76c65c9797b35ffa7f9a76abca0",
+      "a3f76109b129fd8f4762b9aabe5615270f560f9c787c16905cade799a2bea2fd",
+      "3698899f041924b5b935843e4d263010a8194913998c7371724be7a2556bbf61"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "8169fdcdeb0e87690f019fae983c0faccc8e11b55910dad0c908c148c61960cd",
+        "render": "f1cad2cab632c5f0682600028b2a67e59a0344218ee0582be614c141ff287374"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "dce69369d257db17ddcf4e4a6def25b53531367d6b71aa0d0d5750fcb7404a89",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": []
+    },
+    "content_votes": [
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  },
+  {
+    "task": "identity",
+    "arm": "B",
+    "receipt_model": "kimi-code/k3.1-pro",
+    "input_dir": "recovery/identity/B",
+    "prompt_sha256": "8103ff8f0cd8e78921b613b86a5b32ee4abd6603cd80fb54b3ff473cde472a53",
+    "png_sha256": [
+      "30e6976860be294e43dfe07a1fbd956d3e7be02b6b6ce6555739cc929fef8066",
+      "4640cd545f8713ec8b674817e8189f9963ef05605cdb2f33fda214b0b50a6205",
+      "d71290a8e90614c9ea7950bc63921a163c20458fa9382b0be5940802e34847ee"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "8dc467411e118e3f1a3b6d07ac02ecee523d73243fac03d13e575d15328ba229",
+        "render": "ff205d0e517fcfa7eeb0d5c0d6892ff79ae0dd14fe200db9174dd59c7a26cabc"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "743ace5826e94bd1d71773fb9c3014e47000e89bbe96c754e567ec9799240e5b",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": []
+    },
+    "content_votes": [
+      [
+        "U",
+        "U"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "M",
+        "M"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2
+          ],
+          "selected": [
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            3
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "missing_each",
+              "slots": [
+                3
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "identity",
+    "arm": "D",
+    "receipt_model": "gpt-6.3-astra",
+    "input_dir": "host-engine/identity/D",
+    "prompt_sha256": "8103ff8f0cd8e78921b613b86a5b32ee4abd6603cd80fb54b3ff473cde472a53",
+    "png_sha256": [
+      "514091a86f6517c003808a5ca60fd59911af22d6b7474ad352c21c7d14f4acce",
+      "f98caa07920cfb9d1b6e555bbb69f243e7141b1130550f40e35643d8fc17f9e7",
+      "ede2b1f5a8dc0d86d2db728c8d03a172b085602668c0e2040feaf9095190ed45"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "c574f1f4b25567433717cc6f5aec7d52cb2bc6326f8a50d4cb730e9673cfd3ef",
+        "render": "daa325fda787ddf8ac4f7575f734c3dfc96cd9565cc7fa757b28cc67aace040c"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "70216d9c9eafa73e46a64c3808c65ed0594dc1c3656b6743a117eb77e60d97f6",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": []
+    },
+    "content_votes": [
+      [
+        "U",
+        "U"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "M",
+        "M"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2
+          ],
+          "selected": [
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1,
+            3
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "missing_each",
+              "slots": [
+                3
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "air",
+    "arm": "B",
+    "receipt_model": "kimi-code/k3.1-pro",
+    "input_dir": "recovery/air/B",
+    "prompt_sha256": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+    "png_sha256": [
+      "2d86c226d4798ac10aff7fc162376cbad0488de7043433d26e199e6916f5ea84",
+      "9b9b8db09327a856dbf461c9f604115c2ce01a8f68ef6eaaed22da2c4a14bdfc",
+      "4ba8a2e79df4a0687f00d10684aadbd4641e2112555e1e8ef1e79df3f6d18fb3"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "6e891f2c8b109663ab6b7ac535bec55e7d9f83dbea1e017e636c56dab2feca0a",
+        "render": "1068316c6ccaba916f0c564ffeae99eaa8d82a394bbad992a1a1af3b77f6c7f9"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "109cec9b50562522931900e08c3dc7d877358fb0bf1a6db0cac148a3bfdd87a1",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "R",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [
+        [
+          1,
+          2
+        ]
+      ],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        2
+      ]
+    },
+    "content_votes": [
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [
+            1,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            3
+          ],
+          "selected": [
+            1,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            2
+          ],
+          "issues": [
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "air",
+    "arm": "D",
+    "receipt_model": "gpt-6.3-astra",
+    "input_dir": "host-engine/air/D",
+    "prompt_sha256": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+    "png_sha256": [
+      "309f64e06943750de69f51e6392771b1c80f8eeb0af1bcd9461ae9c98bb4a5cd",
+      "939a7d018335f7cc2c6d0e96a0dbceda3a3f2a34075351fa432d3ab4e1f514d8",
+      "0a0ed07f2b2682d2693a99f1e5c755ff523b4e800f5148d7a61c2c8fea4bb9dd"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "63e3e7ea623004dbe1d894b2c9f723af9289bdeee7b6f4e61b0633065432aba8",
+        "render": "44e20856aea93b9de6cfef2ace22333b8042526ac3c110f7fdf5fafb0260f688"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "6b699846e2e26ca41dbcfd9f7a201c82969b50b8cb2520e2eacbf3b3cbb5903c",
+      "plan": [
+        "R",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [
+        [
+          1,
+          2
+        ]
+      ],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": []
+    },
+    "content_votes": [
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  },
+  {
+    "task": "market",
+    "arm": "B",
+    "receipt_model": "kimi-code/k3.1-pro",
+    "input_dir": "recovery/market/B",
+    "prompt_sha256": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+    "png_sha256": [
+      "ab60d63669d8f0179ee49bf256fc3f6e4535eda42711a8771ed425b1937d1a48",
+      "151b6d2e4f2ecf77fea8a02dd566c43f6063d60eb48da5d51dfe470f56006cb2",
+      "17e0b5d0082728510411a6eb6d014d654be8fbe0d7bae2eaeb522e723039d6a1"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "b8d39b19273a94da6d3128b09eb3bfdf4ac11c47137c198b9a9b97dd10474ba8",
+        "render": "bc5c3928e167e5592823502b7060205f7def7ebe50711d943fe90df24616569a"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "21e863a71e20c6f6c780c2bc06e51d457375922ee685c5e574cdc6746e377905",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "?",
+        "R",
+        "?"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [
+        [
+          1,
+          3
+        ]
+      ],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        3
+      ]
+    },
+    "content_votes": [
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "unresolved",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [],
+          "issues": [
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            3
+          ],
+          "issues": [
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            },
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "unresolved",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [],
+          "redraw": [],
+          "issues": [
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            3
+          ],
+          "issues": [
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            },
+            {
+              "code": "repeat",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            },
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "market",
+    "arm": "D",
+    "receipt_model": "gpt-6.3-astra",
+    "input_dir": "host-engine/market/D",
+    "prompt_sha256": "25c81be162e0de47b0784de5925bb5d6c28c53dd24dfe273bc2e0b762325f117",
+    "png_sha256": [
+      "98e2b869389e1441efd4409fcb94a7c239b98756b908f11c36c4123f2fd003a5",
+      "04a4a5a3ca54349f0d436901fb81df4c571d5add2749e086e3c7dcc12c26549c",
+      "6f6337467f733a0b1e56b914dab519ac54f5feec1efe7cabe166be85471a960e"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "95e1e3b231fb64e866c83fe63c179ad3c22247acc1ffd1bac7b16d3e9da18bce",
+        "render": "c4ce24b929bc53a3b95cf628fd55b8da7b850f859d6943cc47e8abd9af093679"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "b2138bd5e9ab5e579b0fc40a4ea5e7b3568462c446331e89bd95629097b387c2",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": []
+    },
+    "content_votes": [
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  },
+  {
+    "task": "publications",
+    "arm": "B",
+    "receipt_model": "kimi-code/k3.1-pro",
+    "input_dir": "recovery/publications/B",
+    "prompt_sha256": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+    "png_sha256": [
+      "2b1bbd723f1fdfc465a4afa557185e2467555d6d556cbdf4a78cf65f21fe3298",
+      "8ab08f9cb158332083d3c3b684297746cca14ed8442f8ec3d50352bcd14131e2",
+      "6f864058d3efdf66afcca8ebbb3089a8a61ccde34e86c5beb850abcffd7c2334"
+    ],
+    "technical": [
+      false,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "34fd0bafcf6a7dfbc920df5187348d85401bd681a62551cceaac8d8418ecec57",
+        "render": "3c8197da346f331f667ae76dd5e22baa294bbf0d73cee1a529e45e8638d329e5"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "27a56d8dbc7472aa37828e80790dd1d96a2890a3db95028082efa9a30f862d1f",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "U",
+        "U",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "revise",
+      "verified_three": false,
+      "redraw": [
+        1
+      ]
+    },
+    "content_votes": [
+      [
+        "M",
+        "M"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2
+          ],
+          "selected": [
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2,
+            3
+          ],
+          "selected": [
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            },
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2
+          ],
+          "selected": [
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            2,
+            3
+          ],
+          "selected": [
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "revise",
+          "delivery_pass": false,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [],
+          "redraw": [
+            1
+          ],
+          "issues": [
+            {
+              "code": "missing_each",
+              "slots": [
+                1
+              ],
+              "rule_id": "archived_P",
+              "needed": 2,
+              "missing": [
+                0,
+                1
+              ]
+            },
+            {
+              "code": "technical",
+              "slots": [
+                1
+              ]
+            },
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                1,
+                2
+              ]
+            },
+            {
+              "code": "unresolved",
+              "stage": "render",
+              "slots": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "task": "publications",
+    "arm": "D",
+    "receipt_model": "gpt-6.3-astra",
+    "input_dir": "host-engine/publications/D",
+    "prompt_sha256": "01af7d1424acbfa351e1f745ded9fdac9eb2c1acdddd64fba7ca15f7cac74d35",
+    "png_sha256": [
+      "aa74f9f835cf50a72884de80eb0ee75bc71c021d81bcb78619052f48e3615239",
+      "721381cb19de60cfe1a2f44cfc13ebd63d9a42d92810676bc7ca2b30e1423174",
+      "acc693f521ae3cb1cc48a8e633f3edd854a8f1425e7a5c7028a93109da8cd639"
+    ],
+    "technical": [
+      true,
+      true,
+      true
+    ],
+    "distinct": [
+      true,
+      true,
+      true
+    ],
+    "review": {
+      "schema": "miyu.creative/1",
+      "mode": "independent",
+      "keys": {
+        "plan": "4743e99df586cff90ab845642f203c1d165610697880ed28c5bca6d8bbefaa5e",
+        "render": "1c587614b89c98f21a905da6838c91a150ac6edbb8267979115b811ec4f6062e"
+      },
+      "pair_order": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "review_counts": {
+        "plan": 2,
+        "render": 2
+      },
+      "evidence_sha256": "029ae24cd2ebc321c080607ff6ff0ee7d9e7e72cdfeaaf9eccc27eecfaddf908",
+      "plan": [
+        "D",
+        "D",
+        "D"
+      ],
+      "render": [
+        "D",
+        "D",
+        "D"
+      ],
+      "plan_alerts": [],
+      "became_repeat": [],
+      "state": "verified",
+      "verified_three": true,
+      "redraw": []
+    },
+    "content_votes": [
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ],
+      [
+        "P",
+        "P"
+      ]
+    ],
+    "choices": {
+      "baseline": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      },
+      "two_P": {
+        "1": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1
+          ],
+          "selected": [
+            1
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "2": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            2
+          ],
+          "redraw": [],
+          "issues": []
+        },
+        "3": {
+          "state": "verified",
+          "delivery_pass": true,
+          "candidate": [
+            1,
+            2,
+            3
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "redraw": [],
+          "issues": []
+        }
+      }
+    }
+  }
+]

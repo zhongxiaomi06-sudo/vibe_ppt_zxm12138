@@ -1,0 +1,13 @@
+{
+  "task": "air",
+  "arm": "B",
+  "input_dir": "recovery/air/B",
+  "model": "kimi-code/k3.1-pro",
+  "prompt_hash": "3e20e21c695fdcdb72e9cb42abf123bfcdc1247f0f699dacb69b3791d6b3a103",
+  "seconds": 541.35,
+  "input": 81940,
+  "cached": 59241,
+  "output": 21077,
+  "status": "multiple",
+  "count": 3
+}
