@@ -1,14 +1,36 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vibe_ppt_zxm12138/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>vibeppt-frontend</title>
-    <script type="module" crossorigin src="/vibe_ppt_zxm12138/assets/index-CeTKnyd2.js"></script>
-    <link rel="stylesheet" crossorigin href="/vibe_ppt_zxm12138/assets/index-Bzy1lf88.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
-</html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秘语 Miyu · 钟笑咪</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vh 6vw 8vh;max-width:1024px;background:#faf7ee;color:#24241f;font:16px/1.8 system-ui;--ink:#524198}
+nav,footer,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+nav,footer{justify-content:space-between;border-bottom:1px solid;padding:14px 0}
+a{color:var(--ink);text-underline-offset:5px}h1,h2{font-family:Songti SC,serif;line-height:1.3}
+h1{font-size:clamp(36px,6vw,72px);margin:36px 0 8px;letter-spacing:-.04em}
+article{margin:28px 0;padding:clamp(16px,4vw,38px);background:white;border-top:5px solid var(--ink);box-shadow:2px 6px 0 #e7e1d6}
+button,input,.download{font:inherit;border:1px solid var(--ink);color:var(--ink);background:none;padding:8px 14px;cursor:pointer}
+button:hover,.download,button[type=submit]{background:var(--ink);color:white;text-decoration:none}
+input{flex:1;min-width:0;color:#222;background:white;cursor:text}details{border-top:1px dashed #aaa;padding:14px 0}summary{cursor:pointer}small{color:var(--ink);letter-spacing:.06em}code{overflow-wrap:anywhere}footer{margin-top:32px}
+</style><nav><a href="/">← 好奇心手账</a><small>秘语 Miyu</small></nav>
+<h1>改一页，留住整份稿。</h1>
+<p>从一份 Markdown 讲稿，到可以继续编辑的 PowerPoint。先翻翻讲稿，再下载秘语本地生成的四页样例。</p>
+<article><small id="count"></small><section aria-live="polite"></section>
+<div class="row"><button id="prev">← 上一页</button><button id="next">下一页 →</button></div></article>
+<div class="row"><a class="download" href="example.pptx" download>下载 PPTX 样例</a> <a href="quick.md" download>下载 Markdown 原稿</a></div>
+<h2>用本地命令生成</h2>
+<code>miyu build quick.md --save example.miyu -o example.pptx</code>
+<footer>0.12.0rc1 · 本页展示讲稿内容，版式见下载文件。<a href="https://github.com/zhongxiaomi06-sudo/vibe_ppt_zxm12138">查看项目 ↗</a></footer>
+<script>
+const pages=[['改一页，留住整份稿','给第一次使用秘语 PPT 的同学'],['一份演示稿有两种文件','项目文件保留资料、页面和撤销记录。演示文件用来汇报，也能在演示软件里继续改。'],['试着换掉上一页的标题','找到页面标识，只提交标题字段。重新导出，确认其他页保持原样。'],['如果更喜欢上一版呢？','撤销修改，再打开项目核对。']]
+let index=0
+function show(step){
+ index=(index+step+pages.length)%pages.length
+ document.querySelector('#count').textContent='讲稿　0'+(index+1)+' / 04'
+ const title=document.createElement('h2'),text=document.createElement('p')
+ title.textContent=pages[index][0];text.textContent=pages[index][1]
+ document.querySelector('section').replaceChildren(title,text)
+}
+document.querySelector('#next').onclick=()=>show(1)
+document.querySelector('#prev').onclick=()=>show(-1)
+show(0)
+</script></html>
