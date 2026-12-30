@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "pptx": "out/release/saturn.pptx",
+  "pdf": "out/release/saturn.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text_boxes": 3,
+      "verified_text_boxes": 3,
+      "pictures": 1,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 2,
+      "text_boxes": 9,
+      "verified_text_boxes": 9,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 3,
+      "text_boxes": 4,
+      "verified_text_boxes": 4,
+      "pictures": 2,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 4,
+      "text_boxes": 12,
+      "verified_text_boxes": 12,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 5,
+      "text_boxes": 4,
+      "verified_text_boxes": 4,
+      "pictures": 2,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 6,
+      "text_boxes": 4,
+      "verified_text_boxes": 4,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "slides": 6,
+  "pdf_pages": 6
+}

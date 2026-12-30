@@ -1,0 +1,326 @@
+[
+  {
+    "function": {
+      "description": "将给定内页排成可编辑的 PPTX，自动加封面。提供已核实的内容和原始图表数据。instruction 指定视觉风格，check 通过本地 Impress 检查渲染。保留返回的项目 ID 和版本以便改稿。",
+      "name": "miyu_create",
+      "parameters": {
+        "$defs": {
+          "Chart": {
+            "additionalProperties": false,
+            "properties": {
+              "labels": {
+                "items": {
+                  "maxLength": 20,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "maxItems": 10,
+                "minItems": 2,
+                "type": "array"
+              },
+              "name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "type": "string"
+              },
+              "values": {
+                "items": {
+                  "type": "number"
+                },
+                "maxItems": 10,
+                "minItems": 2,
+                "type": "array"
+              }
+            },
+            "required": [
+              "name",
+              "labels",
+              "values"
+            ],
+            "title": "Chart",
+            "type": "object"
+          },
+          "Item": {
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "maxLength": 60,
+                "minLength": 1,
+                "type": "string"
+              },
+              "text": {
+                "default": "",
+                "maxLength": 180,
+                "type": "string"
+              }
+            },
+            "required": [
+              "label"
+            ],
+            "title": "Item",
+            "type": "object"
+          },
+          "Page": {
+            "additionalProperties": false,
+            "description": "一张内页。并列项与图表二选一，也可只给标题和正文。",
+            "properties": {
+              "body": {
+                "default": "",
+                "description": "投影上看到的短说明",
+                "maxLength": 360,
+                "type": "string"
+              },
+              "chart": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/Chart"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "原始分类和数值，name 应含单位"
+              },
+              "items": {
+                "description": "两到四项并列事实",
+                "items": {
+                  "$ref": "#/$defs/Item"
+                },
+                "maxItems": 4,
+                "type": "array"
+              },
+              "notes": {
+                "default": "",
+                "description": "演讲者备注",
+                "maxLength": 3000,
+                "type": "string"
+              },
+              "source": {
+                "default": "",
+                "description": "原始材料名称，图表须给出处",
+                "maxLength": 180,
+                "type": "string"
+              },
+              "title": {
+                "description": "观众应记住的一句话",
+                "maxLength": 96,
+                "minLength": 1,
+                "type": "string"
+              },
+              "url": {
+                "default": "",
+                "description": "可选 HTTP(S) 出处，仅作备注",
+                "maxLength": 1024,
+                "type": "string"
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "title": "Page",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "check": {
+            "default": false,
+            "type": "boolean"
+          },
+          "instruction": {
+            "default": "",
+            "maxLength": 2000,
+            "type": "string"
+          },
+          "pages": {
+            "items": {
+              "$ref": "#/$defs/Page"
+            },
+            "maxItems": 40,
+            "minItems": 1,
+            "type": "array"
+          },
+          "title": {
+            "maxLength": 96,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "pages"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "按项目 ID、当前版本和页 ID 局部改稿。可改 title、body、notes，未指定字段保留。返回新文件与修订号，旧 PPTX 留存。",
+      "name": "miyu_edit",
+      "parameters": {
+        "properties": {
+          "body": {
+            "anyOf": [
+              {
+                "maxLength": 360,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "check": {
+            "default": false,
+            "type": "boolean"
+          },
+          "if_revision": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "maxLength": 3000,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "project_id": {
+            "pattern": "^[a-f0-9]{32}$",
+            "type": "string"
+          },
+          "slide_id": {
+            "pattern": "^s[1-9][0-9]?$",
+            "type": "string"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "maxLength": 96,
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "required": [
+          "project_id",
+          "if_revision",
+          "slide_id"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "重排 PPTX 并另存副本。只传工作目录 inbox 内的文件名。可指定「第2页」「第3-5页」「封面」及「杂志红」「技术蓝」「财经绿」「暖色纪实」。不返回原稿正文。",
+      "name": "miyu_restyle",
+      "parameters": {
+        "properties": {
+          "filename": {
+            "maxLength": 255,
+            "minLength": 1,
+            "type": "string"
+          },
+          "instruction": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "filename",
+          "instruction"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "按本机已有的 scene/1 设计计划重构指定页并另存。只传 inbox 中的 PPTX 文件名和对应 JSON 文件名。可选 links 只改唯一开放关系图，每项用 when 表示条件、why 表示原因、result 表示结果。返回工作目录内相对路径及计数。",
+      "name": "miyu_recompose",
+      "parameters": {
+        "$defs": {
+          "Link": {
+            "additionalProperties": false,
+            "description": "A condition (e.g. a date), its mechanism, and the outcome or question.",
+            "properties": {
+              "result": {
+                "maxLength": 40,
+                "minLength": 1,
+                "type": "string"
+              },
+              "when": {
+                "maxLength": 32,
+                "minLength": 1,
+                "type": "string"
+              },
+              "why": {
+                "maxLength": 48,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "when",
+              "why",
+              "result"
+            ],
+            "title": "Link",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "filename": {
+            "maxLength": 255,
+            "minLength": 1,
+            "type": "string"
+          },
+          "links": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/$defs/Link"
+                },
+                "maxItems": 4,
+                "minItems": 2,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "plan_filename": {
+            "maxLength": 255,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "filename",
+          "plan_filename"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  }
+]

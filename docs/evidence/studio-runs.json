@@ -1,0 +1,808 @@
+{
+  "cases": {
+    "science": {
+      "first": {
+        "seconds": 60.254,
+        "model": "qwen2.5:0.5b"
+      },
+      "repeat": [
+        {
+          "time": {
+            "seconds": 3.169,
+            "model": "qwen2.5:0.5b"
+          },
+          "same_deck": true,
+          "same_pages": true,
+          "compare": {
+            "ok": true,
+            "page_counts": [
+              6,
+              6
+            ],
+            "pages": [
+              {
+                "page": 1,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 2,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 3,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 4,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 5,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 6,
+                "same_pixels": true,
+                "similarity": 1.0
+              }
+            ],
+            "drifted_pages": [],
+            "errors": []
+          }
+        },
+        {
+          "time": {
+            "seconds": 2.816,
+            "model": "qwen2.5:0.5b"
+          },
+          "same_deck": true,
+          "same_pages": true,
+          "compare": {
+            "ok": true,
+            "page_counts": [
+              6,
+              6
+            ],
+            "pages": [
+              {
+                "page": 1,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 2,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 3,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 4,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 5,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 6,
+                "same_pixels": true,
+                "similarity": 1.0
+              }
+            ],
+            "drifted_pages": [],
+            "errors": []
+          }
+        }
+      ],
+      "pages": 6,
+      "native": {
+        "text_boxes": 29,
+        "verified_text_boxes": 29,
+        "charts": 0,
+        "chart_points": 0,
+        "pictures": 5
+      }
+    },
+    "business": {
+      "first": {
+        "seconds": 27.533,
+        "model": "qwen2.5:0.5b"
+      },
+      "repeat": [
+        {
+          "time": {
+            "seconds": 2.91,
+            "model": "qwen2.5:0.5b"
+          },
+          "same_deck": true,
+          "same_pages": true,
+          "compare": {
+            "ok": true,
+            "page_counts": [
+              5,
+              5
+            ],
+            "pages": [
+              {
+                "page": 1,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 2,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 3,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 4,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 5,
+                "same_pixels": true,
+                "similarity": 1.0
+              }
+            ],
+            "drifted_pages": [],
+            "errors": []
+          }
+        },
+        {
+          "time": {
+            "seconds": 2.51,
+            "model": "qwen2.5:0.5b"
+          },
+          "same_deck": true,
+          "same_pages": true,
+          "compare": {
+            "ok": true,
+            "page_counts": [
+              5,
+              5
+            ],
+            "pages": [
+              {
+                "page": 1,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 2,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 3,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 4,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 5,
+                "same_pixels": true,
+                "similarity": 1.0
+              }
+            ],
+            "drifted_pages": [],
+            "errors": []
+          }
+        }
+      ],
+      "pages": 5,
+      "native": {
+        "text_boxes": 30,
+        "verified_text_boxes": 30,
+        "charts": 2,
+        "chart_points": 6,
+        "pictures": 0
+      }
+    },
+    "code": {
+      "first": {
+        "seconds": 2.725,
+        "model": "qwen2.5:0.5b"
+      },
+      "repeat": [
+        {
+          "time": {
+            "seconds": 2.244,
+            "model": "qwen2.5:0.5b"
+          },
+          "same_deck": false,
+          "same_pages": true,
+          "compare": {
+            "ok": true,
+            "page_counts": [
+              5,
+              5
+            ],
+            "pages": [
+              {
+                "page": 1,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 2,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 3,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 4,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 5,
+                "same_pixels": true,
+                "similarity": 1.0
+              }
+            ],
+            "drifted_pages": [],
+            "errors": []
+          }
+        },
+        {
+          "time": {
+            "seconds": 2.821,
+            "model": "qwen2.5:0.5b"
+          },
+          "same_deck": false,
+          "same_pages": true,
+          "compare": {
+            "ok": true,
+            "page_counts": [
+              5,
+              5
+            ],
+            "pages": [
+              {
+                "page": 1,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 2,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 3,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 4,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 5,
+                "same_pixels": true,
+                "similarity": 1.0
+              }
+            ],
+            "drifted_pages": [],
+            "errors": []
+          }
+        }
+      ],
+      "pages": 5,
+      "native": {
+        "text_boxes": 30,
+        "verified_text_boxes": 30,
+        "charts": 0,
+        "chart_points": 0,
+        "pictures": 0
+      }
+    },
+    "week": {
+      "first": {
+        "seconds": 2.699,
+        "model": "qwen2.5:0.5b"
+      },
+      "repeat": [
+        {
+          "time": {
+            "seconds": 2.55,
+            "model": "qwen2.5:0.5b"
+          },
+          "same_deck": true,
+          "same_pages": true,
+          "compare": {
+            "ok": true,
+            "page_counts": [
+              5,
+              5
+            ],
+            "pages": [
+              {
+                "page": 1,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 2,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 3,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 4,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 5,
+                "same_pixels": true,
+                "similarity": 1.0
+              }
+            ],
+            "drifted_pages": [],
+            "errors": []
+          }
+        },
+        {
+          "time": {
+            "seconds": 2.912,
+            "model": "qwen2.5:0.5b"
+          },
+          "same_deck": true,
+          "same_pages": true,
+          "compare": {
+            "ok": true,
+            "page_counts": [
+              5,
+              5
+            ],
+            "pages": [
+              {
+                "page": 1,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 2,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 3,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 4,
+                "same_pixels": true,
+                "similarity": 1.0
+              },
+              {
+                "page": 5,
+                "same_pixels": true,
+                "similarity": 1.0
+              }
+            ],
+            "drifted_pages": [],
+            "errors": []
+          }
+        }
+      ],
+      "pages": 5,
+      "native": {
+        "text_boxes": 30,
+        "verified_text_boxes": 30,
+        "charts": 0,
+        "chart_points": 0,
+        "pictures": 0
+      }
+    }
+  },
+  "covers": {
+    "science-business": 0.4051,
+    "science-code": 0.4888,
+    "science-week": 0.3358,
+    "business-code": 0.4,
+    "business-week": 0.3719,
+    "code-week": 0.3988
+  },
+  "revisions": [
+    {
+      "command": "用标题点出单独核对词语的局限",
+      "selection": {
+        "raw": "两个短语都能在原文里找到，单独核对词语查不出问题",
+        "resolved": "两个短语都能在原文里找到，单独核对词语查不出问题",
+        "field": "title",
+        "phrase_correction": false
+      },
+      "page": {
+        "composition": "",
+        "detail": null,
+        "highlight": "",
+        "id": "s3",
+        "layout": "focus",
+        "title": "两个短语都能在原文里找到，单独核对词语查不出问题",
+        "kicker": "",
+        "body": "模型把用户输入与页面预览说反了。",
+        "items": [],
+        "notes": "这周最值得回看的，是一次事实反转。模型把用户输入与页面预览说反了。两个短语都能在原文里找到，单独核对词语查不出问题。重新分段后，第二次生成才保留了输入和输出的关系。下一次要检查的，是谁做了什么。",
+        "refs": [
+          "s1"
+        ],
+        "visual": ""
+      },
+      "compare": {
+        "ok": true,
+        "page_counts": [
+          5,
+          5
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 2,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 3,
+            "same_pixels": false,
+            "similarity": 0.3514
+          },
+          {
+            "page": 4,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 5,
+            "same_pixels": true,
+            "similarity": 1.0
+          }
+        ],
+        "drifted_pages": [],
+        "errors": []
+      }
+    },
+    {
+      "command": "正文改用重新分段后的结果",
+      "selection": {
+        "raw": "重新分段后，第二次生成才保留了输入和输出的关系。",
+        "resolved": "重新分段后，第二次生成才保留了输入和输出的关系。",
+        "field": "body",
+        "phrase_correction": false
+      },
+      "page": {
+        "composition": "",
+        "detail": null,
+        "highlight": "",
+        "id": "s3",
+        "layout": "focus",
+        "title": "两个短语都能在原文里找到，单独核对词语查不出问题",
+        "kicker": "",
+        "body": "重新分段后，第二次生成才保留了输入和输出的关系。",
+        "items": [],
+        "notes": "这周最值得回看的，是一次事实反转。模型把用户输入与页面预览说反了。两个短语都能在原文里找到，单独核对词语查不出问题。重新分段后，第二次生成才保留了输入和输出的关系。下一次要检查的，是谁做了什么。",
+        "refs": [
+          "s1"
+        ],
+        "visual": ""
+      },
+      "compare": {
+        "ok": true,
+        "page_counts": [
+          5,
+          5
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 2,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 3,
+            "same_pixels": false,
+            "similarity": 0.7677
+          },
+          {
+            "page": 4,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 5,
+            "same_pixels": true,
+            "similarity": 1.0
+          }
+        ],
+        "drifted_pages": [],
+        "errors": []
+      }
+    },
+    {
+      "command": "换一个标题，突出下一次要检查的重点",
+      "selection": {
+        "raw": "这周最值得回看的，是一次事实反转",
+        "resolved": "下一次要检查的，是谁做了什么",
+        "field": "title",
+        "phrase_correction": true
+      },
+      "page": {
+        "composition": "",
+        "detail": null,
+        "highlight": "",
+        "id": "s3",
+        "layout": "focus",
+        "title": "下一次要检查的，是谁做了什么",
+        "kicker": "",
+        "body": "重新分段后，第二次生成才保留了输入和输出的关系。",
+        "items": [],
+        "notes": "这周最值得回看的，是一次事实反转。模型把用户输入与页面预览说反了。两个短语都能在原文里找到，单独核对词语查不出问题。重新分段后，第二次生成才保留了输入和输出的关系。下一次要检查的，是谁做了什么。",
+        "refs": [
+          "s1"
+        ],
+        "visual": ""
+      },
+      "compare": {
+        "ok": true,
+        "page_counts": [
+          5,
+          5
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 2,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 3,
+            "same_pixels": false,
+            "similarity": 0.878
+          },
+          {
+            "page": 4,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 5,
+            "same_pixels": true,
+            "similarity": 1.0
+          }
+        ],
+        "drifted_pages": [],
+        "errors": []
+      }
+    }
+  ],
+  "pinned": [
+    {
+      "command": "用标题点出单独核对词语的局限",
+      "selection": {
+        "raw": "两个短语都能在原文里找到，单独核对词语查不出问题",
+        "resolved": "两个短语都能在原文里找到，单独核对词语查不出问题",
+        "field": "title",
+        "phrase_correction": false
+      },
+      "page": {
+        "composition": "margin",
+        "detail": null,
+        "highlight": "",
+        "id": "s3",
+        "layout": "focus",
+        "title": "两个短语都能在原文里找到，单独核对词语查不出问题",
+        "kicker": "",
+        "body": "模型把用户输入与页面预览说反了。",
+        "items": [],
+        "notes": "这周最值得回看的，是一次事实反转。模型把用户输入与页面预览说反了。两个短语都能在原文里找到，单独核对词语查不出问题。重新分段后，第二次生成才保留了输入和输出的关系。下一次要检查的，是谁做了什么。",
+        "refs": [
+          "s1"
+        ],
+        "visual": ""
+      },
+      "compare": {
+        "ok": true,
+        "page_counts": [
+          5,
+          5
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 2,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 3,
+            "same_pixels": false,
+            "similarity": 0.7725
+          },
+          {
+            "page": 4,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 5,
+            "same_pixels": true,
+            "similarity": 1.0
+          }
+        ],
+        "drifted_pages": [],
+        "errors": []
+      }
+    },
+    {
+      "command": "正文改用重新分段后的结果",
+      "selection": {
+        "raw": "重新分段后，第二次生成才保留了输入和输出的关系。",
+        "resolved": "重新分段后，第二次生成才保留了输入和输出的关系。",
+        "field": "body",
+        "phrase_correction": false
+      },
+      "page": {
+        "composition": "margin",
+        "detail": null,
+        "highlight": "",
+        "id": "s3",
+        "layout": "focus",
+        "title": "两个短语都能在原文里找到，单独核对词语查不出问题",
+        "kicker": "",
+        "body": "重新分段后，第二次生成才保留了输入和输出的关系。",
+        "items": [],
+        "notes": "这周最值得回看的，是一次事实反转。模型把用户输入与页面预览说反了。两个短语都能在原文里找到，单独核对词语查不出问题。重新分段后，第二次生成才保留了输入和输出的关系。下一次要检查的，是谁做了什么。",
+        "refs": [
+          "s1"
+        ],
+        "visual": ""
+      },
+      "compare": {
+        "ok": true,
+        "page_counts": [
+          5,
+          5
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 2,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 3,
+            "same_pixels": false,
+            "similarity": 0.7677
+          },
+          {
+            "page": 4,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 5,
+            "same_pixels": true,
+            "similarity": 1.0
+          }
+        ],
+        "drifted_pages": [],
+        "errors": []
+      }
+    },
+    {
+      "command": "换一个标题，突出下一次要检查的重点",
+      "selection": {
+        "raw": "这周最值得回看的，是一次事实反转",
+        "resolved": "下一次要检查的，是谁做了什么",
+        "field": "title",
+        "phrase_correction": true
+      },
+      "page": {
+        "composition": "margin",
+        "detail": null,
+        "highlight": "",
+        "id": "s3",
+        "layout": "focus",
+        "title": "下一次要检查的，是谁做了什么",
+        "kicker": "",
+        "body": "重新分段后，第二次生成才保留了输入和输出的关系。",
+        "items": [],
+        "notes": "这周最值得回看的，是一次事实反转。模型把用户输入与页面预览说反了。两个短语都能在原文里找到，单独核对词语查不出问题。重新分段后，第二次生成才保留了输入和输出的关系。下一次要检查的，是谁做了什么。",
+        "refs": [
+          "s1"
+        ],
+        "visual": ""
+      },
+      "compare": {
+        "ok": true,
+        "page_counts": [
+          5,
+          5
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 2,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 3,
+            "same_pixels": false,
+            "similarity": 0.878
+          },
+          {
+            "page": 4,
+            "same_pixels": true,
+            "similarity": 1.0
+          },
+          {
+            "page": 5,
+            "same_pixels": true,
+            "similarity": 1.0
+          }
+        ],
+        "drifted_pages": [],
+        "errors": []
+      }
+    }
+  ]
+}

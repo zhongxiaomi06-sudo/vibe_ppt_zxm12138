@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>秘语 · 演示工作台</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/app.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 36 32" width="33" height="30" aria-hidden="true">
+          <path
+            d="M1 8 12 2v22L1 30Zm12-6 10 6v22l-10-6Zm11 6 11-6v22l-11 6Z"
+            fill="currentColor"
+          /></svg
+        ><b>秘语</b><i>Miyu</i>
+      </div>
+      <div class="picker">
+        <select id="documents" aria-label="切换演示文稿"></select
+        ><span data-i="down"></span>
+      </div>
+      <div class="spacer"></div>
+      <small class="privacy"><span data-i="lock"></span>仅本机</small>
+      <button id="pick" hidden>打开</button>
+      <button id="add"><span data-i="plus"></span>新建</button>
+      <div class="drop">
+        <button id="export" class="primary" aria-expanded="false">
+          <span data-i="download"></span>导出<span data-i="down"></span>
+        </button>
+        <div id="menu" hidden>
+          <a id="power" download>PowerPoint <small>.pptx</small></a
+          ><a id="pdf" download>演示文档 <small>.pdf</small></a>
+        </div>
+      </div>
+    </header>
+    <main hidden>
+      <aside>
+        <h2>
+          幻灯片 <small id="count"></small
+          ><button
+            id="grid"
+            class="icon"
+            aria-label="页面总览"
+            title="页面总览"
+          >
+            <span data-i="grid"></span>
+          </button>
+        </h2>
+        <nav id="rail" aria-label="幻灯片"></nav>
+      </aside>
+      <section id="desk">
+        <div class="toolbar">
+          <button
+            id="list"
+            class="icon"
+            aria-label="切换缩略图"
+            title="切换缩略图"
+          >
+            <span data-i="side"></span>
+          </button>
+          <div id="tabs" class="switch" aria-label="查看模式">
+            <button data-view="original">原稿</button
+            ><button data-view="result">重排</button
+            ><button data-view="compare">
+              <span data-i="compare"></span>对照
+            </button>
+          </div>
+          <button
+            id="tools"
+            class="icon"
+            title="排版设置"
+            aria-label="排版设置"
+          >
+            <span data-i="tune"></span>
+          </button>
+        </div>
+        <div id="stage">
+          <div id="paper">
+            <img id="sheet" alt="本页演示稿" />
+            <div id="wipe" hidden>
+              <img id="before" alt="同页原稿" />
+              <label class="old">原稿</label><label class="new">重排</label
+              ><b><span data-i="drag"></span></b>
+              <input
+                type="range"
+                aria-label="原稿和重排分界线"
+                min="0"
+                max="100"
+                value="50"
+              />
+            </div>
+            <div class="wait" id="loading">正在渲染演示文稿…</div>
+          </div>
+        </div>
+        <div class="navigation">
+          <span id="version"></span>
+          <div class="arrows">
+            <button class="icon" aria-label="上一页" id="prev">
+              <span data-i="left"></span>
+            </button>
+            <span id="position"></span>
+            <button class="icon" aria-label="下一页" id="next">
+              <span data-i="right"></span>
+            </button>
+          </div>
+          <button id="full" class="icon" aria-label="放映" title="放映">
+            <span data-i="expand"></span>
+          </button>
+        </div>
+      </section>
+      <article>
+        <h1>
+          排版设计
+          <button id="closeTools" class="icon" aria-label="收起设置">
+            <span data-i="close"></span>
+          </button>
+        </h1>
+        <form id="format">
+          <h3>视觉风格</h3>
+          <div id="styles"></div>
+          <h3>应用范围</h3>
+          <div id="range" class="switch">
+            <button type="button" aria-pressed="true">整份文稿</button
+            ><button type="button" aria-pressed="false">仅当前页</button>
+          </div>
+          <label for="request">排版指令</label>
+          <textarea
+            rows="3"
+            id="request"
+            maxlength="400"
+            placeholder="可选，例如只把第 3–5 页改成杂志红"
+          ></textarea>
+          <button class="primary" id="apply">
+            <span data-i="reflow"></span>应用排版
+          </button>
+        </form>
+        <section id="audit">
+          <h3><span data-i="shield"></span>文件核验</h3>
+          <p id="facts"></p>
+        </section>
+      </article>
+    </main>
+    <section id="empty" hidden>
+      <h1>开始一份演示文稿</h1>
+      <p>
+        用大纲创建新稿，或在终端用
+        <code>miyu studio 文件.pptx</code> 打开已有文稿。
+      </p>
+      <button class="primary">从大纲创建</button>
+    </section>
+    <dialog id="overview">
+      <h1>
+        页面总览<button class="icon" aria-label="关闭">
+          <span data-i="close"></span>
+        </button>
+      </h1>
+      <div id="gallery"></div>
+    </dialog>
+    <dialog id="draft">
+      <h1>
+        从大纲创建<button class="icon" aria-label="关闭">
+          <span data-i="close"></span>
+        </button>
+      </h1>
+      <form id="create">
+        <label for="topic">演示标题</label
+        ><input required id="topic" maxlength="96" placeholder="输入封面标题" />
+        <label for="notes">内页大纲</label
+        ><textarea
+          required
+          id="notes"
+          rows="9"
+          placeholder="每段首行是页标题，后面是正文。空一行开始下一页。"
+        ></textarea>
+        <small>根据你的文字直接排版，自动添加封面。</small>
+        <label for="newstyle">视觉风格</label
+        ><select id="newstyle"></select>
+        <p id="issue" role="alert"></p>
+        <button class="primary">生成演示文稿</button>
+      </form>
+    </dialog>
+    <div id="message" role="status" hidden></div>
+  </body>
+</html>

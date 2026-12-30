@@ -1,0 +1,1 @@
+设计入口 design(brief, sources, model=...) → Deck。输入与旧版同源，输出继续使用 export_pptx、Project 与 edit。新增设计意图和选择记录不允许模型写坐标与数值。critique(pdf, pptx) 返回 errors、warnings、pages。compare(before,after,changed_pages=[2]) 以一为起点。

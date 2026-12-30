@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "pptx": "out/release/data.pptx",
+  "pdf": "out/release/data.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text_boxes": 3,
+      "verified_text_boxes": 3,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 2,
+      "text_boxes": 6,
+      "verified_text_boxes": 6,
+      "pictures": 0,
+      "charts": 1,
+      "chart_points": 5
+    },
+    {
+      "page": 3,
+      "text_boxes": 9,
+      "verified_text_boxes": 9,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    },
+    {
+      "page": 4,
+      "text_boxes": 4,
+      "verified_text_boxes": 4,
+      "pictures": 0,
+      "charts": 0,
+      "chart_points": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "slides": 4,
+  "pdf_pages": 4
+}
