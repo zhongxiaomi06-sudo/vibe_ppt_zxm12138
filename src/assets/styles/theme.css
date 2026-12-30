@@ -1,0 +1,127 @@
+/* 秘语PPT 全局主题样式 */
+
+:root {
+  /* 默认经典主题变量 */
+  --accent: #6C5CE7;
+  --accent-soft: #EFEAFF;
+  --surface: #FFFFFF;
+  --page: #F5F3FA;
+  --text-main: #17152A;
+  --text-muted: #6A6784;
+  --wallpaper: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(245,243,250,0.9));
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: var(--wallpaper);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* 主题切换类名支持 */
+.theme-classic { --accent: #6C5CE7; --accent-soft: #EFEAFF; --surface: #FFFFFF; --page: #F5F3FA; --text-main: #17152A; --text-muted: #6A6784; }
+.theme-dark { --accent: #A78BFA; --accent-soft: #2A2546; --surface: #252540; --page: #181726; --text-main: #F5F4FF; --text-muted: #B6B2D4; }
+.theme-ocean { --accent: #4ECDC4; --accent-soft: #E6FBF8; --surface: #FFFFFF; --page: #F0F7F8; --text-main: #152B30; --text-muted: #557277; }
+.theme-sakura { --accent: #FF6B9D; --accent-soft: #FFF0F5; --surface: #FFFFFF; --page: #FFF7FA; --text-main: #301824; --text-muted: #8A6274; }
+.theme-forest { --accent: #40916C; --accent-soft: #ECF7F1; --surface: #FFFFFF; --page: #F3F8F5; --text-main: #193327; --text-muted: #5E786C; }
+.theme-sunset { --accent: #FF8C42; --accent-soft: #FFF1E8; --surface: #FFFFFF; --page: #FFF7F2; --text-main: #362114; --text-muted: #8D6A56; }
+.theme-paper { --accent: #8B7355; --accent-soft: #F6EFE7; --surface: #FDF9F2; --page: #F8F3EC; --text-main: #2E261F; --text-muted: #7C6C5F; }
+
+/* 基础组件样式 */
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #5a4ad9;
+  transform: translateY(-1px);
+}
+
+.card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.bg-page {
+  background: var(--page);
+}
+
+.mascot {
+  width: 64px;
+  height: 64px;
+  position: relative;
+}
+
+.mascot-glow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(108,92,231,0.3), transparent 70%);
+  z-index: -1;
+}
+
+/* 语音波形动画 */
+.waveform {
+  display: flex;
+  gap: 2px;
+  height: 24px;
+  align-items: flex-end;
+}
+
+.waveform span {
+  width: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+  animation: wave 1.5s infinite ease-in-out;
+}
+
+.waveform span:nth-child(2) { animation-delay: 0.1s; }
+.waveform span:nth-child(3) { animation-delay: 0.2s; }
+.waveform span:nth-child(4) { animation-delay: 0.3s; }
+.waveform span:nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes wave {
+  0%, 100% { height: 4px; }
+  50% { height: 18px; }
+}
+
+/* Toast 提示 */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--surface);
+  color: var(--text-main);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  z-index: 1000;
+  opacity: 0;
+  animation: toastIn 0.3s forwards;
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
