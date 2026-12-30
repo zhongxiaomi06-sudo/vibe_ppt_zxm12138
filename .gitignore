@@ -4,3 +4,16 @@ dist.tar.gz
 dist_b64.txt
 .DS_Store
 *.log
+
+.venv/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.env*
+out/
+*.lock.tmp
+*.miyu
+*.miyu.lock
+*.job.json
+*.job.json.lock
